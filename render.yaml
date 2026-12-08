@@ -1,0 +1,50 @@
+services:
+  - type: pserv
+    name: utt-graphdb
+    runtime: image
+    image:
+      url: docker.io/ontotext/graphdb:11.5.1
+    region: frankfurt
+    plan: 2c-4g
+    envVars:
+      - key: GDB_HEAP_SIZE
+        value: 2g
+      - key: PORT
+        value: 7200
+    disk:
+      name: graphdb-home
+      mountPath: /opt/graphdb/home
+      sizeGB: 10
+
+  - type: web
+    name: utt-viewer
+    runtime: docker
+    rootDir: backend
+    region: frankfurt
+    plan: 0.5c-512mb
+    healthCheckPath: /api/health
+    envVars:
+      - key: UTT_GRAPHDB_HOST
+        fromService:
+          name: utt-graphdb
+          type: pserv
+          property: host
+      - key: UTT_GRAPHDB_PORT
+        fromService:
+          name: utt-graphdb
+          type: pserv
+          property: port
+      - key: UTT_GRAPHDB_REPOSITORY
+        value: UTT_V1
+      - key: UTT_BOOTSTRAP_GRAPHDB
+        value: "true"
+      - key: UTT_ALLOWED_ORIGINS
+        value: "*"
+      - key: UTT_UPLOAD_DIR
+        value: /var/data/uploads
+      - key: UTT_STATE_DIR
+        value: /var/data/state
+    disk:
+      name: utt-data
+      mountPath: /var/data
+      sizeGB: 5
