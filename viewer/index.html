@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google" content="notranslate">
+<title>UTT Proefsleuf Viewer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"/>
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.css"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.js"></script>
+<script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
+<script src="https://unpkg.com/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.11.0/proj4.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/n3@1.17.2/browser/n3.min.js"></script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+:root{
+  --bg:#ece8df;--surface:#f6f2ea;--surface-2:#ece7de;--border:#d2ccc0;
+  --text:#1f2430;--text-2:#4e5668;--text-3:#7d867d;--brand:#0052cc;--brand-light:#e6e3db;
+  --marker:#c45100;--marker-dark:#7a2e00;--sidebar-w:320px;--detail-w:430px;--header-h:48px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{height:100%;}
+body{font-family:'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);overflow:hidden;}
+button,input{font:inherit;}
+.header{height:var(--header-h);background:var(--surface);border-bottom:1px solid var(--border);display:flex;align-items:center;padding:0 14px;gap:12px;z-index:1300;position:relative;}
+.logo{font-weight:700;font-size:1rem;display:flex;align-items:center;gap:6px;white-space:nowrap;}
+.logo .mark{background:var(--brand);color:#fff;font-family:'IBM Plex Mono',monospace;font-size:.65rem;font-weight:600;padding:2px 6px;border-radius:3px;letter-spacing:1px;}
+.header-search{flex:1;max-width:320px;position:relative;}
+.header-search input{width:100%;padding:6px 10px 6px 28px;border:1px solid var(--border);border-radius:5px;font-size:.8rem;background:var(--surface-2);color:var(--text);outline:none;}
+.header-search input:focus{border-color:var(--brand);background:#fbf9f4;box-shadow:0 0 0 2px rgba(0,82,204,.08);}
+.header-search .si{position:absolute;left:8px;top:50%;transform:translateY(-50%);color:var(--text-3);font-size:.8rem;pointer-events:none;}
+.header-right{margin-left:auto;display:flex;align-items:center;gap:8px;}
+.btn{font-size:.75rem;font-weight:600;padding:6px 12px;border-radius:5px;border:none;cursor:pointer;}
+.btn:disabled{opacity:.55;cursor:wait;}
+.btn-ghost{background:var(--surface);color:var(--text-2);border:1px solid var(--border);}
+.btn-ghost:hover{background:var(--surface-2);}
+.layout{display:flex;height:calc(100vh - var(--header-h));}
+.sidebar{width:var(--sidebar-w);background:var(--surface);border-right:1px solid var(--border);display:flex;flex-direction:column;overflow:hidden;flex-shrink:0;z-index:2;}
+.filters{padding:7px 9px;border-bottom:1px solid var(--border);}
+.filters-title{font-size:.63rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:var(--text-3);margin-bottom:5px;}
+.filter-row{display:flex;gap:4px;flex-wrap:wrap;}
+.fc{font-size:.69rem;font-weight:500;padding:3px 8px;border-radius:14px;border:1px solid var(--border);background:#fff;color:var(--text-2);cursor:pointer;white-space:nowrap;}
+.fc:hover{border-color:var(--brand);color:var(--brand);}
+.fc.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.fc .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:3px;vertical-align:middle;}
+.results-header{padding:6px 9px;border-bottom:1px solid var(--border);font-size:.74rem;color:var(--text-2);}
+.results-header strong{color:var(--text);}
+.results-list{flex:1;overflow-y:auto;}
+.rc{padding:7px 9px;border-bottom:1px solid var(--border);cursor:pointer;}
+.rc:hover{background:var(--surface-2);}
+.rc.active{background:var(--brand-light);border-left:3px solid var(--brand);padding-left:6px;}
+.rc-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2px;}
+.rc-id{font-family:'IBM Plex Mono',monospace;font-size:.78rem;font-weight:500;color:var(--brand);}
+.rc-addr{font-size:.71rem;color:var(--text-2);margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.rc-meta{display:flex;gap:3px;align-items:center;flex-wrap:wrap;}
+.tag{font-size:.61rem;font-weight:600;padding:1px 6px;border-radius:2px;text-transform:uppercase;letter-spacing:.25px;}
+.tag-gas{background:#fff3cd;color:#8a6d00}.tag-water{background:#cce0ff;color:#0000aa}.tag-elec{background:#ffcccc;color:#cc0000}.tag-telecom{background:#ccffcc;color:#007700}.tag-sewer{background:#e8ccf0;color:#7a1f8e}
+.rc-dims{font-size:.67rem;color:var(--text-3);}
+.empty{padding:18px 12px;color:var(--text-3);font-size:.76rem;line-height:1.45;text-align:center;}
+.map-container{flex:1;position:relative;min-width:0;}
+#map{width:100%;height:100%;background:#e4dfd5;}
+.map-overlay{position:absolute;bottom:10px;left:10px;z-index:850;background:rgba(246,242,234,.96);border-radius:6px;padding:6px 10px;font-size:.7rem;color:var(--text-2);box-shadow:0 2px 10px rgba(0,0,0,.14);border:1px solid #c2baad;max-width:380px;}
+.dp{position:absolute;top:0;right:0;width:min(var(--detail-w),48vw);height:100%;background:var(--surface);border-left:1px solid #c9ced8;z-index:1200;overflow-y:auto;transform:translateX(102%);transition:transform .2s ease;box-shadow:-5px 0 22px rgba(0,0,0,.12);}
+.dp.open{transform:translateX(0);}
+.dp-header{padding:9px 10px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;justify-content:space-between;position:sticky;top:0;background:rgba(246,242,234,.98);z-index:20;gap:8px;}
+.dp-header h2{font-size:1rem;font-weight:700;line-height:1.2;}
+.dp-header .sub{font-size:.74rem;color:var(--text-2);margin-top:2px;line-height:1.35;}
+.dp-btns{display:flex;align-items:center;gap:4px;flex-shrink:0;}
+.dp-btn{font-size:.64rem;font-weight:600;padding:3px 7px;border-radius:4px;border:1px solid var(--border);background:var(--surface-2);cursor:pointer;color:var(--text-2);}
+.dp-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);}.dp-btn.danger{color:#9f1d20;border-color:#d8b0aa;background:#fff4f2}.dp-btn.danger:hover{background:#9f1d20;color:#fff;border-color:#9f1d20}
+.close-btn{background:#fff;border:1px solid var(--border);border-radius:5px;width:26px;height:26px;font-size:.85rem;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--text-2);}
+.close-btn:hover{background:var(--surface-2);}
+.dp-3d{width:100%;height:250px;background:#ece8df;display:none;position:relative;border-bottom:1px solid var(--border);overflow:hidden;}
+.dp-3d canvas{width:100%!important;height:100%!important;display:block;}
+.dp-3d-label{position:absolute;bottom:6px;left:8px;font-size:.63rem;color:#445;background:rgba(255,255,255,.9);padding:2px 6px;border:1px solid #d7dde5;border-radius:4px;pointer-events:none;}
+.dp-3d-mode{position:absolute;top:7px;left:8px;font-size:.61rem;font-weight:600;color:#354052;background:rgba(255,255,255,.92);padding:2px 6px;border:1px solid #d7dde5;border-radius:4px;pointer-events:none;}
+.ds{padding:8px 10px;border-bottom:1px solid var(--border);}
+.ds-title{font-size:.61rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:var(--text-3);margin-bottom:6px;}
+.ds-purpose{font-size:.79rem;margin-bottom:6px;line-height:1.35;}
+.ds-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px;}
+.di{background:var(--surface-2);border-radius:4px;padding:5px 7px;min-width:0;}
+.di-label{font-size:.61rem;color:var(--text-3);text-transform:uppercase;letter-spacing:.25px;}
+.di-value{font-family:'IBM Plex Mono',monospace;font-size:.82rem;font-weight:500;margin-top:1px;overflow-wrap:anywhere;}
+.oc{background:var(--surface-2);border-radius:6px;padding:7px 8px;margin-bottom:5px;}
+.oc-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:4px;}
+.oc-ref{font-size:.69rem;color:var(--text-2);margin-bottom:5px;overflow-wrap:anywhere;}
+.oc-props{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px;}
+.oc-prop{font-size:.67rem;min-width:0;}
+.oc-prop .label{color:var(--text-3);}
+.oc-prop .val{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:.74rem;overflow-wrap:anywhere;}
+.pr{display:flex;align-items:center;gap:7px;padding:4px 0;min-width:0;}
+.pr+.pr{border-top:1px solid var(--border);}
+.pr-icon{width:25px;height:25px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:.73rem;background:var(--surface-2);flex-shrink:0;}
+.pr>div:last-child{min-width:0;}
+.pr-label{font-size:.61rem;color:var(--text-3);text-transform:uppercase;letter-spacing:.25px;}
+.pr-value{font-size:.78rem;font-weight:500;overflow-wrap:anywhere;}
+.file-dl{color:var(--brand);text-decoration:none;font-size:.74rem;font-weight:600;overflow-wrap:anywhere;}
+.file-dl:hover{text-decoration:underline;}
+.state-box{padding:14px 10px;font-size:.78rem;color:var(--text-2);line-height:1.45;}
+.state-box.error{color:#9f1d20;background:#fff1f1;border-left:3px solid #c62828;}
+
+/* Leaflet controls: compact by default, clear on the pale PDOK basemap. */
+.leaflet-bar a,.leaflet-draw-toolbar a{background-color:#fff!important;color:#1a1f2e!important;border-bottom-color:#c7ccd5!important;box-shadow:none!important;}
+.leaflet-bar a:hover,.leaflet-draw-toolbar a:hover{background-color:#eef2f7!important;color:#0052cc!important;}
+.leaflet-control-layers{background:#fff!important;color:#1a1f2e!important;border:1px solid #6f7888!important;border-radius:5px!important;box-shadow:0 2px 9px rgba(0,0,0,.22)!important;padding:0!important;}
+.leaflet-control-layers-toggle{width:34px!important;height:34px!important;background-size:22px 22px!important;}
+.leaflet-control-layers-expanded{padding:7px 9px!important;max-height:70vh;overflow:auto;min-width:210px;}
+.leaflet-control-layers label{color:#1a1f2e!important;font-size:.72rem;line-height:1.35;}
+.leaflet-control-layers-separator{border-top-color:#d7dbe4!important;}
+.layer-control-title{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#1a1f2e;margin:0 0 5px 0;}
+.layer-note{font-size:.61rem;color:#626c7c;line-height:1.3;margin-top:6px;padding-top:6px;border-top:1px solid #d7dbe4;max-width:210px;}
+.leaflet-control-layers-selector{accent-color:var(--marker);}
+.marker-cluster-small,.marker-cluster-medium,.marker-cluster-large{background:rgba(196,81,0,.25)!important;}
+.marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{background:var(--marker)!important;color:#fff!important;font-weight:700!important;box-shadow:0 0 0 2px #fff;}
+.trench-dot{width:18px;height:18px;border-radius:50%;background:var(--marker);border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.38);cursor:pointer;}
+.trench-dot:hover{background:var(--marker-dark);transform:scale(1.12);}
+.leaflet-tooltip{font-family:'IBM Plex Sans',sans-serif;}
+
+.toast{position:fixed;top:58px;right:12px;z-index:3000;background:#1a1f2e;color:#fff;padding:9px 12px;border-radius:7px;box-shadow:0 4px 18px rgba(0,0,0,.25);font-size:.75rem;max-width:360px;display:none;}
+.toast.show{display:block;}
+
+
+/* Upload / contribution workflow */
+.upload-modal{position:fixed;inset:0;z-index:5000;background:rgba(31,36,48,.46);display:none;align-items:center;justify-content:center;padding:18px;}
+.upload-modal.open{display:flex;}
+.upload-card{width:min(760px,96vw);max-height:92vh;overflow:auto;background:var(--surface);border:1px solid var(--border);border-radius:12px;box-shadow:0 18px 60px rgba(0,0,0,.24);}
+.upload-head{position:sticky;top:0;z-index:3;background:rgba(246,242,234,.98);padding:12px 14px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;justify-content:space-between;gap:12px;}
+.upload-head h2{font-size:1rem;margin:0 0 2px;}
+.upload-head p{font-size:.72rem;color:var(--text-2);line-height:1.35;}
+.upload-body{padding:12px 14px 14px;}
+.upload-mode{display:flex;gap:6px;margin-bottom:12px;}
+.upload-mode button{border:1px solid var(--border);background:var(--surface-2);border-radius:18px;padding:5px 10px;font-size:.72rem;cursor:pointer;color:var(--text-2);}
+.upload-mode button.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.uf-section{padding:10px 0;border-top:1px solid var(--border);}
+.uf-section:first-of-type{border-top:0;padding-top:0;}
+.uf-title{font-size:.64rem;font-weight:700;text-transform:uppercase;letter-spacing:.9px;color:var(--text-3);margin-bottom:7px;}
+.uf-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;}
+.uf-field{min-width:0;}
+.uf-field.full{grid-column:1/-1;}
+.uf-field label{display:block;font-size:.7rem;font-weight:600;margin-bottom:3px;color:var(--text);}
+.uf-field label .req{color:#a33;font-weight:700;}
+.uf-field small{display:block;font-size:.61rem;line-height:1.35;color:var(--text-3);margin-top:3px;}
+.uf-field input,.uf-field select{width:100%;border:1px solid var(--border);background:#fbf9f4;color:var(--text);border-radius:5px;padding:7px 8px;font-size:.76rem;outline:none;}
+.uf-field input:focus,.uf-field select:focus{border-color:var(--brand);box-shadow:0 0 0 2px rgba(0,82,204,.08);}
+.uf-files{display:grid;grid-template-columns:1fr;gap:8px;}
+.uf-file{border:1px dashed #aaa295;background:var(--surface-2);border-radius:7px;padding:9px;}
+.uf-file strong{display:block;font-size:.73rem;margin-bottom:4px;}
+.uf-file input{font-size:.68rem;width:100%;}
+.uf-file-status{font-size:.62rem;color:var(--text-3);margin-top:4px;word-break:break-all;}
+.uf-location-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;}
+.uf-mini-btn{border:1px solid var(--border);background:var(--surface-2);color:var(--text-2);border-radius:5px;padding:5px 8px;font-size:.68rem;cursor:pointer;}
+.uf-mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.uf-location-status{font-size:.65rem;color:var(--text-2);margin-top:6px;min-height:1.2em;}
+.uf-observations{display:flex;flex-direction:column;gap:7px;}
+.uf-cad-source{grid-column:1/-1;font-size:.61rem;color:var(--text-3);padding-top:2px;}
+.uf-obs{background:var(--surface-2);border:1px solid var(--border);border-radius:7px;padding:8px;position:relative;}
+.uf-obs-grid{display:grid;grid-template-columns:1.1fr .8fr .9fr .8fr .8fr;gap:6px;align-items:end;}
+.uf-obs label{font-size:.61rem;color:var(--text-3);display:block;margin-bottom:2px;}
+.uf-obs input,.uf-obs select{width:100%;padding:5px 6px;border:1px solid var(--border);border-radius:4px;background:#fbf9f4;font-size:.68rem;}
+.uf-remove{position:absolute;right:5px;top:5px;border:0;background:transparent;color:#8b4b45;cursor:pointer;font-size:.72rem;}
+.upload-location-preview{background:#0052cc;border:3px solid #fff;width:18px;height:18px;border-radius:50%;box-shadow:0 1px 7px rgba(0,0,0,.4);}
+.upload-actions{position:sticky;bottom:0;background:rgba(246,242,234,.98);border-top:1px solid var(--border);padding:10px 14px;display:flex;justify-content:flex-end;gap:7px;}
+.upload-actions button{border-radius:5px;padding:7px 11px;font-size:.74rem;font-weight:600;cursor:pointer;}
+.uf-cancel{border:1px solid var(--border);background:var(--surface);color:var(--text-2);}
+.uf-submit{border:1px solid var(--brand);background:var(--brand);color:#fff;}
+.uf-submit:disabled{opacity:.55;cursor:wait;}
+.uf-error{display:none;background:#fff1f1;border-left:3px solid #b82e2e;padding:7px 9px;font-size:.69rem;color:#8d2424;margin-bottom:8px;}
+.uf-error.show{display:block;}
+@media(max-width:700px){
+  .upload-modal{padding:0;align-items:stretch;}
+  .upload-card{width:100%;height:100%;max-height:none;border-radius:0;}
+  .uf-grid,.uf-files{grid-template-columns:1fr;}
+  .uf-field.full{grid-column:auto;}
+  .uf-obs-grid{grid-template-columns:1fr 1fr;}
+}
+
+@media(max-width:900px){
+  :root{--sidebar-w:280px;}
+  .dp{width:60vw;}
+}
+@media(max-width:700px){
+  .logo span#logoTitle{display:none}.header-search{max-width:none}.sidebar{width:42vw;min-width:210px}.dp{width:100%;max-width:none}.header{padding:0 8px;gap:7px}.btn{padding:6px 8px}
+}
+</style>
+</head>
+<body translate="no" class="notranslate">
+<div class="header">
+  <div class="logo"><span class="mark">UTT</span><span id="logoTitle">Proefsleuf Viewer</span></div>
+  <div class="header-search"><span class="si">⌕</span><input type="text" id="searchInput" placeholder="Postcode, stad..."></div>
+  <div class="header-right">
+    <button class="btn btn-ghost notranslate" id="langToggle" type="button" translate="no" aria-label="Huidige taal: Nederlands"><span id="langToggleText" translate="no">NL</span></button>
+    <button class="btn btn-ghost" id="uploadBtn" type="button">Uploaden</button>
+  </div>
+</div>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="filters">
+      <div class="filters-title" id="ftTitle">Type nutsvoorziening</div>
+      <div class="filter-row" id="filterRow">
+        <button class="fc active" data-type="all" id="fc-all" type="button">Alle</button>
+        <button class="fc" data-type="gas" type="button"><span class="dot" style="background:#ffd750"></span><span class="fc-label">Gas</span></button>
+        <button class="fc" data-type="water" type="button"><span class="dot" style="background:#0000ff"></span><span class="fc-label">Water</span></button>
+        <button class="fc" data-type="elec" type="button"><span class="dot" style="background:#ff0000"></span><span class="fc-label">Elektra</span></button>
+        <button class="fc" data-type="telecom" type="button"><span class="dot" style="background:#00ff00"></span><span class="fc-label">Telecom</span></button>
+        <button class="fc" data-type="sewer" type="button"><span class="dot" style="background:#ba38a8"></span><span class="fc-label">Riool</span></button>
+      </div>
+    </div>
+    <div class="results-header"><strong id="rCount">0</strong> <span id="rLabel">proefsleuven gevonden</span></div>
+    <div class="results-list" id="rList"><div class="empty">Proefsleuven laden…</div></div>
+  </aside>
+
+  <main class="map-container">
+    <div id="map"></div>
+    <div class="map-overlay" id="mapOverlay">Proefsleuven laden…</div>
+
+    <section class="dp" id="dp" aria-live="polite">
+      <div class="dp-header">
+        <div><h2 id="dpTitle">—</h2><div class="sub" id="dpSub"></div></div>
+        <div class="dp-btns">
+          <button class="dp-btn" id="btnCesium" style="display:none" type="button">🌍 Cesium</button>
+          <button class="dp-btn" id="btn3d" style="display:none" type="button">🧊 3D</button>
+          <button class="dp-btn danger" id="btnDelete" style="display:none" type="button">🗑 Verwijderen</button>
+          <button class="close-btn" id="closeBtn" type="button" aria-label="Sluiten">✕</button>
+        </div>
+      </div>
+      <div class="dp-3d" id="dp3d"></div>
+      <div id="dpBody"></div>
+    </section>
+  </main>
+</div>
+
+<div class="upload-modal" id="uploadModal" role="dialog" aria-modal="true" aria-labelledby="uploadTitle">
+  <div class="upload-card">
+    <div class="upload-head">
+      <div><h2 id="uploadTitle">Nieuwe proefsleuf toevoegen</h2><p id="uploadIntro">Upload de bronbestanden en leg provenance en locatie vast.</p></div>
+      <button class="close-btn" id="uploadClose" type="button" aria-label="Sluiten">✕</button>
+    </div>
+    <form id="uploadForm">
+      <div class="upload-body">
+<div class="uf-error" id="uploadError"></div>
+        <div class="uf-location-status" id="graphdbStatus" style="margin:0 0 8px 0"></div>
+
+        <section class="uf-section">
+          <div class="uf-title" id="ufFilesTitle">Bronbestand</div>
+          <div class="uf-files">
+            <div class="uf-file">
+              <strong id="sourceFileLabel">Bron- / bewijsbestand</strong>
+              <input id="sourceFile" type="file" accept=".dxf,.dwg,.ply,.pcd,.xyz,.txt,.asc,.pts,.las,.laz,.e57,.pdf,.jpg,.jpeg,.png,.docx,.csv,.geojson,.json">
+              <div class="uf-file-status" id="sourceFileStatus">Geen bestand gekozen</div>
+            </div>
+          </div>
+          <div style="font-size:.62rem;color:var(--text-3);margin-top:5px" id="fileRequirement">Eén bestand per proefsleuf.</div>
+        </section>
+
+        <section class="uf-section">
+          <div class="uf-title" id="ufCoreTitle">Registratie</div>
+          <div class="uf-grid">
+            <div class="uf-field">
+              <label><span id="labelTrenchName">Sleuf-ID / naam</span> <span class="req">*</span></label>
+              <input id="ufTrenchName" required maxlength="120" placeholder="bijv. TT_21">
+              <small id="whyName">Wordt automatisch uit de bestandsnaam ingevuld; je kunt dit aanpassen.</small>
+            </div>
+            <div class="uf-field">
+              <label><span id="labelDate">Datum</span> <span class="req">*</span></label>
+              <input id="ufDate" type="date" required>
+              <small id="whyDate">Nodig voor provenance en actualiteit.</small>
+            </div>
+            <div class="uf-field">
+              <label><span id="labelPurpose">Doel</span> <span class="req">*</span></label>
+              <select id="ufPurpose" required>
+                <option value="klicVerificatie">KLIC verificatie</option>
+                <option value="nieuweAanleg">Nieuwe aanleg</option>
+                <option value="onderhoud">Onderhoud</option>
+                <option value="ontwerpOnderzoek">Ontwerp / onderzoek</option>
+                <option value="verplaatsing">Verplaatsing</option>
+              </select>
+              <small id="whyPurpose">Nodig om te weten waarvoor de sleufdata is verzameld.</small>
+            </div>
+            <div class="uf-field">
+              <label><span id="labelMethod">Meetmethode</span> <span class="req">*</span></label>
+              <select id="ufMethod" required>
+                <option value="">—</option>
+                <option value="gnssRtk">GNSS RTK</option>
+                <option value="totaalstation">Totaalstation</option>
+                <option value="lidar">LiDAR</option>
+                <option value="fotogrammetrie">Fotogrammetrie</option>
+                <option value="gecombineerd">Gecombineerd</option>
+                <option value="handmatig">Handmatig</option>
+              </select>
+              <small id="whyMethod">Nodig om de herkomst en meetkwaliteit te kunnen beoordelen.</small>
+            </div>
+            <div class="uf-field full">
+              <label><span id="labelContributor">Bijdrager / organisatie</span> <span class="req">*</span></label>
+              <input id="ufContributor" required maxlength="180" placeholder="naam of organisatie">
+              <small id="whyContributor">Nodig voor traceerbaarheid: wie heeft deze bijdrage aangeleverd?</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="uf-section">
+          <div class="uf-title" id="ufLocationTitle">Locatie</div>
+          <div class="uf-grid">
+            <div class="uf-field">
+              <label><span id="labelLatitude">Breedtegraad</span></label>
+              <input id="ufLat" type="number" step="0.0000001">
+            </div>
+            <div class="uf-field">
+              <label><span id="labelLongitude">Lengtegraad</span></label>
+              <input id="ufLon" type="number" step="0.0000001">
+            </div>
+          </div>
+          <div class="uf-location-actions">
+            <button class="uf-mini-btn" id="useDeviceLocation" type="button">📍 Gebruik mijn locatie</button>
+            <button class="uf-mini-btn" id="useMapCentre" type="button">⊕ Selecteer op kaart</button>
+          </div>
+          <div class="uf-location-status" id="locationStatus">Kies eerst een bestand.</div>
+        </section>
+
+        <section class="uf-section">
+          <div class="uf-title" id="ufOptionalTitle">Aanvullend — optioneel</div>
+          <div class="uf-grid">
+            <div class="uf-field"><label id="labelSurveyor">Landmeter / uitvoerder</label><input id="ufSurveyor" maxlength="160"></div>
+            <div class="uf-field"><label id="labelContractor">Aannemer / opdrachtgever</label><input id="ufContractor" maxlength="160"></div>
+            <div class="uf-field"><label id="labelLength">Lengte (m)</label><input id="ufLength" type="number" min="0" step="0.01"></div>
+            <div class="uf-field"><label id="labelWidth">Breedte (m)</label><input id="ufWidth" type="number" min="0" step="0.01"></div>
+            <div class="uf-field"><label id="labelDepth">Diepte (m)</label><input id="ufDepth" type="number" min="0" step="0.01"></div>
+          </div>
+        </section>
+
+        <section class="uf-section">
+          <div class="uf-title" id="ufObsTitle">Waarnemingen — optioneel</div>
+          <div class="uf-observations" id="ufObservations"></div>
+          <button class="uf-mini-btn" id="addObservation" type="button">+ Nutsleiding toevoegen</button>
+        </section>
+      </div>
+      <div class="upload-actions">
+        <button class="uf-cancel" id="uploadCancel" type="button">Annuleren</button>
+        <button class="uf-submit" id="uploadSubmit" type="submit">Toevoegen aan UTT</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const UTT_FRONTEND_VERSION="public-static-v1-five-trenches";
+const STATIC_PUBLIC_MODE=true;
+const STATIC_DATA_URLS=['../ontology.ttl','../data/UTT_V1_instances.ttl'];
+
+// Public GitHub Pages mode: read the exported UTT_V1 RDF snapshot directly in the browser.
+// No FastAPI or GraphDB server is required for browsing. The hosted RDF remains read-only.
+const KG_NS={
+  rdf:'http://www.w3.org/1999/02/22-rdf-syntax-ns#',
+  rdfs:'http://www.w3.org/2000/01/rdf-schema#',
+  skos:'http://www.w3.org/2004/02/skos/core#',
+  geo:'http://www.opengis.net/ont/geosparql#',
+  dct:'http://purl.org/dc/terms/',
+  utt:'https://w3id.org/utt/def/'
+};
+let staticKgPromise=null;
+let staticKg=null;
+
+function _kgTermValue(term){return term&&term.value!==undefined?term.value:'';}
+function _kgKey(s,p){return s+'\n'+p;}
+function _kgAdd(map,key,value){if(!map.has(key))map.set(key,[]);map.get(key).push(value);}
+
+async function ensureStaticKg(){
+  if(staticKg)return staticKg;
+  if(staticKgPromise)return staticKgPromise;
+  staticKgPromise=(async()=>{
+    if(!window.N3||!N3.Parser)throw new Error('RDF parser did not load.');
+    const quads=[];
+    for(const url of STATIC_DATA_URLS){
+      const response=await fetch(url,{cache:'no-store'});
+      if(!response.ok)throw new Error(`Could not load ${url} (HTTP ${response.status})`);
+      const text=await response.text();
+      const format=url.toLowerCase().endsWith('.ttl')?'text/turtle':'application/trig';
+      const parser=new N3.Parser({format});
+      quads.push(...parser.parse(text));
+    }
+    const spo=new Map(), pos=new Map();
+    for(const q of quads){
+      const s=_kgTermValue(q.subject), p=_kgTermValue(q.predicate), o=q.object;
+      _kgAdd(spo,_kgKey(s,p),o);
+      _kgAdd(pos,_kgKey(p,_kgTermValue(o)),q.subject);
+    }
+    staticKg={quads,spo,pos};
+    return staticKg;
+  })();
+  return staticKgPromise;
+}
+
+function kgObjects(s,p){return staticKg?.spo.get(_kgKey(s,p))||[];}
+function kgFirst(s,p){return kgObjects(s,p)[0]||null;}
+function kgValue(s,p){return _kgTermValue(kgFirst(s,p));}
+function kgSubjects(p,o){return (staticKg?.pos.get(_kgKey(p,o))||[]).map(_kgTermValue);}
+function kgLangValue(s,p,lang=''){
+  const vals=kgObjects(s,p);
+  if(!vals.length)return '';
+  if(lang){const exact=vals.find(v=>(v.language||'').toLowerCase()===lang.toLowerCase());if(exact)return _kgTermValue(exact);}
+  const noLang=vals.find(v=>!v.language);return _kgTermValue(noLang||vals[0]);
+}
+function kgLabel(iri,lang='nl'){
+  return kgLangValue(iri,KG_NS.skos+'prefLabel',lang)||kgLangValue(iri,KG_NS.rdfs+'label',lang)||String(iri||'').split(/[\/#]/).pop();
+}
+function kgNum(s,p){const v=parseFloat(kgValue(s,p));return Number.isFinite(v)?v:null;}
+
+function staticEdgeDimensions(points){
+  if(!points||points.length<2)return {length:null,width:null};
+  const ds=[];
+  for(let i=0;i<points.length;i++){
+    const a=points[i],b=points[(i+1)%points.length];
+    const d=Math.hypot((b.x||0)-(a.x||0),(b.y||0)-(a.y||0));
+    if(Number.isFinite(d)&&d>1e-6)ds.push(d);
+  }
+  if(!ds.length)return {length:null,width:null};
+  ds.sort((a,b)=>a-b);
+  return {length:Math.max(...ds),width:Math.min(...ds)};
+}
+function staticAverageZ(points){
+  const zs=(points||[]).map(p=>Number(p.z)).filter(Number.isFinite);
+  return zs.length?zs.reduce((a,b)=>a+b,0)/zs.length:null;
+}
+function staticTypeAanduiding(obsIri){
+  const k=kgValue(obsIri,KG_NS.utt+'heeftKenmerken');
+  return k?kgValue(k,KG_NS.utt+'typeAanduiding'):'';
+}
+function staticThemeFromText(text){
+  const s=String(text||'').toLowerCase();
+  if(/waterleiding|drinkwater|\\bwater\\b/.test(s))return {nl:'Water',en:'Water'};
+  if(/gas|ldg/.test(s))return {nl:'Gas',en:'Gas'};
+  if(/laagspanning|middenspanning|elektr|\\bls\\b|\\bms\\b|ov kabel|openbare verlichting/.test(s))return {nl:'Elektra',en:'Electricity'};
+  if(/riool|riolering|drainage/.test(s))return {nl:'Riool',en:'Sewer'};
+  if(/glasvezel|telecom|cai|coax|kabel/.test(s))return {nl:'Telecom',en:'Telecom'};
+  return text?{nl:text,en:text}:null;
+}
+
+function staticWktNumbers(wkt){
+  const pts=[];const re=/([-+]?\d*\.?\d+(?:[eE][-+]?\d+)?)\s+([-+]?\d*\.?\d+(?:[eE][-+]?\d+)?)(?:\s+([-+]?\d*\.?\d+(?:[eE][-+]?\d+)?))?/g;
+  let m;while((m=re.exec(String(wkt||''))))pts.push({x:+m[1],y:+m[2],z:m[3]!==undefined?+m[3]:0});
+  if(pts.length>1&&Math.abs(pts[0].x-pts[pts.length-1].x)<1e-8&&Math.abs(pts[0].y-pts[pts.length-1].y)<1e-8)pts.pop();
+  return pts;
+}
+function staticCentroid(points){
+  if(!points.length)return null;
+  if(points.length<3){const sx=points.reduce((a,p)=>a+p.x,0),sy=points.reduce((a,p)=>a+p.y,0);return {x:sx/points.length,y:sy/points.length};}
+  const ox=points[0].x,oy=points[0].y;let a=0,cx=0,cy=0;
+  for(let i=0;i<points.length;i++){
+    const p={x:points[i].x-ox,y:points[i].y-oy},q={x:points[(i+1)%points.length].x-ox,y:points[(i+1)%points.length].y-oy};
+    const cross=p.x*q.y-q.x*p.y;a+=cross;cx+=(p.x+q.x)*cross;cy+=(p.y+q.y)*cross;
+  }
+  if(Math.abs(a)<1e-9){const sx=points.reduce((s,p)=>s+p.x,0),sy=points.reduce((s,p)=>s+p.y,0);return {x:sx/points.length,y:sy/points.length};}
+  a*=0.5;return {x:ox+cx/(6*a),y:oy+cy/(6*a)};
+}
+function staticXYtoWgs84(x,y){
+  if(x>=2.5&&x<=8.5&&y>=50&&y<=54.5)return {lat:y,lon:x};
+  const out=proj4('EPSG:28992','EPSG:4326',[x,y]);return {lat:out[1],lon:out[0]};
+}
+function staticWktLatLngs(wkt){return staticWktNumbers(wkt).map(p=>{const c=staticXYtoWgs84(p.x,p.y);return [c.lat,c.lon];});}
+async function staticReverseGeocode(lat,lon){
+  try{
+    const u='https://api.pdok.nl/bzk/locatieserver/search/v3_1/reverse?lat='+encodeURIComponent(lat)+'&lon='+encodeURIComponent(lon)+'&rows=1&type=adres';
+    const r=await fetch(u);if(!r.ok)return '';
+    const j=await r.json();return j?.response?.docs?.[0]?.weergavenaam||'';
+  }catch{return '';}
+}
+function staticTrenchIriFromId(id){
+  const suffix='/'+decodeURIComponent(String(id||''));
+  const candidates=kgSubjects(KG_NS.rdf+'type',KG_NS.utt+'Proefsleuf');
+  return candidates.find(x=>x.endsWith(suffix))||`https://w3id.org/utt/data/${decodeURIComponent(String(id||''))}`;
+}
+function staticObservationIris(trenchIri){
+  const direct=kgObjects(trenchIri,KG_NS.utt+'heeftWaarneming').map(_kgTermValue);
+  const inverse=kgSubjects(KG_NS.utt+'waargenomenIn',trenchIri);
+  return [...new Set([...direct,...inverse])];
+}
+
+async function loadStaticTrenches(){
+  await ensureStaticKg();
+  const trenchIris=[...new Set(kgSubjects(KG_NS.rdf+'type',KG_NS.utt+'Proefsleuf'))];
+  const rows=[];
+  for(const iri of trenchIris){
+    const geom=kgValue(iri,KG_NS.utt+'sleufGeometrie');
+    const wkt=geom?kgValue(geom,KG_NS.geo+'asWKT'):'';
+    const pts=staticWktNumbers(wkt),c=staticCentroid(pts);if(!c)continue;
+    const ll=staticXYtoWgs84(c.x,c.y);
+    const obsIris=staticObservationIris(iri);
+    const typeIris=[...new Set(obsIris.map(o=>kgValue(o,KG_NS.utt+'waargenomenType')).filter(Boolean))];
+    const fallbackThemes=obsIris.map(o=>staticThemeFromText(staticTypeAanduiding(o))).filter(Boolean);
+    const purposeIri=kgValue(iri,KG_NS.utt+'doelVanSleuf');
+    const bg=kgValue(iri,KG_NS.utt+'bodemGeometrie');
+    const bottomWkt=bg?kgValue(bg,KG_NS.geo+'asWKT'):'';
+    const bottomPts=staticWktNumbers(bottomWkt);
+    let maaiveld=kgNum(iri,KG_NS.utt+'maaiveldElevatieNAP');
+    let bodem=kgNum(iri,KG_NS.utt+'bodemElevatieNAP');
+    if(maaiveld===null)maaiveld=staticAverageZ(pts);
+    if(bodem===null)bodem=staticAverageZ(bottomPts);
+    let depth=kgNum(iri,KG_NS.utt+'sleufDiepte');
+    if(depth===null&&maaiveld!==null&&bodem!==null)depth=Math.round((maaiveld-bodem)*100)/100;
+    const dims=staticEdgeDimensions(pts);
+    const length=kgValue(iri,KG_NS.utt+'sleufLengte')||((dims.length!==null)?dims.length.toFixed(2):'');
+    const width=kgValue(iri,KG_NS.utt+'sleufBreedte')||((dims.width!==null)?dims.width.toFixed(2):'');
+    const themesNl=typeIris.length?typeIris.map(x=>kgLabel(x,'nl')).filter(Boolean):[...new Set(fallbackThemes.map(x=>x.nl))];
+    const themesEn=typeIris.length?typeIris.map(x=>kgLabel(x,'en')).filter(Boolean):[...new Set(fallbackThemes.map(x=>x.en))];
+    rows.push({
+      iri,label:kgLangValue(iri,KG_NS.rdfs+'label','nl')||kgLangValue(iri,KG_NS.rdfs+'label','en')||iri.split('/').pop(),
+      lat:ll.lat,lon:ll.lon,rd_x:c.x,rd_y:c.y,maaiveld,bodem,
+      length,width,depth,
+      purposeNl:purposeIri?kgLabel(purposeIri,'nl'):'',purposeEn:purposeIri?kgLabel(purposeIri,'en'):'',
+      themesNl,themesEn,themes:themesNl,address:'',wkt,polygon:staticWktLatLngs(wkt)
+    });
+  }
+  await Promise.all(rows.map(async tr=>{tr.address=await staticReverseGeocode(tr.lat,tr.lon);}));
+  return rows;
+}
+
+async function getStaticTrenchDetail(id){
+  await ensureStaticKg();
+  const iri=staticTrenchIriFromId(id);
+  const observations=[];
+  for(const obsIri of staticObservationIris(iri)){
+    const typeIri=kgValue(obsIri,KG_NS.utt+'waargenomenType');
+    const k=kgValue(obsIri,KG_NS.utt+'heeftKenmerken');
+    const typeText=k?kgValue(k,KG_NS.utt+'typeAanduiding'):'';
+    const pos=kgValue(obsIri,KG_NS.utt+'heeftPositie');
+    const matIri=k?kgValue(k,KG_NS.utt+'waargenomenMateriaal'):'';
+    const refIri=pos?kgValue(pos,KG_NS.utt+'diepteAangrijpingspunt'):'';
+    const posGeom=pos?kgValue(pos,KG_NS.utt+'positieGeometrie'):'';
+    const obsWkt=posGeom?kgValue(posGeom,KG_NS.geo+'asWKT'):'';
+    const pts=staticWktNumbers(obsWkt);
+    observations.push({
+      iri:obsIri,typeNl:typeIri?kgLabel(typeIri,'nl'):typeText,typeEn:typeIri?kgLabel(typeIri,'en'):typeText,pmklColour:typeIri?kgValue(typeIri,KG_NS.utt+'pmklKleur')||'#888':'#888',
+      statusNl:'',statusEn:'',diameter:k?kgValue(k,KG_NS.utt+'waargenomenDiameter'):'',
+      materialNl:matIri?kgLabel(matIri,'nl'):'',materialEn:matIri?kgLabel(matIri,'en'):'',material:matIri?kgLabel(matIri,'nl'):'',
+      depthNAP:pos?kgValue(pos,KG_NS.utt+'diepteNAP'):'',depthCover:pos?kgValue(pos,KG_NS.utt+'diepteTovMaaiveld'):'',
+      depthRefNl:refIri?kgLabel(refIri,'nl'):'',depthRefEn:refIri?kgLabel(refIri,'en'):'',supplierCode:kgValue(obsIri,KG_NS.utt+'leverancierCode'),typeDesig:k?kgValue(k,KG_NS.utt+'typeAanduiding'):'',
+      vertices:pts.map(p=>({x:p.x,y:p.y,z:p.z})),verticesWgs84:pts.map(p=>{const c=staticXYtoWgs84(p.x,p.y);return {lat:c.lat,lon:c.lon,z:p.z};})
+    });
+  }
+  const va=kgValue(iri,KG_NS.utt+'geverifieerdDoor');
+  const uitvoerder=va?kgValue(va,KG_NS.utt+'uitgevoerdDoor'):'';
+  const aannemer=va?kgValue(va,KG_NS.utt+'opdrachtVan'):'';
+  const method=va?kgValue(va,KG_NS.utt+'gebruiktMethode'):'';
+  const provenance=va?{
+    landmeter:uitvoerder?(kgValue(uitvoerder,KG_NS.utt+'actorNaam')||kgLabel(uitvoerder,'nl')):'',
+    aannemer:aannemer?(kgValue(aannemer,KG_NS.utt+'actorNaam')||kgLabel(aannemer,'nl')):'',
+    methodeNl:method?kgLabel(method,'nl'):'',methodeEn:method?kgLabel(method,'en'):'',datum:kgValue(va,KG_NS.utt+'verificatieDatum')
+  }:{};
+  const supporting=[];
+  for(const sd of kgObjects(iri,KG_NS.utt+'heeftOndersteunendeData').map(_kgTermValue)){
+    const fmt=kgValue(sd,KG_NS.dct+'format'),lod=kgValue(sd,KG_NS.utt+'detailNiveau');
+    supporting.push({ref:kgValue(sd,KG_NS.utt+'bestandsReferentie'),formatNl:fmt?kgLabel(fmt,'nl'):'',formatEn:fmt?kgLabel(fmt,'en'):'',lodNl:lod?kgLabel(lod,'nl'):'',lodEn:lod?kgLabel(lod,'en'):''});
+  }
+  const sg=kgValue(iri,KG_NS.utt+'sleufGeometrie'),bg=kgValue(iri,KG_NS.utt+'bodemGeometrie');
+  return {trenchIri:iri,observations,provenance,supporting,geometry:{sleufWkt:sg?kgValue(sg,KG_NS.geo+'asWKT'):'',bodemWkt:bg?kgValue(bg,KG_NS.geo+'asWKT'):''}};
+}
+
+let uttBackendVersion=null;
+const I18N={
+  nl:{
+    title:'Proefsleuf Viewer',search:'Postcode, stad...',upload:'Uploaden',uploading:'Uploaden…',uploadOk:'Bestand ontvangen',uploadFail:'Upload mislukt',uploadTitle:'Nieuwe proefsleuf toevoegen',uploadIntro:'Selecteer één bron-/bewijsbestand en registreer dit als één ontologiebijdrage.',modeSite:'📍 Op locatie',modeOffice:'🖥 Kantoor',submitTrench:'Toevoegen aan UTT',cancel:'Annuleren',fileRequired:'Selecteer één bronbestand voor deze proefsleuf.',locationDetected:'Locatie automatisch herkend uit bestand.',locationUnknown:'Locatie kon niet automatisch uit het bestand worden afgeleid. Gebruik apparaatlocatie of selecteer op de kaart.',savingTrench:'Bestanden en metadata opslaan…',trenchSaved:'Proefsleuf toegevoegd aan UTT',
+    ft:'Type nutsvoorziening',all:'Alle',gas:'Gas',water:'Water',elektra:'Elektra',telecom:'Telecom',riool:'Riool',
+    found:'proefsleuven gevonden',inView:'proefsleuven in beeld',noResults:'Geen proefsleuven voor deze selectie.',
+    lengte:'Lengte',breedte:'Breedte',diepte:'Diepte',maaiveld:'Maaiveld (NAP)',purpose:'Doel',klicVerification:'KLIC verificatie',
+    obs:'Waarnemingen',diameter:'Diameter',materiaal:'Materiaal',diepteMv:'Diepte t.o.v. maaiveld',diepteNAP:'Diepte (NAP)',refPunt:'Ref. punt',status:'Status',
+    herkomst:'Herkomst / Provenance',landmeter:'Landmeter',aannemer:'Aannemer',meetmethode:'Meetmethode',datum:'Datum',
+    data:'Ondersteunende data',sleuf:'Sleufafmetingen',dragHint:'Sleep om te draaien',selectArea:'Gebied selecteren',clearArea:'Selectie verwijderen',
+    loading:'Metadata laden…',detailError:'Metadata kon niet worden geladen. De kaartpositie en basisgegevens blijven beschikbaar.',noObs:'Geen waarnemingen beschikbaar.',
+    layers:'Kaartlagen',layerBase:'PDOK achtergrondkaart',layerLeiding:'Stedelijk Water · Leiding',layerPut:'Stedelijk Water · Put',layerAansluitLeiding:'Stedelijk Water · Aansluitleiding',layerAansluitPunt:'Stedelijk Water · Aansluitpunt',layerBouwwerk:'Stedelijk Water · Bouwwerk',layerGebied:'Stedelijk Water · Gebied',layerLozing:'Stedelijk Water · Lozing',layerPomp:'Stedelijk Water · Pomp',
+    layerNote:'Zoom in tot straatniveau voor stedelijk-waterobjecten; beheerleiding en beheerput staan bovenop de basiskaart.',sameLocation:'proefsleuven liggen op exact dezelfde kaartpositie. Selecteer de gewenste sleuf links; er wordt geen nep-offset toegepast.',
+    mapLoadError:'Proefsleuven konden niet worden geladen.',searchNoHit:'Geen locatie of proefsleuf gevonden.',pointCloud:'Puntenwolk',pointCloudPreview:'Puntenwolkvoorbeeld',pointsShown:'punten weergegeven',unsupportedCloud:'Dit gecomprimeerde puntenwolkformaat kan in de browser niet direct worden weergegeven. PLY, LAS, PCD, XYZ, ASC, PTS en TXT worden inline bekeken; LAZ/E57 vraagt serverconversie.'
+  },
+  en:{
+    title:'Test Trench Viewer',search:'Postcode, city...',upload:'Upload',uploading:'Uploading…',uploadOk:'File received',uploadFail:'Upload failed',uploadTitle:'Add new test trench',uploadIntro:'Select one source/evidence file and register it as one ontology contribution.',submitTrench:'Add to UTT',cancel:'Cancel',fileRequired:'Select one source file for this test trench.',locationDetected:'Location automatically detected from file.',locationUnknown:'Location could not be derived automatically from the file. Use device location or select it on the map.',savingTrench:'Saving files and metadata…',trenchSaved:'Test trench added to UTT',
+    ft:'Utility type',all:'All',gas:'Gas',water:'Water',elektra:'Electricity',telecom:'Telecom',riool:'Sewer',
+    found:'test trenches found',inView:'test trenches in view',noResults:'No test trenches for this selection.',
+    lengte:'Length',breedte:'Width',diepte:'Depth',maaiveld:'Surface (NAP)',purpose:'Purpose',klicVerification:'KLIC verification',
+    obs:'Observations',diameter:'Diameter',materiaal:'Material',diepteMv:'Depth below ground level',diepteNAP:'Depth (NAP)',refPunt:'Ref. point',status:'Status',
+    herkomst:'Provenance',landmeter:'Surveyor',aannemer:'Contractor',meetmethode:'Method',datum:'Date',
+    data:'Supporting data',sleuf:'Trench dimensions',dragHint:'Drag to rotate',selectArea:'Select area',clearArea:'Remove selection',
+    loading:'Loading metadata…',detailError:'Metadata could not be loaded. The map position and summary remain available.',noObs:'No observations available.',
+    layers:'Map layers',layerBase:'PDOK basemap',layerLeiding:'Urban Water · Pipe',layerPut:'Urban Water · Manhole',layerAansluitLeiding:'Urban Water · Connection pipe',layerAansluitPunt:'Urban Water · Connection point',layerBouwwerk:'Urban Water · Structure',layerGebied:'Urban Water · Area',layerLozing:'Urban Water · Discharge',layerPomp:'Urban Water · Pump',
+    layerNote:'Zoom to street level for urban-water objects; beheerleiding and beheerput are drawn above the base map.',sameLocation:'test trenches share the exact same map position. Select the required trench on the left; no fake offset is applied.',
+    mapLoadError:'Test trenches could not be loaded.',searchNoHit:'No location or test trench found.',pointCloud:'Point cloud',pointCloudPreview:'Point-cloud preview',pointsShown:'points shown',unsupportedCloud:'This compressed point-cloud format cannot be rendered directly in the browser. PLY, LAS, PCD, XYZ, ASC, PTS and TXT are previewed inline; LAZ/E57 requires server conversion.'
+  }
+};
+let lang='nl';
+const t=k=>(I18N[lang]&&I18N[lang][k])||k;
+const $=id=>document.getElementById(id);
+const escapeHtml=value=>String(value??'').replace(/[&<>'"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[ch]));
+const displayValue=(v,suffix='')=>(v===null||v===undefined||v==='')?'—':escapeHtml(v)+(suffix?` ${suffix}`:'');
+
+const tagCls={gas:'tag-gas',water:'tag-water',elec:'tag-elec',telecom:'tag-telecom',sewer:'tag-sewer'};
+function themeCat(theme){
+  const s=String(theme||'').toLowerCase();
+  if(/riool|riolering|sewer|drain|kolk|inspectieput|aansluitleiding|aansluitpunt|afvalwater/.test(s))return 'sewer';
+  if(/gas/.test(s))return 'gas';
+  if(/drinkwater|waterleiding|water/.test(s))return 'water';
+  if(/elektr|electric|laagspanning|middenspanning|hoogspanning|verlichting/.test(s))return 'elec';
+  if(/telecom|cai|glasvezel|fiber|communicatie|data/.test(s))return 'telecom';
+  return 'telecom';
+}
+function catLabel(cat){return t(cat==='elec'?'elektra':cat==='sewer'?'riool':cat);}
+
+const map=L.map('map',{zoomControl:true,preferCanvas:true}).setView([52.2,5.5],8);
+const base=L.tileLayer('https://service.pdok.nl/brt/achtergrondkaart/wmts/v2_0/standaard/EPSG:3857/{z}/{x}/{y}.png',{
+  attribution:'Kaartgegevens &copy; Kadaster',maxZoom:19
+}).addTo(map);
+
+map.createPane('urbanWaterLinePane');
+map.getPane('urbanWaterLinePane').style.zIndex=420;
+map.createPane('urbanWaterPointPane');
+map.getPane('urbanWaterPointPane').style.zIndex=421;
+
+// Current RIONED/PDOK Stedelijk Water collection IDs. WMS is used for fast map overlays.
+const SW_WMS='https://service.pdok.nl/rioned/beheer-stedelijk-watersystemen-gwsw/wms/v1_0';
+function swLayer(name,opacity=.78,pane='urbanWaterLinePane'){
+  const layer=L.tileLayer.wms(SW_WMS,{layers:name,format:'image/png',transparent:true,opacity,maxZoom:21,version:'1.3.0',pane,uppercase:true});
+  layer.on('add',()=>{try{layer.bringToFront();}catch{}});
+  return layer;
+}
+const sw={
+  beheerleiding:swLayer('beheerleiding',.92,'urbanWaterLinePane'),
+  beheerput:swLayer('beheerput',.98,'urbanWaterPointPane'),
+  aansluitingleiding:swLayer('aansluitingleiding',.88,'urbanWaterLinePane'),
+  aansluitingpunt:swLayer('aansluitingpunt',.98,'urbanWaterPointPane'),
+  beheerbouwwerk:swLayer('beheerbouwwerk',.88,'urbanWaterPointPane'),
+  beheergebied:swLayer('beheergebied',.58,'urbanWaterLinePane'),
+  beheerlozing:swLayer('beheerlozing',.95,'urbanWaterPointPane'),
+  beheerpomp:swLayer('beheerpomp',.95,'urbanWaterPointPane')
+};
+// Show the two most useful urban-water layers immediately; all others remain optional.
+sw.beheerleiding.addTo(map);
+sw.beheerput.addTo(map);
+
+const layerControl=L.control.layers(
+  {'<span id="layerBase">PDOK achtergrondkaart</span>':base},
+  {
+    '<span id="layerLeiding">Stedelijk Water · Leiding</span>':sw.beheerleiding,
+    '<span id="layerPut">Stedelijk Water · Put</span>':sw.beheerput,
+    '<span id="layerAansluitLeiding">Stedelijk Water · Aansluitleiding</span>':sw.aansluitingleiding,
+    '<span id="layerAansluitPunt">Stedelijk Water · Aansluitpunt</span>':sw.aansluitingpunt,
+    '<span id="layerBouwwerk">Stedelijk Water · Bouwwerk</span>':sw.beheerbouwwerk,
+    '<span id="layerGebied">Stedelijk Water · Gebied</span>':sw.beheergebied,
+    '<span id="layerLozing">Stedelijk Water · Lozing</span>':sw.beheerlozing,
+    '<span id="layerPomp">Stedelijk Water · Pomp</span>':sw.beheerpomp
+  },
+  {position:'topright',collapsed:true}
+).addTo(map);
+const lc=layerControl.getContainer();
+const lcList=lc.querySelector('.leaflet-control-layers-list')||lc;
+const lcTitle=document.createElement('div');lcTitle.className='layer-control-title';lcTitle.id='layerControlTitle';lcTitle.textContent='Kaartlagen';lcList.prepend(lcTitle);
+const lcNote=document.createElement('div');lcNote.className='layer-note';lcNote.id='layerNote';lcNote.textContent=I18N.nl.layerNote;lcList.appendChild(lcNote);
+
+// Area selection: visible rectangle button, no hidden toolbar.
+const drawnItems=new L.FeatureGroup();map.addLayer(drawnItems);
+const drawControl=new L.Control.Draw({
+  position:'topleft',
+  draw:{polygon:false,polyline:false,circle:false,circlemarker:false,marker:false,rectangle:{shapeOptions:{color:'#0052cc',weight:2,fillOpacity:.08}}},
+  edit:{featureGroup:drawnItems,edit:false,remove:true}
+});
+map.addControl(drawControl);
+let areaBounds=null;
+map.on(L.Draw.Event.CREATED,e=>{drawnItems.clearLayers();drawnItems.addLayer(e.layer);areaBounds=e.layer.getBounds();applyFilters(false);});
+map.on(L.Draw.Event.DELETED,()=>{areaBounds=null;applyFilters(false);});
+
+const cluster=L.markerClusterGroup({
+  maxClusterRadius:42,
+  disableClusteringAtZoom:18,
+  spiderfyOnMaxZoom:false,
+  zoomToBoundsOnClick:false,
+  showCoverageOnHover:false,
+  iconCreateFunction:c=>L.divIcon({html:`<div><span>${c.getChildCount()}</span></div>`,className:`marker-cluster marker-cluster-${c.getChildCount()<10?'small':c.getChildCount()<100?'medium':'large'}`,iconSize:L.point(40,40)})
+});
+map.addLayer(cluster);
+cluster.on('clusterclick',e=>{
+  const children=e.layer.getAllChildMarkers();
+  const unique=new Set(children.map(m=>`${m.getLatLng().lat.toFixed(8)},${m.getLatLng().lng.toFixed(8)}`));
+  if(unique.size===1 && children.length>1){
+    map.setView(e.layer.getLatLng(),18,{animate:true});
+    return;
+  }
+  e.layer.zoomToBounds({padding:[40,40],maxZoom:17});
+});
+
+const polygonLayer=L.layerGroup().addTo(map);
+let allTrenches=[];
+let visibleTrenches=[];
+let activeType='all';
+let currentSummary=null;
+let currentDetail=null;
+let detailToken=0;
+let threeState=null;
+let uploadPreviewState=null;
+let initialFitDone=false;
+
+function trenchId(tr){return String(tr.iri||'').split('/').pop();}
+function summaryThemes(tr){
+  if(lang==='en'&&Array.isArray(tr.themesEn)&&tr.themesEn.length)return tr.themesEn;
+  return tr.themesNl||tr.themes||[];
+}
+function filterTrenches(){
+  let f=allTrenches.slice();
+  if(activeType!=='all')f=f.filter(tr=>(tr.themesNl||tr.themes||[]).some(th=>themeCat(th)===activeType));
+  if(areaBounds)f=f.filter(tr=>areaBounds.contains([tr.lat,tr.lon]));
+  return f;
+}
+function applyFilters(fit=false){
+  visibleTrenches=filterTrenches();
+  renderMarkers(visibleTrenches);
+  renderList(visibleTrenches);
+  updateTrenchPolygons();
+  $('mapOverlay').innerHTML=`<strong>${visibleTrenches.length}</strong> ${escapeHtml(t('inView'))}`;
+  if(fit&&visibleTrenches.length){map.fitBounds(L.latLngBounds(visibleTrenches.map(tr=>[tr.lat,tr.lon])),{padding:[35,35],maxZoom:14});}
+}
+
+function renderMarkers(data){
+  cluster.clearLayers();
+  const groups=new Map();
+  data.forEach(tr=>{const k=`${Number(tr.lat).toFixed(8)},${Number(tr.lon).toFixed(8)}`;(groups.get(k)||groups.set(k,[]).get(k)).push(tr);});
+  groups.forEach(group=>group.forEach((tr,index)=>{
+    const id=trenchId(tr);
+    const n=group.length;
+    const angle=n>1?(Math.PI*2*index/n-Math.PI/2):0;
+    const spread=n>1?8:0; // visual pixels only; marker LatLng remains the true coordinate
+    const dx=Math.cos(angle)*spread,dy=Math.sin(angle)*spread;
+    const icon=L.divIcon({className:'',html:'<div class="trench-dot"></div>',iconSize:[18,18],iconAnchor:[9-dx,9-dy]});
+    const marker=L.marker([tr.lat,tr.lon],{icon,keyboard:true,title:tr.label||id});
+    marker.trenchSummary=tr;
+    marker.bindTooltip(escapeHtml(tr.label||id),{direction:'top',offset:[dx,-10+dy]});
+    marker.on('click',()=>openTrench(tr));
+    cluster.addLayer(marker);
+  }));
+}
+
+function updateTrenchPolygons(){
+  polygonLayer.clearLayers();
+  if(map.getZoom()<15)return;
+  visibleTrenches.forEach(tr=>{
+    if(!Array.isArray(tr.polygon)||tr.polygon.length<3)return;
+    const poly=L.polygon(tr.polygon,{color:'#c45100',weight:3,opacity:.95,fillColor:'#c45100',fillOpacity:.13,interactive:true,bubblingMouseEvents:false});
+    poly.bindTooltip(escapeHtml(tr.label||trenchId(tr)),{sticky:true});
+    poly.on('click',()=>openTrench(tr));
+    polygonLayer.addLayer(poly);
+  });
+}
+map.on('zoomend',updateTrenchPolygons);
+
+function renderList(data){
+  $('rCount').textContent=data.length;
+  $('rLabel').textContent=t('found');
+  const list=$('rList');list.innerHTML='';
+  if(!data.length){list.innerHTML=`<div class="empty">${escapeHtml(t('noResults'))}</div>`;return;}
+  data.forEach(tr=>{
+    const id=trenchId(tr);
+    const categories=new Set();
+    const tags=summaryThemes(tr).map(th=>{
+      const cat=themeCat(th);categories.add(cat);
+      return `<span class="tag ${tagCls[cat]||'tag-telecom'}">${escapeHtml(th||catLabel(cat)).toUpperCase()}</span>`;
+    }).join('');
+    const dims=`${tr.length||'?'}×${tr.width||'?'}×${tr.depth??'?'}m`;
+    const d=document.createElement('div');d.className='rc';d.dataset.id=id;
+    d.innerHTML=`<div class="rc-top"><span class="rc-id">${escapeHtml(tr.label||id)}</span></div><div class="rc-addr">${escapeHtml(tr.address||'')}</div><div class="rc-meta">${tags}<span class="rc-dims">${escapeHtml(dims)}</span></div>`;
+    d.addEventListener('click',()=>openTrench(tr));
+    list.appendChild(d);
+  });
+}
+
+function highlightResult(id){
+  document.querySelectorAll('.rc').forEach(c=>c.classList.remove('active'));
+  const c=document.querySelector(`.rc[data-id="${CSS.escape(id)}"]`);
+  if(c){c.classList.add('active');c.scrollIntoView({behavior:'smooth',block:'nearest'});}
+}
+function flyToTrench(tr){
+  map.flyTo([tr.lat,tr.lon],17,{duration:.75});
+}
+function openTrench(tr){
+  openDetail(trenchId(tr),tr);
+  flyToTrench(tr);
+}
+
+function renderSummarySection(summary){
+  const purpose=(lang==='nl'?summary.purposeNl:summary.purposeEn)||summary.purposeNl||summary.purposeEn||t('klicVerification');
+  return `<div class="ds"><div class="ds-title">${escapeHtml(t('sleuf'))}</div>
+    <div class="ds-purpose"><b>${escapeHtml(t('purpose'))}:</b> ${escapeHtml(purpose)}</div>
+    <div class="ds-grid">
+      <div class="di"><div class="di-label">${escapeHtml(t('lengte'))}</div><div class="di-value">${displayValue(summary.length,'m')}</div></div>
+      <div class="di"><div class="di-label">${escapeHtml(t('breedte'))}</div><div class="di-value">${displayValue(summary.width,'m')}</div></div>
+      <div class="di"><div class="di-label">${escapeHtml(t('diepte'))}</div><div class="di-value">${displayValue(summary.depth,'m')}</div></div>
+      <div class="di"><div class="di-label">${escapeHtml(t('maaiveld'))}</div><div class="di-value">${displayValue(summary.maaiveld,'m')}</div></div>
+    </div></div>`;
+}
+
+async function openDetail(id,summary){
+  currentSummary=summary;
+  currentDetail=null;
+  const token=++detailToken;
+  highlightResult(id);
+  $('dpTitle').textContent=summary.label||id;
+  $('dpSub').textContent=summary.address||'';
+  $('dp').classList.add('open'); // open FIRST; metadata fetch must never control panel visibility
+  $('dp3d').style.display='none';
+  $('btn3d').style.display='none';
+  $('btnCesium').style.display='none';
+  $('btnDelete').style.display=STATIC_PUBLIC_MODE?'none':'inline-block';
+  destroy3D();
+  $('dpBody').innerHTML=renderSummarySection(summary)+`<div class="state-box">${escapeHtml(t('loading'))}</div>`;
+
+  try{
+    const detail=STATIC_PUBLIC_MODE?await getStaticTrenchDetail(id):await (async()=>{
+      const r=await fetch('/api/trench/'+encodeURIComponent(id));
+      if(!r.ok){let msg='HTTP '+r.status;try{const j=await r.json();msg=j.detail||msg;}catch{}throw new Error(msg);}
+      return await r.json();
+    })();
+    if(token!==detailToken)return;
+    currentDetail=detail;
+    renderCurrentDetail();
+    const has3D=(detail.observations||[]).some(o=>Array.isArray(o.vertices)&&o.vertices.length>1);
+    $('btn3d').style.display=has3D?'inline-block':'none';
+    $('btnCesium').style.display=has3D?'inline-block':'none';
+    if(has3D)render3DInline(detail);
+  }catch(err){
+    console.error('Detail load failed',err);
+    if(token!==detailToken)return;
+    $('dpBody').innerHTML=renderSummarySection(summary)+`<div class="state-box error">${escapeHtml(t('detailError'))}<br><small>${escapeHtml(err.message||err)}</small></div>`;
+  }
+}
+
+function renderCurrentDetail(){
+  if(!currentSummary)return;
+  let html=renderSummarySection(currentSummary);
+  if(!currentDetail){$('dpBody').innerHTML=html;return;}
+
+  const observations=currentDetail.observations||[];
+  html+=`<div class="ds"><div class="ds-title">${escapeHtml(t('obs'))}</div>`;
+  if(!observations.length){html+=`<div class="state-box">${escapeHtml(t('noObs'))}</div>`;}
+  observations.forEach(o=>{
+    const cat=themeCat(o.typeNl||o.typeEn);
+    const typeLabel=(lang==='nl'?o.typeNl:o.typeEn)||o.typeNl||o.typeEn||catLabel(cat);
+    const statusLabel=(lang==='nl'?o.statusNl:o.statusEn)||o.statusNl||o.statusEn||'';
+    const material=(lang==='nl'?o.materialNl:o.materialEn)||o.materialNl||o.materialEn||o.material||'';
+    const refLabel=(lang==='nl'?o.depthRefNl:o.depthRefEn)||o.depthRefNl||o.depthRefEn||'';
+    let props='';
+    if(o.diameter)props+=propHtml(t('diameter'),o.diameter+' mm');
+    if(material)props+=propHtml(t('materiaal'),material);
+    if(o.depthCover)props+=propHtml(t('diepteMv'),o.depthCover+' m');
+    if(o.depthNAP)props+=propHtml(t('diepteNAP'),o.depthNAP+' m');
+    if(refLabel)props+=propHtml(t('refPunt'),refLabel);
+    html+=`<div class="oc"><div class="oc-top"><span class="tag ${tagCls[cat]||'tag-telecom'}">${escapeHtml(typeLabel).toUpperCase()}</span>${statusLabel?`<span style="font-size:.67rem;color:var(--text-3)">${escapeHtml(statusLabel)}</span>`:''}</div>${o.supplierCode?`<div class="oc-ref">${escapeHtml(o.supplierCode)}</div>`:''}<div class="oc-props">${props}</div></div>`;
+  });
+  html+='</div>';
+
+  const p=currentDetail.provenance||{};
+  if(p.landmeter||p.aannemer||p.methodeNl||p.methodeEn||p.datum){
+    html+=`<div class="ds"><div class="ds-title">${escapeHtml(t('herkomst'))}</div>`;
+    if(p.landmeter)html+=provHtml('📏',t('landmeter'),p.landmeter);
+    if(p.aannemer)html+=provHtml('👷',t('aannemer'),p.aannemer);
+    const meth=(lang==='nl'?p.methodeNl:p.methodeEn)||p.methodeNl||p.methodeEn;
+    if(meth)html+=provHtml('📡',t('meetmethode'),meth);
+    if(p.datum)html+=provHtml('📅',t('datum'),String(p.datum).split('T')[0]);
+    html+='</div>';
+  }
+
+  const supporting=currentDetail.supporting||[];
+  if(supporting.length){
+    html+=`<div class="ds"><div class="ds-title">${escapeHtml(t('data'))}</div>`;
+    supporting.forEach(s=>{
+      const ref=String(s.ref||'');const ext=(ref.split('.').pop()||'').toUpperCase();
+      const icon=['PLY','LAZ','LAS'].includes(ext)?'☁️':['DXF','DWG'].includes(ext)?'📐':['JPG','JPEG','PNG'].includes(ext)?'🖼️':'📄';
+      const fmt=(lang==='nl'?s.formatNl:s.formatEn)||s.formatNl||s.formatEn||ext;
+      const lod=(lang==='nl'?s.lodNl:s.lodEn)||s.lodNl||s.lodEn||'';
+      const href=/^https?:\/\//i.test(ref)?ref:'';
+      const refHtml=href?`<a class="file-dl" href="${escapeHtml(href)}" target="_blank" rel="noopener">${escapeHtml(ref)}</a>`:`<div class="pr-value">${escapeHtml(ref)}</div>`;
+      html+=`<div class="pr"><div class="pr-icon">${icon}</div><div><div class="pr-label">${escapeHtml(fmt)}${lod?' · '+escapeHtml(lod):''}</div>${refHtml}</div></div>`;
+    });
+    html+='</div>';
+  }
+  $('dpBody').innerHTML=html;
+}
+function propHtml(label,value){return `<div class="oc-prop"><div class="label">${escapeHtml(label)}</div><div class="val">${escapeHtml(value)}</div></div>`;}
+function provHtml(icon,label,value){return `<div class="pr"><div class="pr-icon">${icon}</div><div><div class="pr-label">${escapeHtml(label)}</div><div class="pr-value">${escapeHtml(value)}</div></div></div>`;}
+
+function closeDetail(){
+  ++detailToken;
+  $('dp').classList.remove('open');
+  $('dp3d').style.display='none';
+  $('btnDelete').style.display='none';
+  document.querySelectorAll('.rc').forEach(c=>c.classList.remove('active'));
+  currentSummary=null;currentDetail=null;uploadPreviewState=null;destroy3D();
+}
+$('btnDelete').addEventListener('click',async()=>{
+  if(!currentSummary)return;
+  const id=trenchId(currentSummary), label=currentSummary.label||id;
+  const question=lang==='nl'
+    ?`Proefsleuf ${label} verwijderen? Dit verwijdert de proefsleuf, de gekoppelde upload-waarnemingen en het gekoppelde uploadbestand uit UTT/GraphDB.`
+    :`Delete test trench ${label}? This removes the trench, its linked uploaded observations and its linked uploaded file from UTT/GraphDB.`;
+  if(!window.confirm(question))return;
+  const btn=$('btnDelete');btn.disabled=true;
+  try{
+    const r=await fetch('/api/trench/'+encodeURIComponent(id),{method:'DELETE'});
+    if(!r.ok){let msg='HTTP '+r.status;try{const j=await r.json();msg=j.detail||msg;}catch{}throw new Error(msg);}
+    closeDetail();await loadTrenches();showToast(lang==='nl'?`${label} verwijderd uit GraphDB`:`${label} deleted from GraphDB`);
+  }catch(ex){showToast(ex.message||String(ex));}
+  finally{btn.disabled=false;}
+});
+
+$('closeBtn').addEventListener('click',closeDetail);
+
+function destroy3D(){
+  if(threeState){
+    threeState.running=false;
+    if(threeState.raf)cancelAnimationFrame(threeState.raf);
+    try{threeState.controls&&threeState.controls.dispose();}catch{}
+    try{threeState.renderer&&threeState.renderer.dispose();}catch{}
+  }
+  threeState=null;
+  $('dp3d').innerHTML='';
+}
+function parseWkt3D(wkt,fallbackZ=0){
+  const out=[];const re=/([-+]?\d*\.?\d+(?:[eE][-+]?\d+)?)\s+([-+]?\d*\.?\d+(?:[eE][-+]?\d+)?)(?:\s+([-+]?\d*\.?\d+(?:[eE][-+]?\d+)?))?/g;
+  let m;while((m=re.exec(String(wkt||''))))out.push({x:+m[1],y:+m[2],z:m[3]!==undefined?+m[3]:fallbackZ});
+  if(out.length>1&&Math.abs(out[0].x-out[out.length-1].x)<1e-7&&Math.abs(out[0].y-out[out.length-1].y)<1e-7)out.pop();
+  return out;
+}
+function fanGeometry(points){
+  if(points.length<3)return null;const pos=[];
+  for(let i=1;i<points.length-1;i++)pos.push(points[0].x,points[0].y,points[0].z,points[i].x,points[i].y,points[i].z,points[i+1].x,points[i+1].y,points[i+1].z);
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();return g;
+}
+function wallGeometry(top,bottom){
+  if(top.length<3||bottom.length!==top.length)return null;const pos=[];
+  for(let i=0;i<top.length;i++){const j=(i+1)%top.length;const a=top[i],b=top[j],c=bottom[j],d=bottom[i];pos.push(a.x,a.y,a.z,b.x,b.y,b.z,c.x,c.y,c.z,a.x,a.y,a.z,c.x,c.y,c.z,d.x,d.y,d.z);}
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();return g;
+}
+function reorderRingToMatch(top,bottom){
+  if(top.length!==bottom.length||top.length<3)return bottom.slice();
+  let best=bottom.slice(),bestScore=Infinity,N=top.length;
+  const dist2=(a,b)=>{const dx=a.x-b.x,dz=a.z-b.z;return dx*dx+dz*dz;};
+  for(const dir of [1,-1]) for(let off=0;off<N;off++){
+    let score=0;const cand=[];
+    for(let i=0;i<N;i++){const j=(((dir>0?i+off:off-i)%N)+N)%N;cand.push(bottom[j]);score+=dist2(top[i],bottom[j]);}
+    if(score<bestScore){bestScore=score;best=cand;}
+  }
+  return best;
+}
+function normalizePmklColour(value,fallbackType=''){
+  const raw=String(value||'').trim();
+  if(!raw)return fallbackPmklColour(fallbackType);
+  if(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(raw)||/^rgb/i.test(raw)||/^hsl/i.test(raw))return raw;
+  const s=raw.toLowerCase();
+  const map={geel:'#f2c200',yellow:'#f2c200',blauw:'#0070c0',blue:'#0070c0',rood:'#e31e24',red:'#e31e24',groen:'#178f4f',green:'#178f4f',grijs:'#8f949c',gray:'#8f949c',grey:'#8f949c',bruin:'#8b5a2b',brown:'#8b5a2b',paars:'#7b4db8',purple:'#7b4db8',oranje:'#f28c00',orange:'#f28c00',zwart:'#1c1c1c',black:'#1c1c1c',wit:'#ffffff',white:'#ffffff'};
+  if(map[s])return map[s];
+  for(const [k,v] of Object.entries(map))if(s.includes(k))return v;
+  return fallbackPmklColour(fallbackType);
+}
+function fallbackPmklColour(typeLabel=''){
+  const cat=themeCat(typeLabel);
+  return ({gas:'#ffd750',water:'#0000ff',elec:'#ff0000',telecom:'#00ff00',sewer:'#ba38a8',warmte:'#008080'})[cat]||'#918a6f';
+}
+function extendPastTrenchBox(point,dir,bbox,extra=.16){
+  const d=dir.clone().normalize();
+  const hlen=Math.hypot(d.x,d.z);
+  if(!bbox||hlen<1e-6)return point.clone().addScaledVector(d,extra);
+  const ux=d.x/hlen,uz=d.z/hlen;let t=Infinity;
+  if(ux>1e-9)t=Math.min(t,(bbox.maxX-point.x)/ux); else if(ux<-1e-9)t=Math.min(t,(bbox.minX-point.x)/ux);
+  if(uz>1e-9)t=Math.min(t,(bbox.maxZ-point.z)/uz); else if(uz<-1e-9)t=Math.min(t,(bbox.minZ-point.z)/uz);
+  if(!isFinite(t)||t<0)t=0;
+  const travel=Math.min(t+extra,Math.max(extra,.9));
+  return point.clone().addScaledVector(d,travel/hlen);
+}
+function render3DInline(detail){
+  destroy3D();uploadPreviewState=null;
+  const container=$('dp3d');container.style.display='block';
+  const w=Math.max(container.clientWidth,320),h=250;
+  const scene=new THREE.Scene();scene.background=new THREE.Color(0xece8df);
+  const camera=new THREE.PerspectiveCamera(46,w/h,.01,100000);
+  const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));renderer.setSize(w,h);container.appendChild(renderer.domElement);
+  const controls=new THREE.OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=.08;controls.enablePan=true;
+  const root=new THREE.Group();scene.add(root);
+
+  const obs=detail.observations||[];
+  const pipeRaw=[];obs.forEach(o=>(o.vertices||[]).forEach(v=>pipeRaw.push({x:+v.x,y:+v.y,z:+v.z||0})));
+  if(!pipeRaw.length){container.style.display='none';return;}
+  const s=currentSummary||{};
+  let surface=Number(s.maaiveld),floor=Number(s.bodem);
+  if(!Number.isFinite(surface))surface=Math.max(...pipeRaw.map(v=>v.z))+0.8;
+  if(!Number.isFinite(floor))floor=Math.min(...pipeRaw.map(v=>v.z))-0.25;
+  let topRaw=parseWkt3D(detail.geometry&&detail.geometry.sleufWkt,surface);
+  let bottomRaw=parseWkt3D(detail.geometry&&detail.geometry.bodemWkt,floor);
+  const seed=(topRaw.length?topRaw:pipeRaw);
+  const cx=seed.reduce((a,v)=>a+v.x,0)/seed.length;
+  const cy=seed.reduce((a,v)=>a+v.y,0)/seed.length;
+  if(topRaw.length<3){
+    const len=Math.max(Number(s.length)||2,1),wid=Math.max(Number(s.width)||1,.5);
+    topRaw=[{x:cx-len/2,y:cy-wid/2,z:surface},{x:cx+len/2,y:cy-wid/2,z:surface},{x:cx+len/2,y:cy+wid/2,z:surface},{x:cx-len/2,y:cy+wid/2,z:surface}];
+  }
+  const VEX=1.55;
+  const W=v=>new THREE.Vector3(v.x-cx,(Number(v.z)-surface)*VEX,-(v.y-cy));
+  if(bottomRaw.length!==topRaw.length)bottomRaw=topRaw.map(v=>({x:v.x,y:v.y,z:floor}));
+  const top=topRaw.map(v=>W({...v,z:Number.isFinite(v.z)?v.z:surface}));
+  const bottomCandidate=bottomRaw.map(v=>W({...v,z:Number.isFinite(v.z)?v.z:floor}));
+  const bottom=reorderRingToMatch(top,bottomCandidate);
+
+  const floorGeo=fanGeometry(bottom);if(floorGeo)root.add(new THREE.Mesh(floorGeo,new THREE.MeshStandardMaterial({color:0x7f5f38,transparent:true,opacity:.38,side:THREE.DoubleSide,roughness:1,depthWrite:false})));
+  const wallGeo=wallGeometry(top,bottom);if(wallGeo)root.add(new THREE.Mesh(wallGeo,new THREE.MeshStandardMaterial({color:0xa3794a,transparent:true,opacity:.17,side:THREE.DoubleSide,roughness:1,depthWrite:false})));
+  const topLoop=top.concat([top[0]]),bottomLoop=bottom.concat([bottom[0]]);
+  root.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(topLoop),new THREE.LineBasicMaterial({color:0x9b5b1f})));
+  root.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(bottomLoop),new THREE.LineBasicMaterial({color:0x75502e,transparent:true,opacity:.8})));
+  top.forEach((p,i)=>{const ln=new THREE.Line(new THREE.BufferGeometry().setFromPoints([p,bottom[i]]),new THREE.LineDashedMaterial({color:0x9b5b1f,dashSize:.05,gapSize:.04,transparent:true,opacity:.75}));ln.computeLineDistances();root.add(ln);});
+
+  const bb={minX:Math.min(...top.map(p=>p.x)),maxX:Math.max(...top.map(p=>p.x)),minZ:Math.min(...top.map(p=>p.z)),maxZ:Math.max(...top.map(p=>p.z))};
+  obs.forEach(o=>{
+    if(!Array.isArray(o.vertices)||o.vertices.length<2)return;
+    const raw=o.vertices.map(v=>W({x:+v.x,y:+v.y,z:+v.z||0}));
+    if(raw.length<2)return;
+    const startDir=raw[1].clone().sub(raw[0]);
+    const endDir=raw[raw.length-1].clone().sub(raw[raw.length-2]);
+    const pts=[extendPastTrenchBox(raw[0],startDir.clone().multiplyScalar(-1),bb,.14),...raw,extendPastTrenchBox(raw[raw.length-1],endDir,bb,.14)];
+    const curve=new THREE.CatmullRomCurve3(pts,false,'catmullrom',0);
+    const diameter=parseFloat(o.diameter);const radius=Number.isFinite(diameter)?Math.max(diameter/2000,.015):.025;
+    const tube=new THREE.TubeGeometry(curve,Math.max(44,pts.length*18),radius,20,false);
+    const colour=normalizePmklColour(o.pmklColour,o.typeNl||o.typeEn||'');
+    root.add(new THREE.Mesh(tube,new THREE.MeshStandardMaterial({color:new THREE.Color(colour),roughness:.4,metalness:.06})));
+  });
+
+  scene.add(new THREE.HemisphereLight(0xffffff,0xb8b1a2,.95));
+  const dl=new THREE.DirectionalLight(0xffffff,1.1);dl.position.set(5,9,7);scene.add(dl);
+  const box=new THREE.Box3().setFromObject(root);const c=box.getCenter(new THREE.Vector3()),size=box.getSize(new THREE.Vector3());
+  const extent=Math.max(size.x,size.y,size.z,1);const grid=new THREE.GridHelper(Math.max(size.x,size.z)+2,12,0xb9b09f,0xd8d1c4);grid.position.set(c.x,.012,c.z);grid.material.opacity=.2;grid.material.transparent=true;scene.add(grid);
+  controls.target.copy(c);camera.position.set(c.x+extent*1.1,c.y+extent*.8,c.z+extent*1.1);camera.lookAt(c);controls.update();
+  const mode=document.createElement('div');mode.className='dp-3d-mode';mode.textContent=lang==='nl'?'Sleuf + nutsleidingen':'Trench + utilities';container.appendChild(mode);
+  const lbl=document.createElement('div');lbl.className='dp-3d-label';lbl.textContent=t('dragHint');container.appendChild(lbl);
+  threeState={renderer,controls,running:true,raf:null};
+  const loop=()=>{if(!threeState||!threeState.running)return;threeState.raf=requestAnimationFrame(loop);controls.update();renderer.render(scene,camera);};loop();
+}
+
+// Lightweight browser point-cloud preview for contributed PLY / PCD / XYZ-style files.
+function parseUploadedXYZ(text,max=350000){
+  const pos=[],col=[];let hasColor=false,count=0;
+  for(const line of text.split(/\r?\n/)){const q=line.trim();if(!q||q.startsWith('#'))continue;const a=q.split(/[\s,;]+/).map(Number);if(a.length<3||!a.slice(0,3).every(Number.isFinite))continue;count++;if(pos.length/3<max){pos.push(a[0],a[1],a[2]);if(a.length>=6&&a.slice(3,6).every(Number.isFinite)){hasColor=true;col.push(a[3],a[4],a[5]);}else col.push(-1,-1,-1);}}
+  return {pos,col,hasColor,total:count};
+}
+function parseUploadedPLY(buf,max=350000){
+  const bytes=new Uint8Array(buf);const sample=new TextDecoder('ascii').decode(bytes.slice(0,Math.min(bytes.length,65536)));const marker='end_header';const mi=sample.indexOf(marker);if(mi<0)throw new Error('PLY header missing');let headerEnd=mi+marker.length;while(headerEnd<bytes.length&&bytes[headerEnd]!==10)headerEnd++;headerEnd++;
+  const header=new TextDecoder('ascii').decode(bytes.slice(0,headerEnd));const lines=header.split(/\r?\n/);let format='ascii',vertexCount=0,inVertex=false;const props=[];const sizes={char:1,int8:1,uchar:1,uint8:1,short:2,int16:2,ushort:2,uint16:2,int:4,int32:4,uint:4,uint32:4,float:4,float32:4,double:8,float64:8};
+  for(const line of lines){const a=line.trim().split(/\s+/);if(a[0]==='format')format=a[1];else if(a[0]==='element'){inVertex=a[1]==='vertex';if(inVertex)vertexCount=+a[2];}else if(inVertex&&a[0]==='property'&&a[1]!=='list')props.push({type:a[1],name:a[2],size:sizes[a[1]]||4});}
+  const step=Math.max(1,Math.ceil(vertexCount/max));const pos=[],col=[];const hasColor=props.some(p=>p.name==='red');
+  if(format==='ascii'){
+    const txt=new TextDecoder().decode(bytes.slice(headerEnd));const body=txt.split(/\r?\n/);let seen=0;
+    for(const line of body){if(seen>=vertexCount)break;const a=line.trim().split(/\s+/).map(Number);if(a.length<props.length)continue;const o={};props.forEach((p,i)=>o[p.name]=a[i]);if(seen%step===0){pos.push(+o.x,+o.y,+o.z);col.push(hasColor?+o.red:-1,hasColor?+o.green:-1,hasColor?+o.blue:-1);}seen++;}
+  }else{
+    const le=format.includes('little');const dv=new DataView(buf);const stride=props.reduce((n,p)=>n+p.size,0);
+    const read=(type,off)=>({char:()=>dv.getInt8(off),int8:()=>dv.getInt8(off),uchar:()=>dv.getUint8(off),uint8:()=>dv.getUint8(off),short:()=>dv.getInt16(off,le),int16:()=>dv.getInt16(off,le),ushort:()=>dv.getUint16(off,le),uint16:()=>dv.getUint16(off,le),int:()=>dv.getInt32(off,le),int32:()=>dv.getInt32(off,le),uint:()=>dv.getUint32(off,le),uint32:()=>dv.getUint32(off,le),float:()=>dv.getFloat32(off,le),float32:()=>dv.getFloat32(off,le),double:()=>dv.getFloat64(off,le),float64:()=>dv.getFloat64(off,le)}[type]||(()=>0))();
+    for(let i=0;i<vertexCount;i++){if(i%step!==0)continue;let off=headerEnd+i*stride,o={};for(const p of props){o[p.name]=read(p.type,off);off+=p.size;}pos.push(+o.x,+o.y,+o.z);col.push(hasColor?+o.red:-1,hasColor?+o.green:-1,hasColor?+o.blue:-1);}
+  }
+  return {pos,col,hasColor,total:vertexCount};
+}
+function parseUploadedPCD(text,max=350000){
+  const lines=text.split(/\r?\n/);let fields=[],body=0,count=0,data='ascii';for(let i=0;i<lines.length;i++){const a=lines[i].trim().split(/\s+/);if(a[0]==='FIELDS')fields=a.slice(1);else if(a[0]==='POINTS')count=+a[1];else if(a[0]==='DATA'){data=a[1];body=i+1;break;}}if(data!=='ascii')throw new Error('Only ASCII PCD preview is supported');const xi=fields.indexOf('x'),yi=fields.indexOf('y'),zi=fields.indexOf('z');const ri=fields.indexOf('r'),gi=fields.indexOf('g'),bi=fields.indexOf('b');const step=Math.max(1,Math.ceil((count||lines.length)/max));const pos=[],col=[];let seen=0,hasColor=ri>=0&&gi>=0&&bi>=0;for(let i=body;i<lines.length;i++){const a=lines[i].trim().split(/\s+/).map(Number);if(a.length<fields.length)continue;if(seen%step===0){pos.push(a[xi],a[yi],a[zi]);col.push(hasColor?a[ri]:-1,hasColor?a[gi]:-1,hasColor?a[bi]:-1);}seen++;}return {pos,col,hasColor,total:count||seen};
+}
+function parseUploadedLAS(buf,max=350000){
+  const dv=new DataView(buf);if(buf.byteLength<227||String.fromCharCode(...new Uint8Array(buf,0,4))!=='LASF')throw new Error('Invalid LAS file');
+  const pointOffset=dv.getUint32(96,true),recordLen=dv.getUint16(105,true),format=dv.getUint8(104)&0x3f;let total=dv.getUint32(107,true);
+  if(!total&&buf.byteLength>=255){try{total=Number(dv.getBigUint64(247,true));}catch{}}
+  const sx=dv.getFloat64(131,true),sy=dv.getFloat64(139,true),sz=dv.getFloat64(147,true),ox=dv.getFloat64(155,true),oy=dv.getFloat64(163,true),oz=dv.getFloat64(171,true);
+  const available=Math.max(0,Math.floor((buf.byteLength-pointOffset)/recordLen));total=Math.min(total||available,available);const step=Math.max(1,Math.ceil(total/max));const pos=[],col=[];
+  for(let i=0;i<total;i+=step){const off=pointOffset+i*recordLen;if(off+12>buf.byteLength)break;pos.push(dv.getInt32(off,true)*sx+ox,dv.getInt32(off+4,true)*sy+oy,dv.getInt32(off+8,true)*sz+oz);col.push(-1,-1,-1);}
+  return {pos,col,hasColor:false,total,format};
+}
+async function parseUploadedPointCloud(file){
+  const ext=(file.name.split('.').pop()||'').toLowerCase();
+  if(['laz','e57'].includes(ext))throw new Error(t('unsupportedCloud'));
+  if(ext==='ply')return parseUploadedPLY(await file.arrayBuffer());
+  if(ext==='las')return parseUploadedLAS(await file.arrayBuffer());
+  const text=await file.text();if(ext==='pcd')return parseUploadedPCD(text);return parseUploadedXYZ(text);
+}
+function renderPointCloudInline(cloud,fileName){
+  destroy3D();const container=$('dp3d');container.style.display='block';const w=Math.max(container.clientWidth,320),h=250;
+  const scene=new THREE.Scene();scene.background=new THREE.Color(0xf3f5f8);const camera=new THREE.PerspectiveCamera(50,w/h,.01,1000000);const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.setSize(w,h);container.appendChild(renderer.domElement);const controls=new THREE.OrbitControls(camera,renderer.domElement);controls.enableDamping=true;
+  const n=cloud.pos.length/3;if(!n)throw new Error('No points found');let min=[Infinity,Infinity,Infinity],max=[-Infinity,-Infinity,-Infinity];for(let i=0;i<n;i++)for(let a=0;a<3;a++){const v=cloud.pos[i*3+a];if(v<min[a])min[a]=v;if(v>max[a])max[a]=v;}const c=min.map((v,i)=>(v+max[i])/2),extent=Math.max(max[0]-min[0],max[1]-min[1],max[2]-min[2],1),scale=5/extent;const pos=new Float32Array(n*3),colors=new Float32Array(n*3);
+  for(let i=0;i<n;i++){const x=(cloud.pos[i*3]-c[0])*scale,y=(cloud.pos[i*3+2]-c[2])*scale,z=-(cloud.pos[i*3+1]-c[1])*scale;pos.set([x,y,z],i*3);if(cloud.hasColor&&cloud.col[i*3]>=0){colors.set([cloud.col[i*3]/255,cloud.col[i*3+1]/255,cloud.col[i*3+2]/255],i*3);}else{const q=(cloud.pos[i*3+2]-min[2])/((max[2]-min[2])||1);const col=new THREE.Color().setHSL(.66-.66*q,.72,.5);colors.set([col.r,col.g,col.b],i*3);}}
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos,3));g.setAttribute('color',new THREE.BufferAttribute(colors,3));scene.add(new THREE.Points(g,new THREE.PointsMaterial({size:.025,vertexColors:true,sizeAttenuation:true})));scene.add(new THREE.HemisphereLight(0xffffff,0xb8c2cf,1));camera.position.set(5,4,5);controls.target.set(0,0,0);controls.update();
+  const mode=document.createElement('div');mode.className='dp-3d-mode';mode.textContent=t('pointCloud');container.appendChild(mode);const lbl=document.createElement('div');lbl.className='dp-3d-label';lbl.textContent=t('dragHint');container.appendChild(lbl);threeState={renderer,controls,running:true,raf:null};const loop=()=>{if(!threeState||!threeState.running)return;threeState.raf=requestAnimationFrame(loop);controls.update();renderer.render(scene,camera);};loop();
+}
+function showPointCloudPreview(file,cloud){
+  ++detailToken;currentSummary=null;currentDetail=null;uploadPreviewState={file,cloud};document.querySelectorAll('.rc').forEach(c=>c.classList.remove('active'));$('dpTitle').textContent=file.name;$('dpSub').textContent=t('pointCloudPreview');$('btn3d').style.display='none';$('btnCesium').style.display='none';$('dp').classList.add('open');$('dpBody').innerHTML=`<div class="ds"><div class="ds-title">${escapeHtml(t('pointCloud'))}</div><div class="ds-purpose">${cloud.total.toLocaleString()} ${escapeHtml(t('pointsShown'))}</div></div>`;renderPointCloudInline(cloud,file.name);
+}
+
+$('btn3d').addEventListener('click',()=>{
+  if(!currentDetail)return;
+  if($('dp3d').style.display==='none'||!$('dp3d').style.display)render3DInline(currentDetail);
+  else{destroy3D();$('dp3d').style.display='none';}
+});
+
+$('btnCesium').addEventListener('click',()=>{
+  if(!currentDetail||!currentSummary)return;
+  const lines=(currentDetail.observations||[]).filter(o=>Array.isArray(o.verticesWgs84)&&o.verticesWgs84.length>1).map(o=>({
+    label:(lang==='nl'?o.typeNl:o.typeEn)||o.typeNl||o.typeEn||'',
+    colour:{gas:'#ffd750',water:'#0000ff',elec:'#ff0000',telecom:'#00ff00',sewer:'#ba38a8',warmte:'#008080'}[themeCat(o.typeNl||o.typeEn)]||'#918a6f',
+    coords:o.verticesWgs84
+  }));
+  const payload=JSON.stringify({title:currentSummary.label||trenchId(currentSummary),lat:currentSummary.lat,lon:currentSummary.lon,lines});
+  const html=`<!doctype html><html><head><meta charset="utf-8"><title>UTT Cesium</title><script src="https://cesium.com/downloads/cesiumjs/releases/1.121/Build/Cesium/Cesium.js"><\/script><link href="https://cesium.com/downloads/cesiumjs/releases/1.121/Build/Cesium/Widgets/widgets.css" rel="stylesheet"><style>html,body,#c{width:100%;height:100%;margin:0;overflow:hidden}#i{position:absolute;top:10px;left:10px;z-index:5;background:rgba(20,25,35,.9);color:#fff;padding:8px 11px;border-radius:6px;font:13px sans-serif}</style></head><body translate="no" class="notranslate"><div id="c"></div><div id="i"></div><script>Cesium.Ion.defaultAccessToken='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6IjdZOF90TGktY3FOWFhnSXIiLCJqdGkiOiJlZDIxM2E5MC1hYmUzLTQ5NjEtOGQwNi02Yjc5MmJlNzYwNTciLCJpZCI6NDcwMTgyLCJpc3MiOiJodHRwczovL2FwaS5jZXNpdW0uY29tIiwiYXVkIjoidW5kZWZpbmVkX2RlZmF1bHQiLCJpYXQiOjE3ODcyNjA3Nzl9.15X69sVJR3d_gkzvf6OWsxla0E7nJc5SKAhWYDWf9kk';const d=${payload};document.getElementById('i').textContent='UTT — '+d.title;const v=new Cesium.Viewer('c',{animation:false,timeline:false,baseLayerPicker:false,geocoder:false});d.lines.forEach(l=>{const pos=[];l.coords.forEach(p=>pos.push(p.lon,p.lat,Number(p.z||0)));v.entities.add({name:l.label,polyline:{positions:Cesium.Cartesian3.fromDegreesArrayHeights(pos),width:8,material:Cesium.Color.fromCssColorString(l.colour),clampToGround:true}})});v.camera.flyTo({destination:Cesium.Cartesian3.fromDegrees(d.lon,d.lat,120),orientation:{pitch:Cesium.Math.toRadians(-35)}});<\/script></body></html>`;
+  const url=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  const win=window.open(url,'_blank');
+  if(win)win.opener=null;else showToast('Pop-up blocked');
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+});
+
+function applyLang(){
+  document.documentElement.lang=lang;
+  $('logoTitle').textContent=t('title');$('searchInput').placeholder=t('search');$('uploadBtn').textContent=t('upload');$('ftTitle').textContent=t('ft');$('fc-all').textContent=t('all');
+  const labels={gas:'gas',water:'water',elec:'elektra',telecom:'telecom',sewer:'riool'};
+  document.querySelectorAll('.fc[data-type]').forEach(c=>{const label=c.querySelector('.fc-label');if(label)label.textContent=t(labels[c.dataset.type]);});
+  $('rLabel').textContent=t('found');$('layerControlTitle').textContent=t('layers');$('layerNote').textContent=t('layerNote');
+  ['Base','Leiding','Put','AansluitLeiding','AansluitPunt','Bouwwerk','Gebied','Lozing','Pomp'].forEach(k=>{const el=$('layer'+k);if(el)el.textContent=t('layer'+k);});
+  $('langToggleText').textContent=lang==='nl'?'NL':'EN';$('langToggle').setAttribute('aria-label',lang==='nl'?'Huidige taal: Nederlands':'Current language: English');$('closeBtn').setAttribute('aria-label',lang==='nl'?'Sluiten':'Close');
+  if($('btnDelete'))$('btnDelete').textContent=lang==='nl'?'🗑 Verwijderen':'🗑 Delete';
+  const rectBtn=document.querySelector('.leaflet-draw-draw-rectangle');if(rectBtn)rectBtn.title=t('selectArea');
+  const removeBtn=document.querySelector('.leaflet-draw-edit-remove');if(removeBtn)removeBtn.title=t('clearArea');
+  if(currentSummary){$('dpTitle').textContent=currentSummary.label||trenchId(currentSummary);$('dpSub').textContent=currentSummary.address||'';renderCurrentDetail();if(threeState){const lbl=$('dp3d').querySelector('.dp-3d-label');if(lbl)lbl.textContent=t('dragHint');}}else if(uploadPreviewState){$('dpSub').textContent=t('pointCloudPreview');$('dpBody').innerHTML=`<div class="ds"><div class="ds-title">${escapeHtml(t('pointCloud'))}</div><div class="ds-purpose">${uploadPreviewState.cloud.total.toLocaleString()} ${escapeHtml(t('pointsShown'))}</div></div>`;const lbl=$('dp3d').querySelector('.dp-3d-label');if(lbl)lbl.textContent=t('dragHint');const mode=$('dp3d').querySelector('.dp-3d-mode');if(mode)mode.textContent=t('pointCloud');}
+  applyUploadLang();
+  renderList(visibleTrenches);
+  $('mapOverlay').innerHTML=`<strong>${visibleTrenches.length}</strong> ${escapeHtml(t('inView'))}`;
+}
+$('langToggle').addEventListener('click',()=>{lang=lang==='nl'?'en':'nl';applyLang();});
+
+document.querySelectorAll('.fc').forEach(c=>c.addEventListener('click',()=>{
+  document.querySelectorAll('.fc').forEach(x=>x.classList.remove('active'));c.classList.add('active');activeType=c.dataset.type;applyFilters(true);
+}));
+
+$('searchInput').addEventListener('keydown',async e=>{
+  if(e.key!=='Enter')return;
+  const q=e.target.value.trim();
+  if(!q){applyFilters(true);return;}
+  const ql=q.toLowerCase();
+  const local=allTrenches.find(tr=>String(tr.label||'').toLowerCase().includes(ql)||String(tr.address||'').toLowerCase().includes(ql));
+  if(local){openTrench(local);return;}
+  try{
+    const r=await fetch('https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q='+encodeURIComponent(q)+'&rows=1');
+    const d=await r.json();const doc=d.response&&d.response.docs&&d.response.docs[0];
+    if(doc&&doc.centroide_ll){const m=doc.centroide_ll.match(/POINT\(([-\d.]+)\s+([-\d.]+)\)/);if(m){map.flyTo([parseFloat(m[2]),parseFloat(m[1])],16,{duration:.8});return;}}
+    showToast(t('searchNoHit'));
+  }catch(err){console.error(err);showToast(t('searchNoHit'));}
+});
+
+// Contribution upload form: exactly one source file per trench.
+proj4.defs('EPSG:28992','+proj=sterea +lat_0=52.15616055555555 +lon_0=5.38763888888889 +k=0.9999079 +x_0=155000 +y_0=463000 +ellps=bessel +towgs84=565.4171,50.3319,465.5524,-0.398957,0.343988,-1.8774,4.0725 +units=m +no_defs');
+let uploadPointCloudCache=null;
+let cadInspectionCache=null;
+let cadPreviewLayer=null;
+let uploadLocationMarker=null;
+let uploadLocationSource='';
+let mapPickHandler=null;
+let trenchNameAuto=true;
+
+function clearUploadLocationMarker(){if(uploadLocationMarker){map.removeLayer(uploadLocationMarker);uploadLocationMarker=null;}}
+function clearCadPreview(){if(cadPreviewLayer){map.removeLayer(cadPreviewLayer);cadPreviewLayer=null;}}
+function showUploadLocationMarker(lat,lon){
+  if(!Number.isFinite(lat)||!Number.isFinite(lon))return;
+  clearUploadLocationMarker();
+  const icon=L.divIcon({className:'',html:'<div class="upload-location-preview"></div>',iconSize:[18,18],iconAnchor:[9,9]});
+  uploadLocationMarker=L.marker([lat,lon],{icon,interactive:false,zIndexOffset:1600}).addTo(map);
+}
+function showCadPreview(inspection){
+  clearCadPreview();
+  if(!inspection||!Array.isArray(inspection.polygon)||inspection.polygon.length<3)return;
+  cadPreviewLayer=L.polygon(inspection.polygon,{color:'#0052cc',weight:3,dashArray:'7 5',fillColor:'#0052cc',fillOpacity:.08,interactive:false}).addTo(map);
+  map.fitBounds(cadPreviewLayer.getBounds(),{padding:[50,50],maxZoom:19});
+}
+function isDutchWgs84(lat,lon){return Number.isFinite(lat)&&Number.isFinite(lon)&&lat>=50&&lat<=54.5&&lon>=2.5&&lon<=8.5;}
+function setUploadLocation(lat,lon,message='',source='file'){
+  lat=Number(lat);lon=Number(lon);
+  if(!isDutchWgs84(lat,lon)){
+    $('ufLat').value='';$('ufLon').value='';clearUploadLocationMarker();uploadLocationSource='';
+    if(message)$('locationStatus').textContent=message;
+    return false;
+  }
+  $('ufLat').value=lat.toFixed(7);$('ufLon').value=lon.toFixed(7);
+  uploadLocationSource=source;showUploadLocationMarker(lat,lon);
+  if(message)$('locationStatus').textContent=message;
+  return true;
+}
+function clearDerivedUploadData(){
+  uploadPointCloudCache=null;cadInspectionCache=null;clearCadPreview();clearUploadLocationMarker();uploadLocationSource='';
+  $('ufLat').value='';$('ufLon').value='';$('ufLat').readOnly=false;$('ufLon').readOnly=false;$('useMapCentre').disabled=false;$('useDeviceLocation').disabled=false;
+  $('ufLength').value='';$('ufWidth').value='';$('ufDepth').value='';
+  $('ufObservations').innerHTML='';
+}
+function resetUploadDraft(){
+  if(mapPickHandler){map.off('click',mapPickHandler);mapPickHandler=null;$('map').style.cursor='';}
+  $('uploadForm').reset();clearDerivedUploadData();trenchNameAuto=true;
+  $('sourceFileStatus').textContent=lang==='nl'?'Geen bestand gekozen':'No file selected';
+  $('uploadError').classList.remove('show');$('ufDate').value=new Date().toISOString().slice(0,10);
+  $('locationStatus').textContent='';
+}
+async function checkBackendVersion(showMessage=true){
+  try{
+    const r=await fetch('/api/version',{cache:'no-store'});
+    const data=await r.json();
+    uttBackendVersion=data.version||null;
+    const ok=r.ok && uttBackendVersion===UTT_FRONTEND_VERSION;
+    if(showMessage && !ok){
+      const msg=lang==='nl'
+        ?`Versiemismatch: frontend ${UTT_FRONTEND_VERSION}, backend ${uttBackendVersion||'onbekend'}. De geladen index.html en utt_server.py horen niet bij elkaar.`
+        :`Version mismatch: frontend ${UTT_FRONTEND_VERSION}, backend ${uttBackendVersion||'unknown'}. The loaded index.html and utt_server.py do not match.`;
+      const err=$('uploadError');err.textContent=msg;err.classList.add('show');
+    }
+    return ok;
+  }catch(ex){
+    uttBackendVersion=null;
+    if(showMessage){const err=$('uploadError');err.textContent=lang==='nl'?'Backend-versie kan niet worden gecontroleerd. Herstart de UTT-server.':'Cannot verify backend version. Restart the UTT server.';err.classList.add('show');}
+    return false;
+  }
+}
+
+async function checkGraphdbStatus(){
+  const el=$('graphdbStatus');
+  if(!el)return;
+  el.textContent=lang==='nl'?'Ontologie controleren…':'Checking ontology…';
+  const ctrl=new AbortController();
+  const timer=setTimeout(()=>ctrl.abort(),2500);
+  try{
+    const r=await fetch('/api/graphdb-status',{cache:'no-store',signal:ctrl.signal});let data={};try{data=await r.json();}catch{}
+    if(!r.ok||!data.ok)throw new Error(data.detail||data.error||`HTTP ${r.status}`);
+    el.textContent=lang==='nl'?`UTT ${UTT_FRONTEND_VERSION} · Ontologie verbonden`:`UTT ${UTT_FRONTEND_VERSION} · Ontology connected`;
+  }catch(ex){
+    el.textContent=lang==='nl'?'Ontologie wordt bij verzenden gecontroleerd.':'Ontology will be checked on submission.';
+  }finally{clearTimeout(timer);}
+}
+function openUploadModal(fresh=true){if(fresh)resetUploadDraft();$('uploadModal').classList.add('open');$('uploadError').classList.remove('show');checkBackendVersion(true);checkGraphdbStatus();}
+function closeUploadModal(){$('uploadModal').classList.remove('open');}
+$('uploadBtn').addEventListener('click',()=>openUploadModal(true));
+$('uploadClose').addEventListener('click',closeUploadModal);
+$('uploadCancel').addEventListener('click',closeUploadModal);
+$('uploadModal').addEventListener('click',e=>{if(e.target===$('uploadModal'))closeUploadModal();});
+
+function inferCloudLocation(cloud){
+  if(!cloud||!cloud.pos||cloud.pos.length<3)return null;
+  let minX=Infinity,maxX=-Infinity,minY=Infinity,maxY=-Infinity;
+  for(let i=0;i<cloud.pos.length;i+=3){const x=+cloud.pos[i],y=+cloud.pos[i+1];if(!Number.isFinite(x)||!Number.isFinite(y))continue;if(x<minX)minX=x;if(x>maxX)maxX=x;if(y<minY)minY=y;if(y>maxY)maxY=y;}
+  if(!Number.isFinite(minX)||!Number.isFinite(minY))return null;
+  const x=(minX+maxX)/2,y=(minY+maxY)/2;
+  if(x>=2.5&&x<=8.5&&y>=50&&y<=54.5)return {lat:y,lon:x,crs:'WGS84'};
+  if(x>=0&&x<=300000&&y>=280000&&y<=650000){const out=proj4('EPSG:28992','EPSG:4326',[x,y]);return {lat:out[1],lon:out[0],crs:'RD New'};}
+  return null;
+}
+async function inspectDxfFile(file){
+  const r=await fetch('/api/inspect-dxf?filename='+encodeURIComponent(file.name),{method:'POST',headers:{'Content-Type':'application/octet-stream'},body:file});
+  if(!r.ok){let msg='HTTP '+r.status;try{const j=await r.json();msg=j.detail||msg;}catch{}throw new Error(msg);}
+  return await r.json();
+}
+function fileStem(name){return String(name||'').split(/[\\/]/).pop().replace(/\.[^.]+$/,'');}
+$('ufTrenchName').addEventListener('input',()=>{trenchNameAuto=false;});
+function applyCadInspection(data){
+  cadInspectionCache=data||null;if(!data)return;
+  const currentFile=$('sourceFile').files[0];
+  if(!currentFile || fileStem(data.sourceFile)!==fileStem(currentFile.name)){
+    console.warn('Ignored DXF inspection for another file',data.sourceFile,currentFile&&currentFile.name);
+    return;
+  }
+  if(trenchNameAuto||!$('ufTrenchName').value.trim()){$('ufTrenchName').value=fileStem(data.sourceFile||currentFile.name||'');trenchNameAuto=true;}
+  if(Number.isFinite(data.lat)&&Number.isFinite(data.lon)){
+    const xy=`X ${Number(data.rd_x).toFixed(3)}, Y ${Number(data.rd_y).toFixed(3)}`;
+    setUploadLocation(data.lat,data.lon,`${lang==='nl'?'DXF-locatie uit Proefsleuf-laag':'DXF location from Proefsleuf layer'} · ${xy} · ${(data.observations||[]).length} ${lang==='nl'?'waarnemingen':'observations'}`,'cad');
+    $('ufLat').readOnly=true;$('ufLon').readOnly=true;$('useMapCentre').disabled=true;$('useDeviceLocation').disabled=true;
+  }
+  showCadPreview(data);
+  if(data.length!=null)$('ufLength').value=data.length;if(data.width!=null)$('ufWidth').value=data.width;if(data.depth!=null)$('ufDepth').value=data.depth;
+  $('ufObservations').innerHTML='';(data.observations||[]).forEach(obs=>$('ufObservations').appendChild(observationRow(obs,true)));
+}
+
+$('sourceFile').addEventListener('change',()=>{
+  const file=$('sourceFile').files[0];clearDerivedUploadData();trenchNameAuto=true;
+  $('sourceFileStatus').textContent=file?file.name:(lang==='nl'?'Geen bestand gekozen':'No file selected');
+  if(!file){$('ufTrenchName').value='';$('locationStatus').textContent=lang==='nl'?'Kies een bestand.':'Choose a file.';return;}
+  $('ufTrenchName').value=fileStem(file.name);
+  const ext=(file.name.split('.').pop()||'').toLowerCase();
+  $('locationStatus').textContent=lang==='nl'?'Bestand geselecteerd.':'File selected.';
+  // DXF inspection is background-only. It never disables the form or the submit button.
+  if(ext==='dxf'){
+    inspectDxfFile(file).then(data=>{
+      // Only apply if the user has not already changed to another file.
+      const current=$('sourceFile').files[0];
+      if(current&&current.name===file.name)applyCadInspection(data);
+    }).catch(err=>{console.warn('DXF vooranalyse:',err);});
+  }
+});
+
+$('useDeviceLocation').addEventListener('click',()=>{
+  if(!navigator.geolocation){$('locationStatus').textContent=lang==='nl'?'Browserlocatie niet beschikbaar.':'Browser location unavailable.';return;}
+  navigator.geolocation.getCurrentPosition(p=>{setUploadLocation(p.coords.latitude,p.coords.longitude,lang==='nl'?'Apparaatlocatie gebruikt.':'Device location used.','device');map.setView([p.coords.latitude,p.coords.longitude],17);},err=>{$('locationStatus').textContent=err.message;},{enableHighAccuracy:true,timeout:12000,maximumAge:0});
+});
+$('useMapCentre').addEventListener('click',ev=>{
+  ev.preventDefault();ev.stopPropagation();
+  $('uploadModal').classList.remove('open');
+  $('map').style.cursor='crosshair';
+  showToast(lang==='nl'?'Klik één keer op de sleuflocatie.':'Click once on the trench location.');
+  if(mapPickHandler){map.off('click',mapPickHandler);mapPickHandler=null;}
+  mapPickHandler=e=>{
+    const pickedLat=Number(e.latlng.lat),pickedLon=Number(e.latlng.lng);
+    map.off('click',mapPickHandler);mapPickHandler=null;$('map').style.cursor='';
+    setUploadLocation(pickedLat,pickedLon,lang==='nl'?`Kaart: ${pickedLat.toFixed(7)}, ${pickedLon.toFixed(7)}`:`Map: ${pickedLat.toFixed(7)}, ${pickedLon.toFixed(7)}`,'map');
+    showUploadLocationMarker(pickedLat,pickedLon);
+    $('uploadModal').classList.add('open');
+  };
+  // Wait until the modal is fully out of the pointer path, then arm exactly one real map click.
+  setTimeout(()=>{map.invalidateSize(false);map.once('click',mapPickHandler);},180);
+});
+['ufLat','ufLon'].forEach(id=>$(id).addEventListener('change',()=>{const lat=parseFloat($('ufLat').value),lon=parseFloat($('ufLon').value);if(isDutchWgs84(lat,lon)){uploadLocationSource='manual';showUploadLocationMarker(lat,lon);}}));
+
+function observationRow(data={},autoCad=false){
+  const wrap=document.createElement('div');wrap.className='uf-obs';
+  if(autoCad)wrap.dataset.autoCad='1';
+  if(data.cadIndex!==undefined&&data.cadIndex!==null)wrap.dataset.cadIndex=String(data.cadIndex);
+  if(data.typeDesig)wrap.dataset.typeDesig=String(data.typeDesig);
+  if(data.depthNAP!==undefined&&data.depthNAP!==null)wrap.dataset.depthNap=String(data.depthNAP);
+  if(data.wkt)wrap.dataset.wkt=String(data.wkt);
+  wrap.innerHTML=`<button type="button" class="uf-remove">✕</button><div class="uf-obs-grid">
+    <div><label>${lang==='nl'?'Type':'Type'}</label><select class="uo-type"><option value="">—</option><option value="riolering">${lang==='nl'?'Riolering':'Sewer'}</option><option value="drinkwater">${lang==='nl'?'Drinkwater':'Drinking water'}</option><option value="gas">Gas</option><option value="laagspanning">${lang==='nl'?'Laagspanning':'Low voltage'}</option><option value="middenspanning">${lang==='nl'?'Middenspanning':'Medium voltage'}</option><option value="elektriciteit">${lang==='nl'?'Elektriciteit':'Electricity'}</option><option value="telecom">Telecom</option><option value="glasvezelNetwerk">${lang==='nl'?'Glasvezel':'Fibre'}</option><option value="cai">CAI / Coax</option><option value="openbareVerlichting">${lang==='nl'?'Openbare verlichting':'Public lighting'}</option><option value="warmte">${lang==='nl'?'Warmte':'Heat'}</option></select></div>
+    <div><label>${t('diameter')} (mm)</label><input class="uo-diam" type="number" min="0" step="1"></div>
+    <div><label>${t('materiaal')}</label><select class="uo-mat"><option value="">—</option><option value="pvc">PVC</option><option value="pe">PE</option><option value="hdpe">HDPE</option><option value="beton">${lang==='nl'?'Beton':'Concrete'}</option><option value="staal">${lang==='nl'?'Staal':'Steel'}</option><option value="gietijzer">${lang==='nl'?'Gietijzer':'Cast iron'}</option><option value="gplk">GPLK</option><option value="coax">COAX</option></select></div>
+    <div><label>${t('diepteMv')} (m)</label><input class="uo-depth" type="number" min="0" step="0.001"></div>
+    <div><label>${t('refPunt')}</label><select class="uo-ref"><option value="">—</option><option value="bovenkant">${lang==='nl'?'Bovenkant':'Top'}</option><option value="hart">${lang==='nl'?'Hart':'Centre'}</option><option value="onderkant">${lang==='nl'?'Onderkant':'Bottom'}</option><option value="bob">BOB</option></select></div>
+    ${autoCad?`<div class="uf-cad-source">CAD: ${escapeHtml(data.sourceLayer||'')} ${data.sourceText?'· '+escapeHtml(data.sourceText):''}</div>`:''}
+  </div>`;
+  if(data.type)wrap.querySelector('.uo-type').value=data.type;
+  if(data.diameter!==undefined&&data.diameter!==null)wrap.querySelector('.uo-diam').value=data.diameter;
+  if(data.material)wrap.querySelector('.uo-mat').value=data.material;
+  if(data.depthCover!==undefined&&data.depthCover!==null)wrap.querySelector('.uo-depth').value=data.depthCover;
+  if(data.refPoint)wrap.querySelector('.uo-ref').value=data.refPoint;
+  wrap.querySelector('.uf-remove').addEventListener('click',()=>wrap.remove());
+  return wrap;
+}
+$('addObservation').addEventListener('click',()=>$('ufObservations').appendChild(observationRow()));
+
+function collectObservations(){
+  return [...$('ufObservations').querySelectorAll('.uf-obs')].map(row=>({
+    type:row.querySelector('.uo-type').value,
+    diameter:row.querySelector('.uo-diam').value,
+    material:row.querySelector('.uo-mat').value,
+    depthCover:row.querySelector('.uo-depth').value,
+    refPoint:row.querySelector('.uo-ref').value,
+    cadIndex:row.dataset.cadIndex||null,
+    typeDesig:row.dataset.typeDesig||'',
+    depthNAP:row.dataset.depthNap||'',
+    wkt:row.dataset.wkt||''
+  })).filter(o=>o.type||o.diameter||o.material||o.depthCover||o.refPoint||o.cadIndex!==null);
+}
+async function uploadBinaryFile(file){
+  const r=await fetch('/api/upload?filename='+encodeURIComponent(file.name),{method:'POST',headers:{'Content-Type':'application/octet-stream'},body:file});
+  if(!r.ok){let msg='HTTP '+r.status;try{const j=await r.json();msg=j.detail||msg;}catch{}throw new Error(msg);}
+  return await r.json();
+}
+async function cleanupPendingUploads(names){for(const name of names){try{await fetch('/api/upload?filename='+encodeURIComponent(name),{method:'DELETE'});}catch{}}}
+
+$('uploadForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const file=$('sourceFile').files[0];
+  const err=$('uploadError');err.classList.remove('show');
+  if(!file){err.textContent=t('fileRequired');err.classList.add('show');return;}
+  if(!$('uploadForm').reportValidity())return;
+  const latRaw=$('ufLat').value.trim(),lonRaw=$('ufLon').value.trim();
+  const lat=latRaw===''?null:parseFloat(latRaw),lon=lonRaw===''?null:parseFloat(lonRaw);
+  if((lat!==null||lon!==null) && (lat===null||lon===null||!isDutchWgs84(lat,lon))){err.textContent=lang==='nl'?'Controleer de gekozen locatie.':'Check the selected location.';err.classList.add('show');return;}
+  if(!(await checkBackendVersion(true)))return;
+  const submit=$('uploadSubmit');submit.disabled=true;submit.textContent=t('savingTrench');
+  const stored=[];
+  try{
+    const result=await uploadBinaryFile(file);stored.push(result.storedAs||result.fileName||file.name);
+    const body={
+      label:$('ufTrenchName').value.trim(),datum:$('ufDate').value,doel:$('ufPurpose').value,methode:$('ufMethod').value,
+      contributor:$('ufContributor').value.trim(),lat,lon,files:stored,
+      landmeter:$('ufSurveyor').value.trim(),aannemer:$('ufContractor').value.trim(),lengte:$('ufLength').value,breedte:$('ufWidth').value,diepte:$('ufDepth').value,
+      observations:collectObservations()
+    };
+    const r=await fetch('/api/upload-trench',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+    if(!r.ok){let msg='HTTP '+r.status;try{const j=await r.json();msg=j.detail||msg;}catch{}throw new Error(msg);}
+    const created=await r.json();
+    if(!created.graphdbSynced)throw new Error(lang==='nl'?'De backend bevestigde de GraphDB-write niet. Controleer of frontend en backend dezelfde versie zijn.':'The backend did not confirm the GraphDB write. Check that frontend and backend are the same version.');
+    stored.length=0; // RDF is committed and already links this evidence file.
+    activeType='all';document.querySelectorAll('.fc').forEach(x=>x.classList.toggle('active',x.dataset.type==='all'));areaBounds=null;drawnItems.clearLayers();
+    await loadTrenches();
+    const tr=allTrenches.find(x=>trenchId(x)===created.trenchId)||allTrenches.find(x=>x.label===body.label);
+    if(!tr)throw new Error(lang==='nl'?'De bijdrage staat in GraphDB, maar wordt niet teruggegeven door de viewerquery.':'The contribution is in GraphDB but is not being returned by the viewer query.');
+    closeUploadModal();showToast(`${t('trenchSaved')}: ${body.label}`);resetUploadDraft();openTrench(tr);
+  }catch(ex){console.error(ex);if(stored.length)await cleanupPendingUploads(stored);err.textContent=ex.message||String(ex);err.classList.add('show');}
+  finally{submit.disabled=false;submit.textContent=t('submitTrench');checkGraphdbStatus();}
+});
+
+function applyUploadLang(){
+  if(!$('uploadTitle'))return;
+  $('uploadTitle').textContent=t('uploadTitle');$('uploadIntro').textContent=t('uploadIntro');$('uploadCancel').textContent=t('cancel');$('uploadSubmit').textContent=t('submitTrench');$('fileRequirement').textContent=lang==='nl'?'Eén bestand per proefsleuf.':'One file per test trench.';
+  $('ufFilesTitle').textContent=lang==='nl'?'Bron- / bewijsbestand':'Source / evidence file';$('sourceFileLabel').textContent=lang==='nl'?'Bestand':'File';$('ufCoreTitle').textContent=lang==='nl'?'Registratie':'Registration';
+  $('labelTrenchName').textContent=lang==='nl'?'Sleuf-ID / naam':'Trench ID / name';$('labelDate').textContent=t('datum');$('labelPurpose').textContent=t('purpose');$('labelMethod').textContent=t('meetmethode');$('labelContributor').textContent=lang==='nl'?'Bijdrager / organisatie':'Contributor / organisation';
+  $('ufLocationTitle').textContent=lang==='nl'?'Locatie':'Location';$('labelLatitude').textContent=lang==='nl'?'Breedtegraad':'Latitude';$('labelLongitude').textContent=lang==='nl'?'Lengtegraad':'Longitude';$('useDeviceLocation').textContent=lang==='nl'?'📍 Gebruik mijn locatie':'📍 Use my location';$('useMapCentre').textContent=lang==='nl'?'⊕ Selecteer op kaart':'⊕ Select on map';
+  $('ufOptionalTitle').textContent=lang==='nl'?'Aanvullend — optioneel':'Additional — optional';$('labelSurveyor').textContent=t('landmeter');$('labelContractor').textContent=t('aannemer');$('labelLength').textContent=t('lengte')+' (m)';$('labelWidth').textContent=t('breedte')+' (m)';$('labelDepth').textContent=t('diepte')+' (m)';$('ufObsTitle').textContent=lang==='nl'?'Waarnemingen — optioneel':'Observations — optional';$('addObservation').textContent=lang==='nl'?'+ Nutsleiding toevoegen':'+ Add utility';
+  const purposeLabels={klicVerificatie:['KLIC verificatie','KLIC verification'],nieuweAanleg:['Nieuwe aanleg','New installation'],onderhoud:['Onderhoud','Maintenance'],ontwerpOnderzoek:['Ontwerp / onderzoek','Design / investigation'],verplaatsing:['Verplaatsing','Relocation']};
+  [...$('ufPurpose').options].forEach(o=>{if(purposeLabels[o.value])o.textContent=purposeLabels[o.value][lang==='nl'?0:1];});
+  const methodLabels={gnssRtk:['GNSS RTK','GNSS RTK'],totaalstation:['Totaalstation','Total station'],lidar:['LiDAR','LiDAR'],fotogrammetrie:['Fotogrammetrie','Photogrammetry'],gecombineerd:['Gecombineerd','Combined'],handmatig:['Handmatig','Manual']};
+  [...$('ufMethod').options].forEach(o=>{if(methodLabels[o.value])o.textContent=methodLabels[o.value][lang==='nl'?0:1];});
+  $('ufTrenchName').placeholder=lang==='nl'?'bijv. TT_21':'e.g. TT_21';$('ufContributor').placeholder=lang==='nl'?'naam of organisatie':'name or organisation';
+  $('whyName').textContent=lang==='nl'?'Wordt automatisch uit de bestandsnaam ingevuld; je kunt dit aanpassen.':'Filled automatically from the file name; you can edit it.';$('whyDate').textContent=lang==='nl'?'Nodig voor provenance en actualiteit.':'Required for provenance and currency.';$('whyPurpose').textContent=lang==='nl'?'Nodig om te weten waarvoor de sleufdata is verzameld.':'Required to state why the trench data was collected.';$('whyMethod').textContent=lang==='nl'?'Nodig om de herkomst en meetkwaliteit te kunnen beoordelen.':'Required to assess measurement provenance and quality.';$('whyContributor').textContent=lang==='nl'?'Nodig voor traceerbaarheid: wie heeft deze bijdrage aangeleverd?':'Required for traceability: who supplied this contribution?';
+}
+
+let toastTimer=null;
+function showToast(message){const el=$('toast');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),4000);}
+
+async function loadTrenches(){
+  try{
+    allTrenches=STATIC_PUBLIC_MODE?await loadStaticTrenches():await (async()=>{
+      const r=await fetch('/api/trenches');if(!r.ok){let msg='HTTP '+r.status;try{const j=await r.json();msg=j.detail||msg;}catch{}throw new Error(msg);}
+      return await r.json();
+    })();
+    visibleTrenches=allTrenches.slice();applyFilters(false);
+    if(!initialFitDone&&allTrenches.length){map.fitBounds(L.latLngBounds(allTrenches.map(tr=>[tr.lat,tr.lon])),{padding:[35,35],maxZoom:14});initialFitDone=true;}
+  }catch(err){console.error(err);$('rList').innerHTML=`<div class="empty">${escapeHtml(t('mapLoadError'))}<br><small>${escapeHtml(err.message||err)}</small></div>`;$('mapOverlay').textContent=t('mapLoadError');}
+}
+
+applyLang();
+if(STATIC_PUBLIC_MODE){
+  const ub=$('uploadBtn');if(ub){ub.style.display='none';ub.disabled=true;}
+  const bd=$('btnDelete');if(bd)bd.style.display='none';
+}
+loadTrenches();
+</script>
+</body>
+</html>
