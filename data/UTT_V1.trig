@@ -1,0 +1,3962 @@
+@prefix agg: <http://jena.apache.org/ARQ/function/aggregate#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix sail: <http://www.openrdf.org/config/sail#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix geof: <http://www.opengis.net/def/function/geosparql/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix fn: <http://www.w3.org/2005/xpath-functions> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix spif: <http://spinrdf.org/spif#> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix path: <http://www.ontotext.com/path#> .
+@prefix array: <http://www.w3.org/2005/xpath-functions/array> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix apf: <http://jena.apache.org/ARQ/property#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rep: <http://www.openrdf.org/config/repository#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix map: <http://www.w3.org/2005/xpath-functions/map> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sr: <http://www.openrdf.org/config/repository/sail#> .
+@prefix wgs: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix gn: <http://www.geonames.org/ontology#> .
+@prefix afn: <http://jena.apache.org/ARQ/function#> .
+@prefix list: <http://jena.apache.org/ARQ/list#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix ex: <https://w3id.org/utt/example/> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+@prefix ofn: <http://www.ontotext.com/sparql/functions/> .
+@prefix geoext: <http://rdf.useekm.com/ext#> .
+@prefix graphdb: <http://www.ontotext.com/config/graphdb#> .
+@prefix math: <http://www.w3.org/2005/xpath-functions/math> .
+@prefix omgeo: <http://www.ontotext.com/owlim/geo#> .
+
+{
+  dcterms:conformsTo a owl:AnnotationProperty .
+  
+  dcterms:created a owl:AnnotationProperty .
+  
+  dcterms:creator a owl:AnnotationProperty .
+  
+  dcterms:description a owl:AnnotationProperty .
+  
+  dcterms:format a owl:AnnotationProperty, owl:ObjectProperty;
+    rdfs:domain utt:OndersteunendeData;
+    rdfs:range utt:DataFormaat .
+  
+  utt:OndersteunendeData a owl:Class;
+    rdfs:subClassOf prov:Entity .
+  
+  utt:DataFormaat a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  dcterms:license a owl:AnnotationProperty .
+  
+  dcterms:modified a owl:AnnotationProperty .
+  
+  dcterms:publisher a owl:AnnotationProperty .
+  
+  dcterms:spatial a owl:AnnotationProperty .
+  
+  dcterms:temporal a owl:AnnotationProperty .
+  
+  dcterms:title a owl:AnnotationProperty .
+  
+  unit:DEG a qudt:Unit, owl:NamedIndividual .
+  
+  qudt:Unit a owl:Class .
+  
+  void:sparqlEndpoint a owl:ObjectProperty;
+    rdfs:domain void:Dataset;
+    rdfs:range owl:Thing .
+  
+  void:Dataset a owl:Class .
+  
+  void:vocabulary a owl:ObjectProperty;
+    rdfs:domain void:Dataset;
+    rdfs:range owl:Thing .
+  
+  xsd:double a rdfs:Datatype .
+  
+  skos:altLabel a owl:AnnotationProperty .
+  
+  skos:broadMatch a owl:AnnotationProperty .
+  
+  skos:closeMatch a owl:AnnotationProperty .
+  
+  skos:definition a owl:AnnotationProperty .
+  
+  skos:exactMatch a owl:AnnotationProperty .
+  
+  skos:hasTopConcept a owl:AnnotationProperty .
+  
+  skos:inScheme a owl:AnnotationProperty .
+  
+  skos:prefLabel a owl:AnnotationProperty .
+  
+  skos:scopeNote a owl:AnnotationProperty .
+  
+  skos:topConceptOf a owl:AnnotationProperty .
+  
+  dcat:contactPoint a owl:ObjectProperty;
+    rdfs:domain dcat:Dataset;
+    rdfs:range prov:Agent .
+  
+  dcat:Dataset a owl:Class .
+  
+  prov:Agent a owl:Class .
+  
+  prov:wasDerivedFrom a owl:ObjectProperty;
+    rdfs:domain prov:Entity;
+    rdfs:range prov:Entity .
+  
+  prov:Entity a owl:Class .
+  
+  <https://w3id.org/utt/def/> a owl:Ontology .
+  
+  xsd:date a rdfs:Datatype .
+  
+  utt:Beschermingsplaat a owl:Class;
+    rdfs:subClassOf utt:Waarneming .
+  
+  utt:Waarneming a owl:Class;
+    rdfs:subClassOf prov:Entity .
+  
+  utt:Kabelbundel a owl:Class;
+    rdfs:subClassOf utt:Waarneming .
+  
+  utt:Landmeter a owl:Class;
+    rdfs:subClassOf prov:Agent .
+  
+  utt:UitvoerendePartij a owl:Class;
+    rdfs:subClassOf prov:Agent .
+  
+  utt:Waarschuwingslint a owl:Class;
+    rdfs:subClassOf utt:Waarneming .
+  
+  utt:actorNaam a owl:DatatypeProperty;
+    rdfs:domain prov:Agent;
+    rdfs:range xsd:string .
+  
+  utt:antenneHoogte a owl:DatatypeProperty;
+    rdfs:domain utt:Meetapparatuur;
+    rdfs:range xsd:decimal .
+  
+  utt:Meetapparatuur a owl:Class;
+    rdfs:subClassOf prov:Entity .
+  
+  xsd:decimal a rdfs:Datatype .
+  
+  utt:eenheid a owl:AnnotationProperty;
+    rdfs:range qudt:Unit .
+  
+  unit:M a qudt:Unit, owl:NamedIndividual .
+  
+  utt:apparatuurModel a owl:DatatypeProperty;
+    rdfs:domain utt:Meetapparatuur;
+    rdfs:range xsd:string .
+  
+  utt:apparatuurSerienummer a owl:DatatypeProperty;
+    rdfs:domain utt:Meetapparatuur;
+    rdfs:range xsd:string .
+  
+  utt:bestaatUitMeetpunt a owl:ObjectProperty;
+    rdfs:domain _:node1;
+    rdfs:range utt:Meetpunt .
+  
+  _:node1 a owl:Class .
+  
+  utt:WaargenomenPositie a owl:Class;
+    rdfs:subClassOf prov:Entity .
+  
+  utt:Proefsleuf a owl:Class;
+    rdfs:subClassOf geo:Feature .
+  
+  utt:Meetpunt a owl:Class;
+    rdfs:subClassOf prov:Entity, geo:Feature .
+  
+  utt:bestandsReferentie a owl:DatatypeProperty;
+    rdfs:domain utt:OndersteunendeData;
+    rdfs:range xsd:anyURI .
+  
+  xsd:anyURI a rdfs:Datatype .
+  
+  utt:bevatWaarneming a owl:ObjectProperty;
+    rdfs:domain utt:Mantelbuis;
+    rdfs:range utt:Waarneming .
+  
+  utt:Mantelbuis a owl:Class;
+    rdfs:subClassOf utt:Waarneming .
+  
+  utt:bodemElevatieNAP a owl:DatatypeProperty;
+    rdfs:domain utt:Proefsleuf;
+    rdfs:range xsd:decimal .
+  
+  utt:bodemGeometrie a owl:ObjectProperty;
+    rdfs:domain utt:Proefsleuf;
+    rdfs:range geo:Geometry .
+  
+  utt:bodemType a owl:DatatypeProperty;
+    rdfs:domain utt:GrondCondities;
+    rdfs:range xsd:string .
+  
+  utt:GrondCondities a owl:Class .
+  
+  utt:bronObjectId a owl:DatatypeProperty;
+    rdfs:domain utt:GeregistreerdePositie;
+    rdfs:range xsd:string .
+  
+  utt:GeregistreerdePositie a owl:Class;
+    rdfs:subClassOf prov:Entity .
+  
+  utt:bronPeildatum a owl:DatatypeProperty;
+    rdfs:domain utt:GeregistreerdePositie;
+    rdfs:range xsd:dateTime .
+  
+  xsd:dateTime a rdfs:Datatype .
+  
+  utt:bronService a owl:DatatypeProperty;
+    rdfs:domain utt:GeregistreerdePositie;
+    rdfs:range xsd:anyURI .
+  
+  utt:classificatieCode a owl:DatatypeProperty;
+    rdfs:domain utt:PuntClassificatie;
+    rdfs:range xsd:integer .
+  
+  utt:PuntClassificatie a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:compactheid a owl:DatatypeProperty;
+    rdfs:domain utt:GrondCondities;
+    rdfs:range xsd:string .
+  
+  utt:coordinaatstelsel a owl:ObjectProperty;
+    rdfs:domain geo:Geometry;
+    rdfs:range utt:CoordinaatStelsel .
+  
+  utt:CoordinaatStelsel a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:detailNiveau a owl:ObjectProperty;
+    rdfs:domain utt:OndersteunendeData;
+    rdfs:range utt:DetailNiveau .
+  
+  utt:DetailNiveau a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:diepteAangrijpingspunt a owl:ObjectProperty;
+    rdfs:domain _:node4;
+    rdfs:range utt:DiepteAangrijpingspuntValue .
+  
+  _:node4 a owl:Class .
+  
+  utt:DiepteAangrijpingspuntValue a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:diepteNAP a owl:DatatypeProperty;
+    rdfs:domain _:node7;
+    rdfs:range xsd:decimal .
+  
+  _:node7 a owl:Class .
+  
+  utt:diepteTovMaaiveld a owl:DatatypeProperty;
+    rdfs:domain _:node10;
+    rdfs:range xsd:decimal .
+  
+  _:node10 a owl:Class .
+  
+  utt:doelVanSleuf a owl:ObjectProperty;
+    rdfs:domain utt:Proefsleuf;
+    rdfs:range utt:SleufDoel .
+  
+  utt:SleufDoel a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:gebruiktApparatuur a owl:ObjectProperty;
+    rdfs:domain utt:VerificatieActiviteit;
+    rdfs:range utt:Meetapparatuur .
+  
+  utt:VerificatieActiviteit a owl:Class;
+    rdfs:subClassOf prov:Activity .
+  
+  utt:gebruiktMethode a owl:ObjectProperty;
+    rdfs:domain utt:VerificatieActiviteit;
+    rdfs:range utt:Meetmethode .
+  
+  utt:Meetmethode a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:geometrieReferentie a owl:ObjectProperty;
+    rdfs:domain utt:WaargenomenPositie;
+    rdfs:range utt:DiepteAangrijpingspuntValue .
+  
+  utt:geregistreerdeGeometrie a owl:ObjectProperty;
+    rdfs:subPropertyOf geo:hasGeometry;
+    rdfs:domain utt:GeregistreerdePositie;
+    rdfs:range geo:Geometry .
+  
+  utt:geverifieerdDoor a owl:ObjectProperty;
+    rdfs:domain utt:Proefsleuf;
+    rdfs:range utt:VerificatieActiviteit .
+  
+  utt:grondwaterNiveau a owl:DatatypeProperty;
+    rdfs:domain utt:GrondCondities;
+    rdfs:range xsd:decimal .
+  
+  utt:grondwaterOpnameDatum a owl:DatatypeProperty;
+    rdfs:domain utt:GrondCondities;
+    rdfs:range xsd:date .
+  
+  utt:heeftAanvrager a owl:ObjectProperty;
+    rdfs:domain utt:Graafpolygoon;
+    rdfs:range prov:Agent .
+  
+  utt:Graafpolygoon a owl:Class;
+    rdfs:subClassOf geo:Feature .
+  
+  utt:heeftBeschermingsvoorziening a owl:ObjectProperty;
+    rdfs:domain utt:Waarneming;
+    rdfs:range utt:Waarneming .
+  
+  utt:heeftBijdrager a owl:ObjectProperty;
+    rdfs:domain utt:Graafpolygoon;
+    rdfs:range prov:Agent .
+  
+  utt:heeftBronRol a owl:ObjectProperty;
+    rdfs:domain utt:OndersteunendeData;
+    rdfs:range utt:BronRol .
+  
+  utt:BronRol a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:heeftGrondCondities a owl:ObjectProperty;
+    rdfs:domain utt:Proefsleuf;
+    rdfs:range utt:GrondCondities .
+  
+  utt:heeftKenmerken a owl:ObjectProperty;
+    rdfs:domain utt:Waarneming;
+    rdfs:range utt:WaargenomenKenmerken .
+  
+  utt:WaargenomenKenmerken a owl:Class .
+  
+  utt:heeftMeetapparatuur a owl:ObjectProperty;
+    rdfs:domain utt:Meetpunt;
+    rdfs:range utt:Meetapparatuur .
+  
+  utt:heeftNauwkeurigheid a owl:ObjectProperty;
+    rdfs:domain _:node13 .
+  
+  _:node13 a owl:Class .
+  
+  utt:Nauwkeurigheid a owl:Class .
+  
+  utt:heeftOndersteunendeData a owl:ObjectProperty;
+    rdfs:domain _:node16 .
+  
+  _:node16 a owl:Class .
+  
+  utt:heeftPositie a owl:ObjectProperty;
+    rdfs:domain utt:Waarneming .
+  
+  utt:heeftWaarneming a owl:ObjectProperty;
+    rdfs:domain utt:Proefsleuf .
+  
+  utt:waargenomenIn a owl:ObjectProperty;
+    rdfs:domain utt:Waarneming .
+  
+  utt:horizontaleOnzekerheid a owl:DatatypeProperty;
+    rdfs:domain utt:Nauwkeurigheid .
+  
+  utt:kalibratieDatum a owl:DatatypeProperty;
+    rdfs:domain utt:Meetapparatuur .
+  
+  utt:klicObjectId a owl:DatatypeProperty;
+    rdfs:domain utt:ImklKabelOfLeiding .
+  
+  utt:ImklKabelOfLeiding a owl:Class .
+  
+  utt:leverancierCode a owl:DatatypeProperty;
+    rdfs:domain utt:Waarneming .
+  
+  utt:maaiveldElevatieNAP a owl:DatatypeProperty;
+    rdfs:domain utt:Proefsleuf .
+  
+  utt:nauwkeurigheidDiepteklasse a owl:ObjectProperty;
+    rdfs:domain utt:Nauwkeurigheid .
+  
+  utt:NauwkeurigheidDiepteValue a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:nauwkeurigheidXYklasse a owl:ObjectProperty;
+    rdfs:domain utt:Nauwkeurigheid .
+  
+  utt:NauwkeurigheidXYvalue a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:onderdeelVanDataset a owl:ObjectProperty;
+    rdfs:domain utt:Proefsleuf .
+  
+  utt:UTTDataset a owl:Class;
+    rdfs:subClassOf void:Dataset, dcat:Dataset .
+  
+  utt:onderdeelVanProject a owl:ObjectProperty;
+    rdfs:domain utt:Proefsleuf .
+  
+  utt:Project a owl:Class .
+  
+  utt:onderdeelVanStelsel a owl:ObjectProperty;
+    rdfs:domain utt:Waarneming .
+  
+  utt:opdrachtVan a owl:ObjectProperty;
+    rdfs:domain utt:VerificatieActiviteit .
+  
+  utt:Aannemer a owl:Class;
+    rdfs:subClassOf prov:Agent .
+  
+  utt:opnameDatum a owl:DatatypeProperty;
+    rdfs:domain utt:Meetpunt .
+  
+  utt:pmklKleur a owl:AnnotationProperty .
+  
+  utt:positieGeometrie a owl:ObjectProperty;
+    rdfs:subPropertyOf geo:hasGeometry;
+    rdfs:domain utt:WaargenomenPositie .
+  
+  utt:prismaHoogte a owl:DatatypeProperty;
+    rdfs:domain utt:Meetapparatuur .
+  
+  utt:projectNaam a owl:DatatypeProperty;
+    rdfs:domain utt:Project .
+  
+  utt:projectNummer a owl:DatatypeProperty;
+    rdfs:domain utt:Project .
+  
+  utt:puntNummer a owl:DatatypeProperty;
+    rdfs:domain utt:Meetpunt .
+  
+  utt:puntOnzekerheid a owl:DatatypeProperty;
+    rdfs:domain utt:Meetpunt .
+  
+  utt:registratieBron a owl:ObjectProperty;
+    rdfs:domain utt:GeregistreerdePositie .
+  
+  utt:RegistratieBron a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:sleufBreedte a owl:DatatypeProperty;
+    rdfs:domain utt:Proefsleuf .
+  
+  utt:sleufDiepte a owl:DatatypeProperty;
+    rdfs:domain utt:Proefsleuf .
+  
+  utt:sleufGeometrie a owl:ObjectProperty;
+    rdfs:subPropertyOf geo:hasGeometry;
+    rdfs:domain utt:Proefsleuf .
+  
+  utt:sleufLengte a owl:DatatypeProperty;
+    rdfs:domain utt:Proefsleuf .
+  
+  utt:typeAanduiding a owl:DatatypeProperty;
+    rdfs:domain utt:WaargenomenKenmerken .
+  
+  utt:uitgevoerdDoor a owl:ObjectProperty;
+    rdfs:subPropertyOf prov:wasAssociatedWith;
+    rdfs:domain utt:VerificatieActiviteit .
+  
+  prov:wasAssociatedWith a owl:ObjectProperty;
+    rdfs:domain prov:Activity .
+  
+  utt:verificatieDatum a owl:DatatypeProperty;
+    rdfs:domain utt:VerificatieActiviteit .
+  
+  utt:verticaleOnzekerheid a owl:DatatypeProperty;
+    rdfs:domain utt:Nauwkeurigheid .
+  
+  utt:waargenomenDiameter a owl:DatatypeProperty;
+    rdfs:domain utt:WaargenomenKenmerken .
+  
+  unit:MilliM a qudt:Unit, owl:NamedIndividual .
+  
+  utt:waargenomenKleur a owl:DatatypeProperty;
+    rdfs:domain utt:WaargenomenKenmerken .
+  
+  utt:waargenomenMateriaal a owl:ObjectProperty;
+    rdfs:domain utt:WaargenomenKenmerken .
+  
+  _:node19 a owl:Class .
+  
+  utt:ImklPipeMaterialTypeValue a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:KabelConstructieValue a owl:Class .
+  
+  utt:waargenomenType a owl:ObjectProperty;
+    rdfs:domain utt:Waarneming .
+  
+  utt:ImklThema a owl:Class;
+    rdfs:subClassOf skos:Concept .
+  
+  utt:waarnemingUitActiviteit a owl:ObjectProperty;
+    rdfs:domain utt:Waarneming .
+  
+  uttvoc:aangrijpingspuntOnbekend a owl:NamedIndividual, utt:DiepteAangrijpingspuntValue,
+      skos:Concept .
+  
+  skos:Concept a owl:Class .
+  
+  uttvoc:DiepteAangrijpingspuntScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:aansluitleiding a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:ThemaScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:aluminium a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:MateriaalScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:asbestcement a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:beheerderArchief a owl:NamedIndividual, utt:RegistratieBron, skos:Concept .
+  
+  uttvoc:RegistratieBronScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:beton a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:bewerkt a owl:NamedIndividual, utt:BronRol, skos:Concept .
+  
+  uttvoc:BronRolScheme a skos:ConceptScheme .
+  
+  uttvoc:bob a owl:NamedIndividual, utt:DiepteAangrijpingspuntValue, skos:Concept .
+  
+  uttvoc:bovenkant a owl:NamedIndividual, utt:DiepteAangrijpingspuntValue, skos:Concept .
+  
+  uttvoc:cadTekening a utt:DataFormaat, owl:NamedIndividual, skos:Concept .
+  
+  uttvoc:DataFormaatScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:cai a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:telecom a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:cityGmlBestand a utt:DataFormaat, owl:NamedIndividual, skos:Concept .
+  
+  uttvoc:coax a owl:NamedIndividual, utt:KabelConstructieValue, skos:Concept .
+  
+  uttvoc:diepteKlasse1 a owl:NamedIndividual, utt:NauwkeurigheidDiepteValue, skos:Concept .
+  
+  uttvoc:NauwkeurigheidDiepteScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:diepteKlasse2 a owl:NamedIndividual, utt:NauwkeurigheidDiepteValue, skos:Concept .
+  
+  uttvoc:diepteKlasse3 a owl:NamedIndividual, utt:NauwkeurigheidDiepteValue, skos:Concept .
+  
+  uttvoc:diepteOnbekend a owl:NamedIndividual, utt:NauwkeurigheidDiepteValue, skos:Concept .
+  
+  uttvoc:drainage a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:drinkwater a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:etrs89 a owl:NamedIndividual, utt:CoordinaatStelsel, skos:Concept .
+  
+  uttvoc:CoordinaatStelselScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:foto a utt:DataFormaat, owl:NamedIndividual, skos:Concept .
+  
+  uttvoc:fotogrammetrie a owl:NamedIndividual, utt:Meetmethode, skos:Concept .
+  
+  uttvoc:MeetmethodeScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:gas a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:gecombineerd a owl:NamedIndividual, utt:Meetmethode, skos:Concept .
+  
+  uttvoc:geenRegistratie a owl:NamedIndividual, utt:RegistratieBron, skos:Concept .
+  
+  uttvoc:gegenereerd a owl:NamedIndividual, utt:BronRol, skos:Concept .
+  
+  uttvoc:gelineerd a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:gietijzer a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:gisBestand a utt:DataFormaat, owl:NamedIndividual, skos:Concept .
+  
+  uttvoc:glasvezel a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:glasvezelNetwerk a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:gmlBestand a utt:DataFormaat, owl:NamedIndividual, skos:Concept .
+  
+  uttvoc:gnssRtk a owl:NamedIndividual, utt:Meetmethode, skos:Concept .
+  
+  uttvoc:gplk a owl:NamedIndividual, utt:KabelConstructieValue, skos:Concept .
+  
+  uttvoc:gres a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:gwswServer a owl:NamedIndividual, utt:RegistratieBron, skos:Concept .
+  
+  uttvoc:handmatig a owl:NamedIndividual, utt:Meetmethode, skos:Concept .
+  
+  uttvoc:hart a owl:NamedIndividual, utt:DiepteAangrijpingspuntValue, skos:Concept .
+  
+  uttvoc:hdpe a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:pe a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:inspectieput a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:klicLevering a owl:NamedIndividual, utt:RegistratieBron, skos:Concept .
+  
+  uttvoc:klicVerificatie a owl:NamedIndividual, utt:SleufDoel, skos:Concept .
+  
+  uttvoc:SleufDoelScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:kolk a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:koper a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:laagspanning a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:elektriciteit a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:lidar a owl:NamedIndividual, utt:Meetmethode, skos:Concept .
+  
+  uttvoc:lodIndicatief a owl:NamedIndividual, utt:DetailNiveau, skos:Concept .
+  
+  uttvoc:DetailNiveauScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:lodLijn a owl:NamedIndividual, utt:DetailNiveau, skos:Concept .
+  
+  uttvoc:lodOppervlak a owl:NamedIndividual, utt:DetailNiveau, skos:Concept .
+  
+  uttvoc:lodPunt a owl:NamedIndividual, utt:DetailNiveau, skos:Concept .
+  
+  uttvoc:lodVolume a owl:NamedIndividual, utt:DetailNiveau, skos:Concept .
+  
+  uttvoc:lokaalStelsel a owl:NamedIndividual, utt:CoordinaatStelsel, skos:Concept .
+  
+  uttvoc:materiaalOnbekend a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:middenspanning a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:nap a owl:NamedIndividual, utt:CoordinaatStelsel, skos:Concept .
+  
+  uttvoc:nieuweAanleg a owl:NamedIndividual, utt:SleufDoel, skos:Concept .
+  
+  uttvoc:onderhoud a owl:NamedIndividual, utt:SleufDoel, skos:Concept .
+  
+  uttvoc:onderkant a owl:NamedIndividual, utt:DiepteAangrijpingspuntValue, skos:Concept .
+  
+  uttvoc:ontwerpOnderzoek a owl:NamedIndividual, utt:SleufDoel, skos:Concept .
+  
+  uttvoc:openbareVerlichting a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:origineel a owl:NamedIndividual, utt:BronRol, skos:Concept .
+  
+  uttvoc:pdfRapport a utt:DataFormaat, owl:NamedIndividual, skos:Concept .
+  
+  uttvoc:pdokStedelijkWater a owl:NamedIndividual, utt:RegistratieBron, skos:Concept .
+  
+  uttvoc:pp a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:puntAanvulling a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:PuntClassificatieScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:puntKabel a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:puntLeiding a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:puntMaaiveld a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:puntMantelbuis a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:puntOnbekend a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:puntOverig a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:puntRuis a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:puntSleufbodem a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:puntSleufwand a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:puntWaarschuwingslint a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:puntZandbed a owl:NamedIndividual, utt:PuntClassificatie, skos:Concept .
+  
+  uttvoc:puntenwolk a utt:DataFormaat, owl:NamedIndividual, skos:Concept .
+  
+  uttvoc:pvc a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:rdNew a owl:NamedIndividual, utt:CoordinaatStelsel, skos:Concept .
+  
+  uttvoc:rdNewNap a owl:NamedIndividual, utt:CoordinaatStelsel, skos:Concept .
+  
+  uttvoc:riolering a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:staal a owl:NamedIndividual, utt:ImklPipeMaterialTypeValue, skos:Concept .
+  
+  uttvoc:themaOnbekend a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:totaalstation a owl:NamedIndividual, utt:Meetmethode, skos:Concept .
+  
+  uttvoc:verplaatsing a owl:NamedIndividual, utt:SleufDoel, skos:Concept .
+  
+  uttvoc:warmte a owl:NamedIndividual, utt:ImklThema, skos:Concept .
+  
+  uttvoc:xyKlasse1 a owl:NamedIndividual, utt:NauwkeurigheidXYvalue, skos:Concept .
+  
+  uttvoc:NauwkeurigheidXYScheme a owl:NamedIndividual, skos:ConceptScheme .
+  
+  uttvoc:xyKlasse2 a owl:NamedIndividual, utt:NauwkeurigheidXYvalue, skos:Concept .
+  
+  uttvoc:xyKlasse3 a owl:NamedIndividual, utt:NauwkeurigheidXYvalue, skos:Concept .
+  
+  uttvoc:xyOnbekend a owl:NamedIndividual, utt:NauwkeurigheidXYvalue, skos:Concept .
+  
+  prov:Activity a owl:Class .
+  
+  skos:ConceptScheme a owl:Class .
+  
+  ex:TT-1-measurepoint-A3 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-A7 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-AA a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-AD a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-B0 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-B3 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-B6 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-B9 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-BC a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-BF a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-C2 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-C5 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-C8 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-CB a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-CE a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-D1 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-D4 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-D7 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-DA a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-DD a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-E0 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-E3 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-E6 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-E9 a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-EC a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-EF a utt:Meetpunt .
+  
+  ex:TT-1-measurepoint-F2 a utt:Meetpunt .
+  
+  ex:TT-1-point-geometry-A3 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-A7 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-AA a geo:Geometry .
+  
+  ex:TT-1-point-geometry-AD a geo:Geometry .
+  
+  ex:TT-1-point-geometry-B0 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-B3 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-B6 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-B9 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-BC a geo:Geometry .
+  
+  ex:TT-1-point-geometry-BF a geo:Geometry .
+  
+  ex:TT-1-point-geometry-C2 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-C5 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-C8 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-CB a geo:Geometry .
+  
+  ex:TT-1-point-geometry-CE a geo:Geometry .
+  
+  ex:TT-1-point-geometry-D1 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-D4 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-D7 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-DA a geo:Geometry .
+  
+  ex:TT-1-point-geometry-DD a geo:Geometry .
+  
+  ex:TT-1-point-geometry-E0 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-E3 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-E6 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-E9 a geo:Geometry .
+  
+  ex:TT-1-point-geometry-EC a geo:Geometry .
+  
+  ex:TT-1-point-geometry-EF a geo:Geometry .
+  
+  ex:TT-1-point-geometry-F2 a geo:Geometry .
+  
+  ex:TT-10-measurepoint-7A a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-7E a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-81 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-84 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-87 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-8A a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-8D a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-90 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-93 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-96 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-99 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-9C a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-9F a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-A2 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-A5 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-A8 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-AB a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-AE a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-B1 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-B4 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-B7 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-BA a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-BD a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-C0 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-C3 a utt:Meetpunt .
+  
+  ex:TT-10-measurepoint-C6 a utt:Meetpunt .
+  
+  ex:TT-10-point-geometry-7A a geo:Geometry .
+  
+  ex:TT-10-point-geometry-7E a geo:Geometry .
+  
+  ex:TT-10-point-geometry-81 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-84 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-87 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-8A a geo:Geometry .
+  
+  ex:TT-10-point-geometry-8D a geo:Geometry .
+  
+  ex:TT-10-point-geometry-90 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-93 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-96 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-99 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-9C a geo:Geometry .
+  
+  ex:TT-10-point-geometry-9F a geo:Geometry .
+  
+  ex:TT-10-point-geometry-A2 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-A5 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-A8 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-AB a geo:Geometry .
+  
+  ex:TT-10-point-geometry-AE a geo:Geometry .
+  
+  ex:TT-10-point-geometry-B1 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-B4 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-B7 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-BA a geo:Geometry .
+  
+  ex:TT-10-point-geometry-BD a geo:Geometry .
+  
+  ex:TT-10-point-geometry-C0 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-C3 a geo:Geometry .
+  
+  ex:TT-10-point-geometry-C6 a geo:Geometry .
+  
+  ex:TT-10b-measurepoint-6B a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-6F a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-72 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-75 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-78 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-7B a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-7E a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-81 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-84 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-87 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-8A a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-8D a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-90 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-93 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-96 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-99 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-9C a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-9F a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-A2 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-A5 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-A8 a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-AB a utt:Meetpunt .
+  
+  ex:TT-10b-measurepoint-AE a utt:Meetpunt .
+  
+  ex:TT-10b-point-geometry-6B a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-6F a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-72 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-75 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-78 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-7B a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-7E a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-81 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-84 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-87 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-8A a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-8D a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-90 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-93 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-96 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-99 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-9C a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-9F a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-A2 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-A5 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-A8 a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-AB a geo:Geometry .
+  
+  ex:TT-10b-point-geometry-AE a geo:Geometry .
+  
+  ex:TT-2-measurepoint-8F a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-93 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-96 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-99 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-9C a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-9F a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-A2 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-A5 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-A8 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-AB a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-AE a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-B1 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-B4 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-B7 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-BA a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-BD a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-C0 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-C3 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-C6 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-C9 a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-CC a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-CF a utt:Meetpunt .
+  
+  ex:TT-2-measurepoint-D2 a utt:Meetpunt .
+  
+  ex:TT-2-point-geometry-8F a geo:Geometry .
+  
+  ex:TT-2-point-geometry-93 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-96 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-99 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-9C a geo:Geometry .
+  
+  ex:TT-2-point-geometry-9F a geo:Geometry .
+  
+  ex:TT-2-point-geometry-A2 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-A5 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-A8 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-AB a geo:Geometry .
+  
+  ex:TT-2-point-geometry-AE a geo:Geometry .
+  
+  ex:TT-2-point-geometry-B1 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-B4 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-B7 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-BA a geo:Geometry .
+  
+  ex:TT-2-point-geometry-BD a geo:Geometry .
+  
+  ex:TT-2-point-geometry-C0 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-C3 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-C6 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-C9 a geo:Geometry .
+  
+  ex:TT-2-point-geometry-CC a geo:Geometry .
+  
+  ex:TT-2-point-geometry-CF a geo:Geometry .
+  
+  ex:TT-2-point-geometry-D2 a geo:Geometry .
+  
+  ex:TT-5-measurepoint-92 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-96 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-99 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-9C a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-9F a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-A2 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-A5 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-A8 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-AB a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-AE a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-B1 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-B4 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-B7 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-BA a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-BD a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-C0 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-C3 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-C6 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-C9 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-CC a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-CF a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-D2 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-D5 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-D8 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-DB a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-DE a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-E1 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-E4 a utt:Meetpunt .
+  
+  ex:TT-5-measurepoint-E7 a utt:Meetpunt .
+  
+  ex:TT-5-point-geometry-92 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-96 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-99 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-9C a geo:Geometry .
+  
+  ex:TT-5-point-geometry-9F a geo:Geometry .
+  
+  ex:TT-5-point-geometry-A2 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-A5 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-A8 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-AB a geo:Geometry .
+  
+  ex:TT-5-point-geometry-AE a geo:Geometry .
+  
+  ex:TT-5-point-geometry-B1 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-B4 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-B7 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-BA a geo:Geometry .
+  
+  ex:TT-5-point-geometry-BD a geo:Geometry .
+  
+  ex:TT-5-point-geometry-C0 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-C3 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-C6 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-C9 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-CC a geo:Geometry .
+  
+  ex:TT-5-point-geometry-CF a geo:Geometry .
+  
+  ex:TT-5-point-geometry-D2 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-D5 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-D8 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-DB a geo:Geometry .
+  
+  ex:TT-5-point-geometry-DE a geo:Geometry .
+  
+  ex:TT-5-point-geometry-E1 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-E4 a geo:Geometry .
+  
+  ex:TT-5-point-geometry-E7 a geo:Geometry .
+  
+  ex:TT-1-characteristics-5F a utt:WaargenomenKenmerken .
+  
+  ex:TT-1-characteristics-68 a utt:WaargenomenKenmerken .
+  
+  ex:TT-1-characteristics-70 a utt:WaargenomenKenmerken .
+  
+  ex:TT-1-characteristics-78 a utt:WaargenomenKenmerken .
+  
+  ex:TT-1-characteristics-81 a utt:WaargenomenKenmerken .
+  
+  ex:TT-1-characteristics-89 a utt:WaargenomenKenmerken .
+  
+  ex:TT-1-characteristics-91 a utt:WaargenomenKenmerken .
+  
+  ex:TT-1-characteristics-99 a utt:WaargenomenKenmerken .
+  
+  ex:TT-1-characteristics-9E a utt:WaargenomenKenmerken .
+  
+  ex:TT-1-geometry-50 a geo:Geometry .
+  
+  ex:TT-1-geometry-58 a geo:Geometry .
+  
+  ex:TT-1-geometry-5F a geo:Geometry .
+  
+  ex:TT-1-geometry-68 a geo:Geometry .
+  
+  ex:TT-1-geometry-70 a geo:Geometry .
+  
+  ex:TT-1-geometry-78 a geo:Geometry .
+  
+  ex:TT-1-geometry-81 a geo:Geometry .
+  
+  ex:TT-1-geometry-89 a geo:Geometry .
+  
+  ex:TT-1-geometry-91 a geo:Geometry .
+  
+  ex:TT-1-geometry-99 a geo:Geometry .
+  
+  ex:TT-1-geometry-9E a geo:Geometry .
+  
+  ex:TT-1-observation-5F a utt:Waarneming .
+  
+  ex:TT-1-source-dxf a utt:OndersteunendeData .
+  
+  ex:TT-1-position-5F a utt:WaargenomenPositie .
+  
+  ex:TT-1 a utt:Proefsleuf .
+  
+  ex:TT-1-observation-68 a utt:Waarneming .
+  
+  ex:TT-1-position-68 a utt:WaargenomenPositie .
+  
+  ex:TT-1-observation-70 a utt:Waarneming .
+  
+  ex:TT-1-position-70 a utt:WaargenomenPositie .
+  
+  ex:TT-1-observation-78 a utt:Waarneming .
+  
+  ex:TT-1-position-78 a utt:WaargenomenPositie .
+  
+  ex:TT-1-observation-81 a utt:Waarneming .
+  
+  ex:TT-1-position-81 a utt:WaargenomenPositie .
+  
+  ex:TT-1-observation-89 a utt:Waarneming .
+  
+  ex:TT-1-position-89 a utt:WaargenomenPositie .
+  
+  ex:TT-1-observation-91 a utt:Waarneming .
+  
+  ex:TT-1-position-91 a utt:WaargenomenPositie .
+  
+  ex:TT-1-observation-99 a utt:Waarneming .
+  
+  ex:TT-1-position-99 a utt:WaargenomenPositie .
+  
+  ex:TT-1-observation-9E a utt:Waarneming .
+  
+  ex:TT-1-position-9E a utt:WaargenomenPositie .
+  
+  ex:TT-10-characteristics-59 a utt:WaargenomenKenmerken .
+  
+  ex:TT-10-characteristics-61 a utt:WaargenomenKenmerken .
+  
+  ex:TT-10-characteristics-69 a utt:WaargenomenKenmerken .
+  
+  ex:TT-10-geometry-42 a geo:Geometry .
+  
+  ex:TT-10-geometry-4A a geo:Geometry .
+  
+  ex:TT-10-geometry-59 a geo:Geometry .
+  
+  ex:TT-10-geometry-61 a geo:Geometry .
+  
+  ex:TT-10-geometry-69 a geo:Geometry .
+  
+  ex:TT-10-observation-59 a utt:Waarneming .
+  
+  ex:TT-10-source-dxf a utt:OndersteunendeData .
+  
+  ex:TT-10-position-59 a utt:WaargenomenPositie .
+  
+  ex:TT-10 a utt:Proefsleuf .
+  
+  ex:TT-10-observation-61 a utt:Waarneming .
+  
+  ex:TT-10-position-61 a utt:WaargenomenPositie .
+  
+  ex:TT-10-observation-69 a utt:Waarneming .
+  
+  ex:TT-10-position-69 a utt:WaargenomenPositie .
+  
+  ex:TT-10b a utt:Proefsleuf .
+  
+  ex:TT-10b-geometry-4A a geo:Geometry .
+  
+  ex:TT-10b-source-dxf a utt:OndersteunendeData .
+  
+  ex:TT-10b-observation-5A a utt:Waarneming .
+  
+  ex:TT-10b-geometry-42 a geo:Geometry .
+  
+  ex:TT-10b-characteristics-5A a utt:WaargenomenKenmerken .
+  
+  ex:TT-10b-geometry-5A a geo:Geometry .
+  
+  ex:TT-10b-position-5A a utt:WaargenomenPositie .
+  
+  ex:TT-2-characteristics-5F a utt:WaargenomenKenmerken .
+  
+  ex:TT-2-characteristics-67 a utt:WaargenomenKenmerken .
+  
+  ex:TT-2-characteristics-70 a utt:WaargenomenKenmerken .
+  
+  ex:TT-2-characteristics-78 a utt:WaargenomenKenmerken .
+  
+  ex:TT-2-characteristics-80 a utt:WaargenomenKenmerken .
+  
+  ex:TT-2-geometry-50 a geo:Geometry .
+  
+  ex:TT-2-geometry-58 a geo:Geometry .
+  
+  ex:TT-2-geometry-5F a geo:Geometry .
+  
+  ex:TT-2-geometry-67 a geo:Geometry .
+  
+  ex:TT-2-geometry-70 a geo:Geometry .
+  
+  ex:TT-2-geometry-78 a geo:Geometry .
+  
+  ex:TT-2-geometry-80 a geo:Geometry .
+  
+  ex:TT-2-observation-5F a utt:Waarneming .
+  
+  ex:TT-2-source-dxf a utt:OndersteunendeData .
+  
+  ex:TT-2-position-5F a utt:WaargenomenPositie .
+  
+  ex:TT-2 a utt:Proefsleuf .
+  
+  ex:TT-2-observation-67 a utt:Waarneming .
+  
+  ex:TT-2-position-67 a utt:WaargenomenPositie .
+  
+  ex:TT-2-observation-70 a utt:Waarneming .
+  
+  ex:TT-2-position-70 a utt:WaargenomenPositie .
+  
+  ex:TT-2-observation-78 a utt:Waarneming .
+  
+  ex:TT-2-position-78 a utt:WaargenomenPositie .
+  
+  ex:TT-2-observation-80 a utt:Waarneming .
+  
+  ex:TT-2-position-80 a utt:WaargenomenPositie .
+  
+  ex:TT-5-characteristics-51 a utt:WaargenomenKenmerken .
+  
+  ex:TT-5-characteristics-5A a utt:WaargenomenKenmerken .
+  
+  ex:TT-5-characteristics-62 a utt:WaargenomenKenmerken .
+  
+  ex:TT-5-characteristics-6A a utt:WaargenomenKenmerken .
+  
+  ex:TT-5-characteristics-72 a utt:WaargenomenKenmerken .
+  
+  ex:TT-5-characteristics-7A a utt:WaargenomenKenmerken .
+  
+  ex:TT-5-geometry-42 a geo:Geometry .
+  
+  ex:TT-5-geometry-4A a geo:Geometry .
+  
+  ex:TT-5-geometry-51 a geo:Geometry .
+  
+  ex:TT-5-geometry-5A a geo:Geometry .
+  
+  ex:TT-5-geometry-62 a geo:Geometry .
+  
+  ex:TT-5-geometry-6A a geo:Geometry .
+  
+  ex:TT-5-geometry-72 a geo:Geometry .
+  
+  ex:TT-5-geometry-7A a geo:Geometry .
+  
+  ex:TT-5-observation-51 a utt:Waarneming .
+  
+  ex:TT-5-source-dxf a utt:OndersteunendeData .
+  
+  ex:TT-5-position-51 a utt:WaargenomenPositie .
+  
+  ex:TT-5 a utt:Proefsleuf .
+  
+  ex:TT-5-observation-5A a utt:Waarneming .
+  
+  ex:TT-5-position-5A a utt:WaargenomenPositie .
+  
+  ex:TT-5-observation-62 a utt:Waarneming .
+  
+  ex:TT-5-position-62 a utt:WaargenomenPositie .
+  
+  ex:TT-5-observation-6A a utt:Waarneming .
+  
+  ex:TT-5-position-6A a utt:WaargenomenPositie .
+  
+  ex:TT-5-observation-72 a utt:Waarneming .
+  
+  ex:TT-5-position-72 a utt:WaargenomenPositie .
+  
+  ex:TT-5-observation-7A a utt:Waarneming .
+  
+  ex:TT-5-position-7A a utt:WaargenomenPositie .
+  
+  utt:WaarnemingMinimumShape a sh:NodeShape .
+  
+  utt:GroundwaterTimeShape a sh:NodeShape .
+  
+  utt:GroundwaterLevelShape a sh:NodeShape .
+  
+  utt:ObservedColourShape a sh:NodeShape .
+  
+  utt:SourceRoleShape a sh:NodeShape .
+  
+  utt:heeftNauwkeurigheid rdfs:range utt:Nauwkeurigheid;
+    rdfs:comment """Accuracy is a property of the measured or registered
+    position, not of the trench itself."""@en;
+    rdfs:label "has accuracy"@en, "heeft nauwkeurigheid"@nl;
+    skos:definition "Accuracy indicator for this position."@en, "Nauwkeurigheidsindicator voor deze positie."@nl .
+  
+  utt:heeftOndersteunendeData rdfs:range utt:OndersteunendeData;
+    rdfs:comment """Links an observation or a whole trench to external
+    supporting files such as photos, point clouds, or CAD drawings."""@en;
+    rdfs:label "has supporting data"@en, "heeft ondersteunende data"@nl;
+    skos:definition "Reference to supporting data files."@en, "Verwijzing naar ondersteunende databestanden."@nl .
+  
+  utt:heeftPositie rdfs:range utt:WaargenomenPositie;
+    rdfs:comment "Links an observation to its field-verified position."@en;
+    rdfs:label "has position"@en, "heeft positie"@nl;
+    skos:definition "The verified position of this observation."@en, "De geverifieerde positie van deze waarneming."@nl .
+  
+  utt:heeftWaarneming rdfs:range utt:Waarneming;
+    owl:inverseOf utt:waargenomenIn;
+    rdfs:comment "Links a trench to the observations made within it."@en;
+    rdfs:label "has observation"@en, "heeft waarneming"@nl;
+    skos:definition "Observations made in this test trench."@en, "Waarnemingen gedaan in deze proefsleuf."@nl .
+  
+  utt:waargenomenIn rdfs:range utt:Proefsleuf;
+    rdfs:comment "Links an observation back to the trench in which it was made."@en;
+    rdfs:label "observed in"@en, "waargenomen in"@nl;
+    skos:definition "The test trench in which this observation was made."@en, "De proefsleuf waarin deze waarneming is gedaan."@nl .
+  
+  utt:horizontaleOnzekerheid rdfs:range xsd:decimal;
+    rdfs:comment "Horizontal (XY) measurement uncertainty in meters (1 sigma)."@en;
+    rdfs:label "horizontal uncertainty"@en, "horizontale onzekerheid"@nl;
+    skos:definition "Horizontal (XY) uncertainty in meters (1 sigma)."@en, "Horizontale (XY) onzekerheid in meters (1 sigma)."@nl .
+  
+  utt:kalibratieDatum rdfs:range xsd:date;
+    rdfs:comment "Date of last calibration."@en;
+    rdfs:label "calibration date"@en, "kalibratie datum"@nl;
+    skos:definition "Date of last calibration."@en, "Datum van laatste kalibratie."@nl .
+  
+  utt:klicObjectId rdfs:range xsd:string;
+    rdfs:comment "Existing registration context is retained for source traceability only; KLIC discrepancy analysis is outside UTT 1.0."@en,
+      """Persistent identifier for a registered utility object, stable
+    across multiple KLIC meldingen."""@en;
+    rdfs:label "KLIC object ID"@en, "KLIC object ID"@nl;
+    skos:definition "Persistent identifier of a registered cable or pipe."@en, "Persistente identifier van een geregistreerde kabel of leiding."@nl .
+  
+  utt:leverancierCode rdfs:range xsd:string;
+    rdfs:comment """The contractor's own classification code for the observation,
+    retained verbatim."""@en;
+    rdfs:label "supplier code"@en, "leverancierscode"@nl;
+    skos:definition "The contractor's own classification code, retained verbatim."@en,
+      "De eigen classificatiecode van de aannemer, letterlijk bewaard."@nl .
+  
+  utt:maaiveldElevatieNAP rdfs:range xsd:decimal;
+    rdfs:comment "Elevation of the ground surface at the trench, relative to NAP in meters."@en;
+    rdfs:label "ground surface elevation NAP"@en, "maaiveld elevatie NAP"@nl;
+    skos:definition "Ground surface elevation at the trench relative to NAP in meters."@en,
+      "Hoogte van het maaiveld ter plaatse van de proefsleuf t.o.v. NAP in meters."@nl .
+  
+  utt:nauwkeurigheidDiepteklasse rdfs:range utt:NauwkeurigheidDiepteValue;
+    rdfs:comment "Mirrors the IMKL depth accuracy value list via rdfs:seeAlso."@en;
+    rdfs:label "accuracy depth class"@en, "nauwkeurigheid diepte klasse"@nl;
+    skos:definition "Accuracy class for depth. Mirrors the IMKL value list."@en, "Nauwkeurigheidsklasse voor diepte. Hergebruikt IMKL waardelijst."@nl .
+  
+  utt:nauwkeurigheidXYklasse rdfs:range utt:NauwkeurigheidXYvalue;
+    rdfs:comment "Mirrors the IMKL XY accuracy value list via rdfs:seeAlso."@en;
+    rdfs:label "accuracy XY class"@en, "nauwkeurigheid XY klasse"@nl;
+    skos:definition "Accuracy class for XY. Mirrors the IMKL value list."@en, "Nauwkeurigheidsklasse voor XY. Hergebruikt IMKL waardelijst."@nl .
+  
+  utt:onderdeelVanDataset rdfs:range utt:UTTDataset;
+    rdfs:comment """Links a trench record to the published dataset that holds
+    it. This is what makes the federation discoverable."""@en;
+    rdfs:label "part of dataset"@en, "onderdeel van dataset"@nl;
+    skos:definition """The published dataset in which this test trench is
+    held."""@en,
+      """De gepubliceerde dataset waarin deze proefsleuf is
+    opgenomen."""@nl .
+  
+  utt:onderdeelVanProject rdfs:range utt:Project;
+    rdfs:comment "Groups multiple trenches under a single excavation job or project."@en;
+    rdfs:label "part of project"@en, "onderdeel van project"@nl;
+    skos:definition "The project that this test trench belongs to."@en, "Het project waartoe deze proefsleuf behoort."@nl .
+  
+  utt:onderdeelVanStelsel rdfs:range owl:Thing;
+    rdfs:comment """Links an observed utility to the network it belongs to,
+    identified by an external IRI. UTT does not model networks itself."""@en;
+    rdfs:label "part of network"@en, "onderdeel van stelsel"@nl;
+    rdfs:seeAlso <https://data.gwsw.nl/>;
+    skos:definition """The network to which the observed cable or pipe
+    belongs, identified by an external IRI."""@en,
+      """Het netwerk of stelsel waartoe de waargenomen kabel of
+    leiding behoort, geïdentificeerd via een externe IRI."""@nl .
+  
+  utt:opdrachtVan rdfs:range utt:Aannemer;
+    rdfs:comment "Links a verification activity to the contractor who commissioned it."@en;
+    rdfs:label "commissioned by"@en, "opdracht van"@nl;
+    skos:definition "The contractor who commissioned the verification."@en, "De aannemer die de verificatie heeft laten uitvoeren."@nl .
+  
+  utt:opnameDatum rdfs:range xsd:date;
+    rdfs:comment "Date on which this individual point was measured."@en;
+    rdfs:label "survey date"@en, "opnamedatum"@nl;
+    skos:definition "Date on which this individual point was measured."@en, "Datum waarop dit punt is ingemeten."@nl .
+  
+  utt:pmklKleur rdfs:range xsd:string;
+    rdfs:comment """RGB hex colour from the PMKL (Presentatiemodel Kabels en
+    Leidingen) version 3.0 colour table, published at docs.geostandaarden.nl/kl/pmkl30/.
+    Annotated on ThemaScheme individuals so the viewer renders utilities in the colour
+    practitioners expect from KLIC maps."""@en;
+    rdfs:label "PMKL colour"@en, "PMKL kleur"@nl .
+  
+  utt:positieGeometrie rdfs:range geo:Geometry;
+    rdfs:comment "3D point or line geometry of the observed position."@en;
+    rdfs:label "position geometry"@en, "positie geometrie"@nl;
+    skos:definition "3D point or line geometry of the observed position."@en, "3D punt of lijn geometrie van de waargenomen positie."@nl .
+  
+  utt:prismaHoogte rdfs:range xsd:decimal;
+    rdfs:comment "Height of the prism above the measured point for total station work."@en;
+    rdfs:label "prism height"@en, "prismahoogte"@nl;
+    skos:definition "Height of the prism above the measured point."@en, "Hoogte van het prisma boven het ingemeten punt."@nl .
+  
+  utt:projectNaam rdfs:range xsd:string;
+    rdfs:comment "Name of the excavation project."@en;
+    rdfs:label "project name"@en, "project naam"@nl;
+    skos:definition "Name of the project."@en, "Naam van het project."@nl .
+  
+  utt:projectNummer rdfs:range xsd:string;
+    rdfs:comment "Identifier of the excavation project."@en;
+    rdfs:label "project number"@en, "project nummer"@nl;
+    skos:definition "Number/identifier of the project."@en, "Nummer/identificatie van het project."@nl .
+  
+  utt:puntNummer rdfs:range xsd:string;
+    rdfs:comment "The surveyor's own point number as delivered."@en;
+    rdfs:label "point number"@en, "puntnummer"@nl;
+    skos:definition "The surveyor's own point number as delivered."@en, "Puntnummer van de landmeter zoals aangeleverd."@nl .
+  
+  utt:puntOnzekerheid rdfs:range xsd:decimal;
+    rdfs:comment "The single combined uncertainty figure reported by the instrument for one point."@en;
+    rdfs:label "point uncertainty"@en, "puntonzekerheid"@nl;
+    skos:definition "The single combined uncertainty figure reported by the instrument for one point."@en,
+      "De gecombineerde onzekerheid die het instrument voor een punt rapporteert."@nl .
+  
+  utt:registratieBron rdfs:range utt:RegistratieBron;
+    rdfs:comment "Existing registration context is retained for source traceability only; KLIC discrepancy analysis is outside UTT 1.0."@en,
+      "Identifies where a registered position was obtained from."@en;
+    rdfs:label "registration source"@en, "registratiebron"@nl;
+    skos:definition """The source from which the registered position was
+    obtained."""@en,
+      """De bron waaruit de geregistreerde positie is
+    overgenomen."""@nl .
+  
+  utt:sleufBreedte rdfs:range xsd:decimal;
+    rdfs:comment "Width of the test trench in meters."@en;
+    rdfs:label "trench width"@en, "sleuf breedte"@nl;
+    skos:definition "Width of the test trench in meters."@en, "Breedte van de proefsleuf in meters."@nl .
+  
+  utt:sleufDiepte rdfs:range xsd:decimal;
+    rdfs:comment "Maximum excavated depth of the trench itself, in meters."@en;
+    rdfs:label "trench excavated depth"@en, "sleuf diepte"@nl;
+    skos:definition "Maximum excavated depth of the trench in meters."@en, "Maximale uitgegraven diepte van de proefsleuf in meters."@nl .
+  
+  utt:sleufGeometrie rdfs:range geo:Geometry;
+    rdfs:comment "The 3D geometry of the trench."@en;
+    rdfs:label "trench geometry"@en, "sleuf geometrie"@nl;
+    skos:definition "The 3D geometry of the test trench (contour, polygon, or line)."@en,
+      "De 3D geometrie van de proefsleuf (contour, polygoon, of lijn)."@nl .
+  
+  utt:sleufLengte rdfs:range xsd:decimal;
+    rdfs:comment "Length of the test trench in meters."@en;
+    rdfs:label "trench length"@en, "sleuf lengte"@nl;
+    skos:definition "Length of the test trench in meters."@en, "Lengte van de proefsleuf in meters."@nl .
+  
+  utt:typeAanduiding rdfs:range xsd:string;
+    rdfs:comment "A manufacturer or trade designation such as a cable type code."@en;
+    rdfs:label "type designation"@en, "typeaanduiding"@nl;
+    skos:definition "A manufacturer or trade designation, for example a cable type code."@en,
+      "Fabrikants- of handelsaanduiding, bijvoorbeeld een kabeltypecode."@nl .
+  
+  utt:uitgevoerdDoor rdfs:range prov:Agent;
+    rdfs:comment "Associates a verification activity with the responsible executing organisation or person. Prefer an organisation identifier; individual names are optional."@en;
+    rdfs:label "performed by"@en, "uitgevoerd door"@nl;
+    skos:definition "The surveyor or organisation that performed the measurement."@en,
+      "De landmeter of organisatie die de meting heeft uitgevoerd."@nl .
+  
+  prov:wasAssociatedWith rdfs:range prov:Agent .
+  
+  utt:verificatieDatum rdfs:range xsd:dateTime;
+    rdfs:comment "Date and time the verification was performed."@en;
+    rdfs:label "verification date"@en, "verificatie datum"@nl;
+    skos:definition "Date and time the verification was performed."@en, "Datum en tijd waarop de verificatie is uitgevoerd."@nl .
+  
+  utt:verticaleOnzekerheid rdfs:range xsd:decimal;
+    rdfs:comment "Vertical (depth) measurement uncertainty in metres (1 sigma)."@en;
+    rdfs:label "vertical uncertainty"@en, "verticale onzekerheid"@nl;
+    skos:definition "Vertical (depth) uncertainty in metres (1 sigma)."@en, "Verticale (diepte) onzekerheid in meters (1 sigma)."@nl .
+  
+  utt:waargenomenDiameter rdfs:range xsd:decimal;
+    rdfs:comment "Outer diameter of the cable or pipe in millimeters."@en;
+    rdfs:label "observed diameter"@en, "waargenomen diameter"@nl;
+    skos:definition "Outer diameter of the cable or pipe in millimeters."@en, "Buitendiameter van de kabel of leiding in millimeters."@nl .
+  
+  utt:waargenomenKleur rdfs:range xsd:string;
+    rdfs:comment "Colour of the cable, pipe, or marking as observed in the field."@en;
+    rdfs:label "observed color"@en, "waargenomen kleur"@nl;
+    skos:definition "Colour of the cable, pipe or marking as observed in the field."@en,
+      "Kleur van de kabel, leiding of markering zoals waargenomen in het veld."@nl .
+  
+  utt:waargenomenMateriaal rdfs:range _:node19;
+    rdfs:comment "Material type. Mirrors the IMKL PipeMaterialType value list via rdfs:seeAlso."@en;
+    rdfs:label "observed material"@en, "waargenomen materiaal"@nl;
+    skos:definition "Material type. Mirrors the IMKL PipeMaterialType value list."@en,
+      "Materiaaltype. Hergebruikt IMKL PipeMaterialType waardelijst."@nl .
+  
+  utt:waargenomenType rdfs:range utt:ImklThema;
+    rdfs:comment "Theme (type of utility) of the observed cable or pipe."@en;
+    rdfs:label "observed type"@en, "waargenomen type"@nl;
+    skos:definition """The type of utility (theme) of the observed cable or
+    pipe. Uses the IMKL Thema value list."""@en,
+      """Het type nutsvoorziening (thema) van de waargenomen
+    kabel of leiding. Gebruikt IMKL Thema waardelijst."""@nl .
+  
+  utt:waarnemingUitActiviteit rdfs:range utt:VerificatieActiviteit;
+    rdfs:label "observation from activity"@en, "waarneming uit activiteit"@nl;
+    skos:definition "Links an individual field observation to the verification activity that produced it."@en,
+      "Verbindt een afzonderlijke veldwaarneming met de verificatieactiviteit waarin deze is vastgelegd."@nl .
+  
+  _:node2 rdf:first utt:WaargenomenPositie;
+    rdf:rest _:node3 .
+  
+  _:node3 rdf:first utt:Proefsleuf;
+    rdf:rest rdf:nil .
+  
+  _:node5 rdf:first utt:WaargenomenPositie;
+    rdf:rest _:node6 .
+  
+  _:node6 rdf:first utt:GeregistreerdePositie;
+    rdf:rest rdf:nil .
+  
+  _:node8 rdf:first utt:WaargenomenPositie;
+    rdf:rest _:node9 .
+  
+  _:node9 rdf:first utt:GeregistreerdePositie;
+    rdf:rest rdf:nil .
+  
+  _:node11 rdf:first utt:WaargenomenPositie;
+    rdf:rest _:node12 .
+  
+  _:node12 rdf:first utt:GeregistreerdePositie;
+    rdf:rest rdf:nil .
+  
+  _:node14 rdf:first utt:WaargenomenPositie;
+    rdf:rest _:node15 .
+  
+  _:node15 rdf:first utt:GeregistreerdePositie;
+    rdf:rest rdf:nil .
+  
+  _:node17 rdf:first utt:Waarneming;
+    rdf:rest _:node18 .
+  
+  _:node18 rdf:first utt:Proefsleuf;
+    rdf:rest rdf:nil .
+  
+  _:node20 rdf:first utt:ImklPipeMaterialTypeValue;
+    rdf:rest _:node21 .
+  
+  _:node21 rdf:first utt:KabelConstructieValue;
+    rdf:rest rdf:nil .
+  
+  _:node22 rdf:first _:node23;
+    rdf:rest _:node25 .
+  
+  _:node25 rdf:first _:node26;
+    rdf:rest rdf:nil .
+  
+  dcterms:format rdfs:comment """Reused from Dublin Core Terms. Links a supporting data file
+    to its format (e.g. point cloud, photo, PDF). Replaces utt:bestandsFormaat from v0.1
+    following reviewer recommendation to reuse dcterms:format."""@en .
+  
+  utt:OndersteunendeData rdfs:comment "External supporting data such as point clouds, photos, CAD drawings, or reports."@en;
+    rdfs:label "Supporting Data"@en, "Ondersteunende Data"@nl;
+    skos:definition "Reference to external data files."@en, "Verwijzing naar externe databestanden."@nl .
+  
+  utt:DataFormaat rdfs:comment "Top concept of the UTT data format SKOS vocabulary."@en;
+    rdfs:label "Data Format"@en, "Data Formaat"@nl;
+    skos:definition "Format of a supporting data file."@en, "Formaat van ondersteunend data bestand."@nl .
+  
+  qudt:Unit rdfs:comment "Stub for the QUDT unit class."@en;
+    rdfs:label "QUDT Unit"@en, "QUDT Eenheid"@nl;
+    rdfs:seeAlso <http://qudt.org/schema/qudt/> .
+  
+  void:sparqlEndpoint rdfs:comment """The SPARQL endpoint that serves this dataset. Recorded per
+    participating party so a federated query can be routed without a central store."""@en .
+  
+  void:vocabulary rdfs:comment "The vocabulary used by this dataset, normally the UTT ontology IRI."@en .
+  
+  utt:Waarneming rdfs:comment "A field record of a physically observed underground utility, protective feature or other relevant excavation finding. The absence of any registry link never proves that an observed utility is unregistered."@en;
+    rdfs:label "Observation"@en, "Waarneming"@nl;
+    skos:definition "A record of a field observation, including a utility, sleeve, bundle or protective feature found in a test trench."@en,
+      "Een registratie van een veldwaarneming, zoals een kabel, leiding, mantelbuis, bundel of beschermingsvoorziening in een proefsleuf."@nl .
+  
+  utt:Landmeter rdfs:comment "Person or organisation performing the field measurements."@en;
+    rdfs:label "Surveyor"@en, "Landmeter"@nl;
+    skos:definition "Person or organisation performing the measurements."@en, "Persoon of organisatie die de metingen uitvoert."@nl .
+  
+  utt:actorNaam rdfs:comment "Name of the person or organisation acting in the verification process."@en;
+    rdfs:label "actor name"@en, "actor naam"@nl;
+    skos:definition "Name of the person or organisation."@en, "Naam van de persoon of organisatie."@nl .
+  
+  utt:antenneHoogte rdfs:comment "Height of the GNSS antenna above the measured point."@en;
+    rdfs:label "antenna height"@en, "antennehoogte"@nl;
+    skos:definition "Height of the GNSS antenna above the measured point."@en, "Hoogte van de GNSS antenne boven het ingemeten punt."@nl .
+  
+  utt:Meetapparatuur rdfs:comment "The physical instrument used to take a measurement."@en;
+    rdfs:label "Measurement Equipment"@en, "Meetapparatuur"@nl;
+    skos:definition "The physical instrument used to measure."@en, "Het fysieke instrument waarmee is gemeten."@nl .
+  
+  utt:eenheid rdfs:comment """Declares the unit in which values of the annotated datatype property
+    are expressed. Values are QUDT unit individuals, so the unit itself is identified by a
+    QUDT IRI and is machine resolvable.
+
+    A local annotation property is used rather than a QUDT predicate for two reasons. First,
+    qudt:unit is deprecated in QUDT 2.1 and marked dcterms:isReplacedBy qudt:hasUnit. Second,
+    qudt:hasUnit relates a system of units to a unit, which is a different relationship from
+    the one needed here. QUDT provides no predicate for annotating an owl:DatatypeProperty
+    with the unit its values carry, because QUDT expects measurements to be reified as
+    qudt:QuantityValue instances.
+
+    UTT deliberately records plain xsd:decimal values rather than reified quantity values,
+    since contractors supply flat numeric fields and reification would add a node per
+    measurement for no practical gain. This property states the expected unit for producers
+    and consumers of that data. It is documentation, not a quantity construction, and no
+    reasoner will derive unit conversion from it."""@en;
+    rdfs:label "unit"@en, "eenheid"@nl .
+  
+  utt:apparatuurModel rdfs:comment "Manufacturer and model of the instrument."@en;
+    rdfs:label "equipment model"@en, "apparatuur model"@nl;
+    skos:definition "Manufacturer and model of the instrument."@en, "Fabrikant en model van het instrument."@nl .
+  
+  utt:apparatuurSerienummer rdfs:comment "Serial number of the instrument."@en;
+    rdfs:label "equipment serial number"@en, "apparatuur serienummer"@nl;
+    skos:definition "Serial number of the instrument."@en, "Serienummer van het instrument."@nl .
+  
+  utt:bestaatUitMeetpunt rdfs:comment """Links an observed position to the individual survey points
+    from which its geometry was constructed, so that a per point date and uncertainty stay
+    traceable after the points have been joined into a line."""@en;
+    rdfs:label "consists of survey point"@en, "bestaat uit meetpunt"@nl;
+    skos:definition """Links an observed position to the individual survey
+    points from which its geometry was constructed."""@en,
+      """Koppelt een waargenomen positie aan de afzonderlijke
+    meetpunten waaruit de geometrie is opgebouwd."""@nl .
+  
+  utt:WaargenomenPositie rdfs:comment "The field-observed 3D position of a utility."@en;
+    rdfs:label "Observed Position"@en, "Waargenomen Positie"@nl;
+    skos:definition "The field-measured 3D position of a cable or pipe."@en, "De in het veld gemeten 3D positie van een kabel of leiding."@nl .
+  
+  utt:Proefsleuf rdfs:comment "Central class of UTT."@en;
+    rdfs:label "Test Trench"@en, "Proefsleuf"@nl;
+    rdfs:seeAlso <https://www.ogc.org/standards/citygml>;
+    skos:definition """A physical excavation made to verify the location, depth
+    and condition of underground cables and pipes."""@en,
+      """Een fysieke uitgraving gemaakt om de locatie, diepte en
+    conditie van ondergrondse kabels en leidingen te verifiëren."""@nl .
+  
+  utt:Meetpunt rdfs:comment """A single point measured in the field, with its own number, its own
+    survey date and its own uncertainty figure."""@en;
+    rdfs:label "survey point"@en, "meetpunt"@nl;
+    skos:definition "A single point measured in the field, carrying its own point number, survey date and uncertainty."@en,
+      "Een enkel in het veld ingemeten punt, met eigen puntnummer, opnamedatum en onzekerheid."@nl .
+  
+  utt:bestandsReferentie rdfs:comment "URI reference to the external supporting data file."@en;
+    rdfs:label "file reference"@en, "bestands referentie"@nl;
+    skos:definition "URI reference to the external file."@en, "URI verwijzing naar het externe bestand."@nl .
+  
+  utt:bevatWaarneming rdfs:comment """Used to represent nested utilities, where a sleeve (mantelbuis)
+    physically contains other cables or pipes observed inside it."""@en;
+    rdfs:label "contains observation"@en, "bevat waarneming"@nl;
+    skos:definition """Observation of a cable or pipe observed inside this
+    sleeve."""@en,
+      """Waarneming van een kabel of leiding die binnen deze
+    mantelbuis is waargenomen."""@nl .
+  
+  utt:Mantelbuis rdfs:comment """A sleeve or mantel tube observed in a trench, which physically
+    contains other cables or pipes."""@en;
+    rdfs:label "Sleeve"@en, "Mantelbuis"@nl;
+    skos:definition "A sleeve or mantel tube enclosing other cables or pipes."@en, "Mantelbuis die andere kabels of leidingen omhult."@nl .
+  
+  utt:bodemElevatieNAP rdfs:comment "Elevation of the excavation floor relative to NAP."@en;
+    rdfs:label "trench floor elevation NAP"@en, "bodemhoogte NAP"@nl;
+    skos:definition "Elevation of the trench floor relative to NAP."@en, "Hoogte van de bodem van de proefsleuf ten opzichte van NAP."@nl .
+  
+  utt:bodemGeometrie rdfs:comment """The excavation floor outline, as distinct from the ground
+    level outline carried by utt:sleufGeometrie. Added in v0.4 because contractor drawings
+    deliver both outlines and a single geometry property cannot say which is which. The pair
+    gives the excavated volume rather than only a footprint, and the floor level records how
+    far the excavation actually reached, which is the exclusion evidence for utilities that
+    could have been present but were not found."""@en;
+    rdfs:label "trench floor geometry"@en, "bodemgeometrie"@nl;
+    skos:definition "Outline of the floor of the test trench."@en, "Omtrek van de bodem van de proefsleuf."@nl .
+  
+  utt:bodemType rdfs:comment "Observed soil type at the trench location."@en;
+    rdfs:label "soil type"@en, "bodem type"@nl;
+    skos:definition "Observed soil type (e.g. sand, clay, peat, mixed)."@en, "Waargenomen bodemtype (bijv. zand, klei, veen, gemengd)."@nl .
+  
+  utt:GrondCondities rdfs:comment "Captures ground condition information at the trench."@en;
+    rdfs:label "Ground Conditions"@en, "Grond Condities"@nl;
+    skos:definition "Ground conditions at the trench site."@en, "Grondcondities ter plaatse van de proefsleuf."@nl .
+  
+  utt:bronObjectId rdfs:comment "Identifier of the object in the source registry."@en;
+    rdfs:label "source object ID"@en, "bron object ID"@nl;
+    skos:definition "Identifier of the object in the source registry."@en, "Identificatie van het object in de bronregistratie."@nl .
+  
+  utt:GeregistreerdePositie rdfs:comment "Existing registration context is retained for source traceability only; KLIC discrepancy analysis is outside UTT 1.0."@en,
+      "The expected position of a utility as recorded in a registry."@en;
+    rdfs:label "Registered Position"@en, "Geregistreerde Positie"@nl;
+    skos:definition "The expected position of a cable or pipe according to the registry."@en,
+      "De verwachte positie van een kabel of leiding volgens de registratie."@nl .
+  
+  utt:bronPeildatum rdfs:comment "Date and time at which the registered position was retrieved from its source."@en;
+    rdfs:label "source reference date"@en, "bron peildatum"@nl;
+    skos:definition "Date and time at which the registered position was retrieved from its source."@en,
+      "Datum en tijd waarop de geregistreerde positie uit de bron is opgehaald."@nl .
+  
+  utt:bronService rdfs:comment "URI of the specific service endpoint the registered position was retrieved from."@en;
+    rdfs:label "source service"@en, "bron service"@nl;
+    skos:definition "URI of the service from which the registered position was retrieved."@en,
+      "URI van de service waaruit de geregistreerde positie is opgehaald."@nl .
+  
+  utt:classificatieCode rdfs:comment "The integer value stored in the PLY class property for this category."@en;
+    rdfs:label "classification code"@en, "classificatiecode"@nl;
+    skos:definition "The integer value stored in the PLY class property."@en, "De integerwaarde opgeslagen in de PLY class eigenschap."@nl .
+  
+  utt:PuntClassificatie rdfs:comment "Top concept of the UTT point classification SKOS vocabulary."@en;
+    rdfs:label "Point Classification"@en, "Puntclassificatie"@nl;
+    skos:definition "Classification of a point in a point cloud."@en, "Classificatie van een punt in een puntenwolk."@nl .
+  
+  utt:compactheid rdfs:comment "Qualitative or quantitative description of soil compaction at the trench."@en;
+    rdfs:label "compaction"@en, "compactheid"@nl;
+    skos:definition "Qualitative or quantitative description of soil compaction."@en,
+      "Kwalitatieve of kwantitatieve beschrijving van de grondverdichting."@nl .
+  
+  utt:coordinaatstelsel rdfs:comment """Declares the coordinate reference system of a geometry
+    as a first-class resource, in addition to the CRS URI carried inside the geo:asWKT
+    literal. Stated explicitly because UTT data combines a horizontal frame (RD New) with a
+    separate vertical datum (NAP), which a single WKT CRS prefix does not always express."""@en;
+    rdfs:label "coordinate reference system"@en, "coördinaatstelsel"@nl;
+    skos:definition """The coordinate reference system in which this geometry
+    is expressed."""@en,
+      """Het coördinaatstelsel waarin deze geometrie is
+    uitgedrukt."""@nl .
+  
+  utt:CoordinaatStelsel rdfs:comment "Top concept of the UTT coordinate reference system SKOS vocabulary."@en;
+    rdfs:label "Coordinate Reference System"@en, "Coördinaatstelsel"@nl;
+    skos:definition "Coordinate reference system in which geometry is expressed."@en,
+      "Coördinaatstelsel waarin geometrie is uitgedrukt."@nl .
+  
+  utt:detailNiveau rdfs:comment """Level of detail of the captured geometry, following the CityGML
+    LoD concept."""@en;
+    rdfs:label "level of detail"@en, "detail niveau"@nl;
+    skos:definition """Level of detail of the captured geometry, aligned to the
+    CityGML LoD concept."""@en,
+      """Detailniveau van de vastgelegde geometrie, aansluitend op
+    het CityGML LoD concept."""@nl .
+  
+  utt:DetailNiveau rdfs:comment "Top concept of the UTT level of detail SKOS vocabulary."@en;
+    rdfs:label "Level of Detail"@en, "Detail Niveau"@nl;
+    rdfs:seeAlso <https://www.ogc.org/standards/citygml>;
+    skos:definition "Level of detail of captured geometry."@en, "Detailniveau van vastgelegde geometrie."@nl .
+  
+  utt:diepteAangrijpingspunt rdfs:comment """The reference point on the utility from which depth
+    is measured. Must be explicitly declared per measurement; depth values are only meaningful
+    when the reference point is known (top, axis, bottom, BOB for sewer, etc.)."""@en;
+    rdfs:label "depth reference point"@en, "diepte aangrijpingspunt"@nl;
+    skos:definition """The point on the utility where depth is measured
+    (top, axis, bottom, invert). Mirrors the IMKL value list via rdfs:seeAlso."""@en,
+      """Het punt op het object waarop de diepte is gemeten
+    (bovenkant, hart, onderkant, BOB). Hergebruikt IMKL waardelijst via rdfs:seeAlso."""@nl .
+  
+  utt:DiepteAangrijpingspuntValue rdfs:comment "Depth reference point dictionary. Mirrors the IMKL depth reference point list."@en;
+    rdfs:label "Depth Reference Point Value"@en, "Diepte Aangrijpingspunt Value"@nl;
+    rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:definition "Reference point at which depth is measured, explicitly declared per measurement."@en,
+      "Aangrijpingspunt waarop diepte is gemeten, per meting expliciet gedeclareerd."@nl .
+  
+  utt:diepteNAP rdfs:comment """Elevation of the utility reference point relative to NAP (Normaal
+    Amsterdams Peil), in meters."""@en;
+    rdfs:label "depth NAP"@en, "diepte NAP"@nl;
+    skos:definition """Elevation of the utility reference point relative to NAP, in
+    meters. Source of truth for depth."""@en,
+      """Hoogte van het aangrijpingspunt van de kabel/leiding ten
+    opzichte van NAP, in meters. Bron van waarheid voor diepte."""@nl .
+  
+  utt:diepteTovMaaiveld rdfs:comment """Depth of the utility reference point relative to the local
+    ground surface, in meters. This is the value normally carried in contractor DXF and CAD
+    output. The authoritative depth is diepteNAP."""@en;
+    rdfs:label "depth relative to ground level"@en, "diepte t.o.v. maaiveld"@nl;
+    skos:definition """Depth of the utility reference point relative to the
+    local ground surface, in meters. Derived; may shift if the ground surface changes."""@en,
+      """Diepte van het aangrijpingspunt van de kabel/leiding
+    ten opzichte van het lokale maaiveld, in meters. Afgeleid; kan wijzigen bij
+    maaiveldverandering."""@nl .
+  
+  utt:doelVanSleuf rdfs:comment """Captures why the trench was excavated. The purpose drives the
+    type and resolution of data that can be expected from the observation."""@en;
+    rdfs:label "purpose of trench"@en, "doel van sleuf"@nl;
+    skos:definition """Reason the test trench was excavated (KLIC verification,
+    new installation, maintenance, design investigation)."""@en,
+      """Reden waarom de proefsleuf is gegraven (KLIC verificatie,
+    nieuwe aanleg, onderhoud, ontwerp onderzoek)."""@nl .
+  
+  utt:SleufDoel rdfs:comment "Top concept of the UTT trench purpose SKOS vocabulary."@en;
+    rdfs:label "Purpose of Trench"@en, "Sleuf Doel"@nl;
+    skos:definition "Reason the test trench was excavated."@en, "Reden waarom een proefsleuf wordt gegraven."@nl .
+  
+  utt:gebruiktApparatuur rdfs:comment """Links a verification activity to the specific instrument
+    used. Distinct from gebruiktMethode: the method is the technique (LiDAR), the equipment is
+    the device (Leica BLK2GO)."""@en;
+    rdfs:label "used equipment"@en, "gebruikt apparatuur"@nl;
+    skos:definition "The instrument with which the measurement was taken."@en, "Het instrument waarmee de meting is uitgevoerd."@nl .
+  
+  utt:VerificatieActiviteit rdfs:comment "The act of measuring and verifying the utilities observed in a trench."@en;
+    rdfs:label "Verification Activity"@en, "Verificatie Activiteit"@nl;
+    skos:definition "The act of measuring and verifying the observations in a trench."@en,
+      "De handeling van meten en verifiëren van de waarnemingen in een proefsleuf."@nl .
+  
+  utt:gebruiktMethode rdfs:comment """Links the verification activity to the measurement method
+    used."""@en;
+    rdfs:label "used method"@en, "gebruikt methode"@nl;
+    skos:definition "The measurement method that was used."@en, "De meetmethode die is gebruikt."@nl .
+  
+  utt:Meetmethode rdfs:comment "Top concept of the UTT measurement methods SKOS vocabulary."@en;
+    rdfs:label "Measurement Method"@en, "Meetmethode"@nl;
+    skos:definition "Technique used for position determination."@en, "Techniek gebruikt voor positiebepaling."@nl .
+  
+  utt:geregistreerdeGeometrie rdfs:comment "Existing registration context is retained for source traceability only; KLIC discrepancy analysis is outside UTT 1.0."@en,
+      "Geometry of the position as held in the registry."@en;
+    rdfs:label "registered geometry"@en, "geregistreerde geometrie"@nl;
+    skos:definition "Geometry of the position as held in the registry."@en, "Geometrie van de positie zoals vastgelegd in de registratie."@nl .
+  
+  utt:geverifieerdDoor rdfs:comment "Links a test trench to the verification activity that produced its data."@en;
+    rdfs:label "verified by"@en, "geverifieerd door"@nl;
+    skos:definition "The verification activity that produced this test trench record."@en,
+      "De verificatie activiteit die deze proefsleuf heeft aangemaakt."@nl .
+  
+  utt:grondwaterNiveau rdfs:comment "Observed groundwater level at the trench, expressed as elevation relative to NAP in meters."@en;
+    rdfs:label "groundwater level"@en, "grondwater niveau"@nl;
+    skos:definition "Observed groundwater level relative to NAP in meters."@en, "Waargenomen grondwaterstand t.o.v. NAP in meters."@nl .
+  
+  utt:heeftAanvrager rdfs:comment "The party that submitted the area request."@en;
+    rdfs:label "has requesting party"@en, "heeft aanvrager"@nl;
+    skos:definition "The party that submitted the area request."@en, "De partij die het gebiedsverzoek heeft ingediend."@nl .
+  
+  utt:Graafpolygoon rdfs:comment """The polygon delineating the area for which underground
+    utility information is requested. Declared as a subclass of geo:Feature so its geometry
+    is carried via geo:hasGeometry."""@en;
+    rdfs:label "Excavation Polygon"@en, "Graafpolygoon"@nl;
+    rdfs:seeAlso <https://docs.geostandaarden.nl/kl/pmkl30/>;
+    skos:definition """The polygon delineating the area for which underground
+    utility information is requested."""@en,
+      """Het polygoon dat het gebied afbakent waarvoor informatie
+    over ondergrondse kabels en leidingen wordt opgevraagd."""@nl .
+  
+  utt:heeftBijdrager rdfs:comment """A party that contributed trench data in response to the
+    area request. Multiple contributors are expected."""@en;
+    rdfs:label "has contributing party"@en, "heeft bijdrager"@nl;
+    skos:definition """A party that contributed trench data in response to
+    the area request."""@en,
+      """Een partij die proefsleufinformatie heeft bijgedragen
+    in reactie op het gebiedsverzoek."""@nl .
+  
+  utt:heeftGrondCondities rdfs:comment """Links a test trench to the observed ground conditions
+    at the site (soil type, groundwater, compaction)."""@en;
+    rdfs:label "has ground conditions"@en, "heeft grond condities"@nl;
+    skos:definition """The observed ground conditions at the site of the
+    test trench."""@en,
+      """De waargenomen grondcondities ter plaatse van de
+    proefsleuf."""@nl .
+  
+  utt:heeftKenmerken rdfs:comment "Links an observation to its observed physical characteristics."@en;
+    rdfs:label "has characteristics"@en, "heeft kenmerken"@nl;
+    skos:definition "Observed physical characteristics."@en, "Waargenomen fysieke kenmerken."@nl .
+  
+  utt:WaargenomenKenmerken rdfs:comment "Physical characteristics of the cable or pipe as observed in the field."@en;
+    rdfs:label "Observed Characteristics"@en, "Waargenomen Kenmerken"@nl;
+    skos:definition "Physical properties of the cable or pipe as observed in the field."@en,
+      "Fysieke eigenschappen van de kabel of leiding zoals waargenomen in het veld."@nl .
+  
+  utt:heeftMeetapparatuur rdfs:comment """Links a survey point to the equipment used for that
+    point."""@en;
+    rdfs:label "measured with equipment"@en, "gemeten met apparatuur"@nl;
+    skos:definition "Links a survey point to the equipment used."@en, "Koppelt een meetpunt aan de gebruikte meetapparatuur."@nl .
+  
+  utt:Nauwkeurigheid rdfs:comment "Measurement accuracy indicator."@en;
+    rdfs:label "Accuracy"@en, "Nauwkeurigheid"@nl;
+    skos:definition "Quantitative uncertainty of the measured position."@en, "Kwantitatieve onzekerheid van de gemeten positie."@nl .
+  
+  utt:ImklKabelOfLeiding rdfs:comment "Stub for the IMKL registered utility class."@en;
+    rdfs:label "IMKL Cable or Pipe"@en, "IMKL Kabel of Leiding"@nl;
+    rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/> .
+  
+  utt:NauwkeurigheidDiepteValue rdfs:comment "Depth accuracy classification. Mirrors the IMKL depth accuracy value list."@en;
+    rdfs:label "Depth Accuracy Value"@en, "Nauwkeurigheid Diepte Value"@nl;
+    rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:definition "Accuracy class for depth measurement."@en, "Nauwkeurigheidsklasse voor dieptemeting."@nl .
+  
+  utt:NauwkeurigheidXYvalue rdfs:comment "XY accuracy classification. Mirrors the IMKL XY accuracy value list."@en;
+    rdfs:label "XY Accuracy Value"@en, "Nauwkeurigheid XY Value"@nl;
+    rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:definition "Accuracy class for XY measurement."@en, "Nauwkeurigheidsklasse voor XY meting."@nl .
+  
+  utt:UTTDataset rdfs:comment "A published collection of UTT trench records held by one party."@en;
+    rdfs:label "UTT Dataset"@en, "UTT Dataset"@nl;
+    skos:definition "A published collection of UTT trench records held by one party."@en,
+      "Een gepubliceerde verzameling UTT proefsleufgegevens van één partij."@nl .
+  
+  utt:Project rdfs:comment "The excavation project under which one or more test trenches are dug."@en;
+    rdfs:label "Project"@en, "Project"@nl;
+    skos:definition "The construction project under which the test trench was excavated."@en,
+      "Het bouwproject waarbinnen de proefsleuf is gegraven."@nl .
+  
+  utt:Aannemer rdfs:comment "Contractor organisation responsible for the excavation work."@en;
+    rdfs:label "Contractor"@en, "Aannemer"@nl;
+    skos:definition "Organisation responsible for the excavation work."@en, "Organisatie verantwoordelijk voor de graafwerkzaamheden."@nl .
+  
+  utt:RegistratieBron rdfs:comment "Top concept of the UTT registration source SKOS vocabulary."@en;
+    rdfs:label "Registration Source"@en, "Registratie Bron"@nl;
+    skos:definition "Registry from which an expected position was obtained."@en, "Registratie waaruit een verwachte positie afkomstig is."@nl .
+  
+  utt:ImklPipeMaterialTypeValue rdfs:comment """Material of the observed cable or pipe. Mirrors the
+    IMKL PipeMaterialType value list."""@en;
+    rdfs:label "Pipe Material Type Value"@en, "Materiaal Value"@nl;
+    rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>, <https://data.gwsw.nl/Totaal/Materiaal_leiding> .
+  
+  utt:KabelConstructieValue rdfs:comment "Value list for cable constructions such as GPLK and coaxial cable."@en;
+    rdfs:label "cable construction value"@en, "kabelconstructie waarde"@nl;
+    skos:definition "Value list for cable constructions."@en, "Waardelijst voor kabelconstructies."@nl .
+  
+  utt:ImklThema rdfs:comment "Stub for the IMKL utility theme class."@en;
+    rdfs:label "IMKL Theme"@en, "IMKL Thema"@nl;
+    rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/> .
+  
+  uttvoc:PuntClassificatieScheme rdfs:comment "Defines the integer class codes embedded in enriched PLY point cloud files."@en;
+    rdfs:label "UTT Point Classification Vocabulary"@en, "UTT Puntclassificatie Waardelijst"@nl .
+  
+  unit:DEG rdfs:label "degree"@en, "graad"@nl;
+    rdfs:seeAlso <http://qudt.org/vocab/unit/> .
+  
+  void:Dataset rdfs:label "VoID Dataset"@en, "VoID Dataset"@nl;
+    rdfs:seeAlso <http://www.w3.org/TR/void/> .
+  
+  dcat:Dataset rdfs:label "DCAT Dataset"@en, "DCAT Dataset"@nl;
+    rdfs:seeAlso <http://www.w3.org/TR/vocab-dcat-3/> .
+  
+  utt:Beschermingsplaat rdfs:label "Protective slab / plate"@en, "Beschermingsplaat"@nl;
+    skos:definition "Protective slab / plate"@en, "Beschermingsplaat"@nl .
+  
+  utt:Kabelbundel rdfs:label "Cable bundle"@en, "Kabelbundel"@nl;
+    skos:definition "Cable bundle"@en, "Kabelbundel"@nl .
+  
+  utt:UitvoerendePartij rdfs:label "Executing party"@en, "Uitvoerende partij"@nl;
+    skos:definition "Executing party"@en, "Uitvoerende partij"@nl .
+  
+  utt:Waarschuwingslint rdfs:label "Warning tape / band"@en, "Waarschuwingslint"@nl;
+    skos:definition "Warning tape / band"@en, "Waarschuwingslint"@nl .
+  
+  unit:M rdfs:label "metre"@en, "meter"@nl;
+    rdfs:seeAlso <http://qudt.org/vocab/unit/> .
+  
+  utt:geometrieReferentie rdfs:label "geometry reference point"@en, "geometriereferentie"@nl;
+    skos:definition "Specifies whether a measured utility geometry represents the top, centre, bottom or other documented reference. Reuses the existing depth-reference vocabulary."@en,
+      "Geeft aan of de ingemeten geometrie de bovenkant, hartlijn, onderkant of een andere vastgelegde referentie weergeeft. Hergebruikt de bestaande dieptewaardelijst."@nl .
+  
+  utt:grondwaterOpnameDatum rdfs:label "groundwater observation date"@en, "datum grondwaterwaarneming"@nl;
+    skos:definition "Date when the groundwater level was observed. The level may change over time."@en,
+      "Datum waarop de grondwaterstand is waargenomen. De stand kan in de tijd veranderen."@nl .
+  
+  utt:heeftBeschermingsvoorziening rdfs:label "has observed protective feature"@en,
+      "heeft beschermingsvoorziening"@nl;
+    skos:definition "Links a field observation of a utility to a separately observed warning band or protective slab, when their association is supported by evidence."@en,
+      "Verbindt een waarneming van een kabel of leiding met een apart waargenomen waarschuwingslint of beschermingsplaat, indien de samenhang is onderbouwd."@nl .
+  
+  utt:heeftBronRol rdfs:label "has source-data role"@en, "heeft bronrol"@nl;
+    skos:definition "Identifies whether a supporting resource is original, processed or generated."@en,
+      "Geeft aan of een ondersteunende gegevensbron origineel, bewerkt of gegenereerd is."@nl .
+  
+  utt:BronRol rdfs:label "Supporting-data role"@en, "Rol van ondersteunende data"@nl;
+    skos:definition "Supporting-data role"@en, "Rol van ondersteunende data"@nl .
+  
+  unit:MilliM rdfs:label "millimetre"@en, "millimeter"@nl;
+    rdfs:seeAlso <http://qudt.org/vocab/unit/> .
+  
+  uttvoc:DiepteAangrijpingspuntScheme rdfs:label "UTT Depth Reference Point Vocabulary"@en,
+      "UTT Diepte Aangrijpingspunt Waardelijst"@nl .
+  
+  uttvoc:ThemaScheme rdfs:label "UTT Utility Theme Vocabulary"@en, "UTT Thema Waardelijst"@nl .
+  
+  uttvoc:MateriaalScheme rdfs:label "UTT Material Vocabulary"@en, "UTT Materiaal Waardelijst"@nl .
+  
+  uttvoc:RegistratieBronScheme rdfs:label "UTT Registration Source Vocabulary"@en, "UTT Registratie Bron Waardelijst"@nl .
+  
+  uttvoc:BronRolScheme rdfs:label "Supporting-data roles"@en, "Rollen van ondersteunende data"@nl .
+  
+  uttvoc:DataFormaatScheme rdfs:label "UTT Data Format Vocabulary"@en, "UTT Data Formaat Waardelijst"@nl .
+  
+  uttvoc:NauwkeurigheidDiepteScheme rdfs:label "UTT Depth Accuracy Vocabulary"@en, "UTT Nauwkeurigheid Diepte Waardelijst"@nl .
+  
+  uttvoc:CoordinaatStelselScheme rdfs:label "UTT Coordinate Reference System Vocabulary"@en,
+      "UTT Coördinaatstelsel Waardelijst"@nl .
+  
+  uttvoc:MeetmethodeScheme rdfs:label "UTT Measurement Methods Vocabulary"@en, "UTT Meetmethode Waardelijst"@nl .
+  
+  uttvoc:SleufDoelScheme rdfs:label "UTT Trench Purpose Vocabulary"@en, "UTT Sleuf Doel Waardelijst"@nl .
+  
+  uttvoc:DetailNiveauScheme rdfs:label "UTT Level of Detail Vocabulary"@en, "UTT Detail Niveau Waardelijst"@nl .
+  
+  uttvoc:NauwkeurigheidXYScheme rdfs:label "UTT XY Accuracy Vocabulary"@en, "UTT Nauwkeurigheid XY Waardelijst"@nl .
+  
+  <https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> rdfs:label "Coordinate system not explicitly specified in source DXF; verify before spatial analysis"@en .
+  
+  ex:TT-1-characteristics-5F rdfs:label "∅110 PVC"@nl .
+  
+  ex:TT-1-characteristics-68 rdfs:label "∅110 PVC"@nl .
+  
+  ex:TT-1-characteristics-70 rdfs:label "∅Onbekend Onbekend"@nl .
+  
+  ex:TT-1-characteristics-78 rdfs:label "∅125 PVC"@nl .
+  
+  ex:TT-1-characteristics-81 rdfs:label "∅Onbekend Onbekend"@nl .
+  
+  ex:TT-1-characteristics-89 rdfs:label "∅Onbekend Onbekend"@nl .
+  
+  ex:TT-1-characteristics-91 rdfs:label "∅Onbekend COAX"@nl .
+  
+  ex:TT-1-characteristics-99 rdfs:label "∅Onbekend Onbekend"@nl .
+  
+  ex:TT-1-characteristics-9E rdfs:label "∅Onbekend COAX"@nl .
+  
+  ex:TT-1-observation-5F rdfs:label "TT_1: Waterleiding / DXF 5F" .
+  
+  ex:TT-1-source-dxf rdfs:label "TT_1(1).dxf";
+    dcterms:format "application/dxf" .
+  
+  ex:TT-1 rdfs:label "TT_1" .
+  
+  ex:TT-1-observation-68 rdfs:label "TT_1: Leiding LDG / DXF 68" .
+  
+  ex:TT-1-observation-70 rdfs:label "TT_1: laagspanningskabel / DXF 70" .
+  
+  ex:TT-1-observation-78 rdfs:label "TT_1: Rioolleiding / DXF 78" .
+  
+  ex:TT-1-observation-81 rdfs:label "TT_1: kabel GV / DXF 81" .
+  
+  ex:TT-1-observation-89 rdfs:label "TT_1: Kabel Telecom / DXF 89" .
+  
+  ex:TT-1-observation-91 rdfs:label "TT_1: Kabel Cai / DXF 91" .
+  
+  ex:TT-1-observation-99 rdfs:label "TT_1: Kabel Telecom / DXF 99" .
+  
+  ex:TT-1-observation-9E rdfs:label "TT_1: Kabel Cai / DXF 9E" .
+  
+  ex:TT-10-characteristics-59 rdfs:label "∅Onbekend HDPE"@nl .
+  
+  ex:TT-10-characteristics-61 rdfs:label "∅Onbekend GPLK"@nl .
+  
+  ex:TT-10-characteristics-69 rdfs:label "∅Onbekend Onbekend"@nl .
+  
+  ex:TT-10-observation-59 rdfs:label "TT_10: MB GV / DXF 59" .
+  
+  ex:TT-10-source-dxf rdfs:label "TT_10(1).dxf";
+    dcterms:format "application/dxf" .
+  
+  ex:TT-10 rdfs:label "TT_10" .
+  
+  ex:TT-10-observation-61 rdfs:label "TT_10: Kabel Telecom / DXF 61" .
+  
+  ex:TT-10-observation-69 rdfs:label "TT_10: OV kabel / DXF 69" .
+  
+  ex:TT-10b rdfs:label "TT_10b" .
+  
+  ex:TT-10b-source-dxf rdfs:label "TT_10b(1).dxf";
+    dcterms:format "application/dxf" .
+  
+  ex:TT-10b-observation-5A rdfs:label "TT_10b: Kabel Telecom / DXF 5A" .
+  
+  ex:TT-10b-characteristics-5A rdfs:label "∅Onbekend GPLK"@nl .
+  
+  ex:TT-2-characteristics-5F rdfs:label "∅300 BETON"@nl .
+  
+  ex:TT-2-characteristics-67 rdfs:label "∅110 PVC"@nl .
+  
+  ex:TT-2-characteristics-70 rdfs:label "∅110 PVC"@nl .
+  
+  ex:TT-2-characteristics-78 rdfs:label "∅Onbekend Onbekend"@nl .
+  
+  ex:TT-2-characteristics-80 rdfs:label "∅Onbekend Onbekend"@nl .
+  
+  ex:TT-2-observation-5F rdfs:label "TT_2: Rioolleiding / DXF 5F" .
+  
+  ex:TT-2-source-dxf rdfs:label "TT_2(1).dxf";
+    dcterms:format "application/dxf" .
+  
+  ex:TT-2 rdfs:label "TT_2" .
+  
+  ex:TT-2-observation-67 rdfs:label "TT_2: Waterleiding / DXF 67" .
+  
+  ex:TT-2-observation-70 rdfs:label "TT_2: Leiding LDG / DXF 70" .
+  
+  ex:TT-2-observation-78 rdfs:label "TT_2: laagspanningskabel / DXF 78" .
+  
+  ex:TT-2-observation-80 rdfs:label "TT_2: laagspanningskabel / DXF 80" .
+  
+  ex:TT-5-characteristics-51 rdfs:label "∅110 PVC"@nl .
+  
+  ex:TT-5-characteristics-5A rdfs:label "∅63 PVC"@nl .
+  
+  ex:TT-5-characteristics-62 rdfs:label "∅Onbekend Onbekend"@nl .
+  
+  ex:TT-5-characteristics-6A rdfs:label "∅Onbekend Onbekend"@nl .
+  
+  ex:TT-5-characteristics-72 rdfs:label "∅Onbekend GPLK"@nl .
+  
+  ex:TT-5-characteristics-7A rdfs:label "∅Onbekend COAX"@nl .
+  
+  ex:TT-5-observation-51 rdfs:label "TT_5: Waterleiding / DXF 51" .
+  
+  ex:TT-5-source-dxf rdfs:label "TT_5(1).dxf";
+    dcterms:format "application/dxf" .
+  
+  ex:TT-5 rdfs:label "TT_5" .
+  
+  ex:TT-5-observation-5A rdfs:label "TT_5: Leiding LDG / DXF 5A" .
+  
+  ex:TT-5-observation-62 rdfs:label "TT_5: kabel GV / DXF 62" .
+  
+  ex:TT-5-observation-6A rdfs:label "TT_5: laagspanningskabel / DXF 6A" .
+  
+  ex:TT-5-observation-72 rdfs:label "TT_5: Kabel Telecom / DXF 72" .
+  
+  ex:TT-5-observation-7A rdfs:label "TT_5: Kabel Cai / DXF 7A" .
+  
+  utt:WaarnemingMinimumShape rdfs:label "Minimum field observation profile"@en .
+  
+  <https://w3id.org/utt/def/> rdfs:seeAlso <http://www.opengis.net/doc/IS/geosparql/1.1>,
+      <https://data.gwsw.nl/>, <https://docs.geostandaarden.nl/kl/imkl/>, <https://sparql.gwsw.nl>,
+      <https://www.ogc.org/standards/citygml>, <https://www.pdok.nl/introductie/-/article/stedelijk-water-riolering->;
+    dcterms:conformsTo <http://www.opengis.net/def/crs/EPSG/0/28992>, <http://www.opengis.net/doc/IS/geosparql/1.1>;
+    dcterms:created "2026-01-13"^^xsd:date;
+    dcterms:creator "Faith Tangara";
+    dcterms:description "An ontology for capturing, sharing, and reusing verification data from test trench excavations (proefsleuven) in the Netherlands."@en,
+      "Version 1.0 is scoped to test-trench field observations, spatial measurements, supporting evidence and provenance. KLIC discrepancy detection is outside this release."@en,
+      "Een ontologie voor het vastleggen, delen en hergebruiken van verificatiegegevens uit proefsleuven in Nederland."@nl,
+      "Versie 1.0 richt zich op veldwaarnemingen in proefsleuven, ruimtelijke metingen, ondersteunend bewijs en herkomst. Detectie van KLIC-afwijkingen valt buiten deze versie."@nl;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    dcterms:modified "2026-11-17"^^xsd:date;
+    dcterms:publisher "Faith Tangara";
+    dcterms:title "Universal Test Trench (UTT) Ontology"@en, "Universele Proefsleuf (UTT) Ontologie"@nl .
+  
+  uttvoc:bob rdfs:seeAlso <https://data.gwsw.nl/>;
+    skos:definition "Invert level, the reference point normally used for gravity sewers."@en,
+      "Binnenonderkant buis, het gangbare aangrijpingspunt voor vrijvervalriolering."@nl .
+  
+  uttvoc:bovenkant rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:definition "Depth measured to the top of the object."@en, "Diepte gemeten tot de bovenkant van het object."@nl .
+  
+  uttvoc:telecom rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:broadMatch <https://data.gwsw.nl/Totaal/Datakabel>;
+    skos:definition "Telecom cable, copper or fibre optic."@en, "Telecomkabel, koper of glasvezel."@nl .
+  
+  uttvoc:cityGmlBestand rdfs:seeAlso <https://www.ogc.org/standards/citygml>;
+    skos:definition "CityGML or CityJSON city model."@en, "CityGML of CityJSON stadsmodel."@nl .
+  
+  uttvoc:diepteKlasse1 rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:definition "Vertical accuracy better than 0.10 m."@en, "Verticale nauwkeurigheid beter dan 0,10 m."@nl .
+  
+  uttvoc:diepteKlasse2 rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:definition "Vertical accuracy between 0.10 m and 0.50 m."@en, "Verticale nauwkeurigheid tussen 0,10 m en 0,50 m."@nl .
+  
+  uttvoc:diepteKlasse3 rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:definition "Vertical accuracy worse than 0.50 m."@en, "Verticale nauwkeurigheid slechter dan 0,50 m."@nl .
+  
+  uttvoc:drinkwater rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:definition "Drinking water pipe."@en, "Drinkwaterleiding."@nl .
+  
+  uttvoc:gas rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:definition "Gas pipe, low or high pressure."@en, "Gasleiding, lage of hoge druk."@nl .
+  
+  uttvoc:gwswServer rdfs:seeAlso <https://data.gwsw.nl/>, <https://sparql.gwsw.nl> .
+  
+  uttvoc:hart rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/> .
+  
+  uttvoc:klicLevering rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/> .
+  
+  uttvoc:elektriciteit rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:broadMatch <https://data.gwsw.nl/Totaal/Voedingskabel> .
+  
+  uttvoc:onderkant rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/> .
+  
+  uttvoc:pdokStedelijkWater rdfs:seeAlso <https://www.pdok.nl/introductie/-/article/stedelijk-water-riolering->,
+      <https://api.pdok.nl/rioned/beheer-stedelijk-watersystemen-gwsw/ogc/v1>, <https://creativecommons.org/publicdomain/zero/1.0/>,
+      <https://service.pdok.nl/rioned/beheerstedelijkwater/wfs/v1_0> .
+  
+  uttvoc:riolering rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/>;
+    skos:broadMatch <https://data.gwsw.nl/Totaal/Leiding>;
+    skos:closeMatch <https://data.gwsw.nl/Totaal/Rioolleiding> .
+  
+  uttvoc:warmte rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/> .
+  
+  uttvoc:xyKlasse1 rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/> .
+  
+  uttvoc:xyKlasse2 rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/> .
+  
+  uttvoc:xyKlasse3 rdfs:seeAlso <https://docs.geostandaarden.nl/kl/imkl/> .
+  
+  ex:TT-1-point-geometry-A3 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204187.0373 504303.8287 1.666)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-A7 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.3546 504304.7759 1.849)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-AA geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204190.275 504301.8388 1.634)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-AD geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.0881 504300.8549 1.647)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-B0 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.8875 504301.8062 0.034)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-B3 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.4678 504301.4807 0.02)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-B6 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204187.7259 504303.9386 0.04)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-B9 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.2174 504304.2531 0.017)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-BC geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.5466 504302.1315 0.3)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-BF geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.2151 504301.9103 0.27)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-C2 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.3959 504302.3364 0.42)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-C5 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.0657 504302.089 0.48)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-C8 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.1641 504302.6055 0.55)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-CB geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.839 504302.3763 0.53)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-CE geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.9608 504302.933 0.52)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-D1 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.8445 504302.9722 0.5)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-D4 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.574 504302.7803 0.56)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-D7 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.7712 504303.2163 0.9)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-DA geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.3953 504302.9583 0.91)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-DD geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.5112 504303.6566 0.57)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-E0 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.0634 504303.4232 0.62)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-E3 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.4264 504303.7842 0.88)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-E6 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.0085 504303.5076 0.93)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-E9 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.3034 504303.9206 0.86)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-EC geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204187.9108 504303.6783 0.85)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-EF geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.1744 504304.0152 0.72)"^^geo:wktLiteral .
+  
+  ex:TT-1-point-geometry-F2 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204187.8565 504303.828 0.67)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-7A geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.1169 469908.477 34.525)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-7E geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.7711 469912.0009 34.563)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-81 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.7751 469912.6474 34.56)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-84 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256732.1362 469909.1306 34.544)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-87 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.6188 469912.0764 34.569)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-8A geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.8826 469911.6511 33.544)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-8D geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.2764 469911.0684 33.557)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-90 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.1753 469909.7314 33.505)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-93 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.3225 469909.5035 34.24)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-96 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.547 469909.2883 34.534)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-99 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.1029 469909.0074 34.532)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-9C geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.0396 469909.2816 34.266)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-9F geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.8422 469909.6119 33.478)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-A2 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.0749 469910.7601 33.565)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-A5 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.56 469911.5139 33.574)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-A8 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.2312 469911.8034 34.572)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-AB geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.1952 469911.2657 33.9)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-AE geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.8295 469911.079 33.86)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-B1 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.2439 469911.225 34.09)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-B4 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.6419 469911.37 34.15)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-B7 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.709 469909.8052 33.62)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-BA geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.9803 469909.9734 33.64)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-BD geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256732.7889 469973.2906 33.991)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-C0 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256737.6399 469976.2785 33.973)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-C3 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256738.1724 469976.6525 33.802)"^^geo:wktLiteral .
+  
+  ex:TT-10-point-geometry-C6 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256742.242 469979.2143 33.906)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-6B geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.8078 469910.7508 34.531)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-6F geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.9372 469908.554 34.571)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-72 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.1698 469909.6943 34.591)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-75 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.2355 469911.6126 34.517)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-78 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.5503 469909.4485 34.588)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-7B geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.7139 469909.4865 34.38)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-7E geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.0624 469909.6677 33.638)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-81 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.5201 469909.9942 33.597)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-84 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.7208 469910.8553 33.635)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-87 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.0318 469911.0796 33.779)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-8A geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.3176 469911.3059 34.535)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-8D geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.5225 469910.9311 34.501)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-90 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.1331 469910.7141 33.732)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-93 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.8159 469910.5034 33.598)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-96 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.7676 469909.7726 33.615)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-99 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.0129 469909.2388 33.734)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-9C geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.7951 469908.9711 34.531)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-9F geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.176 469909.3205 34.05)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-A2 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.0417 469909.5314 33.76)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-A5 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256732.7889 469973.2906 33.991)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-A8 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256737.6399 469976.2785 33.973)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-AB geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256738.1724 469976.6525 33.802)"^^geo:wktLiteral .
+  
+  ex:TT-10b-point-geometry-AE geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256742.242 469979.2143 33.906)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-8F geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204210.6693 504262.3449 1.315)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-93 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204210.4211 504263.4278 1.257)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-96 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204214.0847 504264.2202 1.27)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-99 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204214.3676 504263.0886 1.286)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-9C geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.8013 504263.9231 0.069)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-9F geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.9395 504263.4105 0.079)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-A2 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204211.1438 504262.7266 0.119)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-A5 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204210.9993 504263.2448 0.02)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-A8 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204211.4888 504262.8991 0.31)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-AB geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204211.3877 504263.2276 0.29)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-AE geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204212.9346 504263.2402 0.28)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-B1 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204212.8483 504263.6082 0.28)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-B4 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.2853 504263.3197 0.42)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-B7 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.2129 504263.705 0.43)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-BA geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.3939 504263.3583 0.44)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-BD geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.3207 504263.7096 0.45)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-C0 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.693 504263.4251 0.62)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-C3 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.5586 504263.7958 0.59)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-C6 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204310.4388 504267.9373 0.477)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-C9 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204314.0336 504268.6935 0.492)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-CC geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204153.2637 504186.9639 0.432)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-CF geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204153.2648 504186.9656 0.424)"^^geo:wktLiteral .
+  
+  ex:TT-2-point-geometry-D2 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204154.6168 504179.1977 0.444)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-92 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256696.4327 469962.5605 34.414)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-96 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.7581 469960.7664 34.43)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-99 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.2728 469961.5616 34.434)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-9C geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.847 469963.3753 34.398)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-9F geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.5495 469961.468 33.615)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-A2 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.7635 469962.918 33.45)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-A5 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.9998 469962.5813 33.416)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-A8 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.8406 469961.1006 33.618)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-AB geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.2215 469962.1951 33.43)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-AE geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.2311 469962.3836 33.43)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-B1 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.9209 469961.9737 33.48)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-B4 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.9314 469962.1985 33.48)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-B7 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.5595 469961.7044 33.91)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-BA geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.3894 469961.9279 33.89)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-BD geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.2639 469961.4983 33.84)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-C0 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.0984 469961.7182 33.84)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-C3 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.1113 469961.3605 33.84)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-C6 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.9232 469961.6085 33.83)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-C9 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.8967 469961.2578 33.89)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-CC geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.7172 469961.4465 33.84)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-CF geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.4623 469962.3922 33.47)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-D2 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.4301 469962.4864 33.46)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-D5 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256732.7889 469973.2906 33.991)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-D8 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256737.6399 469976.2785 33.973)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-DB geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256738.1724 469976.6525 33.802)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-DE geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256742.242 469979.2143 33.906)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-E1 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256781.4309 470005.4242 34.053)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-E4 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256786.5691 470008.817 34.055)"^^geo:wktLiteral .
+  
+  ex:TT-5-point-geometry-E7 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256790.8537 470011.5636 34.104)"^^geo:wktLiteral .
+  
+  ex:TT-1-geometry-50 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204187.0373 504303.8287 1.666, 204188.3546 504304.7759 1.849, 204190.275 504301.8388 1.634, 204189.0881 504300.8549 1.647, 204187.0373 504303.8287 1.666))"^^geo:wktLiteral .
+  
+  ex:TT-1-geometry-58 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204189.8875 504301.8062 0.034, 204189.4678 504301.4807 0.02, 204187.7259 504303.9386 0.04, 204188.2174 504304.2531 0.017, 204189.8875 504301.8062 0.034))"^^geo:wktLiteral .
+  
+  ex:TT-1-geometry-5F geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204189.5466 504302.1315 0.3, 204189.2151 504301.9103 0.27)"^^geo:wktLiteral .
+  
+  ex:TT-1-geometry-68 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204189.3959 504302.3364 0.42, 204189.0657 504302.089 0.48)"^^geo:wktLiteral .
+  
+  ex:TT-1-geometry-70 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204189.1641 504302.6055 0.55, 204188.839 504302.3763 0.53)"^^geo:wktLiteral .
+  
+  ex:TT-1-geometry-78 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.9608 504302.933 0.52, 204188.8445 504302.9722 0.5, 204188.574 504302.7803 0.56)"^^geo:wktLiteral .
+  
+  ex:TT-1-geometry-81 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.7712 504303.2163 0.9, 204188.3953 504302.9583 0.91)"^^geo:wktLiteral .
+  
+  ex:TT-1-geometry-89 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.5112 504303.6566 0.57, 204188.0634 504303.4232 0.62)"^^geo:wktLiteral .
+  
+  ex:TT-1-geometry-91 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.4264 504303.7842 0.88, 204188.0085 504303.5076 0.93)"^^geo:wktLiteral .
+  
+  ex:TT-1-geometry-99 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.3034 504303.9206 0.86, 204187.9108 504303.6783 0.85)"^^geo:wktLiteral .
+  
+  ex:TT-1-geometry-9E geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.1744 504304.0152 0.72, 204187.8565 504303.828 0.67)"^^geo:wktLiteral .
+  
+  ex:TT-10-geometry-42 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.1169 469908.477 34.525, 256728.7711 469912.0009 34.563, 256729.7751 469912.6474 34.56, 256732.1362 469909.1306 34.544, 256731.1169 469908.477 34.525))"^^geo:wktLiteral .
+  
+  ex:TT-10-geometry-4A geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256729.6188 469912.0764 34.569, 256729.8826 469911.6511 33.544, 256730.2764 469911.0684 33.557, 256731.1753 469909.7314 33.505, 256731.3225 469909.5035 34.24, 256731.547 469909.2883 34.534, 256731.1029 469909.0074 34.532, 256731.0396 469909.2816 34.266, 256730.8422 469909.6119 33.478, 256730.0749 469910.7601 33.565, 256729.56 469911.5139 33.574, 256729.2312 469911.8034 34.572, 256729.6188 469912.0764 34.569))"^^geo:wktLiteral .
+  
+  ex:TT-10-geometry-59 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256730.1952 469911.2657 33.9, 256729.8295 469911.079 33.86)"^^geo:wktLiteral .
+  
+  ex:TT-10-geometry-61 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256730.2439 469911.225 34.09, 256729.6419 469911.37 34.15)"^^geo:wktLiteral .
+  
+  ex:TT-10-geometry-69 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256730.709 469909.8052 33.62, 256730.9803 469909.9734 33.64)"^^geo:wktLiteral .
+  
+  ex:TT-10b-geometry-4A geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256728.5503 469909.4485 34.588, 256728.7139 469909.4865 34.38, 256729.0624 469909.6677 33.638, 256729.5201 469909.9942 33.597, 256730.7208 469910.8553 33.635, 256731.0318 469911.0796 33.779, 256731.3176 469911.3059 34.535, 256731.5225 469910.9311 34.501, 256731.1331 469910.7141 33.732, 256730.8159 469910.5034 33.598, 256729.7676 469909.7726 33.615, 256729.0129 469909.2388 33.734, 256728.7951 469908.9711 34.531, 256728.5503 469909.4485 34.588))"^^geo:wktLiteral .
+  
+  ex:TT-10b-geometry-42 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.8078 469910.7508 34.531, 256728.9372 469908.554 34.571, 256728.1698 469909.6943 34.591, 256731.2355 469911.6126 34.517, 256731.8078 469910.7508 34.531))"^^geo:wktLiteral .
+  
+  ex:TT-10b-geometry-5A geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256729.176 469909.3205 34.05, 256729.0417 469909.5314 33.76)"^^geo:wktLiteral .
+  
+  ex:TT-2-geometry-50 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204210.6693 504262.3449 1.315, 204210.4211 504263.4278 1.257, 204214.0847 504264.2202 1.27, 204214.3676 504263.0886 1.286, 204210.6693 504262.3449 1.315))"^^geo:wktLiteral .
+  
+  ex:TT-2-geometry-58 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204213.8013 504263.9231 0.069, 204213.9395 504263.4105 0.079, 204211.1438 504262.7266 0.119, 204210.9993 504263.2448 0.02, 204213.8013 504263.9231 0.069))"^^geo:wktLiteral .
+  
+  ex:TT-2-geometry-5F geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204211.4888 504262.8991 0.31, 204211.3877 504263.2276 0.29)"^^geo:wktLiteral .
+  
+  ex:TT-2-geometry-67 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204212.9346 504263.2402 0.28, 204212.8483 504263.6082 0.28)"^^geo:wktLiteral .
+  
+  ex:TT-2-geometry-70 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204213.2853 504263.3197 0.42, 204213.2129 504263.705 0.43)"^^geo:wktLiteral .
+  
+  ex:TT-2-geometry-78 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204213.3939 504263.3583 0.44, 204213.3207 504263.7096 0.45)"^^geo:wktLiteral .
+  
+  ex:TT-2-geometry-80 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204213.693 504263.4251 0.62, 204213.5586 504263.7958 0.59)"^^geo:wktLiteral .
+  
+  ex:TT-5-geometry-42 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256696.4327 469962.5605 34.414, 256693.7581 469960.7664 34.43, 256693.2728 469961.5616 34.434, 256695.847 469963.3753 34.398, 256696.4327 469962.5605 34.414))"^^geo:wktLiteral .
+  
+  ex:TT-5-geometry-4A geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256693.5495 469961.468 33.615, 256695.7635 469962.918 33.45, 256695.9998 469962.5813 33.416, 256693.8406 469961.1006 33.618, 256693.5495 469961.468 33.615))"^^geo:wktLiteral .
+  
+  ex:TT-5-geometry-51 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256695.2215 469962.1951 33.43, 256695.2311 469962.3836 33.43)"^^geo:wktLiteral .
+  
+  ex:TT-5-geometry-5A geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256694.9209 469961.9737 33.48, 256694.9314 469962.1985 33.48)"^^geo:wktLiteral .
+  
+  ex:TT-5-geometry-62 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256694.5595 469961.7044 33.91, 256694.3894 469961.9279 33.89)"^^geo:wktLiteral .
+  
+  ex:TT-5-geometry-6A geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256694.2639 469961.4983 33.84, 256694.0984 469961.7182 33.84)"^^geo:wktLiteral .
+  
+  ex:TT-5-geometry-72 geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256694.1113 469961.3605 33.84, 256693.9232 469961.6085 33.83)"^^geo:wktLiteral .
+  
+  ex:TT-5-geometry-7A geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256693.8967 469961.2578 33.89, 256693.7172 469961.4465 33.84)"^^geo:wktLiteral .
+  
+  uttvoc:etrs89 skos:altLabel "EPSG:4258"@en;
+    skos:definition "European reference system, used for direct GNSS output."@en, "Europees referentiestelsel, gebruikt bij directe GNSS uitlezing."@nl .
+  
+  uttvoc:nap skos:altLabel "EPSG:5709"@en .
+  
+  uttvoc:rdNew skos:altLabel "EPSG:28992"@en .
+  
+  uttvoc:rdNewNap skos:altLabel "EPSG:7415"@en .
+  
+  uttvoc:aansluitleiding skos:broadMatch <https://data.gwsw.nl/Totaal/Aansluitleiding>;
+    skos:closeMatch <https://data.gwsw.nl/Totaal/Perceelaansluitleiding>;
+    skos:definition "Service connection from property to main sewer."@en, "Aansluitleiding van perceel naar hoofdriool."@nl .
+  
+  uttvoc:foto skos:closeMatch <http://vocab.getty.edu/aat/300046300>;
+    skos:definition "JPEG, TIFF, PNG format."@en, "JPEG, TIFF, PNG formaat."@nl .
+  
+  uttvoc:fotogrammetrie skos:closeMatch <http://vocab.getty.edu/aat/300053097>;
+    skos:definition "3D reconstruction from photographs."@en, "3D reconstructie uit foto's."@nl .
+  
+  uttvoc:lidar skos:closeMatch <http://vocab.getty.edu/aat/300417344> .
+  
+  uttvoc:aangrijpingspuntOnbekend skos:definition "The reference point was not recorded."@en,
+      "Het aangrijpingspunt is niet vastgelegd."@nl .
+  
+  uttvoc:aluminium skos:definition "Aluminium, common in medium voltage cables."@en,
+      "Aluminium, gangbaar in middenspanningskabels."@nl .
+  
+  uttvoc:asbestcement skos:definition "Asbestos cement. A find triggers a separate site safety procedure."@en,
+      "Asbestcement. Een vondst vereist een aparte veiligheidsprocedure op locatie."@nl .
+  
+  uttvoc:beheerderArchief skos:definition "Archive or asset management system of the network operator or municipality."@en,
+      "Archief of beheersysteem van de netbeheerder of gemeente."@nl .
+  
+  uttvoc:beton skos:definition "Concrete, plain or reinforced."@en, "Beton, ongewapend of gewapend."@nl .
+  
+  uttvoc:cadTekening skos:definition "DWG, DXF format."@en, "DWG, DXF formaat."@nl .
+  
+  uttvoc:cai skos:definition "Cable television network."@en, "Centrale antenne inrichting, kabeltelevisienetwerk."@nl .
+  
+  uttvoc:coax skos:definition "Coaxial cable."@en, "Coaxiale kabel."@nl .
+  
+  uttvoc:diepteOnbekend skos:definition "Vertical accuracy not recorded."@en, "Verticale nauwkeurigheid niet vastgelegd."@nl .
+  
+  uttvoc:drainage skos:definition "Drainage pipe for groundwater control."@en, "Drainageleiding voor grondwaterbeheersing."@nl .
+  
+  uttvoc:gecombineerd skos:definition "Multiple techniques combined."@en, "Meerdere technieken gecombineerd."@nl .
+  
+  uttvoc:geenRegistratie skos:definition "No registration was found for the observed object."@en,
+      "Er is geen registratie gevonden voor het waargenomen object."@nl .
+  
+  uttvoc:gelineerd skos:definition "Pipe with an applied internal lining."@en, "Leiding met een aangebrachte binnenbekleding."@nl;
+    skos:exactMatch <https://data.gwsw.nl/Totaal/Lining>;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "lined pipe"@en, "gelinede leiding"@nl .
+  
+  uttvoc:gietijzer skos:definition "Cast iron, common in older gas and water mains."@en,
+      "Gietijzer, gangbaar in oudere gas- en drinkwaterleidingen."@nl;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeValue/AM>,
+      <https://data.gwsw.nl/Totaal/Gietijzer>;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "cast iron"@en, "gietijzer"@nl .
+  
+  uttvoc:gisBestand skos:definition "Shapefile, GeoJSON, GeoPackage format."@en, "Shapefile, GeoJSON, GeoPackage formaat."@nl;
+    skos:inScheme uttvoc:DataFormaatScheme;
+    skos:prefLabel "GIS file"@en, "GIS bestand"@nl .
+  
+  uttvoc:glasvezel skos:definition "Fibre optic, normally inside a plastic duct."@en,
+      "Glasvezel, doorgaans in een kunststof mantelbuis."@nl;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "fibre optic"@en, "glasvezel"@nl .
+  
+  uttvoc:glasvezelNetwerk skos:definition "Telecom network built in fibre optic."@en,
+      "Telecomnet uitgevoerd in glasvezel."@nl;
+    skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "fibre optic network"@en, "glasvezelnetwerk"@nl;
+    utt:pmklKleur "#00ff00";
+    skos:broader uttvoc:telecom .
+  
+  uttvoc:gmlBestand skos:definition "Geography Markup Language."@en, "Geography Markup Language."@nl;
+    skos:inScheme uttvoc:DataFormaatScheme;
+    skos:prefLabel "GML file"@en, "GML bestand"@nl .
+  
+  uttvoc:gnssRtk skos:definition "Satellite positioning with RTK corrections."@en, "Satellietpositionering met RTK correcties."@nl;
+    skos:inScheme uttvoc:MeetmethodeScheme;
+    skos:prefLabel "GNSS/RTK"@en, "GNSS/RTK"@nl .
+  
+  uttvoc:gplk skos:definition "Armoured paper lead cable."@en, "Gepantserde papier lood kabel."@nl;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "GPLK"@en, "GPLK"@nl .
+  
+  uttvoc:gres skos:definition "Vitrified clay, common in older gravity sewers."@en,
+      "Gres of aardewerk, gangbaar in oudere vrijvervalriolering."@nl;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeValue/AE>,
+      <https://data.gwsw.nl/Totaal/Gres>;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "vitrified clay"@en, "gres"@nl .
+  
+  uttvoc:gwswServer skos:definition "The GWSW Server of Stichting RIONED."@en, "De GWSW Server van Stichting RIONED."@nl;
+    skos:inScheme uttvoc:RegistratieBronScheme;
+    skos:prefLabel "GWSW Server"@en, "GWSW Server"@nl .
+  
+  uttvoc:handmatig skos:definition "Physical tape measure or folding rule."@en, "Fysieke lintmaat of duimstok."@nl;
+    skos:inScheme uttvoc:MeetmethodeScheme;
+    skos:prefLabel "manual measurement"@en, "handmatige meting"@nl .
+  
+  uttvoc:hart skos:definition "Depth measured to the axis of the object."@en, "Diepte gemeten tot de hartlijn van het object."@nl;
+    skos:inScheme uttvoc:DiepteAangrijpingspuntScheme;
+    skos:prefLabel "axis"@en, "hart"@nl .
+  
+  uttvoc:hdpe skos:definition "High density polyethylene."@en, "Hogedichtheid polyetheen."@nl;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeValue/HDPE>;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "HDPE"@en, "HDPE"@nl;
+    skos:broader uttvoc:pe .
+  
+  uttvoc:pe skos:definition "Polyethylene, including HDPE and MDPE."@en, "Polyetheen, inclusief HDPE en MDPE."@nl;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeValue/AV>,
+      <https://data.gwsw.nl/Totaal/PE>;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "PE"@en, "PE"@nl .
+  
+  uttvoc:inspectieput skos:definition "Manhole in a sewer network."@en, "Put in een rioolstelsel, toegankelijk voor inspectie."@nl;
+    skos:exactMatch <https://data.gwsw.nl/Totaal/Put>;
+    skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "manhole"@en, "inspectieput"@nl;
+    utt:pmklKleur "#ba38a8" .
+  
+  uttvoc:klicLevering skos:definition "Data from a KLIC notification, delivered according to IMKL by the Kadaster."@en,
+      "Gegevens uit een KLIC melding, geleverd volgens IMKL door het Kadaster."@nl;
+    skos:inScheme uttvoc:RegistratieBronScheme;
+    skos:prefLabel "KLIC delivery"@en, "KLIC levering"@nl .
+  
+  uttvoc:klicVerificatie skos:definition "Trench excavated to verify KLIC registration data."@en,
+      "Proefsleuf gegraven om KLIC gegevens te verifiëren."@nl;
+    skos:inScheme uttvoc:SleufDoelScheme;
+    skos:prefLabel "KLIC verification"@en, "KLIC verificatie"@nl .
+  
+  uttvoc:kolk skos:definition "Street or kerb gully."@en, "Straat- of trottoirkolk met bijbehorende aansluitleiding."@nl;
+    skos:exactMatch <https://data.gwsw.nl/Totaal/Kolk>;
+    skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "gully"@en, "kolk"@nl;
+    utt:pmklKleur "#ba38a8" .
+  
+  uttvoc:koper skos:definition "Copper, common in older telecom and service connections."@en,
+      "Koper, gangbaar in oudere telecom- en huisaansluitingen."@nl;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeValue/CU>;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "copper"@en, "koper"@nl .
+  
+  uttvoc:laagspanning skos:definition "Electricity cable at low voltage level."@en,
+      "Elektriciteitskabel op laagspanningsniveau."@nl;
+    skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "low voltage"@en, "laagspanning"@nl;
+    utt:pmklKleur "#960000";
+    skos:broader uttvoc:elektriciteit .
+  
+  uttvoc:elektriciteit skos:definition "Electricity cable, low, medium or high voltage."@en,
+      "Elektriciteitskabel, laag-, midden- of hoogspanning."@nl;
+    skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "electricity"@en, "elektriciteit"@nl;
+    utt:pmklKleur "#ff0000" .
+  
+  uttvoc:lidar skos:definition "Terrestrial or mobile laser scanning."@en, "Terrestrische of mobiele laserscanning."@nl;
+    skos:inScheme uttvoc:MeetmethodeScheme;
+    skos:prefLabel "LiDAR scanning"@en, "LiDAR scan"@nl .
+  
+  uttvoc:lodIndicatief skos:definition "Unstructured, indicative evidence. No usable geometry."@en,
+      "Ongestructureerd en indicatief bewijs. Geen bruikbare geometrie."@nl;
+    skos:inScheme uttvoc:DetailNiveauScheme;
+    skos:prefLabel "indicative"@en, "indicatief"@nl;
+    skos:scopeNote "COB level D."@en .
+  
+  uttvoc:lodLijn skos:definition "Centreline of the cable or pipe across the trench."@en,
+      "Hartlijn van de kabel of leiding over de lengte van de sleuf."@nl;
+    skos:inScheme uttvoc:DetailNiveauScheme;
+    skos:prefLabel "centreline level"@en, "lijnniveau"@nl;
+    skos:scopeNote "COB level B. Comparable to CityGML LoD1."@en .
+  
+  uttvoc:lodOppervlak skos:definition "Surface geometry from laser scan or photogrammetry."@en,
+      "Oppervlaktegeometrie uit laserscan of fotogrammetrie."@nl;
+    skos:inScheme uttvoc:DetailNiveauScheme;
+    skos:prefLabel "surface level"@en, "oppervlakniveau"@nl;
+    skos:scopeNote "COB level A. Comparable to CityGML LoD2."@en .
+  
+  uttvoc:lodPunt skos:definition "Single point measurement per observed object."@en,
+      "Enkelvoudige puntmeting per waargenomen object."@nl;
+    skos:inScheme uttvoc:DetailNiveauScheme;
+    skos:prefLabel "point level"@en, "puntniveau"@nl;
+    skos:scopeNote "COB level C. Comparable to CityGML LoD0."@en .
+  
+  uttvoc:lodVolume skos:definition "Full volumetric representation."@en, "Volledige volumetrische representatie."@nl;
+    skos:inScheme uttvoc:DetailNiveauScheme;
+    skos:prefLabel "volumetric level"@en, "volumeniveau"@nl;
+    skos:scopeNote "COB level A+. Comparable to CityGML LoD3."@en .
+  
+  uttvoc:lokaalStelsel skos:definition "Non-georeferenced local frame."@en, "Niet-gegeorefereerd lokaal stelsel."@nl;
+    skos:inScheme uttvoc:CoordinaatStelselScheme;
+    skos:prefLabel "local frame"@en, "lokaal stelsel"@nl .
+  
+  uttvoc:materiaalOnbekend skos:definition "The material could not be established in the field."@en,
+      "Het materiaal kon in het veld niet worden vastgesteld."@nl;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "unknown material"@en, "materiaal onbekend"@nl .
+  
+  uttvoc:middenspanning skos:definition "Electricity cable at medium voltage level."@en,
+      "Elektriciteitskabel op middenspanningsniveau."@nl;
+    skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "medium voltage"@en, "middenspanning"@nl;
+    utt:pmklKleur "#c80000";
+    skos:broader uttvoc:elektriciteit .
+  
+  uttvoc:nap skos:definition "Normaal Amsterdams Peil, the Dutch vertical reference system."@en,
+      "Normaal Amsterdams Peil, het Nederlandse verticale referentiestelsel."@nl;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5709>;
+    skos:inScheme uttvoc:CoordinaatStelselScheme;
+    skos:prefLabel "NAP"@en, "NAP"@nl .
+  
+  uttvoc:nieuweAanleg skos:definition "Trench in preparation for new installation."@en,
+      "Proefsleuf ter voorbereiding op nieuwe aanleg."@nl;
+    skos:inScheme uttvoc:SleufDoelScheme;
+    skos:prefLabel "new installation"@en, "nieuwe aanleg"@nl .
+  
+  uttvoc:onderhoud skos:definition "Trench for maintenance work."@en, "Proefsleuf voor onderhoudswerkzaamheden."@nl;
+    skos:inScheme uttvoc:SleufDoelScheme;
+    skos:prefLabel "maintenance"@en, "onderhoud"@nl .
+  
+  uttvoc:onderkant skos:definition "Depth measured to the bottom of the object."@en,
+      "Diepte gemeten tot de onderkant van het object."@nl;
+    skos:inScheme uttvoc:DiepteAangrijpingspuntScheme;
+    skos:prefLabel "bottom"@en, "onderkant"@nl .
+  
+  uttvoc:ontwerpOnderzoek skos:definition "Trench for design investigation."@en, "Proefsleuf voor ontwerponderzoek."@nl;
+    skos:inScheme uttvoc:SleufDoelScheme;
+    skos:prefLabel "design investigation"@en, "ontwerp onderzoek"@nl .
+  
+  uttvoc:openbareVerlichting skos:definition "Cable serving street lighting."@en, "Kabel voor openbare verlichting."@nl;
+    skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "street lighting"@en, "openbare verlichting"@nl;
+    utt:pmklKleur "#960000";
+    skos:broader uttvoc:elektriciteit .
+  
+  uttvoc:pdfRapport skos:definition "PDF verification report."@en, "PDF verificatierapport."@nl;
+    skos:inScheme uttvoc:DataFormaatScheme;
+    skos:prefLabel "PDF report"@en, "PDF rapport"@nl .
+  
+  uttvoc:pdokStedelijkWater skos:definition "PDOK dataset Stedelijk Water (Riolering), structured according to GWSW."@en,
+      "PDOK dataset Stedelijk Water (Riolering), gestructureerd volgens het GWSW."@nl;
+    skos:inScheme uttvoc:RegistratieBronScheme;
+    skos:prefLabel "PDOK Urban Water (GWSW)"@en, "PDOK Stedelijk Water (GWSW)"@nl;
+    skos:scopeNote "Published under CC0 1.0."@en .
+  
+  uttvoc:pp skos:definition "Polypropylene."@en, "Polypropeen."@nl;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeValue/AW>;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "PP"@en, "PP"@nl .
+  
+  uttvoc:puntAanvulling skos:definition "Point in backfill material."@en, "Punt in aanvulmateriaal."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "backfill"@en, "aanvulling"@nl;
+    utt:classificatieCode 7 .
+  
+  uttvoc:puntKabel skos:definition "Point on a cable."@en, "Punt op een kabel."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "cable"@en, "kabel"@nl;
+    utt:classificatieCode 4 .
+  
+  uttvoc:puntLeiding skos:definition "Point on a pipe."@en, "Punt op een leiding."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "pipe"@en, "leiding"@nl;
+    utt:classificatieCode 3 .
+  
+  uttvoc:puntMaaiveld skos:definition "Point on the ground surface."@en, "Punt op het maaiveld."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "ground surface"@en, "maaiveld"@nl;
+    utt:classificatieCode 6 .
+  
+  uttvoc:puntMantelbuis skos:definition "Point on a sleeve."@en, "Punt op een mantelbuis."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "sleeve"@en, "mantelbuis"@nl;
+    utt:classificatieCode 5 .
+  
+  uttvoc:puntOnbekend skos:definition "Point without classification."@en, "Punt zonder classificatie."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "unclassified"@en, "niet geclassificeerd"@nl;
+    utt:classificatieCode 0 .
+  
+  uttvoc:puntOverig skos:definition "Point on another object."@en, "Punt op een overig object."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "other object"@en, "overig object"@nl;
+    utt:classificatieCode 10 .
+  
+  uttvoc:puntRuis skos:definition "Point marked as noise."@en, "Punt gemarkeerd als ruis."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "noise"@en, "ruis"@nl;
+    utt:classificatieCode 255 .
+  
+  uttvoc:puntSleufbodem skos:definition "Point on the trench floor."@en, "Punt op de bodem van de proefsleuf."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "trench floor"@en, "sleufbodem"@nl;
+    utt:classificatieCode 2 .
+  
+  uttvoc:puntSleufwand skos:definition "Point on the trench wall."@en, "Punt op de wand van de proefsleuf."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "trench wall"@en, "sleufwand"@nl;
+    utt:classificatieCode 1 .
+  
+  uttvoc:puntWaarschuwingslint skos:definition "Point on warning tape."@en, "Punt op waarschuwingslint."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "warning tape"@en, "waarschuwingslint"@nl;
+    utt:classificatieCode 9 .
+  
+  uttvoc:puntZandbed skos:definition "Point in the sand bed around a pipe."@en, "Punt in het zandbed rondom een leiding."@nl;
+    skos:inScheme uttvoc:PuntClassificatieScheme;
+    skos:prefLabel "sand bed"@en, "zandbed"@nl;
+    utt:classificatieCode 8 .
+  
+  uttvoc:puntenwolk skos:definition "LAS, LAZ, E57, PTX, PLY format."@en, "LAS, LAZ, E57, PTX, PLY formaat."@nl;
+    skos:inScheme uttvoc:DataFormaatScheme;
+    skos:prefLabel "point cloud"@en, "puntenwolk"@nl .
+  
+  uttvoc:pvc skos:definition "Polyvinyl chloride."@en, "Polyvinylchloride."@nl;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeValue/PVC>,
+      <https://data.gwsw.nl/Totaal/PVC>;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "PVC"@en, "PVC"@nl .
+  
+  uttvoc:rdNew skos:definition "Amersfoort / RD New, the Dutch national horizontal coordinate reference system."@en,
+      "Rijksdriehoeksstelsel (RD New), het Nederlandse horizontale coördinaatstelsel."@nl;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/28992>;
+    skos:inScheme uttvoc:CoordinaatStelselScheme;
+    skos:prefLabel "Amersfoort / RD New"@en, "Amersfoort / RD New"@nl .
+  
+  uttvoc:rdNewNap skos:definition "Compound system: RD New horizontal with NAP elevation."@en,
+      "Samengesteld stelsel: RD New horizontaal met NAP hoogte."@nl;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/7415>;
+    skos:inScheme uttvoc:CoordinaatStelselScheme;
+    skos:prefLabel "RD New + NAP"@en, "RD New + NAP"@nl .
+  
+  uttvoc:riolering skos:definition "Gravity or pressure sewer."@en, "Vrijverval of persriool voor afvalwater of hemelwater."@nl;
+    skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "sewer"@en, "riolering"@nl;
+    utt:pmklKleur "#ba38a8" .
+  
+  uttvoc:staal skos:definition "Steel, coated or uncoated."@en, "Staal, met of zonder coating."@nl;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeValue/ST>,
+      <https://data.gwsw.nl/Totaal/Staal>;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "steel"@en, "staal"@nl .
+  
+  uttvoc:themaOnbekend skos:definition "The type of utility could not be established in the field."@en,
+      "Het type nutsvoorziening kon in het veld niet worden vastgesteld."@nl;
+    skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "unknown theme"@en, "thema onbekend"@nl;
+    utt:pmklKleur "#918a6f" .
+  
+  uttvoc:totaalstation skos:definition "Electronic surveying instrument."@en, "Elektronisch landmeetkundig instrument."@nl;
+    skos:inScheme uttvoc:MeetmethodeScheme;
+    skos:prefLabel "total station"@en, "totaalstation"@nl .
+  
+  uttvoc:verplaatsing skos:definition "Trench to locate an existing utility for relocation."@en,
+      "Proefsleuf om een bestaande utiliteit te lokaliseren voor verplaatsing."@nl;
+    skos:inScheme uttvoc:SleufDoelScheme;
+    skos:prefLabel "relocation"@en, "verplaatsing"@nl .
+  
+  uttvoc:warmte skos:definition "Heat or cooling transport pipe."@en, "Warmte- of koudetransportleiding."@nl;
+    skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "district heating"@en, "warmte"@nl;
+    utt:pmklKleur "#008080" .
+  
+  uttvoc:xyKlasse1 skos:definition "Horizontal accuracy better than 0.10 m."@en, "Horizontale nauwkeurigheid beter dan 0,10 m."@nl;
+    skos:inScheme uttvoc:NauwkeurigheidXYScheme;
+    skos:prefLabel "XY better than 0.10 m"@en, "XY beter dan 0,10 m"@nl .
+  
+  uttvoc:xyKlasse2 skos:definition "Horizontal accuracy between 0.10 m and 0.50 m."@en,
+      "Horizontale nauwkeurigheid tussen 0,10 m en 0,50 m."@nl;
+    skos:inScheme uttvoc:NauwkeurigheidXYScheme;
+    skos:prefLabel "XY 0.10 m to 0.50 m"@en, "XY 0,10 m tot 0,50 m"@nl .
+  
+  uttvoc:xyKlasse3 skos:definition "Horizontal accuracy worse than 0.50 m."@en, "Horizontale nauwkeurigheid slechter dan 0,50 m."@nl;
+    skos:inScheme uttvoc:NauwkeurigheidXYScheme;
+    skos:prefLabel "XY worse than 0.50 m"@en, "XY slechter dan 0,50 m"@nl .
+  
+  uttvoc:xyOnbekend skos:definition "Horizontal accuracy not recorded."@en, "Horizontale nauwkeurigheid niet vastgelegd."@nl;
+    skos:inScheme uttvoc:NauwkeurigheidXYScheme;
+    skos:prefLabel "XY unknown"@en, "XY onbekend"@nl .
+  
+  utt:Mantelbuis skos:exactMatch <https://data.gwsw.nl/Totaal/Mantelbuis> .
+  
+  uttvoc:asbestcement skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeValue/AA>,
+      <https://data.gwsw.nl/Totaal/Asbestcement>;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "asbestos cement"@en, "asbestcement"@nl .
+  
+  uttvoc:beton skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeValue/AG>,
+      <https://data.gwsw.nl/Totaal/Beton>;
+    skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "concrete"@en, "beton"@nl .
+  
+  uttvoc:bob skos:exactMatch <https://data.gwsw.nl/Totaal/Binnenonderkant_buis>;
+    skos:inScheme uttvoc:DiepteAangrijpingspuntScheme;
+    skos:prefLabel "invert level"@en, "BOB"@nl .
+  
+  uttvoc:drainage skos:exactMatch <https://data.gwsw.nl/Totaal/Drain>;
+    skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "drainage"@en, "drainage"@nl;
+    utt:pmklKleur "#ba38a8" .
+  
+  uttvoc:etrs89 skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/4258>;
+    skos:inScheme uttvoc:CoordinaatStelselScheme;
+    skos:prefLabel "ETRS89"@en, "ETRS89"@nl .
+  
+  uttvoc:DiepteAangrijpingspuntScheme skos:hasTopConcept utt:DiepteAangrijpingspuntValue .
+  
+  uttvoc:ThemaScheme skos:hasTopConcept utt:ImklThema .
+  
+  uttvoc:MateriaalScheme skos:hasTopConcept utt:ImklPipeMaterialTypeValue .
+  
+  uttvoc:RegistratieBronScheme skos:hasTopConcept utt:RegistratieBron .
+  
+  uttvoc:DataFormaatScheme skos:hasTopConcept utt:DataFormaat .
+  
+  uttvoc:NauwkeurigheidDiepteScheme skos:hasTopConcept utt:NauwkeurigheidDiepteValue .
+  
+  uttvoc:CoordinaatStelselScheme skos:hasTopConcept utt:CoordinaatStelsel .
+  
+  uttvoc:MeetmethodeScheme skos:hasTopConcept utt:Meetmethode .
+  
+  uttvoc:SleufDoelScheme skos:hasTopConcept utt:SleufDoel .
+  
+  uttvoc:DetailNiveauScheme skos:hasTopConcept utt:DetailNiveau .
+  
+  uttvoc:PuntClassificatieScheme skos:hasTopConcept utt:PuntClassificatie .
+  
+  uttvoc:NauwkeurigheidXYScheme skos:hasTopConcept utt:NauwkeurigheidXYvalue .
+  
+  uttvoc:aangrijpingspuntOnbekend skos:inScheme uttvoc:DiepteAangrijpingspuntScheme;
+    skos:prefLabel "unknown reference point"@en, "onbekend aangrijpingspunt"@nl .
+  
+  uttvoc:aansluitleiding skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "service connection"@en, "aansluitleiding"@nl;
+    utt:pmklKleur "#ba38a8" .
+  
+  uttvoc:aluminium skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "aluminium"@en, "aluminium"@nl .
+  
+  uttvoc:beheerderArchief skos:inScheme uttvoc:RegistratieBronScheme;
+    skos:prefLabel "asset owner archive"@en, "beheerderarchief"@nl .
+  
+  uttvoc:bewerkt skos:inScheme uttvoc:BronRolScheme;
+    skos:prefLabel "Processed source"@en, "Bewerkte bron"@nl .
+  
+  uttvoc:bovenkant skos:inScheme uttvoc:DiepteAangrijpingspuntScheme;
+    skos:prefLabel "top"@en, "bovenkant"@nl .
+  
+  uttvoc:cadTekening skos:inScheme uttvoc:DataFormaatScheme;
+    skos:prefLabel "CAD drawing"@en, "CAD tekening"@nl .
+  
+  uttvoc:cai skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "cable television"@en, "CAI"@nl;
+    utt:pmklKleur "#00ff00";
+    skos:broader uttvoc:telecom .
+  
+  uttvoc:telecom skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "telecom"@en, "telecom"@nl;
+    utt:pmklKleur "#00ff00" .
+  
+  uttvoc:cityGmlBestand skos:inScheme uttvoc:DataFormaatScheme;
+    skos:prefLabel "CityGML file"@en, "CityGML bestand"@nl .
+  
+  uttvoc:coax skos:inScheme uttvoc:MateriaalScheme;
+    skos:prefLabel "coaxial cable"@en, "coax"@nl .
+  
+  uttvoc:diepteKlasse1 skos:inScheme uttvoc:NauwkeurigheidDiepteScheme;
+    skos:prefLabel "depth better than 0.10 m"@en, "diepte beter dan 0,10 m"@nl .
+  
+  uttvoc:diepteKlasse2 skos:inScheme uttvoc:NauwkeurigheidDiepteScheme;
+    skos:prefLabel "depth 0.10 m to 0.50 m"@en, "diepte 0,10 m tot 0,50 m"@nl .
+  
+  uttvoc:diepteKlasse3 skos:inScheme uttvoc:NauwkeurigheidDiepteScheme;
+    skos:prefLabel "depth worse than 0.50 m"@en, "diepte slechter dan 0,50 m"@nl .
+  
+  uttvoc:diepteOnbekend skos:inScheme uttvoc:NauwkeurigheidDiepteScheme;
+    skos:prefLabel "depth unknown"@en, "diepte onbekend"@nl .
+  
+  uttvoc:drinkwater skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "drinking water"@en, "drinkwater"@nl;
+    utt:pmklKleur "#0000ff" .
+  
+  uttvoc:foto skos:inScheme uttvoc:DataFormaatScheme;
+    skos:prefLabel "photograph"@en, "foto"@nl .
+  
+  uttvoc:fotogrammetrie skos:inScheme uttvoc:MeetmethodeScheme;
+    skos:prefLabel "photogrammetry"@en, "fotogrammetrie"@nl .
+  
+  uttvoc:gas skos:inScheme uttvoc:ThemaScheme;
+    skos:prefLabel "gas"@en, "gas"@nl;
+    utt:pmklKleur "#ffd750" .
+  
+  uttvoc:gecombineerd skos:inScheme uttvoc:MeetmethodeScheme;
+    skos:prefLabel "combined methods"@en, "gecombineerde methode"@nl .
+  
+  uttvoc:geenRegistratie skos:inScheme uttvoc:RegistratieBronScheme;
+    skos:prefLabel "no registration"@en, "geen registratie"@nl .
+  
+  uttvoc:gegenereerd skos:inScheme uttvoc:BronRolScheme;
+    skos:prefLabel "Generated output"@en, "Gegenereerde uitvoer"@nl .
+  
+  uttvoc:origineel skos:inScheme uttvoc:BronRolScheme;
+    skos:prefLabel "Original field source"@en, "Originele veldbron"@nl .
+  
+  utt:diepteNAP skos:scopeNote """Both diepteNAP and diepteTovMaaiveld are retained because NAP
+    elevation is the stable registration value that survives surface changes, while
+    depth-of-cover relative to ground level is the value contractors actually collect and
+    record in DXF deliveries. IMKL carries both. Removing depth-of-cover would leave the
+    database empty wherever a contractor records only cover, while removing NAP would make
+    values non-comparable across sites with different surface levels."""@en;
+    utt:eenheid unit:M .
+  
+  utt:diepteTovMaaiveld skos:scopeNote """Retained alongside diepteNAP because contractor DXF
+    deliveries record depth-of-cover relative to ground level, not NAP elevation. The
+    authoritative value is diepteNAP; this property preserves the field-recorded value so
+    the conversion can be audited."""@en;
+    utt:eenheid unit:M .
+  
+  utt:DataFormaat skos:topConceptOf uttvoc:DataFormaatScheme .
+  
+  utt:PuntClassificatie skos:topConceptOf uttvoc:PuntClassificatieScheme .
+  
+  utt:CoordinaatStelsel skos:topConceptOf uttvoc:CoordinaatStelselScheme .
+  
+  utt:DetailNiveau skos:topConceptOf uttvoc:DetailNiveauScheme .
+  
+  utt:DiepteAangrijpingspuntValue skos:topConceptOf uttvoc:DiepteAangrijpingspuntScheme .
+  
+  utt:SleufDoel skos:topConceptOf uttvoc:SleufDoelScheme .
+  
+  utt:Meetmethode skos:topConceptOf uttvoc:MeetmethodeScheme .
+  
+  utt:NauwkeurigheidDiepteValue skos:topConceptOf uttvoc:NauwkeurigheidDiepteScheme .
+  
+  utt:NauwkeurigheidXYvalue skos:topConceptOf uttvoc:NauwkeurigheidXYScheme .
+  
+  utt:RegistratieBron skos:topConceptOf uttvoc:RegistratieBronScheme .
+  
+  utt:ImklPipeMaterialTypeValue skos:topConceptOf uttvoc:MateriaalScheme .
+  
+  utt:ImklThema skos:topConceptOf uttvoc:ThemaScheme .
+  
+  <https://w3id.org/utt/def/> owl:imports <http://www.opengis.net/ont/geosparql>;
+    owl:priorVersion utt:0.4;
+    owl:versionIRI utt:1.0;
+    owl:versionInfo "1.0" .
+  
+  utt:antenneHoogte utt:eenheid unit:M .
+  
+  utt:bodemElevatieNAP utt:eenheid unit:M .
+  
+  utt:grondwaterNiveau utt:eenheid unit:M .
+  
+  utt:horizontaleOnzekerheid utt:eenheid unit:M .
+  
+  utt:maaiveldElevatieNAP utt:eenheid unit:M .
+  
+  utt:prismaHoogte utt:eenheid unit:M .
+  
+  utt:puntOnzekerheid utt:eenheid unit:M .
+  
+  utt:sleufBreedte utt:eenheid unit:M .
+  
+  utt:sleufDiepte utt:eenheid unit:M .
+  
+  utt:sleufLengte utt:eenheid unit:M .
+  
+  utt:verticaleOnzekerheid utt:eenheid unit:M .
+  
+  utt:waargenomenDiameter utt:eenheid unit:MilliM .
+  
+  _:node1 owl:unionOf _:node2 .
+  
+  _:node4 owl:unionOf _:node5 .
+  
+  _:node7 owl:unionOf _:node8 .
+  
+  _:node10 owl:unionOf _:node11 .
+  
+  _:node13 owl:unionOf _:node14 .
+  
+  _:node16 owl:unionOf _:node17 .
+  
+  _:node19 owl:unionOf _:node20 .
+  
+  ex:TT-1-source-dxf utt:bestandsReferentie "TT_1(1).dxf"^^xsd:anyURI .
+  
+  ex:TT-10-source-dxf utt:bestandsReferentie "TT_10(1).dxf"^^xsd:anyURI .
+  
+  ex:TT-10b-source-dxf utt:bestandsReferentie "TT_10b(1).dxf"^^xsd:anyURI .
+  
+  ex:TT-2-source-dxf utt:bestandsReferentie "TT_2(1).dxf"^^xsd:anyURI .
+  
+  ex:TT-5-source-dxf utt:bestandsReferentie "TT_5(1).dxf"^^xsd:anyURI .
+  
+  ex:TT-1 utt:bodemGeometrie ex:TT-1-geometry-58;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf;
+    utt:heeftWaarneming ex:TT-1-observation-5F, ex:TT-1-observation-68, ex:TT-1-observation-70,
+      ex:TT-1-observation-78, ex:TT-1-observation-81, ex:TT-1-observation-89, ex:TT-1-observation-91,
+      ex:TT-1-observation-99, ex:TT-1-observation-9E;
+    utt:sleufGeometrie ex:TT-1-geometry-50;
+    dcterms:identifier "TT_1" .
+  
+  ex:TT-10 utt:bodemGeometrie ex:TT-10-geometry-4A;
+    utt:heeftOndersteunendeData ex:TT-10-source-dxf;
+    utt:heeftWaarneming ex:TT-10-observation-59, ex:TT-10-observation-61, ex:TT-10-observation-69;
+    utt:sleufGeometrie ex:TT-10-geometry-42;
+    dcterms:identifier "TT_10" .
+  
+  ex:TT-10b utt:bodemGeometrie ex:TT-10b-geometry-4A;
+    utt:heeftOndersteunendeData ex:TT-10b-source-dxf;
+    utt:heeftWaarneming ex:TT-10b-observation-5A;
+    utt:sleufGeometrie ex:TT-10b-geometry-42;
+    dcterms:identifier "TT_10b" .
+  
+  ex:TT-2 utt:bodemGeometrie ex:TT-2-geometry-58;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf;
+    utt:heeftWaarneming ex:TT-2-observation-5F, ex:TT-2-observation-67, ex:TT-2-observation-70,
+      ex:TT-2-observation-78, ex:TT-2-observation-80;
+    utt:sleufGeometrie ex:TT-2-geometry-50;
+    dcterms:identifier "TT_2" .
+  
+  ex:TT-5 utt:bodemGeometrie ex:TT-5-geometry-4A;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf;
+    utt:heeftWaarneming ex:TT-5-observation-51, ex:TT-5-observation-5A, ex:TT-5-observation-62,
+      ex:TT-5-observation-6A, ex:TT-5-observation-72, ex:TT-5-observation-7A;
+    utt:sleufGeometrie ex:TT-5-geometry-42;
+    dcterms:identifier "TT_5" .
+  
+  ex:TT-1-observation-5F utt:heeftKenmerken ex:TT-1-characteristics-5F;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf;
+    utt:heeftPositie ex:TT-1-position-5F;
+    utt:waargenomenIn ex:TT-1;
+    dcterms:identifier "5F" .
+  
+  ex:TT-1-observation-68 utt:heeftKenmerken ex:TT-1-characteristics-68;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf;
+    utt:heeftPositie ex:TT-1-position-68;
+    utt:waargenomenIn ex:TT-1;
+    dcterms:identifier "68" .
+  
+  ex:TT-1-observation-70 utt:heeftKenmerken ex:TT-1-characteristics-70;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf;
+    utt:heeftPositie ex:TT-1-position-70;
+    utt:waargenomenIn ex:TT-1;
+    dcterms:identifier "70" .
+  
+  ex:TT-1-observation-78 utt:heeftKenmerken ex:TT-1-characteristics-78;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf;
+    utt:heeftPositie ex:TT-1-position-78;
+    utt:waargenomenIn ex:TT-1;
+    dcterms:identifier "78" .
+  
+  ex:TT-1-observation-81 utt:heeftKenmerken ex:TT-1-characteristics-81;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf;
+    utt:heeftPositie ex:TT-1-position-81;
+    utt:waargenomenIn ex:TT-1;
+    dcterms:identifier "81" .
+  
+  ex:TT-1-observation-89 utt:heeftKenmerken ex:TT-1-characteristics-89;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf;
+    utt:heeftPositie ex:TT-1-position-89;
+    utt:waargenomenIn ex:TT-1;
+    dcterms:identifier "89" .
+  
+  ex:TT-1-observation-91 utt:heeftKenmerken ex:TT-1-characteristics-91;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf;
+    utt:heeftPositie ex:TT-1-position-91;
+    utt:waargenomenIn ex:TT-1;
+    dcterms:identifier "91" .
+  
+  ex:TT-1-observation-99 utt:heeftKenmerken ex:TT-1-characteristics-99;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf;
+    utt:heeftPositie ex:TT-1-position-99;
+    utt:waargenomenIn ex:TT-1;
+    dcterms:identifier "99" .
+  
+  ex:TT-1-observation-9E utt:heeftKenmerken ex:TT-1-characteristics-9E;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf;
+    utt:heeftPositie ex:TT-1-position-9E;
+    utt:waargenomenIn ex:TT-1;
+    dcterms:identifier "9E" .
+  
+  ex:TT-10-observation-59 utt:heeftKenmerken ex:TT-10-characteristics-59;
+    utt:heeftOndersteunendeData ex:TT-10-source-dxf;
+    utt:heeftPositie ex:TT-10-position-59;
+    utt:waargenomenIn ex:TT-10;
+    dcterms:identifier "59" .
+  
+  ex:TT-10-observation-61 utt:heeftKenmerken ex:TT-10-characteristics-61;
+    utt:heeftOndersteunendeData ex:TT-10-source-dxf;
+    utt:heeftPositie ex:TT-10-position-61;
+    utt:waargenomenIn ex:TT-10;
+    dcterms:identifier "61" .
+  
+  ex:TT-10-observation-69 utt:heeftKenmerken ex:TT-10-characteristics-69;
+    utt:heeftOndersteunendeData ex:TT-10-source-dxf;
+    utt:heeftPositie ex:TT-10-position-69;
+    utt:waargenomenIn ex:TT-10;
+    dcterms:identifier "69" .
+  
+  ex:TT-10b-observation-5A utt:heeftKenmerken ex:TT-10b-characteristics-5A;
+    utt:heeftOndersteunendeData ex:TT-10b-source-dxf;
+    utt:heeftPositie ex:TT-10b-position-5A;
+    utt:waargenomenIn ex:TT-10b;
+    dcterms:identifier "5A" .
+  
+  ex:TT-2-observation-5F utt:heeftKenmerken ex:TT-2-characteristics-5F;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf;
+    utt:heeftPositie ex:TT-2-position-5F;
+    utt:waargenomenIn ex:TT-2;
+    dcterms:identifier "5F" .
+  
+  ex:TT-2-observation-67 utt:heeftKenmerken ex:TT-2-characteristics-67;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf;
+    utt:heeftPositie ex:TT-2-position-67;
+    utt:waargenomenIn ex:TT-2;
+    dcterms:identifier "67" .
+  
+  ex:TT-2-observation-70 utt:heeftKenmerken ex:TT-2-characteristics-70;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf;
+    utt:heeftPositie ex:TT-2-position-70;
+    utt:waargenomenIn ex:TT-2;
+    dcterms:identifier "70" .
+  
+  ex:TT-2-observation-78 utt:heeftKenmerken ex:TT-2-characteristics-78;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf;
+    utt:heeftPositie ex:TT-2-position-78;
+    utt:waargenomenIn ex:TT-2;
+    dcterms:identifier "78" .
+  
+  ex:TT-2-observation-80 utt:heeftKenmerken ex:TT-2-characteristics-80;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf;
+    utt:heeftPositie ex:TT-2-position-80;
+    utt:waargenomenIn ex:TT-2;
+    dcterms:identifier "80" .
+  
+  ex:TT-5-observation-51 utt:heeftKenmerken ex:TT-5-characteristics-51;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf;
+    utt:heeftPositie ex:TT-5-position-51;
+    utt:waargenomenIn ex:TT-5;
+    dcterms:identifier "51" .
+  
+  ex:TT-5-observation-5A utt:heeftKenmerken ex:TT-5-characteristics-5A;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf;
+    utt:heeftPositie ex:TT-5-position-5A;
+    utt:waargenomenIn ex:TT-5;
+    dcterms:identifier "5A" .
+  
+  ex:TT-5-observation-62 utt:heeftKenmerken ex:TT-5-characteristics-62;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf;
+    utt:heeftPositie ex:TT-5-position-62;
+    utt:waargenomenIn ex:TT-5;
+    dcterms:identifier "62" .
+  
+  ex:TT-5-observation-6A utt:heeftKenmerken ex:TT-5-characteristics-6A;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf;
+    utt:heeftPositie ex:TT-5-position-6A;
+    utt:waargenomenIn ex:TT-5;
+    dcterms:identifier "6A" .
+  
+  ex:TT-5-observation-72 utt:heeftKenmerken ex:TT-5-characteristics-72;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf;
+    utt:heeftPositie ex:TT-5-position-72;
+    utt:waargenomenIn ex:TT-5;
+    dcterms:identifier "72" .
+  
+  ex:TT-5-observation-7A utt:heeftKenmerken ex:TT-5-characteristics-7A;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf;
+    utt:heeftPositie ex:TT-5-position-7A;
+    utt:waargenomenIn ex:TT-5;
+    dcterms:identifier "7A" .
+  
+  ex:TT-1-position-5F utt:positieGeometrie ex:TT-1-geometry-5F .
+  
+  ex:TT-1-position-68 utt:positieGeometrie ex:TT-1-geometry-68 .
+  
+  ex:TT-1-position-70 utt:positieGeometrie ex:TT-1-geometry-70 .
+  
+  ex:TT-1-position-78 utt:positieGeometrie ex:TT-1-geometry-78 .
+  
+  ex:TT-1-position-81 utt:positieGeometrie ex:TT-1-geometry-81 .
+  
+  ex:TT-1-position-89 utt:positieGeometrie ex:TT-1-geometry-89 .
+  
+  ex:TT-1-position-91 utt:positieGeometrie ex:TT-1-geometry-91 .
+  
+  ex:TT-1-position-99 utt:positieGeometrie ex:TT-1-geometry-99 .
+  
+  ex:TT-1-position-9E utt:positieGeometrie ex:TT-1-geometry-9E .
+  
+  ex:TT-10-position-59 utt:positieGeometrie ex:TT-10-geometry-59 .
+  
+  ex:TT-10-position-61 utt:positieGeometrie ex:TT-10-geometry-61 .
+  
+  ex:TT-10-position-69 utt:positieGeometrie ex:TT-10-geometry-69 .
+  
+  ex:TT-10b-position-5A utt:positieGeometrie ex:TT-10b-geometry-5A .
+  
+  ex:TT-2-position-5F utt:positieGeometrie ex:TT-2-geometry-5F .
+  
+  ex:TT-2-position-67 utt:positieGeometrie ex:TT-2-geometry-67 .
+  
+  ex:TT-2-position-70 utt:positieGeometrie ex:TT-2-geometry-70 .
+  
+  ex:TT-2-position-78 utt:positieGeometrie ex:TT-2-geometry-78 .
+  
+  ex:TT-2-position-80 utt:positieGeometrie ex:TT-2-geometry-80 .
+  
+  ex:TT-5-position-51 utt:positieGeometrie ex:TT-5-geometry-51 .
+  
+  ex:TT-5-position-5A utt:positieGeometrie ex:TT-5-geometry-5A .
+  
+  ex:TT-5-position-62 utt:positieGeometrie ex:TT-5-geometry-62 .
+  
+  ex:TT-5-position-6A utt:positieGeometrie ex:TT-5-geometry-6A .
+  
+  ex:TT-5-position-72 utt:positieGeometrie ex:TT-5-geometry-72 .
+  
+  ex:TT-5-position-7A utt:positieGeometrie ex:TT-5-geometry-7A .
+  
+  ex:TT-1-characteristics-5F utt:typeAanduiding "Waterleiding";
+    utt:waargenomenDiameter 110.0 .
+  
+  ex:TT-1-characteristics-68 utt:typeAanduiding "Leiding LDG";
+    utt:waargenomenDiameter 110.0 .
+  
+  ex:TT-1-characteristics-70 utt:typeAanduiding "laagspanningskabel" .
+  
+  ex:TT-1-characteristics-78 utt:typeAanduiding "Rioolleiding";
+    utt:waargenomenDiameter 125.0 .
+  
+  ex:TT-1-characteristics-81 utt:typeAanduiding "kabel GV" .
+  
+  ex:TT-1-characteristics-89 utt:typeAanduiding "Kabel Telecom" .
+  
+  ex:TT-1-characteristics-91 utt:typeAanduiding "Kabel Cai" .
+  
+  ex:TT-1-characteristics-99 utt:typeAanduiding "Kabel Telecom" .
+  
+  ex:TT-1-characteristics-9E utt:typeAanduiding "Kabel Cai" .
+  
+  ex:TT-10-characteristics-59 utt:typeAanduiding "MB GV" .
+  
+  ex:TT-10-characteristics-61 utt:typeAanduiding "Kabel Telecom" .
+  
+  ex:TT-10-characteristics-69 utt:typeAanduiding "OV kabel" .
+  
+  ex:TT-10b-characteristics-5A utt:typeAanduiding "Kabel Telecom" .
+  
+  ex:TT-2-characteristics-5F utt:typeAanduiding "Rioolleiding";
+    utt:waargenomenDiameter 300.0 .
+  
+  ex:TT-2-characteristics-67 utt:typeAanduiding "Waterleiding";
+    utt:waargenomenDiameter 110.0 .
+  
+  ex:TT-2-characteristics-70 utt:typeAanduiding "Leiding LDG";
+    utt:waargenomenDiameter 110.0 .
+  
+  ex:TT-2-characteristics-78 utt:typeAanduiding "laagspanningskabel" .
+  
+  ex:TT-2-characteristics-80 utt:typeAanduiding "laagspanningskabel" .
+  
+  ex:TT-5-characteristics-51 utt:typeAanduiding "Waterleiding";
+    utt:waargenomenDiameter 110.0 .
+  
+  ex:TT-5-characteristics-5A utt:typeAanduiding "Leiding LDG";
+    utt:waargenomenDiameter 63.0 .
+  
+  ex:TT-5-characteristics-62 utt:typeAanduiding "kabel GV" .
+  
+  ex:TT-5-characteristics-6A utt:typeAanduiding "laagspanningskabel" .
+  
+  ex:TT-5-characteristics-72 utt:typeAanduiding "Kabel Telecom" .
+  
+  ex:TT-5-characteristics-7A utt:typeAanduiding "Kabel Cai" .
+  
+  ex:TT-1-measurepoint-A3 dcterms:identifier "A3" .
+  
+  ex:TT-1-measurepoint-A7 dcterms:identifier "A7" .
+  
+  ex:TT-1-measurepoint-AA dcterms:identifier "AA" .
+  
+  ex:TT-1-measurepoint-AD dcterms:identifier "AD" .
+  
+  ex:TT-1-measurepoint-B0 dcterms:identifier "B0" .
+  
+  ex:TT-1-measurepoint-B3 dcterms:identifier "B3" .
+  
+  ex:TT-1-measurepoint-B6 dcterms:identifier "B6" .
+  
+  ex:TT-1-measurepoint-B9 dcterms:identifier "B9" .
+  
+  ex:TT-1-measurepoint-BC dcterms:identifier "BC" .
+  
+  ex:TT-1-measurepoint-BF dcterms:identifier "BF" .
+  
+  ex:TT-1-measurepoint-C2 dcterms:identifier "C2" .
+  
+  ex:TT-1-measurepoint-C5 dcterms:identifier "C5" .
+  
+  ex:TT-1-measurepoint-C8 dcterms:identifier "C8" .
+  
+  ex:TT-1-measurepoint-CB dcterms:identifier "CB" .
+  
+  ex:TT-1-measurepoint-CE dcterms:identifier "CE" .
+  
+  ex:TT-1-measurepoint-D1 dcterms:identifier "D1" .
+  
+  ex:TT-1-measurepoint-D4 dcterms:identifier "D4" .
+  
+  ex:TT-1-measurepoint-D7 dcterms:identifier "D7" .
+  
+  ex:TT-1-measurepoint-DA dcterms:identifier "DA" .
+  
+  ex:TT-1-measurepoint-DD dcterms:identifier "DD" .
+  
+  ex:TT-1-measurepoint-E0 dcterms:identifier "E0" .
+  
+  ex:TT-1-measurepoint-E3 dcterms:identifier "E3" .
+  
+  ex:TT-1-measurepoint-E6 dcterms:identifier "E6" .
+  
+  ex:TT-1-measurepoint-E9 dcterms:identifier "E9" .
+  
+  ex:TT-1-measurepoint-EC dcterms:identifier "EC" .
+  
+  ex:TT-1-measurepoint-EF dcterms:identifier "EF" .
+  
+  ex:TT-1-measurepoint-F2 dcterms:identifier "F2" .
+  
+  ex:TT-10-measurepoint-7A dcterms:identifier "7A" .
+  
+  ex:TT-10-measurepoint-7E dcterms:identifier "7E" .
+  
+  ex:TT-10-measurepoint-81 dcterms:identifier "81" .
+  
+  ex:TT-10-measurepoint-84 dcterms:identifier "84" .
+  
+  ex:TT-10-measurepoint-87 dcterms:identifier "87" .
+  
+  ex:TT-10-measurepoint-8A dcterms:identifier "8A" .
+  
+  ex:TT-10-measurepoint-8D dcterms:identifier "8D" .
+  
+  ex:TT-10-measurepoint-90 dcterms:identifier "90" .
+  
+  ex:TT-10-measurepoint-93 dcterms:identifier "93" .
+  
+  ex:TT-10-measurepoint-96 dcterms:identifier "96" .
+  
+  ex:TT-10-measurepoint-99 dcterms:identifier "99" .
+  
+  ex:TT-10-measurepoint-9C dcterms:identifier "9C" .
+  
+  ex:TT-10-measurepoint-9F dcterms:identifier "9F" .
+  
+  ex:TT-10-measurepoint-A2 dcterms:identifier "A2" .
+  
+  ex:TT-10-measurepoint-A5 dcterms:identifier "A5" .
+  
+  ex:TT-10-measurepoint-A8 dcterms:identifier "A8" .
+  
+  ex:TT-10-measurepoint-AB dcterms:identifier "AB" .
+  
+  ex:TT-10-measurepoint-AE dcterms:identifier "AE" .
+  
+  ex:TT-10-measurepoint-B1 dcterms:identifier "B1" .
+  
+  ex:TT-10-measurepoint-B4 dcterms:identifier "B4" .
+  
+  ex:TT-10-measurepoint-B7 dcterms:identifier "B7" .
+  
+  ex:TT-10-measurepoint-BA dcterms:identifier "BA" .
+  
+  ex:TT-10-measurepoint-BD dcterms:identifier "BD" .
+  
+  ex:TT-10-measurepoint-C0 dcterms:identifier "C0" .
+  
+  ex:TT-10-measurepoint-C3 dcterms:identifier "C3" .
+  
+  ex:TT-10-measurepoint-C6 dcterms:identifier "C6" .
+  
+  ex:TT-10b-measurepoint-6B dcterms:identifier "6B" .
+  
+  ex:TT-10b-measurepoint-6F dcterms:identifier "6F" .
+  
+  ex:TT-10b-measurepoint-72 dcterms:identifier "72" .
+  
+  ex:TT-10b-measurepoint-75 dcterms:identifier "75" .
+  
+  ex:TT-10b-measurepoint-78 dcterms:identifier "78" .
+  
+  ex:TT-10b-measurepoint-7B dcterms:identifier "7B" .
+  
+  ex:TT-10b-measurepoint-7E dcterms:identifier "7E" .
+  
+  ex:TT-10b-measurepoint-81 dcterms:identifier "81" .
+  
+  ex:TT-10b-measurepoint-84 dcterms:identifier "84" .
+  
+  ex:TT-10b-measurepoint-87 dcterms:identifier "87" .
+  
+  ex:TT-10b-measurepoint-8A dcterms:identifier "8A" .
+  
+  ex:TT-10b-measurepoint-8D dcterms:identifier "8D" .
+  
+  ex:TT-10b-measurepoint-90 dcterms:identifier "90" .
+  
+  ex:TT-10b-measurepoint-93 dcterms:identifier "93" .
+  
+  ex:TT-10b-measurepoint-96 dcterms:identifier "96" .
+  
+  ex:TT-10b-measurepoint-99 dcterms:identifier "99" .
+  
+  ex:TT-10b-measurepoint-9C dcterms:identifier "9C" .
+  
+  ex:TT-10b-measurepoint-9F dcterms:identifier "9F" .
+  
+  ex:TT-10b-measurepoint-A2 dcterms:identifier "A2" .
+  
+  ex:TT-10b-measurepoint-A5 dcterms:identifier "A5" .
+  
+  ex:TT-10b-measurepoint-A8 dcterms:identifier "A8" .
+  
+  ex:TT-10b-measurepoint-AB dcterms:identifier "AB" .
+  
+  ex:TT-10b-measurepoint-AE dcterms:identifier "AE" .
+  
+  ex:TT-2-measurepoint-8F dcterms:identifier "8F" .
+  
+  ex:TT-2-measurepoint-93 dcterms:identifier "93" .
+  
+  ex:TT-2-measurepoint-96 dcterms:identifier "96" .
+  
+  ex:TT-2-measurepoint-99 dcterms:identifier "99" .
+  
+  ex:TT-2-measurepoint-9C dcterms:identifier "9C" .
+  
+  ex:TT-2-measurepoint-9F dcterms:identifier "9F" .
+  
+  ex:TT-2-measurepoint-A2 dcterms:identifier "A2" .
+  
+  ex:TT-2-measurepoint-A5 dcterms:identifier "A5" .
+  
+  ex:TT-2-measurepoint-A8 dcterms:identifier "A8" .
+  
+  ex:TT-2-measurepoint-AB dcterms:identifier "AB" .
+  
+  ex:TT-2-measurepoint-AE dcterms:identifier "AE" .
+  
+  ex:TT-2-measurepoint-B1 dcterms:identifier "B1" .
+  
+  ex:TT-2-measurepoint-B4 dcterms:identifier "B4" .
+  
+  ex:TT-2-measurepoint-B7 dcterms:identifier "B7" .
+  
+  ex:TT-2-measurepoint-BA dcterms:identifier "BA" .
+  
+  ex:TT-2-measurepoint-BD dcterms:identifier "BD" .
+  
+  ex:TT-2-measurepoint-C0 dcterms:identifier "C0" .
+  
+  ex:TT-2-measurepoint-C3 dcterms:identifier "C3" .
+  
+  ex:TT-2-measurepoint-C6 dcterms:identifier "C6" .
+  
+  ex:TT-2-measurepoint-C9 dcterms:identifier "C9" .
+  
+  ex:TT-2-measurepoint-CC dcterms:identifier "CC" .
+  
+  ex:TT-2-measurepoint-CF dcterms:identifier "CF" .
+  
+  ex:TT-2-measurepoint-D2 dcterms:identifier "D2" .
+  
+  ex:TT-5-measurepoint-92 dcterms:identifier "92" .
+  
+  ex:TT-5-measurepoint-96 dcterms:identifier "96" .
+  
+  ex:TT-5-measurepoint-99 dcterms:identifier "99" .
+  
+  ex:TT-5-measurepoint-9C dcterms:identifier "9C" .
+  
+  ex:TT-5-measurepoint-9F dcterms:identifier "9F" .
+  
+  ex:TT-5-measurepoint-A2 dcterms:identifier "A2" .
+  
+  ex:TT-5-measurepoint-A5 dcterms:identifier "A5" .
+  
+  ex:TT-5-measurepoint-A8 dcterms:identifier "A8" .
+  
+  ex:TT-5-measurepoint-AB dcterms:identifier "AB" .
+  
+  ex:TT-5-measurepoint-AE dcterms:identifier "AE" .
+  
+  ex:TT-5-measurepoint-B1 dcterms:identifier "B1" .
+  
+  ex:TT-5-measurepoint-B4 dcterms:identifier "B4" .
+  
+  ex:TT-5-measurepoint-B7 dcterms:identifier "B7" .
+  
+  ex:TT-5-measurepoint-BA dcterms:identifier "BA" .
+  
+  ex:TT-5-measurepoint-BD dcterms:identifier "BD" .
+  
+  ex:TT-5-measurepoint-C0 dcterms:identifier "C0" .
+  
+  ex:TT-5-measurepoint-C3 dcterms:identifier "C3" .
+  
+  ex:TT-5-measurepoint-C6 dcterms:identifier "C6" .
+  
+  ex:TT-5-measurepoint-C9 dcterms:identifier "C9" .
+  
+  ex:TT-5-measurepoint-CC dcterms:identifier "CC" .
+  
+  ex:TT-5-measurepoint-CF dcterms:identifier "CF" .
+  
+  ex:TT-5-measurepoint-D2 dcterms:identifier "D2" .
+  
+  ex:TT-5-measurepoint-D5 dcterms:identifier "D5" .
+  
+  ex:TT-5-measurepoint-D8 dcterms:identifier "D8" .
+  
+  ex:TT-5-measurepoint-DB dcterms:identifier "DB" .
+  
+  ex:TT-5-measurepoint-DE dcterms:identifier "DE" .
+  
+  ex:TT-5-measurepoint-E1 dcterms:identifier "E1" .
+  
+  ex:TT-5-measurepoint-E4 dcterms:identifier "E4" .
+  
+  ex:TT-5-measurepoint-E7 dcterms:identifier "E7" .
+  
+  ex:TT-1-geometry-50 dcterms:identifier "DXF handle 50" .
+  
+  ex:TT-1-geometry-58 dcterms:identifier "DXF handle 58" .
+  
+  ex:TT-1-geometry-5F dcterms:identifier "DXF handle 5F" .
+  
+  ex:TT-1-geometry-68 dcterms:identifier "DXF handle 68" .
+  
+  ex:TT-1-geometry-70 dcterms:identifier "DXF handle 70" .
+  
+  ex:TT-1-geometry-78 dcterms:identifier "DXF handle 78" .
+  
+  ex:TT-1-geometry-81 dcterms:identifier "DXF handle 81" .
+  
+  ex:TT-1-geometry-89 dcterms:identifier "DXF handle 89" .
+  
+  ex:TT-1-geometry-91 dcterms:identifier "DXF handle 91" .
+  
+  ex:TT-1-geometry-99 dcterms:identifier "DXF handle 99" .
+  
+  ex:TT-1-geometry-9E dcterms:identifier "DXF handle 9E" .
+  
+  ex:TT-10-geometry-42 dcterms:identifier "DXF handle 42" .
+  
+  ex:TT-10-geometry-4A dcterms:identifier "DXF handle 4A" .
+  
+  ex:TT-10-geometry-59 dcterms:identifier "DXF handle 59" .
+  
+  ex:TT-10-geometry-61 dcterms:identifier "DXF handle 61" .
+  
+  ex:TT-10-geometry-69 dcterms:identifier "DXF handle 69" .
+  
+  ex:TT-10b-geometry-4A dcterms:identifier "DXF handle 4A" .
+  
+  ex:TT-10b-geometry-42 dcterms:identifier "DXF handle 42" .
+  
+  ex:TT-10b-geometry-5A dcterms:identifier "DXF handle 5A" .
+  
+  ex:TT-2-geometry-50 dcterms:identifier "DXF handle 50" .
+  
+  ex:TT-2-geometry-58 dcterms:identifier "DXF handle 58" .
+  
+  ex:TT-2-geometry-5F dcterms:identifier "DXF handle 5F" .
+  
+  ex:TT-2-geometry-67 dcterms:identifier "DXF handle 67" .
+  
+  ex:TT-2-geometry-70 dcterms:identifier "DXF handle 70" .
+  
+  ex:TT-2-geometry-78 dcterms:identifier "DXF handle 78" .
+  
+  ex:TT-2-geometry-80 dcterms:identifier "DXF handle 80" .
+  
+  ex:TT-5-geometry-42 dcterms:identifier "DXF handle 42" .
+  
+  ex:TT-5-geometry-4A dcterms:identifier "DXF handle 4A" .
+  
+  ex:TT-5-geometry-51 dcterms:identifier "DXF handle 51" .
+  
+  ex:TT-5-geometry-5A dcterms:identifier "DXF handle 5A" .
+  
+  ex:TT-5-geometry-62 dcterms:identifier "DXF handle 62" .
+  
+  ex:TT-5-geometry-6A dcterms:identifier "DXF handle 6A" .
+  
+  ex:TT-5-geometry-72 dcterms:identifier "DXF handle 72" .
+  
+  ex:TT-5-geometry-7A dcterms:identifier "DXF handle 7A" .
+  
+  utt:WaarnemingMinimumShape sh:targetClass utt:Waarneming;
+    sh:or _:node22 .
+  
+  utt:GroundwaterTimeShape sh:targetClass utt:GrondCondities;
+    sh:property _:node29 .
+  
+  utt:GroundwaterLevelShape sh:targetClass utt:GrondCondities;
+    sh:property _:node30 .
+  
+  utt:ObservedColourShape sh:targetClass utt:WaargenomenKenmerken;
+    sh:property _:node31 .
+  
+  utt:SourceRoleShape sh:targetClass utt:OndersteunendeData;
+    sh:property _:node32 .
+  
+  _:node23 sh:property _:node24 .
+  
+  _:node26 sh:property _:node27 .
+  
+  _:node24 sh:path utt:waargenomenIn;
+    sh:minCount 1;
+    sh:class utt:Proefsleuf .
+  
+  _:node27 sh:path _:node28;
+    sh:minCount 1;
+    sh:class utt:Proefsleuf .
+  
+  _:node29 sh:path utt:grondwaterOpnameDatum;
+    sh:datatype xsd:date;
+    sh:maxCount 1 .
+  
+  _:node30 sh:path utt:grondwaterNiveau;
+    sh:datatype xsd:decimal .
+  
+  _:node31 sh:path utt:waargenomenKleur;
+    sh:datatype xsd:string .
+  
+  _:node32 sh:path utt:heeftBronRol;
+    sh:class utt:BronRol;
+    sh:maxCount 1 .
+  
+  _:node28 sh:inversePath utt:heeftWaarneming .
+}
