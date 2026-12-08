@@ -1,0 +1,1365 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <https://w3id.org/utt/example/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:TT-1-measurepoint-A3 a utt:Meetpunt ;
+    dcterms:identifier "A3" .
+
+ex:TT-1-measurepoint-A7 a utt:Meetpunt ;
+    dcterms:identifier "A7" .
+
+ex:TT-1-measurepoint-AA a utt:Meetpunt ;
+    dcterms:identifier "AA" .
+
+ex:TT-1-measurepoint-AD a utt:Meetpunt ;
+    dcterms:identifier "AD" .
+
+ex:TT-1-measurepoint-B0 a utt:Meetpunt ;
+    dcterms:identifier "B0" .
+
+ex:TT-1-measurepoint-B3 a utt:Meetpunt ;
+    dcterms:identifier "B3" .
+
+ex:TT-1-measurepoint-B6 a utt:Meetpunt ;
+    dcterms:identifier "B6" .
+
+ex:TT-1-measurepoint-B9 a utt:Meetpunt ;
+    dcterms:identifier "B9" .
+
+ex:TT-1-measurepoint-BC a utt:Meetpunt ;
+    dcterms:identifier "BC" .
+
+ex:TT-1-measurepoint-BF a utt:Meetpunt ;
+    dcterms:identifier "BF" .
+
+ex:TT-1-measurepoint-C2 a utt:Meetpunt ;
+    dcterms:identifier "C2" .
+
+ex:TT-1-measurepoint-C5 a utt:Meetpunt ;
+    dcterms:identifier "C5" .
+
+ex:TT-1-measurepoint-C8 a utt:Meetpunt ;
+    dcterms:identifier "C8" .
+
+ex:TT-1-measurepoint-CB a utt:Meetpunt ;
+    dcterms:identifier "CB" .
+
+ex:TT-1-measurepoint-CE a utt:Meetpunt ;
+    dcterms:identifier "CE" .
+
+ex:TT-1-measurepoint-D1 a utt:Meetpunt ;
+    dcterms:identifier "D1" .
+
+ex:TT-1-measurepoint-D4 a utt:Meetpunt ;
+    dcterms:identifier "D4" .
+
+ex:TT-1-measurepoint-D7 a utt:Meetpunt ;
+    dcterms:identifier "D7" .
+
+ex:TT-1-measurepoint-DA a utt:Meetpunt ;
+    dcterms:identifier "DA" .
+
+ex:TT-1-measurepoint-DD a utt:Meetpunt ;
+    dcterms:identifier "DD" .
+
+ex:TT-1-measurepoint-E0 a utt:Meetpunt ;
+    dcterms:identifier "E0" .
+
+ex:TT-1-measurepoint-E3 a utt:Meetpunt ;
+    dcterms:identifier "E3" .
+
+ex:TT-1-measurepoint-E6 a utt:Meetpunt ;
+    dcterms:identifier "E6" .
+
+ex:TT-1-measurepoint-E9 a utt:Meetpunt ;
+    dcterms:identifier "E9" .
+
+ex:TT-1-measurepoint-EC a utt:Meetpunt ;
+    dcterms:identifier "EC" .
+
+ex:TT-1-measurepoint-EF a utt:Meetpunt ;
+    dcterms:identifier "EF" .
+
+ex:TT-1-measurepoint-F2 a utt:Meetpunt ;
+    dcterms:identifier "F2" .
+
+ex:TT-1-point-geometry-A3 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204187.0373 504303.8287 1.666)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-A7 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.3546 504304.7759 1.849)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-AA a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204190.275 504301.8388 1.634)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-AD a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.0881 504300.8549 1.647)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-B0 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.8875 504301.8062 0.034)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-B3 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.4678 504301.4807 0.02)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-B6 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204187.7259 504303.9386 0.04)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-B9 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.2174 504304.2531 0.017)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-BC a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.5466 504302.1315 0.3)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-BF a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.2151 504301.9103 0.27)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-C2 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.3959 504302.3364 0.42)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-C5 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.0657 504302.089 0.48)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-C8 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204189.1641 504302.6055 0.55)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-CB a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.839 504302.3763 0.53)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-CE a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.9608 504302.933 0.52)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-D1 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.8445 504302.9722 0.5)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-D4 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.574 504302.7803 0.56)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-D7 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.7712 504303.2163 0.9)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-DA a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.3953 504302.9583 0.91)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-DD a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.5112 504303.6566 0.57)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-E0 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.0634 504303.4232 0.62)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-E3 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.4264 504303.7842 0.88)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-E6 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.0085 504303.5076 0.93)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-E9 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.3034 504303.9206 0.86)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-EC a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204187.9108 504303.6783 0.85)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-EF a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204188.1744 504304.0152 0.72)"^^geo:wktLiteral .
+
+ex:TT-1-point-geometry-F2 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204187.8565 504303.828 0.67)"^^geo:wktLiteral .
+
+ex:TT-10-measurepoint-7A a utt:Meetpunt ;
+    dcterms:identifier "7A" .
+
+ex:TT-10-measurepoint-7E a utt:Meetpunt ;
+    dcterms:identifier "7E" .
+
+ex:TT-10-measurepoint-81 a utt:Meetpunt ;
+    dcterms:identifier "81" .
+
+ex:TT-10-measurepoint-84 a utt:Meetpunt ;
+    dcterms:identifier "84" .
+
+ex:TT-10-measurepoint-87 a utt:Meetpunt ;
+    dcterms:identifier "87" .
+
+ex:TT-10-measurepoint-8A a utt:Meetpunt ;
+    dcterms:identifier "8A" .
+
+ex:TT-10-measurepoint-8D a utt:Meetpunt ;
+    dcterms:identifier "8D" .
+
+ex:TT-10-measurepoint-90 a utt:Meetpunt ;
+    dcterms:identifier "90" .
+
+ex:TT-10-measurepoint-93 a utt:Meetpunt ;
+    dcterms:identifier "93" .
+
+ex:TT-10-measurepoint-96 a utt:Meetpunt ;
+    dcterms:identifier "96" .
+
+ex:TT-10-measurepoint-99 a utt:Meetpunt ;
+    dcterms:identifier "99" .
+
+ex:TT-10-measurepoint-9C a utt:Meetpunt ;
+    dcterms:identifier "9C" .
+
+ex:TT-10-measurepoint-9F a utt:Meetpunt ;
+    dcterms:identifier "9F" .
+
+ex:TT-10-measurepoint-A2 a utt:Meetpunt ;
+    dcterms:identifier "A2" .
+
+ex:TT-10-measurepoint-A5 a utt:Meetpunt ;
+    dcterms:identifier "A5" .
+
+ex:TT-10-measurepoint-A8 a utt:Meetpunt ;
+    dcterms:identifier "A8" .
+
+ex:TT-10-measurepoint-AB a utt:Meetpunt ;
+    dcterms:identifier "AB" .
+
+ex:TT-10-measurepoint-AE a utt:Meetpunt ;
+    dcterms:identifier "AE" .
+
+ex:TT-10-measurepoint-B1 a utt:Meetpunt ;
+    dcterms:identifier "B1" .
+
+ex:TT-10-measurepoint-B4 a utt:Meetpunt ;
+    dcterms:identifier "B4" .
+
+ex:TT-10-measurepoint-B7 a utt:Meetpunt ;
+    dcterms:identifier "B7" .
+
+ex:TT-10-measurepoint-BA a utt:Meetpunt ;
+    dcterms:identifier "BA" .
+
+ex:TT-10-measurepoint-BD a utt:Meetpunt ;
+    dcterms:identifier "BD" .
+
+ex:TT-10-measurepoint-C0 a utt:Meetpunt ;
+    dcterms:identifier "C0" .
+
+ex:TT-10-measurepoint-C3 a utt:Meetpunt ;
+    dcterms:identifier "C3" .
+
+ex:TT-10-measurepoint-C6 a utt:Meetpunt ;
+    dcterms:identifier "C6" .
+
+ex:TT-10-point-geometry-7A a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.1169 469908.477 34.525)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-7E a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.7711 469912.0009 34.563)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-81 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.7751 469912.6474 34.56)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-84 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256732.1362 469909.1306 34.544)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-87 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.6188 469912.0764 34.569)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-8A a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.8826 469911.6511 33.544)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-8D a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.2764 469911.0684 33.557)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-90 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.1753 469909.7314 33.505)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-93 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.3225 469909.5035 34.24)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-96 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.547 469909.2883 34.534)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-99 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.1029 469909.0074 34.532)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-9C a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.0396 469909.2816 34.266)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-9F a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.8422 469909.6119 33.478)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-A2 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.0749 469910.7601 33.565)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-A5 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.56 469911.5139 33.574)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-A8 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.2312 469911.8034 34.572)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-AB a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.1952 469911.2657 33.9)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-AE a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.8295 469911.079 33.86)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-B1 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.2439 469911.225 34.09)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-B4 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.6419 469911.37 34.15)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-B7 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.709 469909.8052 33.62)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-BA a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.9803 469909.9734 33.64)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-BD a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256732.7889 469973.2906 33.991)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-C0 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256737.6399 469976.2785 33.973)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-C3 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256738.1724 469976.6525 33.802)"^^geo:wktLiteral .
+
+ex:TT-10-point-geometry-C6 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256742.242 469979.2143 33.906)"^^geo:wktLiteral .
+
+ex:TT-10b-measurepoint-6B a utt:Meetpunt ;
+    dcterms:identifier "6B" .
+
+ex:TT-10b-measurepoint-6F a utt:Meetpunt ;
+    dcterms:identifier "6F" .
+
+ex:TT-10b-measurepoint-72 a utt:Meetpunt ;
+    dcterms:identifier "72" .
+
+ex:TT-10b-measurepoint-75 a utt:Meetpunt ;
+    dcterms:identifier "75" .
+
+ex:TT-10b-measurepoint-78 a utt:Meetpunt ;
+    dcterms:identifier "78" .
+
+ex:TT-10b-measurepoint-7B a utt:Meetpunt ;
+    dcterms:identifier "7B" .
+
+ex:TT-10b-measurepoint-7E a utt:Meetpunt ;
+    dcterms:identifier "7E" .
+
+ex:TT-10b-measurepoint-81 a utt:Meetpunt ;
+    dcterms:identifier "81" .
+
+ex:TT-10b-measurepoint-84 a utt:Meetpunt ;
+    dcterms:identifier "84" .
+
+ex:TT-10b-measurepoint-87 a utt:Meetpunt ;
+    dcterms:identifier "87" .
+
+ex:TT-10b-measurepoint-8A a utt:Meetpunt ;
+    dcterms:identifier "8A" .
+
+ex:TT-10b-measurepoint-8D a utt:Meetpunt ;
+    dcterms:identifier "8D" .
+
+ex:TT-10b-measurepoint-90 a utt:Meetpunt ;
+    dcterms:identifier "90" .
+
+ex:TT-10b-measurepoint-93 a utt:Meetpunt ;
+    dcterms:identifier "93" .
+
+ex:TT-10b-measurepoint-96 a utt:Meetpunt ;
+    dcterms:identifier "96" .
+
+ex:TT-10b-measurepoint-99 a utt:Meetpunt ;
+    dcterms:identifier "99" .
+
+ex:TT-10b-measurepoint-9C a utt:Meetpunt ;
+    dcterms:identifier "9C" .
+
+ex:TT-10b-measurepoint-9F a utt:Meetpunt ;
+    dcterms:identifier "9F" .
+
+ex:TT-10b-measurepoint-A2 a utt:Meetpunt ;
+    dcterms:identifier "A2" .
+
+ex:TT-10b-measurepoint-A5 a utt:Meetpunt ;
+    dcterms:identifier "A5" .
+
+ex:TT-10b-measurepoint-A8 a utt:Meetpunt ;
+    dcterms:identifier "A8" .
+
+ex:TT-10b-measurepoint-AB a utt:Meetpunt ;
+    dcterms:identifier "AB" .
+
+ex:TT-10b-measurepoint-AE a utt:Meetpunt ;
+    dcterms:identifier "AE" .
+
+ex:TT-10b-point-geometry-6B a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.8078 469910.7508 34.531)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-6F a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.9372 469908.554 34.571)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-72 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.1698 469909.6943 34.591)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-75 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.2355 469911.6126 34.517)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-78 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.5503 469909.4485 34.588)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-7B a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.7139 469909.4865 34.38)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-7E a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.0624 469909.6677 33.638)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-81 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.5201 469909.9942 33.597)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-84 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.7208 469910.8553 33.635)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-87 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.0318 469911.0796 33.779)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-8A a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.3176 469911.3059 34.535)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-8D a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.5225 469910.9311 34.501)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-90 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256731.1331 469910.7141 33.732)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-93 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256730.8159 469910.5034 33.598)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-96 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.7676 469909.7726 33.615)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-99 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.0129 469909.2388 33.734)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-9C a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256728.7951 469908.9711 34.531)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-9F a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.176 469909.3205 34.05)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-A2 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256729.0417 469909.5314 33.76)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-A5 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256732.7889 469973.2906 33.991)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-A8 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256737.6399 469976.2785 33.973)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-AB a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256738.1724 469976.6525 33.802)"^^geo:wktLiteral .
+
+ex:TT-10b-point-geometry-AE a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256742.242 469979.2143 33.906)"^^geo:wktLiteral .
+
+ex:TT-2-measurepoint-8F a utt:Meetpunt ;
+    dcterms:identifier "8F" .
+
+ex:TT-2-measurepoint-93 a utt:Meetpunt ;
+    dcterms:identifier "93" .
+
+ex:TT-2-measurepoint-96 a utt:Meetpunt ;
+    dcterms:identifier "96" .
+
+ex:TT-2-measurepoint-99 a utt:Meetpunt ;
+    dcterms:identifier "99" .
+
+ex:TT-2-measurepoint-9C a utt:Meetpunt ;
+    dcterms:identifier "9C" .
+
+ex:TT-2-measurepoint-9F a utt:Meetpunt ;
+    dcterms:identifier "9F" .
+
+ex:TT-2-measurepoint-A2 a utt:Meetpunt ;
+    dcterms:identifier "A2" .
+
+ex:TT-2-measurepoint-A5 a utt:Meetpunt ;
+    dcterms:identifier "A5" .
+
+ex:TT-2-measurepoint-A8 a utt:Meetpunt ;
+    dcterms:identifier "A8" .
+
+ex:TT-2-measurepoint-AB a utt:Meetpunt ;
+    dcterms:identifier "AB" .
+
+ex:TT-2-measurepoint-AE a utt:Meetpunt ;
+    dcterms:identifier "AE" .
+
+ex:TT-2-measurepoint-B1 a utt:Meetpunt ;
+    dcterms:identifier "B1" .
+
+ex:TT-2-measurepoint-B4 a utt:Meetpunt ;
+    dcterms:identifier "B4" .
+
+ex:TT-2-measurepoint-B7 a utt:Meetpunt ;
+    dcterms:identifier "B7" .
+
+ex:TT-2-measurepoint-BA a utt:Meetpunt ;
+    dcterms:identifier "BA" .
+
+ex:TT-2-measurepoint-BD a utt:Meetpunt ;
+    dcterms:identifier "BD" .
+
+ex:TT-2-measurepoint-C0 a utt:Meetpunt ;
+    dcterms:identifier "C0" .
+
+ex:TT-2-measurepoint-C3 a utt:Meetpunt ;
+    dcterms:identifier "C3" .
+
+ex:TT-2-measurepoint-C6 a utt:Meetpunt ;
+    dcterms:identifier "C6" .
+
+ex:TT-2-measurepoint-C9 a utt:Meetpunt ;
+    dcterms:identifier "C9" .
+
+ex:TT-2-measurepoint-CC a utt:Meetpunt ;
+    dcterms:identifier "CC" .
+
+ex:TT-2-measurepoint-CF a utt:Meetpunt ;
+    dcterms:identifier "CF" .
+
+ex:TT-2-measurepoint-D2 a utt:Meetpunt ;
+    dcterms:identifier "D2" .
+
+ex:TT-2-point-geometry-8F a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204210.6693 504262.3449 1.315)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-93 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204210.4211 504263.4278 1.257)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-96 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204214.0847 504264.2202 1.27)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-99 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204214.3676 504263.0886 1.286)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-9C a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.8013 504263.9231 0.069)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-9F a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.9395 504263.4105 0.079)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-A2 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204211.1438 504262.7266 0.119)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-A5 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204210.9993 504263.2448 0.02)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-A8 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204211.4888 504262.8991 0.31)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-AB a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204211.3877 504263.2276 0.29)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-AE a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204212.9346 504263.2402 0.28)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-B1 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204212.8483 504263.6082 0.28)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-B4 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.2853 504263.3197 0.42)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-B7 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.2129 504263.705 0.43)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-BA a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.3939 504263.3583 0.44)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-BD a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.3207 504263.7096 0.45)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-C0 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.693 504263.4251 0.62)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-C3 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204213.5586 504263.7958 0.59)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-C6 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204310.4388 504267.9373 0.477)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-C9 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204314.0336 504268.6935 0.492)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-CC a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204153.2637 504186.9639 0.432)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-CF a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204153.2648 504186.9656 0.424)"^^geo:wktLiteral .
+
+ex:TT-2-point-geometry-D2 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (204154.6168 504179.1977 0.444)"^^geo:wktLiteral .
+
+ex:TT-5-measurepoint-92 a utt:Meetpunt ;
+    dcterms:identifier "92" .
+
+ex:TT-5-measurepoint-96 a utt:Meetpunt ;
+    dcterms:identifier "96" .
+
+ex:TT-5-measurepoint-99 a utt:Meetpunt ;
+    dcterms:identifier "99" .
+
+ex:TT-5-measurepoint-9C a utt:Meetpunt ;
+    dcterms:identifier "9C" .
+
+ex:TT-5-measurepoint-9F a utt:Meetpunt ;
+    dcterms:identifier "9F" .
+
+ex:TT-5-measurepoint-A2 a utt:Meetpunt ;
+    dcterms:identifier "A2" .
+
+ex:TT-5-measurepoint-A5 a utt:Meetpunt ;
+    dcterms:identifier "A5" .
+
+ex:TT-5-measurepoint-A8 a utt:Meetpunt ;
+    dcterms:identifier "A8" .
+
+ex:TT-5-measurepoint-AB a utt:Meetpunt ;
+    dcterms:identifier "AB" .
+
+ex:TT-5-measurepoint-AE a utt:Meetpunt ;
+    dcterms:identifier "AE" .
+
+ex:TT-5-measurepoint-B1 a utt:Meetpunt ;
+    dcterms:identifier "B1" .
+
+ex:TT-5-measurepoint-B4 a utt:Meetpunt ;
+    dcterms:identifier "B4" .
+
+ex:TT-5-measurepoint-B7 a utt:Meetpunt ;
+    dcterms:identifier "B7" .
+
+ex:TT-5-measurepoint-BA a utt:Meetpunt ;
+    dcterms:identifier "BA" .
+
+ex:TT-5-measurepoint-BD a utt:Meetpunt ;
+    dcterms:identifier "BD" .
+
+ex:TT-5-measurepoint-C0 a utt:Meetpunt ;
+    dcterms:identifier "C0" .
+
+ex:TT-5-measurepoint-C3 a utt:Meetpunt ;
+    dcterms:identifier "C3" .
+
+ex:TT-5-measurepoint-C6 a utt:Meetpunt ;
+    dcterms:identifier "C6" .
+
+ex:TT-5-measurepoint-C9 a utt:Meetpunt ;
+    dcterms:identifier "C9" .
+
+ex:TT-5-measurepoint-CC a utt:Meetpunt ;
+    dcterms:identifier "CC" .
+
+ex:TT-5-measurepoint-CF a utt:Meetpunt ;
+    dcterms:identifier "CF" .
+
+ex:TT-5-measurepoint-D2 a utt:Meetpunt ;
+    dcterms:identifier "D2" .
+
+ex:TT-5-measurepoint-D5 a utt:Meetpunt ;
+    dcterms:identifier "D5" .
+
+ex:TT-5-measurepoint-D8 a utt:Meetpunt ;
+    dcterms:identifier "D8" .
+
+ex:TT-5-measurepoint-DB a utt:Meetpunt ;
+    dcterms:identifier "DB" .
+
+ex:TT-5-measurepoint-DE a utt:Meetpunt ;
+    dcterms:identifier "DE" .
+
+ex:TT-5-measurepoint-E1 a utt:Meetpunt ;
+    dcterms:identifier "E1" .
+
+ex:TT-5-measurepoint-E4 a utt:Meetpunt ;
+    dcterms:identifier "E4" .
+
+ex:TT-5-measurepoint-E7 a utt:Meetpunt ;
+    dcterms:identifier "E7" .
+
+ex:TT-5-point-geometry-92 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256696.4327 469962.5605 34.414)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-96 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.7581 469960.7664 34.43)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-99 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.2728 469961.5616 34.434)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-9C a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.847 469963.3753 34.398)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-9F a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.5495 469961.468 33.615)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-A2 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.7635 469962.918 33.45)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-A5 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.9998 469962.5813 33.416)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-A8 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.8406 469961.1006 33.618)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-AB a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.2215 469962.1951 33.43)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-AE a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.2311 469962.3836 33.43)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-B1 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.9209 469961.9737 33.48)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-B4 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.9314 469962.1985 33.48)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-B7 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.5595 469961.7044 33.91)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-BA a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.3894 469961.9279 33.89)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-BD a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.2639 469961.4983 33.84)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-C0 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.0984 469961.7182 33.84)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-C3 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256694.1113 469961.3605 33.84)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-C6 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.9232 469961.6085 33.83)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-C9 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.8967 469961.2578 33.89)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-CC a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256693.7172 469961.4465 33.84)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-CF a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.4623 469962.3922 33.47)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-D2 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256695.4301 469962.4864 33.46)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-D5 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256732.7889 469973.2906 33.991)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-D8 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256737.6399 469976.2785 33.973)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-DB a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256738.1724 469976.6525 33.802)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-DE a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256742.242 469979.2143 33.906)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-E1 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256781.4309 470005.4242 34.053)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-E4 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256786.5691 470008.817 34.055)"^^geo:wktLiteral .
+
+ex:TT-5-point-geometry-E7 a geo:Geometry ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POINT Z (256790.8537 470011.5636 34.104)"^^geo:wktLiteral .
+
+<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> rdfs:label "Coordinate system not explicitly specified in source DXF; verify before spatial analysis"@en .
+
+ex:TT-1-characteristics-5F a utt:WaargenomenKenmerken ;
+    rdfs:label "∅110 PVC"@nl ;
+    utt:typeAanduiding "Waterleiding" ;
+    utt:waargenomenDiameter 110.0 .
+
+ex:TT-1-characteristics-68 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅110 PVC"@nl ;
+    utt:typeAanduiding "Leiding LDG" ;
+    utt:waargenomenDiameter 110.0 .
+
+ex:TT-1-characteristics-70 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend Onbekend"@nl ;
+    utt:typeAanduiding "laagspanningskabel" .
+
+ex:TT-1-characteristics-78 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅125 PVC"@nl ;
+    utt:typeAanduiding "Rioolleiding" ;
+    utt:waargenomenDiameter 125.0 .
+
+ex:TT-1-characteristics-81 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend Onbekend"@nl ;
+    utt:typeAanduiding "kabel GV" .
+
+ex:TT-1-characteristics-89 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend Onbekend"@nl ;
+    utt:typeAanduiding "Kabel Telecom" .
+
+ex:TT-1-characteristics-91 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend COAX"@nl ;
+    utt:typeAanduiding "Kabel Cai" .
+
+ex:TT-1-characteristics-99 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend Onbekend"@nl ;
+    utt:typeAanduiding "Kabel Telecom" .
+
+ex:TT-1-characteristics-9E a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend COAX"@nl ;
+    utt:typeAanduiding "Kabel Cai" .
+
+ex:TT-1-geometry-50 a geo:Geometry ;
+    dcterms:identifier "DXF handle 50" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204187.0373 504303.8287 1.666, 204188.3546 504304.7759 1.849, 204190.275 504301.8388 1.634, 204189.0881 504300.8549 1.647, 204187.0373 504303.8287 1.666))"^^geo:wktLiteral .
+
+ex:TT-1-geometry-58 a geo:Geometry ;
+    dcterms:identifier "DXF handle 58" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204189.8875 504301.8062 0.034, 204189.4678 504301.4807 0.02, 204187.7259 504303.9386 0.04, 204188.2174 504304.2531 0.017, 204189.8875 504301.8062 0.034))"^^geo:wktLiteral .
+
+ex:TT-1-geometry-5F a geo:Geometry ;
+    dcterms:identifier "DXF handle 5F" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204189.5466 504302.1315 0.3, 204189.2151 504301.9103 0.27)"^^geo:wktLiteral .
+
+ex:TT-1-geometry-68 a geo:Geometry ;
+    dcterms:identifier "DXF handle 68" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204189.3959 504302.3364 0.42, 204189.0657 504302.089 0.48)"^^geo:wktLiteral .
+
+ex:TT-1-geometry-70 a geo:Geometry ;
+    dcterms:identifier "DXF handle 70" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204189.1641 504302.6055 0.55, 204188.839 504302.3763 0.53)"^^geo:wktLiteral .
+
+ex:TT-1-geometry-78 a geo:Geometry ;
+    dcterms:identifier "DXF handle 78" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.9608 504302.933 0.52, 204188.8445 504302.9722 0.5, 204188.574 504302.7803 0.56)"^^geo:wktLiteral .
+
+ex:TT-1-geometry-81 a geo:Geometry ;
+    dcterms:identifier "DXF handle 81" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.7712 504303.2163 0.9, 204188.3953 504302.9583 0.91)"^^geo:wktLiteral .
+
+ex:TT-1-geometry-89 a geo:Geometry ;
+    dcterms:identifier "DXF handle 89" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.5112 504303.6566 0.57, 204188.0634 504303.4232 0.62)"^^geo:wktLiteral .
+
+ex:TT-1-geometry-91 a geo:Geometry ;
+    dcterms:identifier "DXF handle 91" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.4264 504303.7842 0.88, 204188.0085 504303.5076 0.93)"^^geo:wktLiteral .
+
+ex:TT-1-geometry-99 a geo:Geometry ;
+    dcterms:identifier "DXF handle 99" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.3034 504303.9206 0.86, 204187.9108 504303.6783 0.85)"^^geo:wktLiteral .
+
+ex:TT-1-geometry-9E a geo:Geometry ;
+    dcterms:identifier "DXF handle 9E" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204188.1744 504304.0152 0.72, 204187.8565 504303.828 0.67)"^^geo:wktLiteral .
+
+ex:TT-1-observation-5F a utt:Waarneming ;
+    rdfs:label "TT_1: Waterleiding / DXF 5F" ;
+    dcterms:identifier "5F" ;
+    utt:heeftKenmerken ex:TT-1-characteristics-5F ;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf ;
+    utt:heeftPositie ex:TT-1-position-5F ;
+    utt:waargenomenIn ex:TT-1 .
+
+ex:TT-1-observation-68 a utt:Waarneming ;
+    rdfs:label "TT_1: Leiding LDG / DXF 68" ;
+    dcterms:identifier "68" ;
+    utt:heeftKenmerken ex:TT-1-characteristics-68 ;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf ;
+    utt:heeftPositie ex:TT-1-position-68 ;
+    utt:waargenomenIn ex:TT-1 .
+
+ex:TT-1-observation-70 a utt:Waarneming ;
+    rdfs:label "TT_1: laagspanningskabel / DXF 70" ;
+    dcterms:identifier "70" ;
+    utt:heeftKenmerken ex:TT-1-characteristics-70 ;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf ;
+    utt:heeftPositie ex:TT-1-position-70 ;
+    utt:waargenomenIn ex:TT-1 .
+
+ex:TT-1-observation-78 a utt:Waarneming ;
+    rdfs:label "TT_1: Rioolleiding / DXF 78" ;
+    dcterms:identifier "78" ;
+    utt:heeftKenmerken ex:TT-1-characteristics-78 ;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf ;
+    utt:heeftPositie ex:TT-1-position-78 ;
+    utt:waargenomenIn ex:TT-1 .
+
+ex:TT-1-observation-81 a utt:Waarneming ;
+    rdfs:label "TT_1: kabel GV / DXF 81" ;
+    dcterms:identifier "81" ;
+    utt:heeftKenmerken ex:TT-1-characteristics-81 ;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf ;
+    utt:heeftPositie ex:TT-1-position-81 ;
+    utt:waargenomenIn ex:TT-1 .
+
+ex:TT-1-observation-89 a utt:Waarneming ;
+    rdfs:label "TT_1: Kabel Telecom / DXF 89" ;
+    dcterms:identifier "89" ;
+    utt:heeftKenmerken ex:TT-1-characteristics-89 ;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf ;
+    utt:heeftPositie ex:TT-1-position-89 ;
+    utt:waargenomenIn ex:TT-1 .
+
+ex:TT-1-observation-91 a utt:Waarneming ;
+    rdfs:label "TT_1: Kabel Cai / DXF 91" ;
+    dcterms:identifier "91" ;
+    utt:heeftKenmerken ex:TT-1-characteristics-91 ;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf ;
+    utt:heeftPositie ex:TT-1-position-91 ;
+    utt:waargenomenIn ex:TT-1 .
+
+ex:TT-1-observation-99 a utt:Waarneming ;
+    rdfs:label "TT_1: Kabel Telecom / DXF 99" ;
+    dcterms:identifier "99" ;
+    utt:heeftKenmerken ex:TT-1-characteristics-99 ;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf ;
+    utt:heeftPositie ex:TT-1-position-99 ;
+    utt:waargenomenIn ex:TT-1 .
+
+ex:TT-1-observation-9E a utt:Waarneming ;
+    rdfs:label "TT_1: Kabel Cai / DXF 9E" ;
+    dcterms:identifier "9E" ;
+    utt:heeftKenmerken ex:TT-1-characteristics-9E ;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf ;
+    utt:heeftPositie ex:TT-1-position-9E ;
+    utt:waargenomenIn ex:TT-1 .
+
+ex:TT-1-position-5F a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-1-geometry-5F .
+
+ex:TT-1-position-68 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-1-geometry-68 .
+
+ex:TT-1-position-70 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-1-geometry-70 .
+
+ex:TT-1-position-78 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-1-geometry-78 .
+
+ex:TT-1-position-81 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-1-geometry-81 .
+
+ex:TT-1-position-89 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-1-geometry-89 .
+
+ex:TT-1-position-91 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-1-geometry-91 .
+
+ex:TT-1-position-99 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-1-geometry-99 .
+
+ex:TT-1-position-9E a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-1-geometry-9E .
+
+ex:TT-10-characteristics-59 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend HDPE"@nl ;
+    utt:typeAanduiding "MB GV" .
+
+ex:TT-10-characteristics-61 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend GPLK"@nl ;
+    utt:typeAanduiding "Kabel Telecom" .
+
+ex:TT-10-characteristics-69 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend Onbekend"@nl ;
+    utt:typeAanduiding "OV kabel" .
+
+ex:TT-10-geometry-42 a geo:Geometry ;
+    dcterms:identifier "DXF handle 42" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.1169 469908.477 34.525, 256728.7711 469912.0009 34.563, 256729.7751 469912.6474 34.56, 256732.1362 469909.1306 34.544, 256731.1169 469908.477 34.525))"^^geo:wktLiteral .
+
+ex:TT-10-geometry-4A a geo:Geometry ;
+    dcterms:identifier "DXF handle 4A" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256729.6188 469912.0764 34.569, 256729.8826 469911.6511 33.544, 256730.2764 469911.0684 33.557, 256731.1753 469909.7314 33.505, 256731.3225 469909.5035 34.24, 256731.547 469909.2883 34.534, 256731.1029 469909.0074 34.532, 256731.0396 469909.2816 34.266, 256730.8422 469909.6119 33.478, 256730.0749 469910.7601 33.565, 256729.56 469911.5139 33.574, 256729.2312 469911.8034 34.572, 256729.6188 469912.0764 34.569))"^^geo:wktLiteral .
+
+ex:TT-10-geometry-59 a geo:Geometry ;
+    dcterms:identifier "DXF handle 59" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256730.1952 469911.2657 33.9, 256729.8295 469911.079 33.86)"^^geo:wktLiteral .
+
+ex:TT-10-geometry-61 a geo:Geometry ;
+    dcterms:identifier "DXF handle 61" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256730.2439 469911.225 34.09, 256729.6419 469911.37 34.15)"^^geo:wktLiteral .
+
+ex:TT-10-geometry-69 a geo:Geometry ;
+    dcterms:identifier "DXF handle 69" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256730.709 469909.8052 33.62, 256730.9803 469909.9734 33.64)"^^geo:wktLiteral .
+
+ex:TT-10-observation-59 a utt:Waarneming ;
+    rdfs:label "TT_10: MB GV / DXF 59" ;
+    dcterms:identifier "59" ;
+    utt:heeftKenmerken ex:TT-10-characteristics-59 ;
+    utt:heeftOndersteunendeData ex:TT-10-source-dxf ;
+    utt:heeftPositie ex:TT-10-position-59 ;
+    utt:waargenomenIn ex:TT-10 .
+
+ex:TT-10-observation-61 a utt:Waarneming ;
+    rdfs:label "TT_10: Kabel Telecom / DXF 61" ;
+    dcterms:identifier "61" ;
+    utt:heeftKenmerken ex:TT-10-characteristics-61 ;
+    utt:heeftOndersteunendeData ex:TT-10-source-dxf ;
+    utt:heeftPositie ex:TT-10-position-61 ;
+    utt:waargenomenIn ex:TT-10 .
+
+ex:TT-10-observation-69 a utt:Waarneming ;
+    rdfs:label "TT_10: OV kabel / DXF 69" ;
+    dcterms:identifier "69" ;
+    utt:heeftKenmerken ex:TT-10-characteristics-69 ;
+    utt:heeftOndersteunendeData ex:TT-10-source-dxf ;
+    utt:heeftPositie ex:TT-10-position-69 ;
+    utt:waargenomenIn ex:TT-10 .
+
+ex:TT-10-position-59 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-10-geometry-59 .
+
+ex:TT-10-position-61 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-10-geometry-61 .
+
+ex:TT-10-position-69 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-10-geometry-69 .
+
+ex:TT-10b a utt:Proefsleuf ;
+    rdfs:label "TT_10b" ;
+    dcterms:identifier "TT_10b" ;
+    utt:bodemGeometrie ex:TT-10b-geometry-4A ;
+    utt:heeftOndersteunendeData ex:TT-10b-source-dxf ;
+    utt:heeftWaarneming ex:TT-10b-observation-5A ;
+    utt:sleufGeometrie ex:TT-10b-geometry-42 .
+
+ex:TT-10b-characteristics-5A a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend GPLK"@nl ;
+    utt:typeAanduiding "Kabel Telecom" .
+
+ex:TT-10b-geometry-42 a geo:Geometry ;
+    dcterms:identifier "DXF handle 42" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.8078 469910.7508 34.531, 256728.9372 469908.554 34.571, 256728.1698 469909.6943 34.591, 256731.2355 469911.6126 34.517, 256731.8078 469910.7508 34.531))"^^geo:wktLiteral .
+
+ex:TT-10b-geometry-4A a geo:Geometry ;
+    dcterms:identifier "DXF handle 4A" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256728.5503 469909.4485 34.588, 256728.7139 469909.4865 34.38, 256729.0624 469909.6677 33.638, 256729.5201 469909.9942 33.597, 256730.7208 469910.8553 33.635, 256731.0318 469911.0796 33.779, 256731.3176 469911.3059 34.535, 256731.5225 469910.9311 34.501, 256731.1331 469910.7141 33.732, 256730.8159 469910.5034 33.598, 256729.7676 469909.7726 33.615, 256729.0129 469909.2388 33.734, 256728.7951 469908.9711 34.531, 256728.5503 469909.4485 34.588))"^^geo:wktLiteral .
+
+ex:TT-10b-geometry-5A a geo:Geometry ;
+    dcterms:identifier "DXF handle 5A" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256729.176 469909.3205 34.05, 256729.0417 469909.5314 33.76)"^^geo:wktLiteral .
+
+ex:TT-10b-observation-5A a utt:Waarneming ;
+    rdfs:label "TT_10b: Kabel Telecom / DXF 5A" ;
+    dcterms:identifier "5A" ;
+    utt:heeftKenmerken ex:TT-10b-characteristics-5A ;
+    utt:heeftOndersteunendeData ex:TT-10b-source-dxf ;
+    utt:heeftPositie ex:TT-10b-position-5A ;
+    utt:waargenomenIn ex:TT-10b .
+
+ex:TT-10b-position-5A a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-10b-geometry-5A .
+
+ex:TT-2-characteristics-5F a utt:WaargenomenKenmerken ;
+    rdfs:label "∅300 BETON"@nl ;
+    utt:typeAanduiding "Rioolleiding" ;
+    utt:waargenomenDiameter 300.0 .
+
+ex:TT-2-characteristics-67 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅110 PVC"@nl ;
+    utt:typeAanduiding "Waterleiding" ;
+    utt:waargenomenDiameter 110.0 .
+
+ex:TT-2-characteristics-70 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅110 PVC"@nl ;
+    utt:typeAanduiding "Leiding LDG" ;
+    utt:waargenomenDiameter 110.0 .
+
+ex:TT-2-characteristics-78 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend Onbekend"@nl ;
+    utt:typeAanduiding "laagspanningskabel" .
+
+ex:TT-2-characteristics-80 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend Onbekend"@nl ;
+    utt:typeAanduiding "laagspanningskabel" .
+
+ex:TT-2-geometry-50 a geo:Geometry ;
+    dcterms:identifier "DXF handle 50" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204210.6693 504262.3449 1.315, 204210.4211 504263.4278 1.257, 204214.0847 504264.2202 1.27, 204214.3676 504263.0886 1.286, 204210.6693 504262.3449 1.315))"^^geo:wktLiteral .
+
+ex:TT-2-geometry-58 a geo:Geometry ;
+    dcterms:identifier "DXF handle 58" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204213.8013 504263.9231 0.069, 204213.9395 504263.4105 0.079, 204211.1438 504262.7266 0.119, 204210.9993 504263.2448 0.02, 204213.8013 504263.9231 0.069))"^^geo:wktLiteral .
+
+ex:TT-2-geometry-5F a geo:Geometry ;
+    dcterms:identifier "DXF handle 5F" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204211.4888 504262.8991 0.31, 204211.3877 504263.2276 0.29)"^^geo:wktLiteral .
+
+ex:TT-2-geometry-67 a geo:Geometry ;
+    dcterms:identifier "DXF handle 67" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204212.9346 504263.2402 0.28, 204212.8483 504263.6082 0.28)"^^geo:wktLiteral .
+
+ex:TT-2-geometry-70 a geo:Geometry ;
+    dcterms:identifier "DXF handle 70" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204213.2853 504263.3197 0.42, 204213.2129 504263.705 0.43)"^^geo:wktLiteral .
+
+ex:TT-2-geometry-78 a geo:Geometry ;
+    dcterms:identifier "DXF handle 78" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204213.3939 504263.3583 0.44, 204213.3207 504263.7096 0.45)"^^geo:wktLiteral .
+
+ex:TT-2-geometry-80 a geo:Geometry ;
+    dcterms:identifier "DXF handle 80" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (204213.693 504263.4251 0.62, 204213.5586 504263.7958 0.59)"^^geo:wktLiteral .
+
+ex:TT-2-observation-5F a utt:Waarneming ;
+    rdfs:label "TT_2: Rioolleiding / DXF 5F" ;
+    dcterms:identifier "5F" ;
+    utt:heeftKenmerken ex:TT-2-characteristics-5F ;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf ;
+    utt:heeftPositie ex:TT-2-position-5F ;
+    utt:waargenomenIn ex:TT-2 .
+
+ex:TT-2-observation-67 a utt:Waarneming ;
+    rdfs:label "TT_2: Waterleiding / DXF 67" ;
+    dcterms:identifier "67" ;
+    utt:heeftKenmerken ex:TT-2-characteristics-67 ;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf ;
+    utt:heeftPositie ex:TT-2-position-67 ;
+    utt:waargenomenIn ex:TT-2 .
+
+ex:TT-2-observation-70 a utt:Waarneming ;
+    rdfs:label "TT_2: Leiding LDG / DXF 70" ;
+    dcterms:identifier "70" ;
+    utt:heeftKenmerken ex:TT-2-characteristics-70 ;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf ;
+    utt:heeftPositie ex:TT-2-position-70 ;
+    utt:waargenomenIn ex:TT-2 .
+
+ex:TT-2-observation-78 a utt:Waarneming ;
+    rdfs:label "TT_2: laagspanningskabel / DXF 78" ;
+    dcterms:identifier "78" ;
+    utt:heeftKenmerken ex:TT-2-characteristics-78 ;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf ;
+    utt:heeftPositie ex:TT-2-position-78 ;
+    utt:waargenomenIn ex:TT-2 .
+
+ex:TT-2-observation-80 a utt:Waarneming ;
+    rdfs:label "TT_2: laagspanningskabel / DXF 80" ;
+    dcterms:identifier "80" ;
+    utt:heeftKenmerken ex:TT-2-characteristics-80 ;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf ;
+    utt:heeftPositie ex:TT-2-position-80 ;
+    utt:waargenomenIn ex:TT-2 .
+
+ex:TT-2-position-5F a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-2-geometry-5F .
+
+ex:TT-2-position-67 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-2-geometry-67 .
+
+ex:TT-2-position-70 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-2-geometry-70 .
+
+ex:TT-2-position-78 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-2-geometry-78 .
+
+ex:TT-2-position-80 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-2-geometry-80 .
+
+ex:TT-5-characteristics-51 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅110 PVC"@nl ;
+    utt:typeAanduiding "Waterleiding" ;
+    utt:waargenomenDiameter 110.0 .
+
+ex:TT-5-characteristics-5A a utt:WaargenomenKenmerken ;
+    rdfs:label "∅63 PVC"@nl ;
+    utt:typeAanduiding "Leiding LDG" ;
+    utt:waargenomenDiameter 63.0 .
+
+ex:TT-5-characteristics-62 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend Onbekend"@nl ;
+    utt:typeAanduiding "kabel GV" .
+
+ex:TT-5-characteristics-6A a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend Onbekend"@nl ;
+    utt:typeAanduiding "laagspanningskabel" .
+
+ex:TT-5-characteristics-72 a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend GPLK"@nl ;
+    utt:typeAanduiding "Kabel Telecom" .
+
+ex:TT-5-characteristics-7A a utt:WaargenomenKenmerken ;
+    rdfs:label "∅Onbekend COAX"@nl ;
+    utt:typeAanduiding "Kabel Cai" .
+
+ex:TT-5-geometry-42 a geo:Geometry ;
+    dcterms:identifier "DXF handle 42" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256696.4327 469962.5605 34.414, 256693.7581 469960.7664 34.43, 256693.2728 469961.5616 34.434, 256695.847 469963.3753 34.398, 256696.4327 469962.5605 34.414))"^^geo:wktLiteral .
+
+ex:TT-5-geometry-4A a geo:Geometry ;
+    dcterms:identifier "DXF handle 4A" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256693.5495 469961.468 33.615, 256695.7635 469962.918 33.45, 256695.9998 469962.5813 33.416, 256693.8406 469961.1006 33.618, 256693.5495 469961.468 33.615))"^^geo:wktLiteral .
+
+ex:TT-5-geometry-51 a geo:Geometry ;
+    dcterms:identifier "DXF handle 51" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256695.2215 469962.1951 33.43, 256695.2311 469962.3836 33.43)"^^geo:wktLiteral .
+
+ex:TT-5-geometry-5A a geo:Geometry ;
+    dcterms:identifier "DXF handle 5A" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256694.9209 469961.9737 33.48, 256694.9314 469962.1985 33.48)"^^geo:wktLiteral .
+
+ex:TT-5-geometry-62 a geo:Geometry ;
+    dcterms:identifier "DXF handle 62" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256694.5595 469961.7044 33.91, 256694.3894 469961.9279 33.89)"^^geo:wktLiteral .
+
+ex:TT-5-geometry-6A a geo:Geometry ;
+    dcterms:identifier "DXF handle 6A" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256694.2639 469961.4983 33.84, 256694.0984 469961.7182 33.84)"^^geo:wktLiteral .
+
+ex:TT-5-geometry-72 a geo:Geometry ;
+    dcterms:identifier "DXF handle 72" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256694.1113 469961.3605 33.84, 256693.9232 469961.6085 33.83)"^^geo:wktLiteral .
+
+ex:TT-5-geometry-7A a geo:Geometry ;
+    dcterms:identifier "DXF handle 7A" ;
+    geo:asWKT "<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> LINESTRING Z (256693.8967 469961.2578 33.89, 256693.7172 469961.4465 33.84)"^^geo:wktLiteral .
+
+ex:TT-5-observation-51 a utt:Waarneming ;
+    rdfs:label "TT_5: Waterleiding / DXF 51" ;
+    dcterms:identifier "51" ;
+    utt:heeftKenmerken ex:TT-5-characteristics-51 ;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf ;
+    utt:heeftPositie ex:TT-5-position-51 ;
+    utt:waargenomenIn ex:TT-5 .
+
+ex:TT-5-observation-5A a utt:Waarneming ;
+    rdfs:label "TT_5: Leiding LDG / DXF 5A" ;
+    dcterms:identifier "5A" ;
+    utt:heeftKenmerken ex:TT-5-characteristics-5A ;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf ;
+    utt:heeftPositie ex:TT-5-position-5A ;
+    utt:waargenomenIn ex:TT-5 .
+
+ex:TT-5-observation-62 a utt:Waarneming ;
+    rdfs:label "TT_5: kabel GV / DXF 62" ;
+    dcterms:identifier "62" ;
+    utt:heeftKenmerken ex:TT-5-characteristics-62 ;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf ;
+    utt:heeftPositie ex:TT-5-position-62 ;
+    utt:waargenomenIn ex:TT-5 .
+
+ex:TT-5-observation-6A a utt:Waarneming ;
+    rdfs:label "TT_5: laagspanningskabel / DXF 6A" ;
+    dcterms:identifier "6A" ;
+    utt:heeftKenmerken ex:TT-5-characteristics-6A ;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf ;
+    utt:heeftPositie ex:TT-5-position-6A ;
+    utt:waargenomenIn ex:TT-5 .
+
+ex:TT-5-observation-72 a utt:Waarneming ;
+    rdfs:label "TT_5: Kabel Telecom / DXF 72" ;
+    dcterms:identifier "72" ;
+    utt:heeftKenmerken ex:TT-5-characteristics-72 ;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf ;
+    utt:heeftPositie ex:TT-5-position-72 ;
+    utt:waargenomenIn ex:TT-5 .
+
+ex:TT-5-observation-7A a utt:Waarneming ;
+    rdfs:label "TT_5: Kabel Cai / DXF 7A" ;
+    dcterms:identifier "7A" ;
+    utt:heeftKenmerken ex:TT-5-characteristics-7A ;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf ;
+    utt:heeftPositie ex:TT-5-position-7A ;
+    utt:waargenomenIn ex:TT-5 .
+
+ex:TT-5-position-51 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-5-geometry-51 .
+
+ex:TT-5-position-5A a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-5-geometry-5A .
+
+ex:TT-5-position-62 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-5-geometry-62 .
+
+ex:TT-5-position-6A a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-5-geometry-6A .
+
+ex:TT-5-position-72 a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-5-geometry-72 .
+
+ex:TT-5-position-7A a utt:WaargenomenPositie ;
+    utt:positieGeometrie ex:TT-5-geometry-7A .
+
+ex:TT-10b-source-dxf a utt:OndersteunendeData ;
+    rdfs:label "TT_10b(1).dxf" ;
+    dcterms:format "application/dxf" ;
+    utt:bestandsReferentie "TT_10b(1).dxf"^^xsd:anyURI .
+
+ex:TT-10 a utt:Proefsleuf ;
+    rdfs:label "TT_10" ;
+    dcterms:identifier "TT_10" ;
+    utt:bodemGeometrie ex:TT-10-geometry-4A ;
+    utt:heeftOndersteunendeData ex:TT-10-source-dxf ;
+    utt:heeftWaarneming ex:TT-10-observation-59,
+        ex:TT-10-observation-61,
+        ex:TT-10-observation-69 ;
+    utt:sleufGeometrie ex:TT-10-geometry-42 .
+
+ex:TT-10-source-dxf a utt:OndersteunendeData ;
+    rdfs:label "TT_10(1).dxf" ;
+    dcterms:format "application/dxf" ;
+    utt:bestandsReferentie "TT_10(1).dxf"^^xsd:anyURI .
+
+ex:TT-2 a utt:Proefsleuf ;
+    rdfs:label "TT_2" ;
+    dcterms:identifier "TT_2" ;
+    utt:bodemGeometrie ex:TT-2-geometry-58 ;
+    utt:heeftOndersteunendeData ex:TT-2-source-dxf ;
+    utt:heeftWaarneming ex:TT-2-observation-5F,
+        ex:TT-2-observation-67,
+        ex:TT-2-observation-70,
+        ex:TT-2-observation-78,
+        ex:TT-2-observation-80 ;
+    utt:sleufGeometrie ex:TT-2-geometry-50 .
+
+ex:TT-2-source-dxf a utt:OndersteunendeData ;
+    rdfs:label "TT_2(1).dxf" ;
+    dcterms:format "application/dxf" ;
+    utt:bestandsReferentie "TT_2(1).dxf"^^xsd:anyURI .
+
+ex:TT-5 a utt:Proefsleuf ;
+    rdfs:label "TT_5" ;
+    dcterms:identifier "TT_5" ;
+    utt:bodemGeometrie ex:TT-5-geometry-4A ;
+    utt:heeftOndersteunendeData ex:TT-5-source-dxf ;
+    utt:heeftWaarneming ex:TT-5-observation-51,
+        ex:TT-5-observation-5A,
+        ex:TT-5-observation-62,
+        ex:TT-5-observation-6A,
+        ex:TT-5-observation-72,
+        ex:TT-5-observation-7A ;
+    utt:sleufGeometrie ex:TT-5-geometry-42 .
+
+ex:TT-5-source-dxf a utt:OndersteunendeData ;
+    rdfs:label "TT_5(1).dxf" ;
+    dcterms:format "application/dxf" ;
+    utt:bestandsReferentie "TT_5(1).dxf"^^xsd:anyURI .
+
+ex:TT-1 a utt:Proefsleuf ;
+    rdfs:label "TT_1" ;
+    dcterms:identifier "TT_1" ;
+    utt:bodemGeometrie ex:TT-1-geometry-58 ;
+    utt:heeftOndersteunendeData ex:TT-1-source-dxf ;
+    utt:heeftWaarneming ex:TT-1-observation-5F,
+        ex:TT-1-observation-68,
+        ex:TT-1-observation-70,
+        ex:TT-1-observation-78,
+        ex:TT-1-observation-81,
+        ex:TT-1-observation-89,
+        ex:TT-1-observation-91,
+        ex:TT-1-observation-99,
+        ex:TT-1-observation-9E ;
+    utt:sleufGeometrie ex:TT-1-geometry-50 .
+
+ex:TT-1-source-dxf a utt:OndersteunendeData ;
+    rdfs:label "TT_1(1).dxf" ;
+    dcterms:format "application/dxf" ;
+    utt:bestandsReferentie "TT_1(1).dxf"^^xsd:anyURI .
+
