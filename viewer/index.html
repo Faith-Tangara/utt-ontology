@@ -15,6 +15,9 @@
 <script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
 <script src="https://unpkg.com/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.11.0/proj4.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
 :root{
@@ -78,6 +81,12 @@ button,input{font:inherit;}
 .dp-3d canvas{width:100%!important;height:100%!important;display:block;}
 .dp-3d-label{position:absolute;bottom:6px;left:8px;font-size:.63rem;color:#445;background:rgba(255,255,255,.9);padding:2px 6px;border:1px solid #d7dde5;border-radius:4px;pointer-events:none;}
 .dp-3d-mode{position:absolute;top:7px;left:8px;font-size:.61rem;font-weight:600;color:#354052;background:rgba(255,255,255,.92);padding:2px 6px;border:1px solid #d7dde5;border-radius:4px;pointer-events:none;}
+.orientation-key{display:flex;align-items:center;gap:7px;margin-top:8px;padding:6px 8px;border:1px solid var(--border);border-radius:5px;background:#fff;font-size:.66rem;color:var(--text-2);}
+.orientation-swatch{display:inline-block;width:28px;height:0;border-top:5px solid #111;flex:none;}
+.klic-state{position:absolute;left:10px;bottom:48px;z-index:860;background:rgba(255,255,255,.96);border:1px solid #9aa3b0;border-radius:6px;padding:6px 9px;font-size:.67rem;color:#313846;box-shadow:0 2px 10px rgba(0,0,0,.13);display:none;max-width:330px;}
+.klic-state.show{display:block;}
+.klic-state b{color:#111;}
+
 .ds{padding:8px 10px;border-bottom:1px solid var(--border);}
 .ds-title{font-size:.61rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:var(--text-3);margin-bottom:6px;}
 .ds-purpose{font-size:.79rem;margin-bottom:6px;line-height:1.35;}
@@ -193,6 +202,8 @@ button,input{font:inherit;}
   <div class="header-search"><span class="si">⌕</span><input type="text" id="searchInput" placeholder="Postcode, stad..."></div>
   <div class="header-right">
     <button class="btn btn-ghost notranslate" id="langToggle" type="button" translate="no" aria-label="Huidige taal: Nederlands"><span id="langToggleText" translate="no">NL</span></button>
+    <button class="btn btn-ghost" id="klicBtn" type="button">KLIC-melding</button>
+    <input id="klicFileInput" type="file" accept=".zip,.xml,.gml" hidden>
     <button class="btn btn-ghost" id="uploadBtn" type="button">Uploaden</button>
   </div>
 </div>
@@ -216,6 +227,7 @@ button,input{font:inherit;}
   <main class="map-container">
     <div id="map"></div>
     <div class="map-overlay" id="mapOverlay">Proefsleuven laden…</div>
+    <div class="klic-state" id="klicState"></div>
 
     <section class="dp" id="dp" aria-live="polite">
       <div class="dp-header">
@@ -347,13 +359,13 @@ button,input{font:inherit;}
 <div class="toast" id="toast"></div>
 
 <script>
-const UTT_FRONTEND_VERSION="browser-v1";
+const UTT_FRONTEND_VERSION="public-klic-melding";
 const STATIC_VIEWER_DATA={"trenches":[{"iri":"https://w3id.org/utt/example/TT-1","label":"TT_1","lat":52.524171601595405,"lon":6.111987331809202,"rd_x":204188.6763528527,"rd_y":504302.83581467555,"maaiveld":1.849,"bodem":0.017,"length":3.92,"width":3.24,"depth":1.832,"purposeNl":"klicVerificatie","purposeEn":"klicVerificatie","themesNl":["Drinkwater","Gas","Laagspanning","Riolering","Glasvezelnetwerk","Telecom","CAI"],"themesEn":["Drinking water","Gas","Low voltage","Sewer","Fibre optic","Telecom","CAI"],"themes":["Drinkwater","Gas","Laagspanning","Riolering","Glasvezelnetwerk","Telecom","CAI"],"address":"","wkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204187.0373 504303.8287 1.666, 204188.3546 504304.7759 1.849, 204190.275 504301.8388 1.634, 204189.0881 504300.8549 1.647, 204187.0373 504303.8287 1.666))","polygon":[[52.524180671888644,6.11196332917729],[52.52418906549595,6.111982877558595],[52.52416249782552,6.112010738500026],[52.524153762672704,6.111993105970624]]},{"iri":"https://w3id.org/utt/example/TT-10","label":"TT_10","lat":52.207899407510006,"lon":6.875579816209019,"rd_x":256730.4525892381,"rd_y":469910.5599380196,"maaiveld":34.563,"bodem":33.478,"length":4.17,"width":3.37,"depth":1.085,"purposeNl":"klicVerificatie","purposeEn":"klicVerificatie","themesNl":["Glasvezelnetwerk","Telecom","Openbare verlichting"],"themesEn":["Fibre optic","Telecom","Public lighting"],"themes":["Glasvezelnetwerk","Telecom","Openbare verlichting"],"address":"","wkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.1169 469908.477 34.525, 256728.7711 469912.0009 34.563, 256729.7751 469912.6474 34.56, 256732.1362 469909.1306 34.544, 256731.1169 469908.477 34.525))","polygon":[[52.20788056899335,6.875588906981543],[52.20791266523251,6.875555655584338],[52.20791828910603,6.875570534040454],[52.20788625383694,6.875604011338198]]},{"iri":"https://w3id.org/utt/example/TT-10b","label":"TT_10b","lat":52.207895406303145,"lon":6.875572586532387,"rd_x":256729.96762618996,"rd_y":469910.10468152456,"maaiveld":34.591,"bodem":33.597,"length":3.06,"width":3.64,"depth":0.994,"purposeNl":"klicVerificatie","purposeEn":"klicVerificatie","themesNl":["Telecom"],"themesEn":["Telecom"],"themes":["Telecom"],"address":"","wkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.8078 469910.7508 34.531, 256728.9372 469908.554 34.571, 256728.1698 469909.6943 34.591, 256731.2355 469911.6126 34.517, 256731.8078 469910.7508 34.531))","polygon":[[52.20790087252155,6.875599694629719],[52.20788166288843,6.875557050129532],[52.207892050454376,6.875546168582959],[52.20790872167844,6.875591582982271]]},{"iri":"https://w3id.org/utt/example/TT-2","label":"TT_2","lat":52.52381392600974,"lon":6.112331033326378,"rd_x":204212.40056561868,"rd_y":504263.27290495345,"maaiveld":1.282,"bodem":0.072,"length":3.772,"width":1.111,"depth":1.21,"purposeNl":"","purposeEn":"","themesNl":["Riolering","Drinkwater","Gas","Laagspanning"],"themesEn":["Sewer","Drinking water","Gas","Low voltage"],"themes":["Riolering","Drinkwater","Gas","Laagspanning"],"address":"","wkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204210.6693 504262.3449 1.315, 204210.4211 504263.4278 1.257, 204214.0847 504264.2202 1.27, 204214.3676 504263.0886 1.286, 204210.6693 504262.3449 1.315))","polygon":[[52.523805742240405,6.112305388723055],[52.523815496274956,6.112301891761665],[52.52382228737243,6.11235598637989],[52.523812092559446,6.112359987390777]]},{"iri":"https://w3id.org/utt/example/TT-5","label":"TT_5","lat":52.208368863226745,"lon":6.875074488187351,"rd_x":256694.8451892756,"rd_y":469962.0757726576,"maaiveld":34.419,"bodem":33.525,"length":3.221,"width":0.932,"depth":0.894,"purposeNl":"","purposeEn":"","themesNl":["Drinkwater","Gas","Glasvezelnetwerk","Laagspanning","Telecom","CAI"],"themesEn":["Drinking water","Gas","Fibre optic","Low voltage","Telecom","CAI"],"themes":["Drinkwater","Gas","Glasvezelnetwerk","Laagspanning","Telecom","CAI"],"address":"","wkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256696.4327 469962.5605 34.414, 256693.7581 469960.7664 34.43, 256693.2728 469961.5616 34.434, 256695.847 469963.3753 34.398, 256696.4327 469962.5605 34.414))","polygon":[[52.2083729259835,6.875097852621295],[52.20835729844727,6.875058195437226],[52.2083645331,6.875051336087096],[52.208380355263664,6.875089530705482]]}],"details":{"TT-1":{"trenchIri":"https://w3id.org/utt/example/TT-1","observations":[{"iri":"https://w3id.org/utt/example/TT-1-observation-5F","typeNl":"Drinkwater","typeEn":"Drinking water","pmklColour":"#0000ff","statusNl":"","statusEn":"","diameter":"110.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"0.285","depthCover":"1.549","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Waterleiding","typeDesig":"Waterleiding","vertices":[{"x":204189.5466,"y":504302.1315,"z":0.3},{"x":204189.2151,"y":504301.9103,"z":0.27}],"verticesWgs84":[{"lat":52.524165193800584,"lon":6.112000049740857,"z":0.3},{"lat":52.52416323578785,"lon":6.111995132903462,"z":0.27}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-68","typeNl":"Gas","typeEn":"Gas","pmklColour":"#ffd750","statusNl":"","statusEn":"","diameter":"110.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"0.45","depthCover":"1.369","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Leiding LDG","typeDesig":"Leiding LDG","vertices":[{"x":204189.3959,"y":504302.3364,"z":0.42},{"x":204189.0657,"y":504302.089,"z":0.48}],"verticesWgs84":[{"lat":52.52416704873868,"lon":6.111997859627344,"z":0.42},{"lat":52.52416485515764,"lon":6.11199295807671,"z":0.48}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-70","typeNl":"Laagspanning","typeEn":"Low voltage","pmklColour":"#ff0000","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.54","depthCover":"1.299","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"laagspanningskabel","typeDesig":"laagspanningskabel","vertices":[{"x":204189.1641,"y":504302.6055,"z":0.55},{"x":204188.839,"y":504302.3763,"z":0.53}],"verticesWgs84":[{"lat":52.52416948792259,"lon":6.111994484093209,"z":0.55},{"lat":52.524167457440036,"lon":6.111989660369968,"z":0.53}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-78","typeNl":"Riolering","typeEn":"Sewer","pmklColour":"#ba38a8","statusNl":"","statusEn":"","diameter":"125.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"0.527","depthCover":"1.329","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Rioolleiding","typeDesig":"Rioolleiding","vertices":[{"x":204188.9608,"y":504302.933,"z":0.52},{"x":204188.8445,"y":504302.9722,"z":0.5},{"x":204188.574,"y":504302.7803,"z":0.56}],"verticesWgs84":[{"lat":52.524172449363284,"lon":6.1119915370857125,"z":0.52},{"lat":52.52417281211074,"lon":6.111989829352369,"z":0.5},{"lat":52.524171111916274,"lon":6.111985815589025,"z":0.56}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-81","typeNl":"Glasvezelnetwerk","typeEn":"Fibre optic","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.905","depthCover":"0.949","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"kabel GV","typeDesig":"kabel GV","vertices":[{"x":204188.7712,"y":504303.2163,"z":0.9},{"x":204188.3953,"y":504302.9583,"z":0.91}],"verticesWgs84":[{"lat":52.52417501235913,"lon":6.111988785404918,"z":0.9},{"lat":52.52417272763279,"lon":6.11198320896347,"z":0.91}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-89","typeNl":"Telecom","typeEn":"Telecom","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.595","depthCover":"1.279","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Telecom","typeDesig":"Kabel Telecom","vertices":[{"x":204188.5112,"y":504303.6566,"z":0.57},{"x":204188.0634,"y":504303.4232,"z":0.62}],"verticesWgs84":[{"lat":52.524178992601954,"lon":6.111985019648705,"z":0.57},{"lat":52.52417693542023,"lon":6.111978387490927,"z":0.62}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-91","typeNl":"CAI","typeEn":"CAI","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"COAX","materialEn":"COAX","material":"COAX","depthNAP":"0.905","depthCover":"0.969","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Cai","typeDesig":"Kabel Cai","vertices":[{"x":204188.4264,"y":504303.7842,"z":0.88},{"x":204188.0085,"y":504303.5076,"z":0.93}],"verticesWgs84":[{"lat":52.52418014693667,"lon":6.111983789070485,"z":0.88},{"lat":52.5241776988385,"lon":6.111977591071883,"z":0.93}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-99","typeNl":"Telecom","typeEn":"Telecom","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.855","depthCover":"0.989","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Telecom","typeDesig":"Kabel Telecom","vertices":[{"x":204188.3034,"y":504303.9206,"z":0.86},{"x":204187.9108,"y":504303.6783,"z":0.85}],"verticesWgs84":[{"lat":52.524181383792936,"lon":6.111981996966962,"z":0.86},{"lat":52.52417924166054,"lon":6.111976176790827,"z":0.85}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-9E","typeNl":"CAI","typeEn":"CAI","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"COAX","materialEn":"COAX","material":"COAX","depthNAP":"0.695","depthCover":"1.129","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Cai","typeDesig":"Kabel Cai","vertices":[{"x":204188.1744,"y":504304.0152,"z":0.72},{"x":204187.8565,"y":504303.828,"z":0.67}],"verticesWgs84":[{"lat":52.52418224554589,"lon":6.111980110292571,"z":0.72},{"lat":52.524180591855334,"lon":6.1119753988491645,"z":0.67}]}],"provenance":{"landmeter":"","aannemer":"","methodeNl":"gnssRtk","methodeEn":"gnssRtk","datum":"2026-01-01T00:00:00"},"supporting":[{"ref":"TT_1(1).dxf","formatNl":"application/dxf","formatEn":"application/dxf","lodNl":"lodLijn","lodEn":"lodLijn"}],"geometry":{"sleufWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204187.0373 504303.8287 1.666, 204188.3546 504304.7759 1.849, 204190.275 504301.8388 1.634, 204189.0881 504300.8549 1.647, 204187.0373 504303.8287 1.666))","bodemWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204189.8875 504301.8062 0.034, 204189.4678 504301.4807 0.02, 204187.7259 504303.9386 0.04, 204188.2174 504304.2531 0.017, 204189.8875 504301.8062 0.034))"}},"TT-10":{"trenchIri":"https://w3id.org/utt/example/TT-10","observations":[{"iri":"https://w3id.org/utt/example/TT-10-observation-59","typeNl":"Glasvezelnetwerk","typeEn":"Fibre optic","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"HDPE","materialEn":"HDPE","material":"HDPE","depthNAP":"33.900","depthCover":"0.663","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"MB GV","typeDesig":"MB GV","vertices":[{"x":256730.1952,"y":469911.2657,"z":33.9},{"x":256729.8295,"y":469911.079,"z":33.86}],"verticesWgs84":[{"lat":52.20790579652276,"lon":6.875576263553564,"z":33.9},{"lat":52.207904186401414,"lon":6.8755708588260385,"z":33.86}]},{"iri":"https://w3id.org/utt/example/TT-10-observation-61","typeNl":"Telecom","typeEn":"Telecom","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"GPLK","materialEn":"GPLK","material":"GPLK","depthNAP":"34.150","depthCover":"0.413","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Telecom","typeDesig":"Kabel Telecom","vertices":[{"x":256730.2439,"y":469911.225,"z":34.09},{"x":256729.6419,"y":469911.37,"z":34.15}],"verticesWgs84":[{"lat":52.20790542183558,"lon":6.875576963614024,"z":34.09},{"lat":52.207906835747806,"lon":6.8755682023780045,"z":34.15}]},{"iri":"https://w3id.org/utt/example/TT-10-observation-69","typeNl":"Openbare verlichting","typeEn":"Public lighting","pmklColour":"#ff0000","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"33.640","depthCover":"0.923","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"OV kabel","typeDesig":"OV kabel","vertices":[{"x":256730.709,"y":469909.8052,"z":33.62},{"x":256730.9803,"y":469909.9734,"z":33.64}],"verticesWgs84":[{"lat":52.20789257860924,"lon":6.8755833398488235,"z":33.62},{"lat":52.207894039911636,"lon":6.875587358340508,"z":33.64}]}],"provenance":{"landmeter":"","aannemer":"","methodeNl":"gnssRtk","methodeEn":"gnssRtk","datum":"2026-01-01T00:00:00"},"supporting":[{"ref":"TT_10(1).dxf","formatNl":"application/dxf","formatEn":"application/dxf","lodNl":"lodLijn","lodEn":"lodLijn"},{"ref":"TT_10_georef.ply","formatNl":"https://w3id.org/utt/voc/puntenwolk","formatEn":"https://w3id.org/utt/voc/puntenwolk","lodNl":"lodOppervlak","lodEn":"lodOppervlak"}],"geometry":{"sleufWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.1169 469908.477 34.525, 256728.7711 469912.0009 34.563, 256729.7751 469912.6474 34.56, 256732.1362 469909.1306 34.544, 256731.1169 469908.477 34.525))","bodemWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256729.6188 469912.0764 34.569, 256729.8826 469911.6511 33.544, 256730.2764 469911.0684 33.557, 256731.1753 469909.7314 33.505, 256731.3225 469909.5035 34.24, 256731.547 469909.2883 34.534, 256731.1029 469909.0074 34.532, 256731.0396 469909.2816 34.266, 256730.8422 469909.6119 33.478, 256730.0749 469910.7601 33.565, 256729.56 469911.5139 33.574, 256729.2312 469911.8034 34.572, 256729.6188 469912.0764 34.569))"}},"TT-10b":{"trenchIri":"https://w3id.org/utt/example/TT-10b","observations":[{"iri":"https://w3id.org/utt/example/TT-10b-observation-5A","typeNl":"Telecom","typeEn":"Telecom","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"GPLK","materialEn":"GPLK","material":"GPLK","depthNAP":"34.050","depthCover":"0.541","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Telecom","typeDesig":"Kabel Telecom","vertices":[{"x":256729.176,"y":469909.3205,"z":34.05},{"x":256729.0417,"y":469909.5314,"z":33.76}],"verticesWgs84":[{"lat":52.20788850613932,"lon":6.8755607728980195,"z":34.05},{"lat":52.207890425926024,"lon":6.875558871961159,"z":33.76}]}],"provenance":{"landmeter":"","aannemer":"","methodeNl":"gnssRtk","methodeEn":"gnssRtk","datum":"2026-01-01T00:00:00"},"supporting":[{"ref":"TT_10b(1).dxf","formatNl":"application/dxf","formatEn":"application/dxf","lodNl":"lodLijn","lodEn":"lodLijn"},{"ref":"TT_10b_georef.ply","formatNl":"https://w3id.org/utt/voc/puntenwolk","formatEn":"https://w3id.org/utt/voc/puntenwolk","lodNl":"lodOppervlak","lodEn":"lodOppervlak"}],"geometry":{"sleufWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.8078 469910.7508 34.531, 256728.9372 469908.554 34.571, 256728.1698 469909.6943 34.591, 256731.2355 469911.6126 34.517, 256731.8078 469910.7508 34.531))","bodemWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256728.5503 469909.4485 34.588, 256728.7139 469909.4865 34.38, 256729.0624 469909.6677 33.638, 256729.5201 469909.9942 33.597, 256730.7208 469910.8553 33.635, 256731.0318 469911.0796 33.779, 256731.3176 469911.3059 34.535, 256731.5225 469910.9311 34.501, 256731.1331 469910.7141 33.732, 256730.8159 469910.5034 33.598, 256729.7676 469909.7726 33.615, 256729.0129 469909.2388 33.734, 256728.7951 469908.9711 34.531, 256728.5503 469909.4485 34.588))"}},"TT-2":{"trenchIri":"https://w3id.org/utt/example/TT-2","observations":[{"iri":"https://w3id.org/utt/example/TT-2-observation-5F","typeNl":"Riolering","typeEn":"Sewer","pmklColour":"#ba38a8","statusNl":"","statusEn":"","diameter":"300.0","materialNl":"Beton","materialEn":"Beton","material":"Beton","depthNAP":"0.3","depthCover":"0.982","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Rioolleiding","typeDesig":"Rioolleiding","vertices":[{"x":204211.4888,"y":504262.8991,"z":0.31},{"x":204211.3877,"y":504263.2276,"z":0.29}],"verticesWgs84":[{"lat":52.52381064885732,"lon":6.1123175446442835,"z":0.31},{"lat":52.52381361008867,"lon":6.112316103592557,"z":0.29}]},{"iri":"https://w3id.org/utt/example/TT-2-observation-67","typeNl":"Drinkwater","typeEn":"Drinking water","pmklColour":"#0000ff","statusNl":"","statusEn":"","diameter":"110.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"0.28","depthCover":"1.002","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Waterleiding","typeDesig":"Waterleiding","vertices":[{"x":204212.9346,"y":504263.2402,"z":0.28},{"x":204212.8483,"y":504263.6082,"z":0.28}],"verticesWgs84":[{"lat":52.523813584003875,"lon":6.112338896686893,"z":0.28},{"lat":52.523816898876596,"lon":6.112337679524607,"z":0.28}]},{"iri":"https://w3id.org/utt/example/TT-2-observation-70","typeNl":"Gas","typeEn":"Gas","pmklColour":"#ffd750","statusNl":"","statusEn":"","diameter":"110.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"0.425","depthCover":"0.857","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Leiding LDG","typeDesig":"Leiding LDG","vertices":[{"x":204213.2853,"y":504263.3197,"z":0.42},{"x":204213.2129,"y":504263.705,"z":0.43}],"verticesWgs84":[{"lat":52.523814266859986,"lon":6.112344075460249,"z":0.42},{"lat":52.52381773595057,"lon":6.112343065648332,"z":0.43}]},{"iri":"https://w3id.org/utt/example/TT-2-observation-78","typeNl":"Laagspanning","typeEn":"Low voltage","pmklColour":"#ff0000","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.445","depthCover":"0.837","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"laagspanningskabel","typeDesig":"laagspanningskabel","vertices":[{"x":204213.3939,"y":504263.3583,"z":0.44},{"x":204213.3207,"y":504263.7096,"z":0.45}],"verticesWgs84":[{"lat":52.523814603965036,"lon":6.112345681216783,"z":0.44},{"lat":52.52381776758038,"lon":6.112344654597801,"z":0.45}]},{"iri":"https://w3id.org/utt/example/TT-2-observation-80","typeNl":"Laagspanning","typeEn":"Low voltage","pmklColour":"#ff0000","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.605","depthCover":"0.677","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"laagspanningskabel","typeDesig":"laagspanningskabel","vertices":[{"x":204213.693,"y":504263.4251,"z":0.62},{"x":204213.5586,"y":504263.7958,"z":0.59}],"verticesWgs84":[{"lat":52.52381517733731,"lon":6.1123500978670355,"z":0.62},{"lat":52.523818520806365,"lon":6.1123481724233395,"z":0.59}]}],"provenance":{},"supporting":[{"ref":"TT_2(1).dxf","formatNl":"application/dxf","formatEn":"application/dxf","lodNl":"lodLijn","lodEn":"lodLijn"}],"geometry":{"sleufWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204210.6693 504262.3449 1.315, 204210.4211 504263.4278 1.257, 204214.0847 504264.2202 1.27, 204214.3676 504263.0886 1.286, 204210.6693 504262.3449 1.315))","bodemWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204213.8013 504263.9231 0.069, 204213.9395 504263.4105 0.079, 204211.1438 504262.7266 0.119, 204210.9993 504263.2448 0.02, 204213.8013 504263.9231 0.069))"}},"TT-5":{"trenchIri":"https://w3id.org/utt/example/TT-5","observations":[{"iri":"https://w3id.org/utt/example/TT-5-observation-51","typeNl":"Drinkwater","typeEn":"Drinking water","pmklColour":"#0000ff","statusNl":"","statusEn":"","diameter":"110.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"33.43","depthCover":"0.989","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Waterleiding","typeDesig":"Waterleiding","vertices":[{"x":256695.2215,"y":469962.1951,"z":33.43},{"x":256695.2311,"y":469962.3836,"z":33.43}],"verticesWgs84":[{"lat":52.208369866045146,"lon":6.875080027926254,"z":33.43},{"lat":52.208371558019564,"lon":6.87508022490913,"z":33.43}]},{"iri":"https://w3id.org/utt/example/TT-5-observation-5A","typeNl":"Gas","typeEn":"Gas","pmklColour":"#ffd750","statusNl":"","statusEn":"","diameter":"63.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"33.48","depthCover":"0.939","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Leiding LDG","typeDesig":"Leiding LDG","vertices":[{"x":256694.9209,"y":469961.9737,"z":33.48},{"x":256694.9314,"y":469962.1985,"z":33.48}],"verticesWgs84":[{"lat":52.20836793210562,"lon":6.875075564899268,"z":33.48},{"lat":52.20836995008347,"lon":6.875075785939799,"z":33.48}]},{"iri":"https://w3id.org/utt/example/TT-5-observation-62","typeNl":"Glasvezelnetwerk","typeEn":"Fibre optic","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"33.9","depthCover":"0.519","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"kabel GV","typeDesig":"kabel GV","vertices":[{"x":256694.5595,"y":469961.7044,"z":33.91},{"x":256694.3894,"y":469961.9279,"z":33.89}],"verticesWgs84":[{"lat":52.208365578976284,"lon":6.875070198235269,"z":33.91},{"lat":52.20836761857155,"lon":6.875067777427256,"z":33.89}]},{"iri":"https://w3id.org/utt/example/TT-5-observation-6A","typeNl":"Laagspanning","typeEn":"Low voltage","pmklColour":"#ff0000","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"33.84","depthCover":"0.579","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"laagspanningskabel","typeDesig":"laagspanningskabel","vertices":[{"x":256694.2639,"y":469961.4983,"z":33.84},{"x":256694.0984,"y":469961.7182,"z":33.84}],"verticesWgs84":[{"lat":52.20836378159083,"lon":6.875065812931033,"z":33.84},{"lat":52.208365787990516,"lon":6.875063458322147,"z":33.84}]},{"iri":"https://w3id.org/utt/example/TT-5-observation-72","typeNl":"Telecom","typeEn":"Telecom","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"GPLK","materialEn":"GPLK","material":"GPLK","depthNAP":"33.835","depthCover":"0.584","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Telecom","typeDesig":"Kabel Telecom","vertices":[{"x":256694.1113,"y":469961.3605,"z":33.84},{"x":256693.9232,"y":469961.6085,"z":33.83}],"verticesWgs84":[{"lat":52.208362571541045,"lon":6.875063539645039,"z":33.84},{"lat":52.20836483459681,"lon":6.8750608629215595,"z":33.83}]},{"iri":"https://w3id.org/utt/example/TT-5-observation-7A","typeNl":"CAI","typeEn":"CAI","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"COAX","materialEn":"COAX","material":"COAX","depthNAP":"33.865","depthCover":"0.554","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Cai","typeDesig":"Kabel Cai","vertices":[{"x":256693.8967,"y":469961.2578,"z":33.89},{"x":256693.7172,"y":469961.4465,"z":33.84}],"verticesWgs84":[{"lat":52.20836168830939,"lon":6.875060370080593,"z":33.89},{"lat":52.20836341694633,"lon":6.875057801343706,"z":33.84}]}],"provenance":{},"supporting":[{"ref":"TT_5(1).dxf","formatNl":"application/dxf","formatEn":"application/dxf","lodNl":"lodLijn","lodEn":"lodLijn"}],"geometry":{"sleufWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256696.4327 469962.5605 34.414, 256693.7581 469960.7664 34.43, 256693.2728 469961.5616 34.434, 256695.847 469963.3753 34.398, 256696.4327 469962.5605 34.414))","bodemWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256693.5495 469961.468 33.615, 256695.7635 469962.918 33.45, 256695.9998 469962.5813 33.416, 256693.8406 469961.1006 33.618, 256693.5495 469961.468 33.615))"}}}};
 const browserDetails=JSON.parse(JSON.stringify(STATIC_VIEWER_DATA.details));
 let uttBackendVersion=null;
 const I18N={
   nl:{
-    title:'Proefsleuf Viewer',search:'Postcode, stad...',upload:'Uploaden',uploading:'Uploaden…',uploadOk:'Bestand ontvangen',uploadFail:'Upload mislukt',uploadTitle:'Nieuwe proefsleuf toevoegen',uploadIntro:'Selecteer één bron-/bewijsbestand. Het bestand wordt lokaal in je browser verwerkt en direct in de viewer getoond.',modeSite:'📍 Op locatie',modeOffice:'🖥 Kantoor',submitTrench:'Toevoegen aan UTT',cancel:'Annuleren',fileRequired:'Selecteer één bronbestand voor deze proefsleuf.',locationDetected:'Locatie automatisch herkend uit bestand.',locationUnknown:'Locatie kon niet automatisch uit het bestand worden afgeleid. Gebruik apparaatlocatie of selecteer op de kaart.',savingTrench:'Bestanden en metadata opslaan…',trenchSaved:'Proefsleuf toegevoegd aan UTT',
+    title:'Proefsleuf Viewer',search:'Postcode, stad...',upload:'Uploaden',klicUpload:'KLIC-melding',pdf:'PDF downloaden',orientationEdge:'Zwarte rand = dezelfde oriëntatierand op kaart en in 3D',klicLayer:'KLIC-melding',klicLoaded:'KLIC-melding geladen',klicNoLines:'Geen kabel- of leidinggeometrie gevonden in dit KLIC-bestand.',klicFail:'KLIC-bestand kon niet worden gelezen.',uploading:'Uploaden…',uploadOk:'Bestand ontvangen',uploadFail:'Upload mislukt',uploadTitle:'Nieuwe proefsleuf toevoegen',uploadIntro:'Selecteer één bron-/bewijsbestand. Het bestand wordt lokaal in je browser verwerkt en direct in de viewer getoond.',modeSite:'📍 Op locatie',modeOffice:'🖥 Kantoor',submitTrench:'Toevoegen aan UTT',cancel:'Annuleren',fileRequired:'Selecteer één bronbestand voor deze proefsleuf.',locationDetected:'Locatie automatisch herkend uit bestand.',locationUnknown:'Locatie kon niet automatisch uit het bestand worden afgeleid. Gebruik apparaatlocatie of selecteer op de kaart.',savingTrench:'Bestanden en metadata opslaan…',trenchSaved:'Proefsleuf toegevoegd aan UTT',
     ft:'Type nutsvoorziening',all:'Alle',gas:'Gas',water:'Water',elektra:'Elektra',telecom:'Telecom',riool:'Riool',
     found:'proefsleuven gevonden',inView:'proefsleuven in beeld',noResults:'Geen proefsleuven voor deze selectie.',
     lengte:'Lengte',breedte:'Breedte',diepte:'Diepte',maaiveld:'Maaiveld (NAP)',purpose:'Doel',klicVerification:'KLIC verificatie',
@@ -366,7 +378,7 @@ const I18N={
     mapLoadError:'Proefsleuven konden niet worden geladen.',searchNoHit:'Geen locatie of proefsleuf gevonden.',pointCloud:'Puntenwolk',pointCloudPreview:'Puntenwolkvoorbeeld',pointsShown:'punten weergegeven',unsupportedCloud:'Dit gecomprimeerde puntenwolkformaat kan in de browser niet direct worden weergegeven. PLY, LAS, PCD, XYZ, ASC, PTS en TXT worden inline bekeken; LAZ/E57 vraagt serverconversie.'
   },
   en:{
-    title:'Test Trench Viewer',search:'Postcode, city...',upload:'Upload',uploading:'Uploading…',uploadOk:'File received',uploadFail:'Upload failed',uploadTitle:'Add new test trench',uploadIntro:'Select one source/evidence file. It is processed locally in your browser and shown directly in the viewer.',submitTrench:'Add to UTT',cancel:'Cancel',fileRequired:'Select one source file for this test trench.',locationDetected:'Location automatically detected from file.',locationUnknown:'Location could not be derived automatically from the file. Use device location or select it on the map.',savingTrench:'Saving files and metadata…',trenchSaved:'Test trench added to UTT',
+    title:'Test Trench Viewer',search:'Postcode, city...',upload:'Upload',klicUpload:'KLIC-melding',pdf:'Download PDF',orientationEdge:'Black edge = the same orientation edge on the map and in 3D',klicLayer:'KLIC-melding',klicLoaded:'KLIC-melding geladen',klicNoLines:'No cable or pipe geometry was found in this KLIC file.',klicFail:'The KLIC file could not be read.',uploading:'Uploading…',uploadOk:'File received',uploadFail:'Upload failed',uploadTitle:'Add new test trench',uploadIntro:'Select one source/evidence file. It is processed locally in your browser and shown directly in the viewer.',submitTrench:'Add to UTT',cancel:'Cancel',fileRequired:'Select one source file for this test trench.',locationDetected:'Location automatically detected from file.',locationUnknown:'Location could not be derived automatically from the file. Use device location or select it on the map.',savingTrench:'Saving files and metadata…',trenchSaved:'Test trench added to UTT',
     ft:'Utility type',all:'All',gas:'Gas',water:'Water',elektra:'Electricity',telecom:'Telecom',riool:'Sewer',
     found:'test trenches found',inView:'test trenches in view',noResults:'No test trenches for this selection.',
     lengte:'Length',breedte:'Width',diepte:'Depth',maaiveld:'Surface (NAP)',purpose:'Purpose',klicVerification:'KLIC verification',
@@ -407,6 +419,12 @@ map.getPane('urbanWaterLinePane').style.zIndex=420;
 map.createPane('urbanWaterPointPane');
 map.getPane('urbanWaterPointPane').style.zIndex=421;
 
+map.createPane('klicPane');
+map.getPane('klicPane').style.zIndex=430;
+const klicLayer=L.layerGroup();
+let klicFeatures=[];
+let klicSourceName='';
+
 // Current RIONED/PDOK Stedelijk Water collection IDs. WMS is used for fast map overlays.
 const SW_WMS='https://service.pdok.nl/rioned/beheer-stedelijk-watersystemen-gwsw/wms/v1_0';
 function swLayer(name,opacity=.78,pane='urbanWaterLinePane'){
@@ -438,7 +456,8 @@ const layerControl=L.control.layers(
     '<span id="layerBouwwerk">Stedelijk Water · Bouwwerk</span>':sw.beheerbouwwerk,
     '<span id="layerGebied">Stedelijk Water · Gebied</span>':sw.beheergebied,
     '<span id="layerLozing">Stedelijk Water · Lozing</span>':sw.beheerlozing,
-    '<span id="layerPomp">Stedelijk Water · Pomp</span>':sw.beheerpomp
+    '<span id="layerPomp">Stedelijk Water · Pomp</span>':sw.beheerpomp,
+    '<span id="layerKlic">KLIC-melding</span>':klicLayer
   },
   {position:'topright',collapsed:true}
 ).addTo(map);
@@ -446,6 +465,184 @@ const lc=layerControl.getContainer();
 const lcList=lc.querySelector('.leaflet-control-layers-list')||lc;
 const lcTitle=document.createElement('div');lcTitle.className='layer-control-title';lcTitle.id='layerControlTitle';lcTitle.textContent='Kaartlagen';lcList.prepend(lcTitle);
 const lcNote=document.createElement('div');lcNote.className='layer-note';lcNote.id='layerNote';lcNote.textContent=I18N.nl.layerNote;lcList.appendChild(lcNote);
+
+
+function klicThemeInfo(raw=''){
+  const s=String(raw||'').toLowerCase();
+  const defs=[
+    [/landelijk.*hoogspanning|hoogspanning/,'Hoogspanning','#ff0000'],
+    [/middenspanning/,'Middenspanning','#c80000'],
+    [/laagspanning/,'Laagspanning','#960000'],
+    [/gas.*hoge|gashogedruk|gas_hoge|gas-hoge/,'Gas hoge druk','#ffaf3c'],
+    [/gas.*lage|gaslagedruk|gas_lage|gas-lage/,'Gas lage druk','#ffd750'],
+    [/gevaarlijke.*inhoud|buisleidinggevaarlijke/,'Buisleiding gevaarlijke inhoud','#ff7f00'],
+    [/petro.*chem|chemie/,'(Petro)chemie','#b64a00'],
+    [/riool.*onder.*druk|rioolonderoverofonderdruk|persriool/,'Riool onder druk','#800080'],
+    [/riool|vrij.*verval/,'Riool vrij verval','#ba38a8'],
+    [/warmte|stadsverwarming/,'Warmte','#008080'],
+    [/water|drinkwater/,'Water','#0000ff'],
+    [/data|telecom|telecommunicatie|datatransport|glasvezel|cai/,'Datatransport','#00ff00'],
+    [/wees/,'Wees','#918a6f'],
+    [/overig/,'Overig','#6f5c10']
+  ];
+  for(const [re,label,color] of defs)if(re.test(s))return {key:label,label,color};
+  return null;
+}
+function klicAttr(el,local){
+  if(!el||!el.attributes)return '';
+  for(const a of Array.from(el.attributes))if((a.localName||a.name).toLowerCase()===local.toLowerCase())return a.value||'';
+  return '';
+}
+function klicClosestFeature(el){
+  let n=el;
+  for(let i=0;n&&i<12;i++,n=n.parentElement){
+    const ns=(n.namespaceURI||'').toLowerCase();
+    const id=klicAttr(n,'id');
+    if(id && !ns.includes('opengis.net/gml'))return n;
+  }
+  return el.parentElement;
+}
+function klicThemeFromFeature(feature,networkThemes){
+  if(!feature)return null;
+  const inN=Array.from(feature.getElementsByTagName('*')).find(x=>(x.localName||'').toLowerCase()==='innetwork');
+  if(inN){
+    const href=klicAttr(inN,'href').replace(/^#/,'');
+    if(networkThemes[href])return networkThemes[href];
+  }
+  const themeEl=Array.from(feature.getElementsByTagName('*')).find(x=>(x.localName||'').toLowerCase()==='thema');
+  if(themeEl){
+    const href=klicAttr(themeEl,'href')||themeEl.textContent||'';
+    const ti=klicThemeInfo(href);
+    if(ti)return ti;
+  }
+  const txt=(feature.textContent||'')+' '+Array.from(feature.attributes||[]).map(a=>a.value).join(' ');
+  return klicThemeInfo(txt);
+}
+function klicNetworkThemes(doc){
+  const out={};
+  for(const el of Array.from(doc.getElementsByTagName('*'))){
+    if((el.localName||'').toLowerCase()!=='utiliteitsnet')continue;
+    const id=klicAttr(el,'id');
+    if(!id)continue;
+    const themeEl=Array.from(el.getElementsByTagName('*')).find(x=>(x.localName||'').toLowerCase()==='thema');
+    const raw=themeEl?(klicAttr(themeEl,'href')||themeEl.textContent||''):'';
+    const ti=klicThemeInfo(raw);
+    if(ti)out[id]=ti;
+  }
+  return out;
+}
+function klicSrsFrom(el){
+  let n=el;
+  for(let i=0;n&&i<7;i++,n=n.parentElement){
+    const s=klicAttr(n,'srsName');
+    if(s)return s;
+  }
+  return '';
+}
+function klicPosListToLatLngs(el){
+  const nums=String(el.textContent||'').trim().split(/\s+/).map(Number).filter(Number.isFinite);
+  let dim=Number(klicAttr(el,'srsDimension'))||0;
+  if(!dim){
+    let n=el.parentElement;
+    for(let i=0;n&&i<5;i++,n=n.parentElement){dim=Number(klicAttr(n,'srsDimension'))||0;if(dim)break;}
+  }
+  if(!dim)dim=(nums.length%3===0 && nums.length%2!==0)?3:2;
+  const srs=klicSrsFrom(el).toLowerCase();
+  const out=[];
+  for(let i=0;i+1<nums.length;i+=dim){
+    const x=nums[i],y=nums[i+1];
+    let lon,lat;
+    const looksRD=(x>0&&x<300000&&y>250000&&y<650000)||srs.includes('28992');
+    if(looksRD){
+      const q=proj4('EPSG:28992','EPSG:4326',[x,y]);lon=q[0];lat=q[1];
+    }else if(Math.abs(x)<=180&&Math.abs(y)<=90){
+      lon=x;lat=y;
+    }else continue;
+    if(Number.isFinite(lat)&&Number.isFinite(lon))out.push([lat,lon]);
+  }
+  return out;
+}
+function extractKlicFromXml(text,sourceName='KLIC'){
+  const doc=new DOMParser().parseFromString(text,'application/xml');
+  if(doc.getElementsByTagName('parsererror').length)throw new Error('Invalid XML in '+sourceName);
+  const networkThemes=klicNetworkThemes(doc);
+  const features=[];
+  const posLists=Array.from(doc.getElementsByTagNameNS('*','posList'));
+  for(const posEl of posLists){
+    const feature=klicClosestFeature(posEl);
+    const theme=klicThemeFromFeature(feature,networkThemes);
+    if(!theme)continue;
+    const latlngs=klicPosListToLatLngs(posEl);
+    if(latlngs.length<2)continue;
+    const featureId=klicAttr(feature,'id')||'';
+    features.push({id:featureId,theme:theme.label,color:theme.color,latlngs,source:sourceName});
+  }
+  return features;
+}
+function renderKlicFeatures(features){
+  klicLayer.clearLayers();
+  for(const f of features){
+    const line=L.polyline(f.latlngs,{color:f.color,weight:3,opacity:.92,pane:'klicPane',interactive:true});
+    line.bindTooltip(`${escapeHtml(f.theme)}${f.id?' · '+escapeHtml(f.id):''}`,{sticky:true});
+    klicLayer.addLayer(line);
+  }
+  if(features.length&&!map.hasLayer(klicLayer))map.addLayer(klicLayer);
+}
+function klicBounds(features){
+  const pts=[];
+  for(const f of features)for(const p of f.latlngs||[])pts.push(p);
+  return pts.length?L.latLngBounds(pts):null;
+}
+function klicFeatureNearSummary(feature,summary,radiusM=550){
+  if(!summary||!Number.isFinite(+summary.lat)||!Number.isFinite(+summary.lon))return true;
+  const c=L.latLng(+summary.lat,+summary.lon);
+  for(const p of feature.latlngs||[]){
+    if(c.distanceTo(L.latLng(p[0],p[1]))<=radiusM)return true;
+  }
+  return false;
+}
+async function loadKlicDelivery(file){
+  const name=file.name||'KLIC';
+  let xmls=[];
+  const ext=(name.split('.').pop()||'').toLowerCase();
+  if(ext==='zip'){
+    const zip=await JSZip.loadAsync(file);
+    const candidates=Object.values(zip.files).filter(z=>!z.dir&&/\.(xml|gml)$/i.test(z.name));
+    // Prefer the area-information/GI XML first, but include all XML/GML because network data can be split.
+    candidates.sort((a,b)=>(/gebiedsinformatie|(^|\/)gi.*\.xml$/i.test(a.name)?-1:0)-(/gebiedsinformatie|(^|\/)gi.*\.xml$/i.test(b.name)?-1:0));
+    for(const z of candidates){
+      try{xmls.push({name:z.name,text:await z.async('string')});}catch(e){console.warn('Skipped KLIC XML',z.name,e);}
+    }
+  }else if(ext==='xml'||ext==='gml'){
+    xmls=[{name,text:await file.text()}];
+  }else throw new Error('Use a KLIC .zip, .xml or .gml file.');
+
+  let features=[];
+  for(const x of xmls){
+    try{features.push(...extractKlicFromXml(x.text,x.name));}
+    catch(e){console.warn('KLIC parse issue',x.name,e);}
+  }
+  // Remove exact duplicate geometries that can occur when a delivery contains repeated references.
+  const seen=new Set();
+  features=features.filter(f=>{
+    const key=f.theme+'|'+f.latlngs.map(p=>p.map(v=>Number(v).toFixed(7)).join(',')).join(';');
+    if(seen.has(key))return false;seen.add(key);return true;
+  });
+  if(!features.length)throw new Error(t('klicNoLines'));
+  klicFeatures=features;klicSourceName=name;renderKlicFeatures(features);
+  const b=klicBounds(features);if(b&&b.isValid())map.fitBounds(b,{padding:[40,40],maxZoom:17});
+  const state=$('klicState');state.innerHTML=`<b>${escapeHtml(t('klicLoaded'))}</b> · ${features.length} lijnen · ${escapeHtml(name)}`;state.classList.add('show');
+  showToast(`${t('klicLoaded')}: ${features.length}`);
+}
+$('klicBtn').addEventListener('click',()=>$('klicFileInput').click());
+$('klicFileInput').addEventListener('change',async e=>{
+  const file=e.target.files&&e.target.files[0];if(!file)return;
+  $('klicBtn').disabled=true;$('klicBtn').textContent='KLIC…';
+  try{await loadKlicDelivery(file);}
+  catch(err){console.error(err);showToast(`${t('klicFail')} ${err.message||err}`);}
+  finally{$('klicBtn').disabled=false;$('klicBtn').textContent=t('klicUpload');e.target.value='';}
+});
+
 
 // Area selection: visible rectangle button, no hidden toolbar.
 const drawnItems=new L.FeatureGroup();map.addLayer(drawnItems);
@@ -537,6 +734,10 @@ function updateTrenchPolygons(){
     poly.bindTooltip(escapeHtml(tr.label||trenchId(tr)),{sticky:true});
     poly.on('click',()=>openTrench(tr));
     polygonLayer.addLayer(poly);
+    if(tr.polygon.length>=2){
+      const orientationEdge=L.polyline([tr.polygon[0],tr.polygon[1]],{color:'#111111',weight:7,opacity:1,interactive:false,pane:'overlayPane'});
+      polygonLayer.addLayer(orientationEdge);
+    }
   });
 }
 map.on('zoomend',updateTrenchPolygons);
@@ -583,7 +784,8 @@ function renderSummarySection(summary){
       <div class="di"><div class="di-label">${escapeHtml(t('breedte'))}</div><div class="di-value">${displayValue(summary.width,'m')}</div></div>
       <div class="di"><div class="di-label">${escapeHtml(t('diepte'))}</div><div class="di-value">${displayValue(summary.depth,'m')}</div></div>
       <div class="di"><div class="di-label">${escapeHtml(t('maaiveld'))}</div><div class="di-value">${displayValue(summary.maaiveld,'m')}</div></div>
-    </div></div>`;
+    </div>
+    </div>`;
 }
 
 async function openDetail(id,summary){
@@ -627,15 +829,18 @@ function renderCurrentDetail(){
   }
 
   const supporting=currentDetail.supporting||[];
-  if(supporting.length){
+  if(supporting.length || currentDetail){
     html+=`<div class="ds"><div class="ds-title">${escapeHtml(t('data'))}</div>`;
+    html+=`<div class="pr"><div class="pr-icon">📄</div><div><div class="pr-label">${escapeHtml(t('pdf'))}</div><button class="file-dl" id="btnPdfSupport" type="button" style="border:0;background:none;padding:0;cursor:pointer">${escapeHtml(currentSummary.label||'UTT')}.pdf</button></div></div>`;
     supporting.forEach(s=>{
       const ref=String(s.ref||'');const ext=(ref.split('.').pop()||'').toUpperCase();
-      const icon=['PLY','LAZ','LAS'].includes(ext)?'☁️':['DXF','DWG'].includes(ext)?'📐':['JPG','JPEG','PNG'].includes(ext)?'🖼️':'📄';
-      const fmt=(lang==='nl'?s.formatNl:s.formatEn)||s.formatNl||s.formatEn||ext;
-      const lod=(lang==='nl'?s.lodNl:s.lodEn)||s.lodNl||s.lodEn||'';
-      const href=s.objectUrl||'';
-      html+=`<div class="pr"><div class="pr-icon">${icon}</div><div><div class="pr-label">${escapeHtml(fmt)}${lod?' · '+escapeHtml(lod):''}</div>${href?`<a class="file-dl" href="${href}" download="${escapeHtml(ref)}">${escapeHtml(ref)}</a>`:`<span class="file-dl" style="color:var(--text-2);cursor:default">${escapeHtml(ref)}</span>`}</div></div>`;
+      const pointCloudExt=['PLY','LAZ','LAS','PCD','XYZ','ASC','PTS','TXT','E57'];
+      const isPointCloud=pointCloudExt.includes(ext);
+      const isCad=['DXF','DWG'].includes(ext);
+      const isImage=['JPG','JPEG','PNG'].includes(ext);
+      const icon=isPointCloud?'☁️':isCad?'📐':isImage?'🖼️':'📄';
+      const label=isPointCloud?t('pointCloud'):isCad?'CAD':isImage?(lang==='nl'?'Afbeelding':'Image'):(ext|| (lang==='nl'?'Bestand':'File'));
+      html+=`<div class="pr"><div class="pr-icon">${icon}</div><div><div class="pr-label">${escapeHtml(label)}</div><span class="file-dl" style="color:var(--text-2);cursor:default;text-decoration:none">${escapeHtml(ref)}</span></div></div>`;
     });
     html+='</div>';
   }
@@ -643,6 +848,94 @@ function renderCurrentDetail(){
 }
 function propHtml(label,value){return `<div class="oc-prop"><div class="label">${escapeHtml(label)}</div><div class="val">${escapeHtml(value)}</div></div>`;}
 function provHtml(icon,label,value){return `<div class="pr"><div class="pr-icon">${icon}</div><div><div class="pr-label">${escapeHtml(label)}</div><div class="pr-value">${escapeHtml(value)}</div></div></div>`;}
+
+
+function pdfSafe(v){return (v===null||v===undefined||v==='')?'—':String(v);}
+function makeMetadataPdf(){
+  if(!currentSummary||!currentDetail)return;
+  if(!window.jspdf||!window.jspdf.jsPDF){showToast('PDF library not available');return;}
+  const {jsPDF}=window.jspdf;
+  const doc=new jsPDF({unit:'mm',format:'a4'});
+  const s=currentSummary,d=currentDetail,p=d.provenance||{};
+  const title=s.label||trenchId(s)||'UTT';
+  const pageW=210;
+
+  doc.setFillColor(16,39,68);
+  doc.rect(0,0,pageW,28,'F');
+  doc.setTextColor(255,255,255);
+  doc.setFont('helvetica','bold');doc.setFontSize(18);
+  doc.text('UTT · Test Trench Metadata',14,12);
+  doc.setFontSize(11);doc.setFont('helvetica','normal');
+  doc.text(title,14,20);
+
+  doc.setTextColor(30,36,48);
+  doc.setFont('helvetica','bold');doc.setFontSize(10);
+  doc.text(lang==='nl'?'Locatie en sleuf':'Location and trench',14,38);
+
+  const purpose=(lang==='nl'?s.purposeNl:s.purposeEn)||s.purposeNl||s.purposeEn||'—';
+  const summaryRows=[
+    [lang==='nl'?'Adres':'Address',pdfSafe(s.address)],
+    ['Latitude / Longitude',`${Number(s.lat).toFixed(7)}, ${Number(s.lon).toFixed(7)}`],
+    [lang==='nl'?'Doel':'Purpose',pdfSafe(purpose)],
+    [lang==='nl'?'Lengte':'Length',s.length!==null&&s.length!==undefined?`${s.length} m`:'—'],
+    [lang==='nl'?'Breedte':'Width',s.width!==null&&s.width!==undefined?`${s.width} m`:'—'],
+    [lang==='nl'?'Diepte':'Depth',s.depth!==null&&s.depth!==undefined?`${s.depth} m`:'—'],
+    [lang==='nl'?'Maaiveld (NAP)':'Surface (NAP)',s.maaiveld!==null&&s.maaiveld!==undefined?`${s.maaiveld} m`:'—'],
+    [lang==='nl'?'Bodem (NAP)':'Bottom (NAP)',s.bodem!==null&&s.bodem!==undefined?`${s.bodem} m`:'—'],
+    [lang==='nl'?'Oriëntatiereferentie':'Orientation reference',lang==='nl'?'Zwarte eerste sleufrand op kaart en 3D':'Black first trench edge on map and 3D']
+  ];
+  doc.autoTable({startY:42,body:summaryRows,theme:'grid',styles:{fontSize:8,cellPadding:2.2},columnStyles:{0:{fontStyle:'bold',cellWidth:48}},headStyles:{fillColor:[16,39,68]}});
+
+  let y=doc.lastAutoTable.finalY+8;
+  doc.setFont('helvetica','bold');doc.setFontSize(10);
+  doc.text(lang==='nl'?'Waarnemingen':'Observations',14,y);
+  const obs=(d.observations||[]).map(o=>[
+    (lang==='nl'?o.typeNl:o.typeEn)||o.typeNl||o.typeEn||'—',
+    pdfSafe(o.diameter?`${o.diameter} mm`:''),
+    (lang==='nl'?o.materialNl:o.materialEn)||o.materialNl||o.materialEn||o.material||'—',
+    pdfSafe(o.depthCover?`${o.depthCover} m`:''),
+    pdfSafe(o.depthNAP?`${o.depthNAP} m`:''),
+    pdfSafe(o.supplierCode)
+  ]);
+  doc.autoTable({
+    startY:y+3,
+    head:[[lang==='nl'?'Type':'Type',lang==='nl'?'Diameter':'Diameter',lang==='nl'?'Materiaal':'Material',lang==='nl'?'Diepte t.o.v. maaiveld':'Depth below surface','NAP',lang==='nl'?'Referentie':'Reference']],
+    body:obs.length?obs:[[lang==='nl'?'Geen waarnemingen':'No observations','','','','','']],
+    theme:'striped',
+    styles:{fontSize:7,cellPadding:1.6},
+    headStyles:{fillColor:[0,82,204],textColor:[255,255,255]}
+  });
+
+  y=doc.lastAutoTable.finalY+8;
+  const provenanceRows=[];
+  if(p.landmeter)provenanceRows.push([lang==='nl'?'Landmeter':'Surveyor',p.landmeter]);
+  if(p.aannemer)provenanceRows.push([lang==='nl'?'Aannemer':'Contractor',p.aannemer]);
+  const method=(lang==='nl'?p.methodeNl:p.methodeEn)||p.methodeNl||p.methodeEn;
+  if(method)provenanceRows.push([lang==='nl'?'Meetmethode':'Method',method]);
+  if(p.datum)provenanceRows.push([lang==='nl'?'Datum':'Date',String(p.datum).split('T')[0]]);
+  if(klicSourceName)provenanceRows.push(['KLIC-melding',`${klicSourceName} (${klicFeatures.length} ${lang==='nl'?'lijnen':'lines'})`]);
+
+  const sources=(d.supporting||[]).map(x=>[pdfSafe(x.ref),(lang==='nl'?x.formatNl:x.formatEn)||x.formatNl||x.formatEn||'']);
+  if(provenanceRows.length||sources.length){
+    if(y>255){doc.addPage();y=18;}
+    doc.setFont('helvetica','bold');doc.setFontSize(10);doc.text(lang==='nl'?'Herkomst en brondata':'Provenance and source data',14,y);
+    const rows=[...provenanceRows,...sources.map(x=>[lang==='nl'?'Bronbestand':'Source file',`${x[0]}${x[1]?' · '+x[1]:''}`])];
+    doc.autoTable({startY:y+3,body:rows,theme:'grid',styles:{fontSize:8,cellPadding:2},columnStyles:{0:{fontStyle:'bold',cellWidth:48}}});
+  }
+
+  const pages=doc.getNumberOfPages();
+  for(let i=1;i<=pages;i++){
+    doc.setPage(i);doc.setFont('helvetica','normal');doc.setFontSize(7);doc.setTextColor(100);
+    doc.text(`UTT · ${title}`,14,291);
+    doc.text(`${i}/${pages}`,196,291,{align:'right'});
+  }
+  doc.save(`${title.replace(/[^A-Za-z0-9_-]+/g,'_')}_UTT_metadata.pdf`);
+}
+document.addEventListener('click',e=>{
+  const btn=e.target.closest&&e.target.closest('#btnPdfSupport');
+  if(btn){e.preventDefault();makeMetadataPdf();}
+});
+
 
 function closeDetail(){
   ++detailToken;
@@ -753,6 +1046,12 @@ function render3DInline(detail){
   const topLoop=top.concat([top[0]]),bottomLoop=bottom.concat([bottom[0]]);
   root.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(topLoop),new THREE.LineBasicMaterial({color:0x9b5b1f})));
   root.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(bottomLoop),new THREE.LineBasicMaterial({color:0x75502e,transparent:true,opacity:.8})));
+  // Shared orientation reference: first trench edge is black in map + rotating 3D.
+  if(top.length>=2){
+    const edgeCurve=new THREE.LineCurve3(top[0],top[1]);
+    const edgeTube=new THREE.TubeGeometry(edgeCurve,16,.028,10,false);
+    root.add(new THREE.Mesh(edgeTube,new THREE.MeshBasicMaterial({color:0x111111})));
+  }
   top.forEach((p,i)=>{const ln=new THREE.Line(new THREE.BufferGeometry().setFromPoints([p,bottom[i]]),new THREE.LineDashedMaterial({color:0x9b5b1f,dashSize:.05,gapSize:.04,transparent:true,opacity:.75}));ln.computeLineDistances();root.add(ln);});
 
   const bb={minX:Math.min(...top.map(p=>p.x)),maxX:Math.max(...top.map(p=>p.x)),minZ:Math.min(...top.map(p=>p.z)),maxZ:Math.max(...top.map(p=>p.z))};
@@ -846,21 +1145,59 @@ $('btnCesium').addEventListener('click',()=>{
     colour:{gas:'#ffd750',water:'#0000ff',elec:'#ff0000',telecom:'#00ff00',sewer:'#ba38a8',warmte:'#008080'}[themeCat(o.typeNl||o.typeEn)]||'#918a6f',
     coords:o.verticesWgs84
   }));
-  const payload=JSON.stringify({title:currentSummary.label||trenchId(currentSummary),lat:currentSummary.lat,lon:currentSummary.lon,lines});
-  const html=`<!doctype html><html><head><meta charset="utf-8"><title>UTT Cesium</title><script src="https://cesium.com/downloads/cesiumjs/releases/1.121/Build/Cesium/Cesium.js"><\/script><link href="https://cesium.com/downloads/cesiumjs/releases/1.121/Build/Cesium/Widgets/widgets.css" rel="stylesheet"><style>html,body,#c{width:100%;height:100%;margin:0;overflow:hidden}#i{position:absolute;top:10px;left:10px;z-index:5;background:rgba(20,25,35,.9);color:#fff;padding:8px 11px;border-radius:6px;font:13px sans-serif}</style></head><body translate="no" class="notranslate"><div id="c"></div><div id="i"></div><script>Cesium.Ion.defaultAccessToken='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6IjdZOF90TGktY3FOWFhnSXIiLCJqdGkiOiJlZDIxM2E5MC1hYmUzLTQ5NjEtOGQwNi02Yjc5MmJlNzYwNTciLCJpZCI6NDcwMTgyLCJpc3MiOiJodHRwczovL2FwaS5jZXNpdW0uY29tIiwiYXVkIjoidW5kZWZpbmVkX2RlZmF1bHQiLCJpYXQiOjE3ODcyNjA3Nzl9.15X69sVJR3d_gkzvf6OWsxla0E7nJc5SKAhWYDWf9kk';const d=${payload};document.getElementById('i').textContent='UTT — '+d.title;const v=new Cesium.Viewer('c',{animation:false,timeline:false,baseLayerPicker:false,geocoder:false});d.lines.forEach(l=>{const pos=[];l.coords.forEach(p=>pos.push(p.lon,p.lat,Number(p.z||0)));v.entities.add({name:l.label,polyline:{positions:Cesium.Cartesian3.fromDegreesArrayHeights(pos),width:8,material:Cesium.Color.fromCssColorString(l.colour),clampToGround:true}})});v.camera.flyTo({destination:Cesium.Cartesian3.fromDegrees(d.lon,d.lat,120),orientation:{pitch:Cesium.Math.toRadians(-35)}});<\/script></body></html>`;
+  const nearbyKlic=klicFeatures.filter(f=>klicFeatureNearSummary(f,currentSummary,550)).slice(0,4500).map(f=>({label:f.theme,colour:f.color,coords:f.latlngs.map(p=>({lat:p[0],lon:p[1]}))}));
+  const payload=JSON.stringify({
+    title:currentSummary.label||trenchId(currentSummary),
+    lat:currentSummary.lat,lon:currentSummary.lon,
+    polygon:currentSummary.polygon||[],
+    lines,klic:nearbyKlic
+  });
+  const html=`<!doctype html><html><head><meta charset="utf-8"><title>UTT Cesium</title><script src="https://cesium.com/downloads/cesiumjs/releases/1.121/Build/Cesium/Cesium.js"><\/script><link href="https://cesium.com/downloads/cesiumjs/releases/1.121/Build/Cesium/Widgets/widgets.css" rel="stylesheet"><style>html,body,#c{width:100%;height:100%;margin:0;overflow:hidden;background:#f4f1e9}#i{position:absolute;top:10px;left:10px;z-index:5;background:rgba(255,255,255,.94);color:#182033;padding:8px 11px;border:1px solid #9fa8b5;border-radius:6px;font:600 13px sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.16)}#o{position:absolute;left:10px;bottom:10px;z-index:5;background:rgba(255,255,255,.94);color:#273044;padding:7px 10px;border:1px solid #9fa8b5;border-radius:6px;font:12px sans-serif}.edge{display:inline-block;width:28px;border-top:5px solid #111;vertical-align:middle;margin-right:6px}</style></head><body translate="no" class="notranslate"><div id="c"></div><div id="i"></div><script>
+  const d=${payload};
+  document.getElementById('i').textContent='UTT — '+d.title+(d.klic.length?' · KLIC '+d.klic.length:'');
+  const v=new Cesium.Viewer('c',{animation:false,timeline:false,baseLayerPicker:false,geocoder:false,sceneModePicker:true,navigationHelpButton:true,baseLayer:false,terrainProvider:new Cesium.EllipsoidTerrainProvider()});
+  try{v.imageryLayers.removeAll();v.imageryLayers.addImageryProvider(new Cesium.OpenStreetMapImageryProvider({url:'https://tile.openstreetmap.org/'}));}catch(e){console.warn(e);}
+  v.scene.backgroundColor=Cesium.Color.WHITE;
+  v.scene.globe.baseColor=Cesium.Color.fromCssColorString('#e8e3d8');
+  if(v.scene.skyBox)v.scene.skyBox.show=false;
+  if(v.scene.skyAtmosphere)v.scene.skyAtmosphere.show=false;
+  if(v.scene.sun)v.scene.sun.show=false;
+  if(v.scene.moon)v.scene.moon.show=false;
+
+  d.klic.forEach(l=>{
+    const p=[];l.coords.forEach(q=>p.push(q.lon,q.lat));
+    if(p.length>=4)v.entities.add({name:'KLIC · '+l.label,polyline:{positions:Cesium.Cartesian3.fromDegreesArray(p),width:3,material:Cesium.Color.fromCssColorString(l.colour),clampToGround:true}});
+  });
+  d.lines.forEach(l=>{
+    const p=[];l.coords.forEach(q=>p.push(q.lon,q.lat));
+    if(p.length>=4)v.entities.add({name:'UTT · '+l.label,polyline:{positions:Cesium.Cartesian3.fromDegreesArray(p),width:7,material:Cesium.Color.fromCssColorString(l.colour),clampToGround:true}});
+  });
+
+  if(Array.isArray(d.polygon)&&d.polygon.length>=3){
+    const flat=[];d.polygon.forEach(q=>flat.push(q[1],q[0]));
+    v.entities.add({name:d.title,polygon:{hierarchy:Cesium.Cartesian3.fromDegreesArray(flat),material:Cesium.Color.fromCssColorString('#c45100').withAlpha(.24),height:0}});
+    const outline=flat.slice();outline.push(flat[0],flat[1]);
+    v.entities.add({polyline:{positions:Cesium.Cartesian3.fromDegreesArray(outline),width:5,material:Cesium.Color.fromCssColorString('#c45100'),clampToGround:true}});
+    const a=d.polygon[0],b=d.polygon[1];
+    v.entities.add({name:'Orientation edge',polyline:{positions:Cesium.Cartesian3.fromDegreesArray([a[1],a[0],b[1],b[0]]),width:10,material:Cesium.Color.BLACK,clampToGround:true}});
+  }
+  v.entities.add({position:Cesium.Cartesian3.fromDegrees(d.lon,d.lat),point:{pixelSize:14,color:Cesium.Color.fromCssColorString('#c45100'),outlineColor:Cesium.Color.WHITE,outlineWidth:3},label:{text:d.title,font:'bold 14px sans-serif',showBackground:true,backgroundColor:Cesium.Color.WHITE.withAlpha(.9),fillColor:Cesium.Color.BLACK,pixelOffset:new Cesium.Cartesian2(0,-24)}});
+  v.camera.flyTo({destination:Cesium.Cartesian3.fromDegrees(d.lon,d.lat,185),orientation:{heading:0,pitch:Cesium.Math.toRadians(-72),roll:0},duration:1.2});
+<\/script></body></html>`;
   const url=URL.createObjectURL(new Blob([html],{type:'text/html'}));
   const win=window.open(url,'_blank');
   if(win)win.opener=null;else showToast('Pop-up blocked');
-  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  setTimeout(()=>URL.revokeObjectURL(url),120000);
 });
 
 function applyLang(){
   document.documentElement.lang=lang;
-  $('logoTitle').textContent=t('title');$('searchInput').placeholder=t('search');$('uploadBtn').textContent=t('upload');$('ftTitle').textContent=t('ft');$('fc-all').textContent=t('all');
+  $('logoTitle').textContent=t('title');$('searchInput').placeholder=t('search');$('uploadBtn').textContent=t('upload');$('klicBtn').textContent=t('klicUpload');$('ftTitle').textContent=t('ft');$('fc-all').textContent=t('all');
   const labels={gas:'gas',water:'water',elec:'elektra',telecom:'telecom',sewer:'riool'};
   document.querySelectorAll('.fc[data-type]').forEach(c=>{const label=c.querySelector('.fc-label');if(label)label.textContent=t(labels[c.dataset.type]);});
   $('rLabel').textContent=t('found');$('layerControlTitle').textContent=t('layers');$('layerNote').textContent=t('layerNote');
   ['Base','Leiding','Put','AansluitLeiding','AansluitPunt','Bouwwerk','Gebied','Lozing','Pomp'].forEach(k=>{const el=$('layer'+k);if(el)el.textContent=t('layer'+k);});
+  const lk=$('layerKlic');if(lk)lk.textContent=t('klicLayer');
   $('langToggleText').textContent=lang==='nl'?'NL':'EN';$('langToggle').setAttribute('aria-label',lang==='nl'?'Huidige taal: Nederlands':'Current language: English');$('closeBtn').setAttribute('aria-label',lang==='nl'?'Sluiten':'Close');
   const rectBtn=document.querySelector('.leaflet-draw-draw-rectangle');if(rectBtn)rectBtn.title=t('selectArea');
   const removeBtn=document.querySelector('.leaflet-draw-edit-remove');if(removeBtn)removeBtn.title=t('clearArea');
