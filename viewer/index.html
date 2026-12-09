@@ -379,7 +379,7 @@ button,input{font:inherit;}
 <div class="toast" id="toast"></div>
 
 <script>
-const UTT_FRONTEND_VERSION="public-arcgis-3d-terrain-geolocated-utilities";
+const UTT_FRONTEND_VERSION="public-arcgis-left-drag-rotate";
 const STATIC_VIEWER_DATA={"trenches":[{"iri":"https://w3id.org/utt/example/TT-1","label":"TT_1","lat":52.524171601595405,"lon":6.111987331809202,"rd_x":204188.6763528527,"rd_y":504302.83581467555,"maaiveld":1.849,"bodem":0.017,"length":3.92,"width":3.24,"depth":1.832,"purposeNl":"klicVerificatie","purposeEn":"klicVerificatie","themesNl":["Drinkwater","Gas","Laagspanning","Riolering","Glasvezelnetwerk","Telecom","CAI"],"themesEn":["Drinking water","Gas","Low voltage","Sewer","Fibre optic","Telecom","CAI"],"themes":["Drinkwater","Gas","Laagspanning","Riolering","Glasvezelnetwerk","Telecom","CAI"],"address":"","wkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204187.0373 504303.8287 1.666, 204188.3546 504304.7759 1.849, 204190.275 504301.8388 1.634, 204189.0881 504300.8549 1.647, 204187.0373 504303.8287 1.666))","polygon":[[52.524180671888644,6.11196332917729],[52.52418906549595,6.111982877558595],[52.52416249782552,6.112010738500026],[52.524153762672704,6.111993105970624]]},{"iri":"https://w3id.org/utt/example/TT-10","label":"TT_10","lat":52.207899407510006,"lon":6.875579816209019,"rd_x":256730.4525892381,"rd_y":469910.5599380196,"maaiveld":34.563,"bodem":33.478,"length":4.17,"width":3.37,"depth":1.085,"purposeNl":"klicVerificatie","purposeEn":"klicVerificatie","themesNl":["Glasvezelnetwerk","Telecom","Openbare verlichting"],"themesEn":["Fibre optic","Telecom","Public lighting"],"themes":["Glasvezelnetwerk","Telecom","Openbare verlichting"],"address":"","wkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.1169 469908.477 34.525, 256728.7711 469912.0009 34.563, 256729.7751 469912.6474 34.56, 256732.1362 469909.1306 34.544, 256731.1169 469908.477 34.525))","polygon":[[52.20788056899335,6.875588906981543],[52.20791266523251,6.875555655584338],[52.20791828910603,6.875570534040454],[52.20788625383694,6.875604011338198]]},{"iri":"https://w3id.org/utt/example/TT-10b","label":"TT_10b","lat":52.207895406303145,"lon":6.875572586532387,"rd_x":256729.96762618996,"rd_y":469910.10468152456,"maaiveld":34.591,"bodem":33.597,"length":3.06,"width":3.64,"depth":0.994,"purposeNl":"klicVerificatie","purposeEn":"klicVerificatie","themesNl":["Telecom"],"themesEn":["Telecom"],"themes":["Telecom"],"address":"","wkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.8078 469910.7508 34.531, 256728.9372 469908.554 34.571, 256728.1698 469909.6943 34.591, 256731.2355 469911.6126 34.517, 256731.8078 469910.7508 34.531))","polygon":[[52.20790087252155,6.875599694629719],[52.20788166288843,6.875557050129532],[52.207892050454376,6.875546168582959],[52.20790872167844,6.875591582982271]]},{"iri":"https://w3id.org/utt/example/TT-2","label":"TT_2","lat":52.52381392600974,"lon":6.112331033326378,"rd_x":204212.40056561868,"rd_y":504263.27290495345,"maaiveld":1.282,"bodem":0.072,"length":3.772,"width":1.111,"depth":1.21,"purposeNl":"","purposeEn":"","themesNl":["Riolering","Drinkwater","Gas","Laagspanning"],"themesEn":["Sewer","Drinking water","Gas","Low voltage"],"themes":["Riolering","Drinkwater","Gas","Laagspanning"],"address":"","wkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204210.6693 504262.3449 1.315, 204210.4211 504263.4278 1.257, 204214.0847 504264.2202 1.27, 204214.3676 504263.0886 1.286, 204210.6693 504262.3449 1.315))","polygon":[[52.523805742240405,6.112305388723055],[52.523815496274956,6.112301891761665],[52.52382228737243,6.11235598637989],[52.523812092559446,6.112359987390777]]},{"iri":"https://w3id.org/utt/example/TT-5","label":"TT_5","lat":52.208368863226745,"lon":6.875074488187351,"rd_x":256694.8451892756,"rd_y":469962.0757726576,"maaiveld":34.419,"bodem":33.525,"length":3.221,"width":0.932,"depth":0.894,"purposeNl":"","purposeEn":"","themesNl":["Drinkwater","Gas","Glasvezelnetwerk","Laagspanning","Telecom","CAI"],"themesEn":["Drinking water","Gas","Fibre optic","Low voltage","Telecom","CAI"],"themes":["Drinkwater","Gas","Glasvezelnetwerk","Laagspanning","Telecom","CAI"],"address":"","wkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256696.4327 469962.5605 34.414, 256693.7581 469960.7664 34.43, 256693.2728 469961.5616 34.434, 256695.847 469963.3753 34.398, 256696.4327 469962.5605 34.414))","polygon":[[52.2083729259835,6.875097852621295],[52.20835729844727,6.875058195437226],[52.2083645331,6.875051336087096],[52.208380355263664,6.875089530705482]]}],"details":{"TT-1":{"trenchIri":"https://w3id.org/utt/example/TT-1","observations":[{"iri":"https://w3id.org/utt/example/TT-1-observation-5F","typeNl":"Drinkwater","typeEn":"Drinking water","pmklColour":"#0000ff","statusNl":"","statusEn":"","diameter":"110.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"0.285","depthCover":"1.549","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Waterleiding","typeDesig":"Waterleiding","vertices":[{"x":204189.5466,"y":504302.1315,"z":0.3},{"x":204189.2151,"y":504301.9103,"z":0.27}],"verticesWgs84":[{"lat":52.524165193800584,"lon":6.112000049740857,"z":0.3},{"lat":52.52416323578785,"lon":6.111995132903462,"z":0.27}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-68","typeNl":"Gas","typeEn":"Gas","pmklColour":"#ffd750","statusNl":"","statusEn":"","diameter":"110.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"0.45","depthCover":"1.369","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Leiding LDG","typeDesig":"Leiding LDG","vertices":[{"x":204189.3959,"y":504302.3364,"z":0.42},{"x":204189.0657,"y":504302.089,"z":0.48}],"verticesWgs84":[{"lat":52.52416704873868,"lon":6.111997859627344,"z":0.42},{"lat":52.52416485515764,"lon":6.11199295807671,"z":0.48}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-70","typeNl":"Laagspanning","typeEn":"Low voltage","pmklColour":"#ff0000","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.54","depthCover":"1.299","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"laagspanningskabel","typeDesig":"laagspanningskabel","vertices":[{"x":204189.1641,"y":504302.6055,"z":0.55},{"x":204188.839,"y":504302.3763,"z":0.53}],"verticesWgs84":[{"lat":52.52416948792259,"lon":6.111994484093209,"z":0.55},{"lat":52.524167457440036,"lon":6.111989660369968,"z":0.53}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-78","typeNl":"Riolering","typeEn":"Sewer","pmklColour":"#ba38a8","statusNl":"","statusEn":"","diameter":"125.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"0.527","depthCover":"1.329","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Rioolleiding","typeDesig":"Rioolleiding","vertices":[{"x":204188.9608,"y":504302.933,"z":0.52},{"x":204188.8445,"y":504302.9722,"z":0.5},{"x":204188.574,"y":504302.7803,"z":0.56}],"verticesWgs84":[{"lat":52.524172449363284,"lon":6.1119915370857125,"z":0.52},{"lat":52.52417281211074,"lon":6.111989829352369,"z":0.5},{"lat":52.524171111916274,"lon":6.111985815589025,"z":0.56}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-81","typeNl":"Glasvezelnetwerk","typeEn":"Fibre optic","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.905","depthCover":"0.949","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"kabel GV","typeDesig":"kabel GV","vertices":[{"x":204188.7712,"y":504303.2163,"z":0.9},{"x":204188.3953,"y":504302.9583,"z":0.91}],"verticesWgs84":[{"lat":52.52417501235913,"lon":6.111988785404918,"z":0.9},{"lat":52.52417272763279,"lon":6.11198320896347,"z":0.91}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-89","typeNl":"Telecom","typeEn":"Telecom","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.595","depthCover":"1.279","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Telecom","typeDesig":"Kabel Telecom","vertices":[{"x":204188.5112,"y":504303.6566,"z":0.57},{"x":204188.0634,"y":504303.4232,"z":0.62}],"verticesWgs84":[{"lat":52.524178992601954,"lon":6.111985019648705,"z":0.57},{"lat":52.52417693542023,"lon":6.111978387490927,"z":0.62}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-91","typeNl":"CAI","typeEn":"CAI","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"COAX","materialEn":"COAX","material":"COAX","depthNAP":"0.905","depthCover":"0.969","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Cai","typeDesig":"Kabel Cai","vertices":[{"x":204188.4264,"y":504303.7842,"z":0.88},{"x":204188.0085,"y":504303.5076,"z":0.93}],"verticesWgs84":[{"lat":52.52418014693667,"lon":6.111983789070485,"z":0.88},{"lat":52.5241776988385,"lon":6.111977591071883,"z":0.93}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-99","typeNl":"Telecom","typeEn":"Telecom","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.855","depthCover":"0.989","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Telecom","typeDesig":"Kabel Telecom","vertices":[{"x":204188.3034,"y":504303.9206,"z":0.86},{"x":204187.9108,"y":504303.6783,"z":0.85}],"verticesWgs84":[{"lat":52.524181383792936,"lon":6.111981996966962,"z":0.86},{"lat":52.52417924166054,"lon":6.111976176790827,"z":0.85}]},{"iri":"https://w3id.org/utt/example/TT-1-observation-9E","typeNl":"CAI","typeEn":"CAI","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"COAX","materialEn":"COAX","material":"COAX","depthNAP":"0.695","depthCover":"1.129","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Cai","typeDesig":"Kabel Cai","vertices":[{"x":204188.1744,"y":504304.0152,"z":0.72},{"x":204187.8565,"y":504303.828,"z":0.67}],"verticesWgs84":[{"lat":52.52418224554589,"lon":6.111980110292571,"z":0.72},{"lat":52.524180591855334,"lon":6.1119753988491645,"z":0.67}]}],"provenance":{"landmeter":"","aannemer":"","methodeNl":"gnssRtk","methodeEn":"gnssRtk","datum":"2026-01-01T00:00:00"},"supporting":[{"ref":"TT_1(1).dxf","formatNl":"application/dxf","formatEn":"application/dxf","lodNl":"lodLijn","lodEn":"lodLijn"}],"geometry":{"sleufWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204187.0373 504303.8287 1.666, 204188.3546 504304.7759 1.849, 204190.275 504301.8388 1.634, 204189.0881 504300.8549 1.647, 204187.0373 504303.8287 1.666))","bodemWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204189.8875 504301.8062 0.034, 204189.4678 504301.4807 0.02, 204187.7259 504303.9386 0.04, 204188.2174 504304.2531 0.017, 204189.8875 504301.8062 0.034))"}},"TT-10":{"trenchIri":"https://w3id.org/utt/example/TT-10","observations":[{"iri":"https://w3id.org/utt/example/TT-10-observation-59","typeNl":"Glasvezelnetwerk","typeEn":"Fibre optic","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"HDPE","materialEn":"HDPE","material":"HDPE","depthNAP":"33.900","depthCover":"0.663","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"MB GV","typeDesig":"MB GV","vertices":[{"x":256730.1952,"y":469911.2657,"z":33.9},{"x":256729.8295,"y":469911.079,"z":33.86}],"verticesWgs84":[{"lat":52.20790579652276,"lon":6.875576263553564,"z":33.9},{"lat":52.207904186401414,"lon":6.8755708588260385,"z":33.86}]},{"iri":"https://w3id.org/utt/example/TT-10-observation-61","typeNl":"Telecom","typeEn":"Telecom","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"GPLK","materialEn":"GPLK","material":"GPLK","depthNAP":"34.150","depthCover":"0.413","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Telecom","typeDesig":"Kabel Telecom","vertices":[{"x":256730.2439,"y":469911.225,"z":34.09},{"x":256729.6419,"y":469911.37,"z":34.15}],"verticesWgs84":[{"lat":52.20790542183558,"lon":6.875576963614024,"z":34.09},{"lat":52.207906835747806,"lon":6.8755682023780045,"z":34.15}]},{"iri":"https://w3id.org/utt/example/TT-10-observation-69","typeNl":"Openbare verlichting","typeEn":"Public lighting","pmklColour":"#ff0000","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"33.640","depthCover":"0.923","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"OV kabel","typeDesig":"OV kabel","vertices":[{"x":256730.709,"y":469909.8052,"z":33.62},{"x":256730.9803,"y":469909.9734,"z":33.64}],"verticesWgs84":[{"lat":52.20789257860924,"lon":6.8755833398488235,"z":33.62},{"lat":52.207894039911636,"lon":6.875587358340508,"z":33.64}]}],"provenance":{"landmeter":"","aannemer":"","methodeNl":"gnssRtk","methodeEn":"gnssRtk","datum":"2026-01-01T00:00:00"},"supporting":[{"ref":"TT_10(1).dxf","formatNl":"application/dxf","formatEn":"application/dxf","lodNl":"lodLijn","lodEn":"lodLijn"},{"ref":"TT_10_georef.ply","formatNl":"https://w3id.org/utt/voc/puntenwolk","formatEn":"https://w3id.org/utt/voc/puntenwolk","lodNl":"lodOppervlak","lodEn":"lodOppervlak"}],"geometry":{"sleufWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.1169 469908.477 34.525, 256728.7711 469912.0009 34.563, 256729.7751 469912.6474 34.56, 256732.1362 469909.1306 34.544, 256731.1169 469908.477 34.525))","bodemWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256729.6188 469912.0764 34.569, 256729.8826 469911.6511 33.544, 256730.2764 469911.0684 33.557, 256731.1753 469909.7314 33.505, 256731.3225 469909.5035 34.24, 256731.547 469909.2883 34.534, 256731.1029 469909.0074 34.532, 256731.0396 469909.2816 34.266, 256730.8422 469909.6119 33.478, 256730.0749 469910.7601 33.565, 256729.56 469911.5139 33.574, 256729.2312 469911.8034 34.572, 256729.6188 469912.0764 34.569))"}},"TT-10b":{"trenchIri":"https://w3id.org/utt/example/TT-10b","observations":[{"iri":"https://w3id.org/utt/example/TT-10b-observation-5A","typeNl":"Telecom","typeEn":"Telecom","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"GPLK","materialEn":"GPLK","material":"GPLK","depthNAP":"34.050","depthCover":"0.541","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Telecom","typeDesig":"Kabel Telecom","vertices":[{"x":256729.176,"y":469909.3205,"z":34.05},{"x":256729.0417,"y":469909.5314,"z":33.76}],"verticesWgs84":[{"lat":52.20788850613932,"lon":6.8755607728980195,"z":34.05},{"lat":52.207890425926024,"lon":6.875558871961159,"z":33.76}]}],"provenance":{"landmeter":"","aannemer":"","methodeNl":"gnssRtk","methodeEn":"gnssRtk","datum":"2026-01-01T00:00:00"},"supporting":[{"ref":"TT_10b(1).dxf","formatNl":"application/dxf","formatEn":"application/dxf","lodNl":"lodLijn","lodEn":"lodLijn"},{"ref":"TT_10b_georef.ply","formatNl":"https://w3id.org/utt/voc/puntenwolk","formatEn":"https://w3id.org/utt/voc/puntenwolk","lodNl":"lodOppervlak","lodEn":"lodOppervlak"}],"geometry":{"sleufWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256731.8078 469910.7508 34.531, 256728.9372 469908.554 34.571, 256728.1698 469909.6943 34.591, 256731.2355 469911.6126 34.517, 256731.8078 469910.7508 34.531))","bodemWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256728.5503 469909.4485 34.588, 256728.7139 469909.4865 34.38, 256729.0624 469909.6677 33.638, 256729.5201 469909.9942 33.597, 256730.7208 469910.8553 33.635, 256731.0318 469911.0796 33.779, 256731.3176 469911.3059 34.535, 256731.5225 469910.9311 34.501, 256731.1331 469910.7141 33.732, 256730.8159 469910.5034 33.598, 256729.7676 469909.7726 33.615, 256729.0129 469909.2388 33.734, 256728.7951 469908.9711 34.531, 256728.5503 469909.4485 34.588))"}},"TT-2":{"trenchIri":"https://w3id.org/utt/example/TT-2","observations":[{"iri":"https://w3id.org/utt/example/TT-2-observation-5F","typeNl":"Riolering","typeEn":"Sewer","pmklColour":"#ba38a8","statusNl":"","statusEn":"","diameter":"300.0","materialNl":"Beton","materialEn":"Beton","material":"Beton","depthNAP":"0.3","depthCover":"0.982","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Rioolleiding","typeDesig":"Rioolleiding","vertices":[{"x":204211.4888,"y":504262.8991,"z":0.31},{"x":204211.3877,"y":504263.2276,"z":0.29}],"verticesWgs84":[{"lat":52.52381064885732,"lon":6.1123175446442835,"z":0.31},{"lat":52.52381361008867,"lon":6.112316103592557,"z":0.29}]},{"iri":"https://w3id.org/utt/example/TT-2-observation-67","typeNl":"Drinkwater","typeEn":"Drinking water","pmklColour":"#0000ff","statusNl":"","statusEn":"","diameter":"110.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"0.28","depthCover":"1.002","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Waterleiding","typeDesig":"Waterleiding","vertices":[{"x":204212.9346,"y":504263.2402,"z":0.28},{"x":204212.8483,"y":504263.6082,"z":0.28}],"verticesWgs84":[{"lat":52.523813584003875,"lon":6.112338896686893,"z":0.28},{"lat":52.523816898876596,"lon":6.112337679524607,"z":0.28}]},{"iri":"https://w3id.org/utt/example/TT-2-observation-70","typeNl":"Gas","typeEn":"Gas","pmklColour":"#ffd750","statusNl":"","statusEn":"","diameter":"110.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"0.425","depthCover":"0.857","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Leiding LDG","typeDesig":"Leiding LDG","vertices":[{"x":204213.2853,"y":504263.3197,"z":0.42},{"x":204213.2129,"y":504263.705,"z":0.43}],"verticesWgs84":[{"lat":52.523814266859986,"lon":6.112344075460249,"z":0.42},{"lat":52.52381773595057,"lon":6.112343065648332,"z":0.43}]},{"iri":"https://w3id.org/utt/example/TT-2-observation-78","typeNl":"Laagspanning","typeEn":"Low voltage","pmklColour":"#ff0000","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.445","depthCover":"0.837","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"laagspanningskabel","typeDesig":"laagspanningskabel","vertices":[{"x":204213.3939,"y":504263.3583,"z":0.44},{"x":204213.3207,"y":504263.7096,"z":0.45}],"verticesWgs84":[{"lat":52.523814603965036,"lon":6.112345681216783,"z":0.44},{"lat":52.52381776758038,"lon":6.112344654597801,"z":0.45}]},{"iri":"https://w3id.org/utt/example/TT-2-observation-80","typeNl":"Laagspanning","typeEn":"Low voltage","pmklColour":"#ff0000","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"0.605","depthCover":"0.677","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"laagspanningskabel","typeDesig":"laagspanningskabel","vertices":[{"x":204213.693,"y":504263.4251,"z":0.62},{"x":204213.5586,"y":504263.7958,"z":0.59}],"verticesWgs84":[{"lat":52.52381517733731,"lon":6.1123500978670355,"z":0.62},{"lat":52.523818520806365,"lon":6.1123481724233395,"z":0.59}]}],"provenance":{},"supporting":[{"ref":"TT_2(1).dxf","formatNl":"application/dxf","formatEn":"application/dxf","lodNl":"lodLijn","lodEn":"lodLijn"}],"geometry":{"sleufWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204210.6693 504262.3449 1.315, 204210.4211 504263.4278 1.257, 204214.0847 504264.2202 1.27, 204214.3676 504263.0886 1.286, 204210.6693 504262.3449 1.315))","bodemWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((204213.8013 504263.9231 0.069, 204213.9395 504263.4105 0.079, 204211.1438 504262.7266 0.119, 204210.9993 504263.2448 0.02, 204213.8013 504263.9231 0.069))"}},"TT-5":{"trenchIri":"https://w3id.org/utt/example/TT-5","observations":[{"iri":"https://w3id.org/utt/example/TT-5-observation-51","typeNl":"Drinkwater","typeEn":"Drinking water","pmklColour":"#0000ff","statusNl":"","statusEn":"","diameter":"110.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"33.43","depthCover":"0.989","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Waterleiding","typeDesig":"Waterleiding","vertices":[{"x":256695.2215,"y":469962.1951,"z":33.43},{"x":256695.2311,"y":469962.3836,"z":33.43}],"verticesWgs84":[{"lat":52.208369866045146,"lon":6.875080027926254,"z":33.43},{"lat":52.208371558019564,"lon":6.87508022490913,"z":33.43}]},{"iri":"https://w3id.org/utt/example/TT-5-observation-5A","typeNl":"Gas","typeEn":"Gas","pmklColour":"#ffd750","statusNl":"","statusEn":"","diameter":"63.0","materialNl":"PVC","materialEn":"PVC","material":"PVC","depthNAP":"33.48","depthCover":"0.939","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Leiding LDG","typeDesig":"Leiding LDG","vertices":[{"x":256694.9209,"y":469961.9737,"z":33.48},{"x":256694.9314,"y":469962.1985,"z":33.48}],"verticesWgs84":[{"lat":52.20836793210562,"lon":6.875075564899268,"z":33.48},{"lat":52.20836995008347,"lon":6.875075785939799,"z":33.48}]},{"iri":"https://w3id.org/utt/example/TT-5-observation-62","typeNl":"Glasvezelnetwerk","typeEn":"Fibre optic","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"33.9","depthCover":"0.519","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"kabel GV","typeDesig":"kabel GV","vertices":[{"x":256694.5595,"y":469961.7044,"z":33.91},{"x":256694.3894,"y":469961.9279,"z":33.89}],"verticesWgs84":[{"lat":52.208365578976284,"lon":6.875070198235269,"z":33.91},{"lat":52.20836761857155,"lon":6.875067777427256,"z":33.89}]},{"iri":"https://w3id.org/utt/example/TT-5-observation-6A","typeNl":"Laagspanning","typeEn":"Low voltage","pmklColour":"#ff0000","statusNl":"","statusEn":"","diameter":"","materialNl":"","materialEn":"","material":"","depthNAP":"33.84","depthCover":"0.579","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"laagspanningskabel","typeDesig":"laagspanningskabel","vertices":[{"x":256694.2639,"y":469961.4983,"z":33.84},{"x":256694.0984,"y":469961.7182,"z":33.84}],"verticesWgs84":[{"lat":52.20836378159083,"lon":6.875065812931033,"z":33.84},{"lat":52.208365787990516,"lon":6.875063458322147,"z":33.84}]},{"iri":"https://w3id.org/utt/example/TT-5-observation-72","typeNl":"Telecom","typeEn":"Telecom","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"GPLK","materialEn":"GPLK","material":"GPLK","depthNAP":"33.835","depthCover":"0.584","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Telecom","typeDesig":"Kabel Telecom","vertices":[{"x":256694.1113,"y":469961.3605,"z":33.84},{"x":256693.9232,"y":469961.6085,"z":33.83}],"verticesWgs84":[{"lat":52.208362571541045,"lon":6.875063539645039,"z":33.84},{"lat":52.20836483459681,"lon":6.8750608629215595,"z":33.83}]},{"iri":"https://w3id.org/utt/example/TT-5-observation-7A","typeNl":"CAI","typeEn":"CAI","pmklColour":"#00aa33","statusNl":"","statusEn":"","diameter":"","materialNl":"COAX","materialEn":"COAX","material":"COAX","depthNAP":"33.865","depthCover":"0.554","depthRefNl":"bovenkant","depthRefEn":"bovenkant","supplierCode":"Kabel Cai","typeDesig":"Kabel Cai","vertices":[{"x":256693.8967,"y":469961.2578,"z":33.89},{"x":256693.7172,"y":469961.4465,"z":33.84}],"verticesWgs84":[{"lat":52.20836168830939,"lon":6.875060370080593,"z":33.89},{"lat":52.20836341694633,"lon":6.875057801343706,"z":33.84}]}],"provenance":{},"supporting":[{"ref":"TT_5(1).dxf","formatNl":"application/dxf","formatEn":"application/dxf","lodNl":"lodLijn","lodEn":"lodLijn"}],"geometry":{"sleufWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256696.4327 469962.5605 34.414, 256693.7581 469960.7664 34.43, 256693.2728 469961.5616 34.434, 256695.847 469963.3753 34.398, 256696.4327 469962.5605 34.414))","bodemWkt":"<https://w3id.org/utt/example/crs/unverified-dxf-coordinate-system> POLYGON Z ((256693.5495 469961.468 33.615, 256695.7635 469962.918 33.45, 256695.9998 469962.5813 33.416, 256693.8406 469961.1006 33.618, 256693.5495 469961.468 33.615))"}}}};
 const browserDetails=JSON.parse(JSON.stringify(STATIC_VIEWER_DATA.details));
 let uttBackendVersion=null;
@@ -1244,7 +1244,7 @@ const [
   Polygon,
   Polyline,
   Point,
-  TileLayer,
+  WMTSLayer,
   Basemap,
   Ground,
   ElevationLayer
@@ -1256,15 +1256,18 @@ const [
   '@arcgis/core/geometry/Polygon.js',
   '@arcgis/core/geometry/Polyline.js',
   '@arcgis/core/geometry/Point.js',
-  '@arcgis/core/layers/TileLayer.js',
+  '@arcgis/core/layers/WMTSLayer.js',
   '@arcgis/core/Basemap.js',
   '@arcgis/core/Ground.js',
   '@arcgis/core/layers/ElevationLayer.js'
 ]);
 
-// Public ArcGIS aerial imagery and terrain services. No API key is required here.
-const aerial=new TileLayer({
-  url:'https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer'
+// Current Dutch PDOK orthophoto, matching the main UTT viewer.
+const aerial=new WMTSLayer({
+  url:'https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0',
+  activeLayer:{id:'Actueel_orthoHR',tileMatrixSetId:'EPSG:3857'},
+  serviceMode:'KVP',
+  copyright:'PDOK / Beeldmateriaal Nederland, CC BY 4.0'
 });
 
 const basemap=new Basemap({
@@ -1278,7 +1281,7 @@ const elevation=new ElevationLayer({
 const ground=new Ground({
   layers:[elevation],
   surfaceColor:'#ffffff',
-  opacity:0.58,
+  opacity:0.24,
   navigationConstraint:{type:'none'}
 });
 
@@ -1311,10 +1314,23 @@ const view=new SceneView({
   viewingMode:'global',
   qualityProfile:'high',
   alphaCompositingEnabled:false,
+  navigation:{
+    momentumEnabled:true,
+    actionMap:{
+      dragPrimary:'rotate',
+      dragSecondary:'pan',
+      dragTertiary:'zoom',
+      mouseWheel:'zoom'
+    }
+  },
   environment:{
-    background:{type:'color',color:'#eef5f8'},
+    background:{type:'color',color:'#f4f7f8'},
     starsEnabled:false,
-    atmosphereEnabled:true
+    atmosphereEnabled:false,
+    lighting:{
+      directShadowsEnabled:false,
+      ambientOcclusionEnabled:false
+    }
   }
 });
 
@@ -1340,36 +1356,31 @@ if(polygon.length>=3){
       type:'polygon-3d',
       symbolLayers:[{
         type:'fill',
-        material:{color:[121,84,54,0.95]},
+        material:{color:[126,86,57,0.58]},
         outline:{color:[74,48,33,1],size:1}
       }]
     }
   }));
 
-  // Walls: the real footprint extruded DOWN from ground level.
-  const topRing=polygon.map(p=>[+p.lon,+p.lat,0.02]);
-  topRing.push(topRing[0].slice());
-
-  trenchLayer.add(new Graphic({
-    geometry:new Polyline({
-      paths:[topRing],
-      spatialReference:{wkid:4326}
-    }),
-    symbol:{
-      type:'line-3d',
-      symbolLayers:[{
-        type:'path',
-        profile:'quad',
-        width:0.06,
-        height:trenchDepth,
-        anchor:'top',
-        profileRotation:'heading',
-        material:{color:[164,113,74,0.78]},
-        cap:'butt',
-        join:'miter'
-      }]
-    }
-  }));
+  // Excavation sides: keep the real footprint, but do not render a solid raised box.
+  // Four vertical corner lines connect the ground rim to the measured trench bottom.
+  for(const p of polygon){
+    trenchLayer.add(new Graphic({
+      geometry:new Polyline({
+        paths:[[ [+p.lon,+p.lat,0.02], [+p.lon,+p.lat,-trenchDepth] ]],
+        spatialReference:{wkid:4326}
+      }),
+      symbol:{
+        type:'line-3d',
+        symbolLayers:[{
+          type:'line',
+          material:{color:[126,83,54,0.85]},
+          size:1.6,
+          cap:'round'
+        }]
+      }
+    }));
+  }
 
   // Orange top rim.
   trenchLayer.add(new Graphic({
@@ -1382,7 +1393,7 @@ if(polygon.length>=3){
       symbolLayers:[{
         type:'line',
         material:{color:'#ff7a00'},
-        size:2.5,
+        size:3.2,
         cap:'round',
         join:'round'
       }]
@@ -1435,13 +1446,15 @@ for(const o of d.observations){
 
   const realDiameter=o.diameterMm>0
     ? o.diameterMm/1000
-    : 0.04; // only used when source data has no recorded diameter
+    : 0.03; // visual fallback only when source data has no recorded diameter
+
+  const utilityGeometry=new Polyline({
+    paths:[path],
+    spatialReference:{wkid:4326}
+  });
 
   utilityLayer.add(new Graphic({
-    geometry:new Polyline({
-      paths:[path],
-      spatialReference:{wkid:4326}
-    }),
+    geometry:utilityGeometry,
     attributes:{name:o.label},
     symbol:{
       type:'line-3d',
@@ -1453,8 +1466,23 @@ for(const o of d.observations){
         profileRotation:'all',
         material:{
           color:o.colour||'#808080',
-          emissive:{strength:0.18,source:'color'}
+          emissive:{strength:0.7,source:'color'}
         },
+        cap:'round',
+        join:'round'
+      }]
+    }
+  }));
+
+  // Same true coordinates, only a thin screen-visible centreline to keep small cables legible.
+  utilityLayer.add(new Graphic({
+    geometry:utilityGeometry,
+    symbol:{
+      type:'line-3d',
+      symbolLayers:[{
+        type:'line',
+        material:{color:o.colour||'#808080'},
+        size:2.2,
         cap:'round',
         join:'round'
       }]
@@ -1499,8 +1527,8 @@ async function resetView(){
   try{
     await view.goTo({
       target,
-      scale:700,
-      tilt:66,
+      scale:260,
+      tilt:68,
       heading:32
     },{duration:500});
   }catch(err){
