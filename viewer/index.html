@@ -1209,7 +1209,7 @@ $('btnCesium').addEventListener('click',()=>{
   <style>
     html,body,#c{width:100%;height:100%;margin:0;overflow:hidden;background:#dfe9ef}
     #title{position:absolute;top:10px;left:10px;z-index:5;background:rgba(255,255,255,.96);color:#182033;padding:8px 11px;border:1px solid #9fa8b5;border-radius:6px;font:700 13px sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.16)}
-    #status{position:absolute;left:10px;bottom:10px;z-index:5;background:rgba(255,255,255,.93);color:#273044;padding:6px 9px;border:1px solid #aeb6c0;border-radius:5px;font:11px sans-serif}
+    #status{display:none;position:absolute;left:10px;bottom:10px;z-index:5;background:rgba(255,255,255,.93);color:#273044;padding:6px 9px;border:1px solid #aeb6c0;border-radius:5px;font:11px sans-serif}
     #reset{position:absolute;right:12px;bottom:12px;z-index:6;border:1px solid #9fa8b5;background:rgba(255,255,255,.96);color:#182033;border-radius:5px;padding:7px 10px;font:700 12px sans-serif;cursor:pointer}
   </style></head><body>
   <div id="c"></div><div id="title"></div><div id="status">Loading real terrain and site…</div><button id="reset">Reset view</button>
@@ -1312,8 +1312,6 @@ $('btnCesium').addEventListener('click',()=>{
         const samples=[Cesium.Cartographic.fromDegrees(d.lon,d.lat)];
         const result=await Cesium.sampleTerrainMostDetailed(terrainProvider,samples);
         if(result&&result[0]&&Number.isFinite(result[0].height))groundH=result[0].height;
-      }else if(Number.isFinite(d.maaiveld)){
-        groundH=d.maaiveld+45; // approx. NAP to ellipsoid offset in the Netherlands
       }
     }catch(err){
       console.warn('Terrain sampling failed',err);
@@ -1329,6 +1327,14 @@ $('btnCesium').addEventListener('click',()=>{
       buildings.maximumScreenSpaceError=6;
       buildings.colorBlendMode=Cesium.Cesium3DTileColorBlendMode.REPLACE;
       buildings.style=new Cesium.Cesium3DTileStyle({color:"color('#f2efe8')"});
+      if(!terrainOk){
+        // No terrain: imagery lies on the ellipsoid (height 0). 3DBAG heights are ellipsoidal (NAP + geoid ~44 m),
+        // so lower the buildings until their ground meets the imagery at the trench.
+        const nap=Number.isFinite(d.maaiveld)?d.maaiveld:0;
+        const drop=nap+44;
+        const up=Cesium.Cartesian3.normalize(Cesium.Cartesian3.fromDegrees(d.lon,d.lat,0),new Cesium.Cartesian3());
+        buildings.modelMatrix=Cesium.Matrix4.fromTranslation(Cesium.Cartesian3.multiplyByScalar(up,-drop,new Cesium.Cartesian3()));
+      }
       viewer.scene.primitives.add(buildings);
       status.textContent+=' · 3DBAG';
     }catch(err){
