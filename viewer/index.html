@@ -1345,35 +1345,16 @@ $('btnCesium').addEventListener('click',()=>{
     const depth=Math.max(.35,Number(d.depth)||1.0);
     const bottomH=groundH-depth;
 
-    // 5) Cut ONLY the trench footprint out of the terrain.
-    if(
-      polygon.length>=3 &&
-      Cesium.ClippingPolygonCollection &&
-      Cesium.ClippingPolygonCollection.isSupported(viewer.scene)
-    ){
-      try{
-        const clipPositions=polygon.map(p=>Cesium.Cartesian3.fromDegrees(p.lon,p.lat,groundH));
-        viewer.scene.globe.clippingPolygons=new Cesium.ClippingPolygonCollection({
-          polygons:[new Cesium.ClippingPolygon({positions:clipPositions})],
-          inverse:false
-        });
-      }catch(err){
-        console.warn('Terrain clipping failed',err);
-      }
-    }
-
-    // If a building tile overlaps the excavation, clip the same small footprint from the 3DBAG layer.
-    if(buildings && polygon.length>=3 && Cesium.ClippingPolygonCollection.isSupported(viewer.scene)){
-      try{
-        const clip2=polygon.map(p=>Cesium.Cartesian3.fromDegrees(p.lon,p.lat,groundH));
-        buildings.clippingPolygons=new Cesium.ClippingPolygonCollection({
-          polygons:[new Cesium.ClippingPolygon({positions:clip2})],
-          inverse:false
-        });
-      }catch(err){
-        console.warn('3DBAG clipping failed',err);
-      }
-    }
+    // 5) No globe clipping (it made the whole globe vanish). Instead the ground is semi-transparent,
+    //    the standard Cesium way to see buried objects: trench, walls and pipes show through the surface.
+    const gl=viewer.scene.globe;
+    gl.depthTestAgainstTerrain=true;
+    gl.translucency.enabled=true;
+    gl.translucency.frontFaceAlpha=0.55;
+    gl.translucency.backFaceAlpha=0.55;
+    gl.undergroundColor=Cesium.Color.fromCssColorString('#6b5a48');
+    gl.undergroundColorAlphaByDistance=new Cesium.NearFarScalar(2,0.0,40,0.0);
+    viewer.scene.screenSpaceCameraController.enableCollisionDetection=false;
 
     // 6) Real trench bottom + vertical excavation walls at the sampled local terrain height.
     if(polygon.length>=3){
@@ -1524,8 +1505,8 @@ $('btnCesium').addEventListener('click',()=>{
         localFrame,
         new Cesium.HeadingPitchRange(
           Cesium.Math.toRadians(35),
-          Cesium.Math.toRadians(-38),
-          24
+          Cesium.Math.toRadians(-45),
+          16
         )
       );
       viewer.scene.requestRender();
