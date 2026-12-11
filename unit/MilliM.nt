@@ -1,5 +1,0 @@
-<http://qudt.org/vocab/unit/MilliM> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://qudt.org/vocab/unit/> .
-<http://qudt.org/vocab/unit/MilliM> <http://www.w3.org/2000/01/rdf-schema#label> "millimeter"@nl .
-<http://qudt.org/vocab/unit/MilliM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://qudt.org/vocab/unit/MilliM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://qudt.org/schema/qudt/Unit> .
-<http://qudt.org/vocab/unit/MilliM> <http://www.w3.org/2000/01/rdf-schema#label> "millimetre"@en .
