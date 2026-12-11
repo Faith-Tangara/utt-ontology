@@ -1,0 +1,2931 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:conformsTo a owl:AnnotationProperty .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:creator a owl:AnnotationProperty .
+
+dcterms:description a owl:AnnotationProperty .
+
+dcterms:format a owl:ObjectProperty .
+
+dcterms:isReplacedBy a owl:AnnotationProperty .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:modified a owl:AnnotationProperty .
+
+dcterms:publisher a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+void:sparqlEndpoint a owl:ObjectProperty .
+
+void:vocabulary a owl:ObjectProperty .
+
+skos:altLabel a owl:AnnotationProperty .
+
+skos:broadMatch a owl:ObjectProperty .
+
+skos:broader a owl:ObjectProperty .
+
+skos:closeMatch a owl:ObjectProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:ObjectProperty .
+
+skos:hasTopConcept a owl:ObjectProperty .
+
+skos:inScheme a owl:ObjectProperty .
+
+skos:prefLabel a owl:AnnotationProperty .
+
+skos:scopeNote a owl:AnnotationProperty .
+
+skos:topConceptOf a owl:ObjectProperty .
+
+dcat:contactPoint a owl:ObjectProperty .
+
+prov:wasDerivedFrom a owl:ObjectProperty .
+
+utt: a owl:Ontology ;
+    dcterms:conformsTo <http://www.opengis.net/def/crs/EPSG/0/28992>,
+        <http://www.opengis.net/doc/IS/geosparql/1.1> ;
+    dcterms:created "2026-01-13"^^xsd:date ;
+    dcterms:creator "Faith Tangara" ;
+    dcterms:description "An ontology for recording, sharing and reusing information from physical test-trench investigations in the Netherlands. Version 1.1 refines vocabulary alignment, observation semantics and registration source traceability. Automated KLIC discrepancy detection remains outside scope."@en,
+        "Een ontologie voor het vastleggen, delen en hergebruiken van informatie uit fysieke proefsleufonderzoeken in Nederland. Versie 1.1 verfijnt de afstemming van begrippen, de semantiek van waarnemingen en de herleidbaarheid naar registraties. Geautomatiseerde detectie van KLIC-afwijkingen valt buiten de scope."@nl ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-11"^^xsd:date ;
+    dcterms:publisher "Faith Tangara" ;
+    dcterms:title "Universal Test Trench (UTT) Ontology"@en,
+        "Universele Proefsleuf (UTT) Ontologie"@nl ;
+    rdfs:seeAlso <http://www.opengis.net/doc/IS/geosparql/1.1>,
+        <https://data.gwsw.nl/>,
+        <https://definities.geostandaarden.nl/imkl3/nl/>,
+        <https://definities.geostandaarden.nl/imkl3wl/nl/>,
+        <https://docs.geostandaarden.nl/kl/imkl/>,
+        <https://sparql.gwsw.nl>,
+        <https://www.ogc.org/standards/citygml>,
+        <https://www.pdok.nl/introductie/-/article/stedelijk-water-riolering-> ;
+    owl:priorVersion utt:1.0 ;
+    owl:versionIRI utt:1.1 ;
+    owl:versionInfo "1.1" .
+
+utt:Beschermingsplaat a owl:Class ;
+    rdfs:label "Protective slab observation"@en,
+        "Beschermingsplaatwaarneming"@nl ;
+    rdfs:comment "A field observation record of a protective slab or plate encountered during excavation."@en,
+        "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen beschermingsplaat."@nl ;
+    rdfs:subClassOf utt:Waarneming ;
+    skos:definition "A field observation record of a protective slab or plate encountered during excavation."@en,
+        "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen beschermingsplaat."@nl .
+
+utt:Kabelbundel a owl:Class ;
+    rdfs:label "Cable bundle observation"@en,
+        "Kabelbundelwaarneming"@nl ;
+    rdfs:comment "A field observation record of a group of cables encountered together in an excavation."@en,
+        "Een veldwaarnemingsrecord van een groep kabels die samen in een ontgraving is aangetroffen."@nl ;
+    rdfs:subClassOf utt:Waarneming ;
+    skos:definition "A field observation record of a group of cables encountered together in an excavation."@en,
+        "Een veldwaarnemingsrecord van een groep kabels die samen in een ontgraving is aangetroffen."@nl .
+
+utt:Landmeter a owl:Class ;
+    rdfs:label "Surveyor"@en,
+        "Landmeter"@nl ;
+    rdfs:comment "Person or organisation performing the measurements."@en,
+        "Persoon of organisatie die de metingen uitvoert."@nl ;
+    rdfs:subClassOf prov:Agent ;
+    skos:definition "Person or organisation performing the measurements."@en,
+        "Persoon of organisatie die de metingen uitvoert."@nl ;
+    skos:scopeNote "Person or organisation performing the field measurements."@en .
+
+utt:UitvoerendePartij a owl:Class ;
+    rdfs:label "Executing party"@en,
+        "Uitvoerende partij"@nl ;
+    rdfs:comment "Executing party"@en,
+        "Uitvoerende partij"@nl ;
+    rdfs:subClassOf prov:Agent ;
+    skos:definition "Executing party"@en,
+        "Uitvoerende partij"@nl .
+
+utt:Waarschuwingslint a owl:Class ;
+    rdfs:label "Warning band observation"@en,
+        "Waarschuwingslintwaarneming"@nl ;
+    rdfs:comment "A field observation record of warning tape or band encountered during excavation."@en,
+        "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen waarschuwingslint."@nl ;
+    rdfs:subClassOf utt:Waarneming ;
+    skos:definition "A field observation record of warning tape or band encountered during excavation."@en,
+        "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen waarschuwingslint."@nl .
+
+utt:actorNaam a owl:DatatypeProperty ;
+    rdfs:label "actor name"@en,
+        "actor naam"@nl ;
+    rdfs:comment "Name of the person or organisation."@en,
+        "Naam van de persoon of organisatie."@nl ;
+    rdfs:domain prov:Agent ;
+    rdfs:range xsd:string ;
+    skos:definition "Name of the person or organisation."@en,
+        "Naam van de persoon of organisatie."@nl ;
+    skos:scopeNote "Name of the person or organisation acting in the verification process."@en .
+
+utt:antenneHoogte a owl:DatatypeProperty ;
+    rdfs:label "antenna height"@en,
+        "antennehoogte"@nl ;
+    rdfs:comment "Height of the GNSS antenna above the measured point."@en,
+        "Hoogte van de GNSS antenne boven het ingemeten punt."@nl ;
+    rdfs:domain utt:Meetapparatuur ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Height of the GNSS antenna above the measured point."@en,
+        "Hoogte van de GNSS antenne boven het ingemeten punt."@nl ;
+    utt:eenheid unit:M .
+
+utt:apparatuurModel a owl:DatatypeProperty ;
+    rdfs:label "equipment model"@en,
+        "apparatuur model"@nl ;
+    rdfs:comment "Manufacturer and model of the instrument."@en,
+        "Fabrikant en model van het instrument."@nl ;
+    rdfs:domain utt:Meetapparatuur ;
+    rdfs:range xsd:string ;
+    skos:definition "Manufacturer and model of the instrument."@en,
+        "Fabrikant en model van het instrument."@nl .
+
+utt:apparatuurSerienummer a owl:DatatypeProperty ;
+    rdfs:label "equipment serial number"@en,
+        "apparatuur serienummer"@nl ;
+    rdfs:comment "Serial number of the instrument."@en,
+        "Serienummer van het instrument."@nl ;
+    rdfs:domain utt:Meetapparatuur ;
+    rdfs:range xsd:string ;
+    skos:definition "Serial number of the instrument."@en,
+        "Serienummer van het instrument."@nl .
+
+utt:bestaatUitMeetpunt a owl:ObjectProperty ;
+    rdfs:label "consists of survey point"@en,
+        "bestaat uit meetpunt"@nl ;
+    rdfs:comment "Links an observed position to the individual survey points from which its geometry was constructed."@en,
+        "Koppelt een waargenomen positie aan de afzonderlijke meetpunten waaruit de geometrie is opgebouwd."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:WaargenomenPositie utt:Proefsleuf ) ] ;
+    rdfs:range utt:Meetpunt ;
+    skos:definition "Links an observed position to the individual survey points from which its geometry was constructed."@en,
+        "Koppelt een waargenomen positie aan de afzonderlijke meetpunten waaruit de geometrie is opgebouwd."@nl ;
+    skos:scopeNote "Links an observed position to the individual survey points from which its geometry was constructed, so that a per point date and uncertainty stay traceable after the points have been joined into a line."@en .
+
+utt:bestandsReferentie a owl:DatatypeProperty ;
+    rdfs:label "file reference"@en,
+        "bestands referentie"@nl ;
+    rdfs:comment "URI reference to the external file."@en,
+        "URI verwijzing naar het externe bestand."@nl ;
+    rdfs:domain utt:OndersteunendeData ;
+    rdfs:range xsd:anyURI ;
+    skos:definition "URI reference to the external file."@en,
+        "URI verwijzing naar het externe bestand."@nl ;
+    skos:scopeNote "URI reference to the external supporting data file."@en .
+
+utt:bevatWaarneming a owl:ObjectProperty ;
+    rdfs:label "contains observation"@en,
+        "bevat waarneming"@nl ;
+    rdfs:comment "Observation of a cable or pipe observed inside this sleeve."@en,
+        "Waarneming van een kabel of leiding die binnen deze mantelbuis is waargenomen."@nl ;
+    rdfs:domain utt:Mantelbuis ;
+    rdfs:range utt:Waarneming ;
+    skos:definition "Observation of a cable or pipe observed inside this sleeve."@en,
+        "Waarneming van een kabel of leiding die binnen deze mantelbuis is waargenomen."@nl ;
+    skos:scopeNote "Used to represent nested utilities, where a sleeve (mantelbuis) physically contains other cables or pipes observed inside it."@en .
+
+utt:bodemElevatieNAP a owl:DatatypeProperty ;
+    rdfs:label "trench floor elevation NAP"@en,
+        "bodemhoogte NAP"@nl ;
+    rdfs:comment "Elevation of the trench floor relative to NAP."@en,
+        "Hoogte van de bodem van de proefsleuf ten opzichte van NAP."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Elevation of the trench floor relative to NAP."@en,
+        "Hoogte van de bodem van de proefsleuf ten opzichte van NAP."@nl ;
+    skos:scopeNote "Elevation of the excavation floor relative to NAP."@en ;
+    utt:eenheid unit:M .
+
+utt:bodemGeometrie a owl:ObjectProperty ;
+    rdfs:label "trench floor geometry"@en,
+        "bodemgeometrie"@nl ;
+    rdfs:comment "Outline of the floor of the test trench."@en,
+        "Omtrek van de bodem van de proefsleuf."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range geo:Geometry ;
+    skos:definition "Outline of the floor of the test trench."@en,
+        "Omtrek van de bodem van de proefsleuf."@nl ;
+    skos:scopeNote "The excavation floor outline, as distinct from the ground level outline carried by utt:sleufGeometrie. Added in v0.4 because contractor drawings deliver both outlines and a single geometry property cannot say which is which. The pair gives the excavated volume rather than only a footprint, and the floor level records how far the excavation actually reached, which is the exclusion evidence for utilities that could have been present but were not found."@en .
+
+utt:bodemType a owl:DatatypeProperty ;
+    rdfs:label "soil type"@en,
+        "bodem type"@nl ;
+    rdfs:comment "Observed soil type (e.g. sand, clay, peat, mixed)."@en,
+        "Waargenomen bodemtype (bijv. zand, klei, veen, gemengd)."@nl ;
+    rdfs:domain utt:GrondCondities ;
+    rdfs:range xsd:string ;
+    skos:definition "Observed soil type (e.g. sand, clay, peat, mixed)."@en,
+        "Waargenomen bodemtype (bijv. zand, klei, veen, gemengd)."@nl ;
+    skos:scopeNote "Observed soil type at the trench location."@en .
+
+utt:bronPeildatum a owl:DatatypeProperty ;
+    rdfs:label "source reference date"@en,
+        "bron peildatum"@nl ;
+    rdfs:comment "Date and time at which the registered position was retrieved from its source."@en,
+        "Datum en tijd waarop de geregistreerde positie uit de bron is opgehaald."@nl ;
+    rdfs:domain utt:GeregistreerdePositie ;
+    rdfs:range xsd:dateTime ;
+    skos:definition "Date and time at which the registered position was retrieved from its source."@en,
+        "Datum en tijd waarop de geregistreerde positie uit de bron is opgehaald."@nl .
+
+utt:bronService a owl:DatatypeProperty ;
+    rdfs:label "source service"@en,
+        "bron service"@nl ;
+    rdfs:comment "URI of the service from which the registered position was retrieved."@en,
+        "URI van de service waaruit de geregistreerde positie is opgehaald."@nl ;
+    rdfs:domain utt:GeregistreerdePositie ;
+    rdfs:range xsd:anyURI ;
+    skos:definition "URI of the service from which the registered position was retrieved."@en,
+        "URI van de service waaruit de geregistreerde positie is opgehaald."@nl ;
+    skos:scopeNote "URI of the specific service endpoint the registered position was retrieved from."@en .
+
+utt:classificatieCode a owl:DatatypeProperty ;
+    rdfs:label "classification code"@en,
+        "classificatiecode"@nl ;
+    rdfs:comment "The integer value stored in the PLY class property."@en,
+        "De integerwaarde opgeslagen in de PLY class eigenschap."@nl ;
+    rdfs:domain utt:PuntClassificatie ;
+    rdfs:range xsd:integer ;
+    skos:definition "The integer value stored in the PLY class property."@en,
+        "De integerwaarde opgeslagen in de PLY class eigenschap."@nl ;
+    skos:scopeNote "The integer value stored in the PLY class property for this category."@en .
+
+utt:compactheid a owl:DatatypeProperty ;
+    rdfs:label "compaction"@en,
+        "compactheid"@nl ;
+    rdfs:comment "Qualitative or quantitative description of soil compaction."@en,
+        "Kwalitatieve of kwantitatieve beschrijving van de grondverdichting."@nl ;
+    rdfs:domain utt:GrondCondities ;
+    rdfs:range xsd:string ;
+    skos:definition "Qualitative or quantitative description of soil compaction."@en,
+        "Kwalitatieve of kwantitatieve beschrijving van de grondverdichting."@nl ;
+    skos:scopeNote "Qualitative or quantitative description of soil compaction at the trench."@en .
+
+utt:coordinaatstelsel a owl:ObjectProperty ;
+    rdfs:label "coordinate reference system"@en,
+        "coördinaatstelsel"@nl ;
+    rdfs:comment "The coordinate reference system in which this geometry is expressed."@en,
+        "Het coördinaatstelsel waarin deze geometrie is uitgedrukt."@nl ;
+    rdfs:domain geo:Geometry ;
+    rdfs:range utt:CoordinaatStelsel ;
+    skos:definition "The coordinate reference system in which this geometry is expressed."@en,
+        "Het coördinaatstelsel waarin deze geometrie is uitgedrukt."@nl ;
+    skos:scopeNote "Declares the coordinate reference system of a geometry as a first-class resource, in addition to the CRS URI carried inside the geo:asWKT literal. Stated explicitly because UTT data combines a horizontal frame (RD New) with a separate vertical datum (NAP), which a single WKT CRS prefix does not always express."@en .
+
+utt:detailNiveau a owl:ObjectProperty ;
+    rdfs:label "level of detail"@en,
+        "detail niveau"@nl ;
+    rdfs:comment "Level of detail of the captured geometry, aligned to the CityGML LoD concept."@en,
+        "Detailniveau van de vastgelegde geometrie, aansluitend op het CityGML LoD concept."@nl ;
+    rdfs:domain utt:OndersteunendeData ;
+    rdfs:range utt:DetailNiveau ;
+    skos:definition "Level of detail of the captured geometry, aligned to the CityGML LoD concept."@en,
+        "Detailniveau van de vastgelegde geometrie, aansluitend op het CityGML LoD concept."@nl ;
+    skos:scopeNote "Level of detail of the captured geometry, following the CityGML LoD concept."@en .
+
+utt:diepteAangrijpingspunt a owl:ObjectProperty ;
+    rdfs:label "depth reference point"@en,
+        "diepte aangrijpingspunt"@nl ;
+    rdfs:comment "Specifies the reference point on the observed object at which depth was measured, using the local UTT vocabulary."@en,
+        "Specificeert het aangrijpingspunt op het waargenomen object waarop de diepte is gemeten, met de lokale UTT-waardelijst."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:WaargenomenPositie utt:GeregistreerdePositie ) ] ;
+    rdfs:range utt:DiepteAangrijpingspuntValue ;
+    skos:definition "Specifies the reference point on the observed object at which depth was measured, using the local UTT vocabulary."@en,
+        "Specificeert het aangrijpingspunt op het waargenomen object waarop de diepte is gemeten, met de lokale UTT-waardelijst."@nl .
+
+utt:diepteNAP a owl:DatatypeProperty ;
+    rdfs:label "depth NAP"@en,
+        "diepte NAP"@nl ;
+    rdfs:comment "Elevation of the utility reference point relative to NAP, in meters. Source of truth for depth."@en,
+        "Hoogte van het aangrijpingspunt van de kabel/leiding ten opzichte van NAP, in meters. Bron van waarheid voor diepte."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:WaargenomenPositie utt:GeregistreerdePositie ) ] ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Elevation of the utility reference point relative to NAP, in meters. Source of truth for depth."@en,
+        "Hoogte van het aangrijpingspunt van de kabel/leiding ten opzichte van NAP, in meters. Bron van waarheid voor diepte."@nl ;
+    skos:scopeNote "Both diepteNAP and diepteTovMaaiveld are retained because NAP elevation is the stable registration value that survives surface changes, while depth-of-cover relative to ground level is the value contractors actually collect and record in DXF deliveries. IMKL carries both. Removing depth-of-cover would leave the database empty wherever a contractor records only cover, while removing NAP would make values non-comparable across sites with different surface levels."@en,
+        "Elevation of the utility reference point relative to NAP (Normaal Amsterdams Peil), in meters."@en ;
+    utt:eenheid unit:M .
+
+utt:diepteTovMaaiveld a owl:DatatypeProperty ;
+    rdfs:label "depth relative to ground level"@en,
+        "diepte t.o.v. maaiveld"@nl ;
+    rdfs:comment "Depth of the utility reference point relative to the local ground surface, in meters. Derived; may shift if the ground surface changes."@en,
+        "Diepte van het aangrijpingspunt van de kabel/leiding ten opzichte van het lokale maaiveld, in meters. Afgeleid; kan wijzigen bij maaiveldverandering."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:WaargenomenPositie utt:GeregistreerdePositie ) ] ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Depth of the utility reference point relative to the local ground surface, in meters. Derived; may shift if the ground surface changes."@en,
+        "Diepte van het aangrijpingspunt van de kabel/leiding ten opzichte van het lokale maaiveld, in meters. Afgeleid; kan wijzigen bij maaiveldverandering."@nl ;
+    skos:scopeNote "Depth of the utility reference point relative to the local ground surface, in meters. This is the value normally carried in contractor DXF and CAD output. The authoritative depth is diepteNAP."@en,
+        "Retained alongside diepteNAP because contractor DXF deliveries record depth-of-cover relative to ground level, not NAP elevation. The authoritative value is diepteNAP; this property preserves the field-recorded value so the conversion can be audited."@en ;
+    utt:eenheid unit:M .
+
+utt:doelVanSleuf a owl:ObjectProperty ;
+    rdfs:label "purpose of trench"@en,
+        "doel van sleuf"@nl ;
+    rdfs:comment "Reason the test trench was excavated (KLIC verification, new installation, maintenance, design investigation)."@en,
+        "Reden waarom de proefsleuf is gegraven (KLIC verificatie, nieuwe aanleg, onderhoud, ontwerp onderzoek)."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range utt:SleufDoel ;
+    skos:definition "Reason the test trench was excavated (KLIC verification, new installation, maintenance, design investigation)."@en,
+        "Reden waarom de proefsleuf is gegraven (KLIC verificatie, nieuwe aanleg, onderhoud, ontwerp onderzoek)."@nl ;
+    skos:scopeNote "Captures why the trench was excavated. The purpose drives the type and resolution of data that can be expected from the observation."@en .
+
+utt:eenheid a owl:AnnotationProperty ;
+    rdfs:label "unit"@en,
+        "eenheid"@nl ;
+    rdfs:comment "Specifies the expected QUDT measurement unit of values of an annotated datatype property."@en,
+        "Specificeert de verwachte QUDT-meeteenheid van waarden van een geannoteerde datatype-eigenschap."@nl ;
+    rdfs:range qudt:Unit ;
+    skos:definition "Specifies the expected QUDT measurement unit of values of an annotated datatype property."@en,
+        "Specificeert de verwachte QUDT-meeteenheid van waarden van een geannoteerde datatype-eigenschap."@nl ;
+    skos:scopeNote "Measurement values are stored as decimal literals; this annotation documents the unit and does not entail unit conversion."@en,
+        "Meetwaarden worden opgeslagen als decimale literals; deze annotatie documenteert de eenheid en impliceert geen eenheidsconversie."@nl .
+
+utt:gebruiktApparatuur a owl:ObjectProperty ;
+    rdfs:label "used equipment"@en,
+        "gebruikt apparatuur"@nl ;
+    rdfs:comment "The instrument with which the measurement was taken."@en,
+        "Het instrument waarmee de meting is uitgevoerd."@nl ;
+    rdfs:domain utt:VerificatieActiviteit ;
+    rdfs:range utt:Meetapparatuur ;
+    skos:definition "The instrument with which the measurement was taken."@en,
+        "Het instrument waarmee de meting is uitgevoerd."@nl ;
+    skos:scopeNote "Links a verification activity to the specific instrument used. Distinct from gebruiktMethode: the method is the technique (LiDAR), the equipment is the device (Leica BLK2GO)."@en .
+
+utt:gebruiktMethode a owl:ObjectProperty ;
+    rdfs:label "used method"@en,
+        "gebruikt methode"@nl ;
+    rdfs:comment "The measurement method that was used."@en,
+        "De meetmethode die is gebruikt."@nl ;
+    rdfs:domain utt:VerificatieActiviteit ;
+    rdfs:range utt:Meetmethode ;
+    skos:definition "The measurement method that was used."@en,
+        "De meetmethode die is gebruikt."@nl ;
+    skos:scopeNote "Links the verification activity to the measurement method used."@en .
+
+utt:geometrieReferentie a owl:ObjectProperty ;
+    rdfs:label "geometry reference point"@en,
+        "geometriereferentie"@nl ;
+    rdfs:comment "Specifies whether a measured utility geometry represents the top, centre, bottom or other documented reference. Reuses the existing depth-reference vocabulary."@en,
+        "Geeft aan of de ingemeten geometrie de bovenkant, hartlijn, onderkant of een andere vastgelegde referentie weergeeft. Hergebruikt de bestaande dieptewaardelijst."@nl ;
+    rdfs:domain utt:WaargenomenPositie ;
+    rdfs:range utt:DiepteAangrijpingspuntValue ;
+    skos:definition "Specifies whether a measured utility geometry represents the top, centre, bottom or other documented reference. Reuses the existing depth-reference vocabulary."@en,
+        "Geeft aan of de ingemeten geometrie de bovenkant, hartlijn, onderkant of een andere vastgelegde referentie weergeeft. Hergebruikt de bestaande dieptewaardelijst."@nl .
+
+utt:geregistreerdeGeometrie a owl:ObjectProperty ;
+    rdfs:label "registered geometry"@en,
+        "geregistreerde geometrie"@nl ;
+    rdfs:comment "Geometry of the position as held in the registry."@en,
+        "Geometrie van de positie zoals vastgelegd in de registratie."@nl ;
+    rdfs:domain utt:GeregistreerdePositie ;
+    rdfs:range geo:Geometry ;
+    rdfs:subPropertyOf geo:hasGeometry ;
+    skos:definition "Geometry of the position as held in the registry."@en,
+        "Geometrie van de positie zoals vastgelegd in de registratie."@nl .
+
+utt:geverifieerdDoor a owl:ObjectProperty ;
+    rdfs:label "verified by"@en,
+        "geverifieerd door"@nl ;
+    rdfs:comment "The verification activity that produced this test trench record."@en,
+        "De verificatie activiteit die deze proefsleuf heeft aangemaakt."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range utt:VerificatieActiviteit ;
+    skos:definition "The verification activity that produced this test trench record."@en,
+        "De verificatie activiteit die deze proefsleuf heeft aangemaakt."@nl ;
+    skos:scopeNote "Links a test trench to the verification activity that produced its data."@en .
+
+utt:grondwaterNiveau a owl:DatatypeProperty ;
+    rdfs:label "groundwater level"@en,
+        "grondwater niveau"@nl ;
+    rdfs:comment "Observed groundwater level relative to NAP in meters."@en,
+        "Waargenomen grondwaterstand t.o.v. NAP in meters."@nl ;
+    rdfs:domain utt:GrondCondities ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Observed groundwater level relative to NAP in meters."@en,
+        "Waargenomen grondwaterstand t.o.v. NAP in meters."@nl ;
+    skos:scopeNote "Observed groundwater level at the trench, expressed as elevation relative to NAP in meters."@en ;
+    utt:eenheid unit:M .
+
+utt:grondwaterOpnameDatum a owl:DatatypeProperty ;
+    rdfs:label "groundwater observation date"@en,
+        "datum grondwaterwaarneming"@nl ;
+    rdfs:comment "Date when the groundwater level was observed. The level may change over time."@en,
+        "Datum waarop de grondwaterstand is waargenomen. De stand kan in de tijd veranderen."@nl ;
+    rdfs:domain utt:GrondCondities ;
+    rdfs:range xsd:date ;
+    skos:definition "Date when the groundwater level was observed. The level may change over time."@en,
+        "Datum waarop de grondwaterstand is waargenomen. De stand kan in de tijd veranderen."@nl .
+
+utt:heeftAanvrager a owl:ObjectProperty ;
+    rdfs:label "has requesting party"@en,
+        "heeft aanvrager"@nl ;
+    rdfs:comment "The party that submitted the area request."@en,
+        "De partij die het gebiedsverzoek heeft ingediend."@nl ;
+    rdfs:domain utt:Graafpolygoon ;
+    rdfs:range prov:Agent ;
+    skos:definition "The party that submitted the area request."@en,
+        "De partij die het gebiedsverzoek heeft ingediend."@nl .
+
+utt:heeftBeschermingsvoorziening a owl:ObjectProperty ;
+    rdfs:label "has observed protective feature"@en,
+        "heeft beschermingsvoorziening"@nl ;
+    rdfs:comment "Links a field observation of a utility to a separately observed warning band or protective slab, when their association is supported by evidence."@en,
+        "Verbindt een waarneming van een kabel of leiding met een apart waargenomen waarschuwingslint of beschermingsplaat, indien de samenhang is onderbouwd."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:Waarneming ;
+    skos:definition "Links a field observation of a utility to a separately observed warning band or protective slab, when their association is supported by evidence."@en,
+        "Verbindt een waarneming van een kabel of leiding met een apart waargenomen waarschuwingslint of beschermingsplaat, indien de samenhang is onderbouwd."@nl .
+
+utt:heeftBijdrager a owl:ObjectProperty ;
+    rdfs:label "has contributing party"@en,
+        "heeft bijdrager"@nl ;
+    rdfs:comment "A party that contributed trench data in response to the area request."@en,
+        "Een partij die proefsleufinformatie heeft bijgedragen in reactie op het gebiedsverzoek."@nl ;
+    rdfs:domain utt:Graafpolygoon ;
+    rdfs:range prov:Agent ;
+    skos:definition "A party that contributed trench data in response to the area request."@en,
+        "Een partij die proefsleufinformatie heeft bijgedragen in reactie op het gebiedsverzoek."@nl ;
+    skos:scopeNote "A party that contributed trench data in response to the area request. Multiple contributors are expected."@en .
+
+utt:heeftBronRol a owl:ObjectProperty ;
+    rdfs:label "has source-data role"@en,
+        "heeft bronrol"@nl ;
+    rdfs:comment "Identifies whether a supporting resource is original, processed or generated."@en,
+        "Geeft aan of een ondersteunende gegevensbron origineel, bewerkt of gegenereerd is."@nl ;
+    rdfs:domain utt:OndersteunendeData ;
+    rdfs:range utt:BronRol ;
+    skos:definition "Identifies whether a supporting resource is original, processed or generated."@en,
+        "Geeft aan of een ondersteunende gegevensbron origineel, bewerkt of gegenereerd is."@nl .
+
+utt:heeftGeregistreerdePositie a owl:ObjectProperty ;
+    rdfs:label "has registered position"@en,
+        "heeft geregistreerde positie"@nl ;
+    rdfs:comment "Links an observation to the corresponding existing registration position when correspondence has been established. Absence of the link does not prove that the utility is unregistered."@en,
+        "Verbindt een waarneming met de bijbehorende bestaande geregistreerde positie wanneer de overeenkomst is vastgesteld. Het ontbreken van de relatie bewijst niet dat de kabel of leiding ongeregistreerd is."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:GeregistreerdePositie ;
+    skos:definition "Links an observation to the corresponding existing registration position when correspondence has been established. Absence of the link does not prove that the utility is unregistered."@en,
+        "Verbindt een waarneming met de bijbehorende bestaande geregistreerde positie wanneer de overeenkomst is vastgesteld. Het ontbreken van de relatie bewijst niet dat de kabel of leiding ongeregistreerd is."@nl .
+
+utt:heeftGrondCondities a owl:ObjectProperty ;
+    rdfs:label "has ground conditions"@en,
+        "heeft grond condities"@nl ;
+    rdfs:comment "The observed ground conditions at the site of the test trench."@en,
+        "De waargenomen grondcondities ter plaatse van de proefsleuf."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range utt:GrondCondities ;
+    skos:definition "The observed ground conditions at the site of the test trench."@en,
+        "De waargenomen grondcondities ter plaatse van de proefsleuf."@nl ;
+    skos:scopeNote "Links a test trench to the observed ground conditions at the site (soil type, groundwater, compaction)."@en .
+
+utt:heeftKenmerken a owl:ObjectProperty ;
+    rdfs:label "has characteristics"@en,
+        "heeft kenmerken"@nl ;
+    rdfs:comment "Observed physical characteristics."@en,
+        "Waargenomen fysieke kenmerken."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:WaargenomenKenmerken ;
+    skos:definition "Observed physical characteristics."@en,
+        "Waargenomen fysieke kenmerken."@nl ;
+    skos:scopeNote "Links an observation to its observed physical characteristics."@en .
+
+utt:heeftMeetapparatuur a owl:ObjectProperty ;
+    rdfs:label "measured with equipment"@en,
+        "gemeten met apparatuur"@nl ;
+    rdfs:comment "Links a survey point to the equipment used."@en,
+        "Koppelt een meetpunt aan de gebruikte meetapparatuur."@nl ;
+    rdfs:domain utt:Meetpunt ;
+    rdfs:range utt:Meetapparatuur ;
+    skos:definition "Links a survey point to the equipment used."@en,
+        "Koppelt een meetpunt aan de gebruikte meetapparatuur."@nl ;
+    skos:scopeNote "Links a survey point to the equipment used for that point."@en .
+
+utt:heeftNauwkeurigheid a owl:ObjectProperty ;
+    rdfs:label "has accuracy"@en,
+        "heeft nauwkeurigheid"@nl ;
+    rdfs:comment "Accuracy indicator for this position."@en,
+        "Nauwkeurigheidsindicator voor deze positie."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:WaargenomenPositie utt:GeregistreerdePositie ) ] ;
+    rdfs:range utt:Nauwkeurigheid ;
+    skos:definition "Accuracy indicator for this position."@en,
+        "Nauwkeurigheidsindicator voor deze positie."@nl ;
+    skos:scopeNote "Accuracy is a property of the measured or registered position, not of the trench itself."@en .
+
+utt:heeftOndersteunendeData a owl:ObjectProperty ;
+    rdfs:label "has supporting data"@en,
+        "heeft ondersteunende data"@nl ;
+    rdfs:comment "Reference to supporting data files."@en,
+        "Verwijzing naar ondersteunende databestanden."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:Waarneming utt:Proefsleuf ) ] ;
+    rdfs:range utt:OndersteunendeData ;
+    skos:definition "Reference to supporting data files."@en,
+        "Verwijzing naar ondersteunende databestanden."@nl ;
+    skos:scopeNote "Links an observation or a whole trench to external supporting files such as photos, point clouds, or CAD drawings."@en .
+
+utt:heeftPositie a owl:ObjectProperty ;
+    rdfs:label "has position"@en,
+        "heeft positie"@nl ;
+    rdfs:comment "The verified position of this observation."@en,
+        "De geverifieerde positie van deze waarneming."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:WaargenomenPositie ;
+    skos:definition "The verified position of this observation."@en,
+        "De geverifieerde positie van deze waarneming."@nl ;
+    skos:scopeNote "Links an observation to its field-verified position."@en .
+
+utt:heeftWaarneming a owl:ObjectProperty ;
+    rdfs:label "has observation"@en,
+        "heeft waarneming"@nl ;
+    rdfs:comment "Observations made in this test trench."@en,
+        "Waarnemingen gedaan in deze proefsleuf."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range utt:Waarneming ;
+    owl:inverseOf utt:waargenomenIn ;
+    skos:definition "Observations made in this test trench."@en,
+        "Waarnemingen gedaan in deze proefsleuf."@nl ;
+    skos:scopeNote "Links a trench to the observations made within it."@en .
+
+utt:horizontaleOnzekerheid a owl:DatatypeProperty ;
+    rdfs:label "horizontal uncertainty"@en,
+        "horizontale onzekerheid"@nl ;
+    rdfs:comment "Horizontal (XY) uncertainty in meters (1 sigma)."@en,
+        "Horizontale (XY) onzekerheid in meters (1 sigma)."@nl ;
+    rdfs:domain utt:Nauwkeurigheid ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Horizontal (XY) uncertainty in meters (1 sigma)."@en,
+        "Horizontale (XY) onzekerheid in meters (1 sigma)."@nl ;
+    skos:scopeNote "Horizontal (XY) measurement uncertainty in meters (1 sigma)."@en ;
+    utt:eenheid unit:M .
+
+utt:kalibratieDatum a owl:DatatypeProperty ;
+    rdfs:label "calibration date"@en,
+        "kalibratie datum"@nl ;
+    rdfs:comment "Date of last calibration."@en,
+        "Datum van laatste kalibratie."@nl ;
+    rdfs:domain utt:Meetapparatuur ;
+    rdfs:range xsd:date ;
+    skos:definition "Date of last calibration."@en,
+        "Datum van laatste kalibratie."@nl .
+
+utt:klicObjectId a owl:DatatypeProperty ;
+    rdfs:label "KLIC object ID"@en,
+        "KLIC object ID"@nl ;
+    dcterms:isReplacedBy utt:bronObjectId ;
+    rdfs:comment "Legacy identifier of a registered cable or pipe. Deprecated; use bronObjectId on a GeregistreerdePositie."@en,
+        "Verouderde identificatie van een geregistreerde kabel of leiding. Gebruik bronObjectId bij een GeregistreerdePositie."@nl ;
+    rdfs:domain utt:ImklKabelOfLeiding ;
+    rdfs:range xsd:string ;
+    owl:deprecated true ;
+    skos:definition "Legacy identifier of a registered cable or pipe. Deprecated; use bronObjectId on a GeregistreerdePositie."@en,
+        "Verouderde identificatie van een geregistreerde kabel of leiding. Gebruik bronObjectId bij een GeregistreerdePositie."@nl .
+
+utt:leverancierCode a owl:DatatypeProperty ;
+    rdfs:label "supplier code"@en,
+        "leverancierscode"@nl ;
+    rdfs:comment "The contractor's own classification code, retained verbatim."@en,
+        "De eigen classificatiecode van de aannemer, letterlijk bewaard."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range xsd:string ;
+    skos:definition "The contractor's own classification code, retained verbatim."@en,
+        "De eigen classificatiecode van de aannemer, letterlijk bewaard."@nl ;
+    skos:scopeNote "The contractor's own classification code for the observation, retained verbatim."@en .
+
+utt:maaiveldElevatieNAP a owl:DatatypeProperty ;
+    rdfs:label "ground surface elevation NAP"@en,
+        "maaiveld elevatie NAP"@nl ;
+    rdfs:comment "Ground surface elevation at the trench relative to NAP in meters."@en,
+        "Hoogte van het maaiveld ter plaatse van de proefsleuf t.o.v. NAP in meters."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Ground surface elevation at the trench relative to NAP in meters."@en,
+        "Hoogte van het maaiveld ter plaatse van de proefsleuf t.o.v. NAP in meters."@nl ;
+    skos:scopeNote "Elevation of the ground surface at the trench, relative to NAP in meters."@en ;
+    utt:eenheid unit:M .
+
+utt:nauwkeurigheidDiepteklasse a owl:ObjectProperty ;
+    rdfs:label "accuracy depth class"@en,
+        "nauwkeurigheid diepte klasse"@nl ;
+    rdfs:comment "Classifies reported vertical uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown."@en,
+        "Classificeert gerapporteerde verticale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend."@nl ;
+    rdfs:domain utt:Nauwkeurigheid ;
+    rdfs:range utt:NauwkeurigheidDiepteValue ;
+    skos:definition "Classifies reported vertical uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown."@en,
+        "Classificeert gerapporteerde verticale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend."@nl .
+
+utt:nauwkeurigheidXYklasse a owl:ObjectProperty ;
+    rdfs:label "accuracy XY class"@en,
+        "nauwkeurigheid XY klasse"@nl ;
+    rdfs:comment "Classifies reported horizontal uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown."@en,
+        "Classificeert gerapporteerde horizontale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend."@nl ;
+    rdfs:domain utt:Nauwkeurigheid ;
+    rdfs:range utt:NauwkeurigheidXYvalue ;
+    skos:definition "Classifies reported horizontal uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown."@en,
+        "Classificeert gerapporteerde horizontale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend."@nl .
+
+utt:onderdeelVanDataset a owl:ObjectProperty ;
+    rdfs:label "part of dataset"@en,
+        "onderdeel van dataset"@nl ;
+    rdfs:comment "The published dataset in which this test trench is held."@en,
+        "De gepubliceerde dataset waarin deze proefsleuf is opgenomen."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range utt:UTTDataset ;
+    skos:definition "The published dataset in which this test trench is held."@en,
+        "De gepubliceerde dataset waarin deze proefsleuf is opgenomen."@nl ;
+    skos:scopeNote "Links a trench record to the published dataset that holds it. This is what makes the federation discoverable."@en .
+
+utt:onderdeelVanProject a owl:ObjectProperty ;
+    rdfs:label "part of project"@en,
+        "onderdeel van project"@nl ;
+    rdfs:comment "The project that this test trench belongs to."@en,
+        "Het project waartoe deze proefsleuf behoort."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range utt:Project ;
+    skos:definition "The project that this test trench belongs to."@en,
+        "Het project waartoe deze proefsleuf behoort."@nl ;
+    skos:scopeNote "Groups multiple trenches under a single excavation job or project."@en .
+
+utt:onderdeelVanStelsel a owl:ObjectProperty ;
+    rdfs:label "part of network"@en,
+        "onderdeel van stelsel"@nl ;
+    rdfs:comment "The network to which the observed cable or pipe belongs, identified by an external IRI."@en,
+        "Het netwerk of stelsel waartoe de waargenomen kabel of leiding behoort, geïdentificeerd via een externe IRI."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range owl:Thing ;
+    rdfs:seeAlso <https://data.gwsw.nl/> ;
+    skos:definition "The network to which the observed cable or pipe belongs, identified by an external IRI."@en,
+        "Het netwerk of stelsel waartoe de waargenomen kabel of leiding behoort, geïdentificeerd via een externe IRI."@nl ;
+    skos:scopeNote "Links an observed utility to the network it belongs to, identified by an external IRI. UTT does not model networks itself."@en .
+
+utt:opdrachtVan a owl:ObjectProperty ;
+    rdfs:label "commissioned by"@en,
+        "opdracht van"@nl ;
+    rdfs:comment "The contractor who commissioned the verification."@en,
+        "De aannemer die de verificatie heeft laten uitvoeren."@nl ;
+    rdfs:domain utt:VerificatieActiviteit ;
+    rdfs:range utt:Aannemer ;
+    skos:definition "The contractor who commissioned the verification."@en,
+        "De aannemer die de verificatie heeft laten uitvoeren."@nl ;
+    skos:scopeNote "Links a verification activity to the contractor who commissioned it."@en .
+
+utt:opnameDatum a owl:DatatypeProperty ;
+    rdfs:label "survey date"@en,
+        "opnamedatum"@nl ;
+    rdfs:comment "Date on which this individual point was measured."@en,
+        "Datum waarop dit punt is ingemeten."@nl ;
+    rdfs:domain utt:Meetpunt ;
+    rdfs:range xsd:date ;
+    skos:definition "Date on which this individual point was measured."@en,
+        "Datum waarop dit punt is ingemeten."@nl .
+
+utt:pmklKleur a owl:AnnotationProperty ;
+    rdfs:label "PMKL colour"@en,
+        "PMKL kleur"@nl ;
+    rdfs:comment "RGB hexadecimal colour used for display of a utility discipline, based on the PMKL visualisation convention where applicable."@en,
+        "Hexadecimale RGB-kleur voor de weergave van een nutsdiscipline, waar van toepassing gebaseerd op de PMKL-presentatieconventie."@nl ;
+    rdfs:range xsd:string ;
+    skos:definition "RGB hexadecimal colour used for display of a utility discipline, based on the PMKL visualisation convention where applicable."@en,
+        "Hexadecimale RGB-kleur voor de weergave van een nutsdiscipline, waar van toepassing gebaseerd op de PMKL-presentatieconventie."@nl .
+
+utt:positieGeometrie a owl:ObjectProperty ;
+    rdfs:label "position geometry"@en,
+        "positie geometrie"@nl ;
+    rdfs:comment "3D point or line geometry of the observed position."@en,
+        "3D punt of lijn geometrie van de waargenomen positie."@nl ;
+    rdfs:domain utt:WaargenomenPositie ;
+    rdfs:range geo:Geometry ;
+    rdfs:subPropertyOf geo:hasGeometry ;
+    skos:definition "3D point or line geometry of the observed position."@en,
+        "3D punt of lijn geometrie van de waargenomen positie."@nl .
+
+utt:prismaHoogte a owl:DatatypeProperty ;
+    rdfs:label "prism height"@en,
+        "prismahoogte"@nl ;
+    rdfs:comment "Height of the prism above the measured point."@en,
+        "Hoogte van het prisma boven het ingemeten punt."@nl ;
+    rdfs:domain utt:Meetapparatuur ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Height of the prism above the measured point."@en,
+        "Hoogte van het prisma boven het ingemeten punt."@nl ;
+    skos:scopeNote "Height of the prism above the measured point for total station work."@en ;
+    utt:eenheid unit:M .
+
+utt:projectNaam a owl:DatatypeProperty ;
+    rdfs:label "project name"@en,
+        "project naam"@nl ;
+    rdfs:comment "Name of the project."@en,
+        "Naam van het project."@nl ;
+    rdfs:domain utt:Project ;
+    rdfs:range xsd:string ;
+    skos:definition "Name of the project."@en,
+        "Naam van het project."@nl ;
+    skos:scopeNote "Name of the excavation project."@en .
+
+utt:projectNummer a owl:DatatypeProperty ;
+    rdfs:label "project number"@en,
+        "project nummer"@nl ;
+    rdfs:comment "Number/identifier of the project."@en,
+        "Nummer/identificatie van het project."@nl ;
+    rdfs:domain utt:Project ;
+    rdfs:range xsd:string ;
+    skos:definition "Number/identifier of the project."@en,
+        "Nummer/identificatie van het project."@nl ;
+    skos:scopeNote "Identifier of the excavation project."@en .
+
+utt:puntNummer a owl:DatatypeProperty ;
+    rdfs:label "point number"@en,
+        "puntnummer"@nl ;
+    rdfs:comment "The surveyor's own point number as delivered."@en,
+        "Puntnummer van de landmeter zoals aangeleverd."@nl ;
+    rdfs:domain utt:Meetpunt ;
+    rdfs:range xsd:string ;
+    skos:definition "The surveyor's own point number as delivered."@en,
+        "Puntnummer van de landmeter zoals aangeleverd."@nl .
+
+utt:puntOnzekerheid a owl:DatatypeProperty ;
+    rdfs:label "point uncertainty"@en,
+        "puntonzekerheid"@nl ;
+    rdfs:comment "The single combined uncertainty figure reported by the instrument for one point."@en,
+        "De gecombineerde onzekerheid die het instrument voor een punt rapporteert."@nl ;
+    rdfs:domain utt:Meetpunt ;
+    rdfs:range xsd:decimal ;
+    skos:definition "The single combined uncertainty figure reported by the instrument for one point."@en,
+        "De gecombineerde onzekerheid die het instrument voor een punt rapporteert."@nl ;
+    utt:eenheid unit:M .
+
+utt:registratieBron a owl:ObjectProperty ;
+    rdfs:label "registration source"@en,
+        "registratiebron"@nl ;
+    rdfs:comment "The source from which the registered position was obtained."@en,
+        "De bron waaruit de geregistreerde positie is overgenomen."@nl ;
+    rdfs:domain utt:GeregistreerdePositie ;
+    rdfs:range utt:RegistratieBron ;
+    skos:definition "The source from which the registered position was obtained."@en,
+        "De bron waaruit de geregistreerde positie is overgenomen."@nl ;
+    skos:scopeNote "Identifies where a registered position was obtained from."@en .
+
+utt:sleufBreedte a owl:DatatypeProperty ;
+    rdfs:label "trench width"@en,
+        "sleuf breedte"@nl ;
+    rdfs:comment "Width of the test trench in meters."@en,
+        "Breedte van de proefsleuf in meters."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Width of the test trench in meters."@en,
+        "Breedte van de proefsleuf in meters."@nl ;
+    utt:eenheid unit:M .
+
+utt:sleufDiepte a owl:DatatypeProperty ;
+    rdfs:label "trench excavated depth"@en,
+        "sleuf diepte"@nl ;
+    rdfs:comment "Maximum excavated depth of the trench in meters."@en,
+        "Maximale uitgegraven diepte van de proefsleuf in meters."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Maximum excavated depth of the trench in meters."@en,
+        "Maximale uitgegraven diepte van de proefsleuf in meters."@nl ;
+    skos:scopeNote "Maximum excavated depth of the trench itself, in meters."@en ;
+    utt:eenheid unit:M .
+
+utt:sleufGeometrie a owl:ObjectProperty ;
+    rdfs:label "trench geometry"@en,
+        "sleuf geometrie"@nl ;
+    rdfs:comment "The 3D geometry of the test trench (contour, polygon, or line)."@en,
+        "De 3D geometrie van de proefsleuf (contour, polygoon, of lijn)."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range geo:Geometry ;
+    rdfs:subPropertyOf geo:hasGeometry ;
+    skos:definition "The 3D geometry of the test trench (contour, polygon, or line)."@en,
+        "De 3D geometrie van de proefsleuf (contour, polygoon, of lijn)."@nl ;
+    skos:scopeNote "The 3D geometry of the trench."@en .
+
+utt:sleufLengte a owl:DatatypeProperty ;
+    rdfs:label "trench length"@en,
+        "sleuf lengte"@nl ;
+    rdfs:comment "Length of the test trench in meters."@en,
+        "Lengte van de proefsleuf in meters."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Length of the test trench in meters."@en,
+        "Lengte van de proefsleuf in meters."@nl ;
+    utt:eenheid unit:M .
+
+utt:typeAanduiding a owl:DatatypeProperty ;
+    rdfs:label "type designation"@en,
+        "typeaanduiding"@nl ;
+    rdfs:comment "A manufacturer or trade designation, for example a cable type code."@en,
+        "Fabrikants- of handelsaanduiding, bijvoorbeeld een kabeltypecode."@nl ;
+    rdfs:domain utt:WaargenomenKenmerken ;
+    rdfs:range xsd:string ;
+    skos:definition "A manufacturer or trade designation, for example a cable type code."@en,
+        "Fabrikants- of handelsaanduiding, bijvoorbeeld een kabeltypecode."@nl ;
+    skos:scopeNote "A manufacturer or trade designation such as a cable type code."@en .
+
+utt:uitgevoerdDoor a owl:ObjectProperty ;
+    rdfs:label "performed by"@en,
+        "uitgevoerd door"@nl ;
+    rdfs:comment "The surveyor or organisation that performed the measurement."@en,
+        "De landmeter of organisatie die de meting heeft uitgevoerd."@nl ;
+    rdfs:domain utt:VerificatieActiviteit ;
+    rdfs:range prov:Agent ;
+    rdfs:subPropertyOf prov:wasAssociatedWith ;
+    skos:definition "The surveyor or organisation that performed the measurement."@en,
+        "De landmeter of organisatie die de meting heeft uitgevoerd."@nl ;
+    skos:scopeNote "Associates a verification activity with the responsible executing organisation or person. Prefer an organisation identifier; individual names are optional."@en .
+
+utt:verificatieDatum a owl:DatatypeProperty ;
+    rdfs:label "verification date"@en,
+        "verificatie datum"@nl ;
+    rdfs:comment "Date and time the verification was performed."@en,
+        "Datum en tijd waarop de verificatie is uitgevoerd."@nl ;
+    rdfs:domain utt:VerificatieActiviteit ;
+    rdfs:range xsd:dateTime ;
+    skos:definition "Date and time the verification was performed."@en,
+        "Datum en tijd waarop de verificatie is uitgevoerd."@nl .
+
+utt:verticaleOnzekerheid a owl:DatatypeProperty ;
+    rdfs:label "vertical uncertainty"@en,
+        "verticale onzekerheid"@nl ;
+    rdfs:comment "Vertical (depth) uncertainty in metres (1 sigma)."@en,
+        "Verticale (diepte) onzekerheid in meters (1 sigma)."@nl ;
+    rdfs:domain utt:Nauwkeurigheid ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Vertical (depth) uncertainty in metres (1 sigma)."@en,
+        "Verticale (diepte) onzekerheid in meters (1 sigma)."@nl ;
+    skos:scopeNote "Vertical (depth) measurement uncertainty in metres (1 sigma)."@en ;
+    utt:eenheid unit:M .
+
+utt:waargenomenDiameter a owl:DatatypeProperty ;
+    rdfs:label "observed diameter"@en,
+        "waargenomen diameter"@nl ;
+    rdfs:comment "Outer diameter of the cable or pipe in millimeters."@en,
+        "Buitendiameter van de kabel of leiding in millimeters."@nl ;
+    rdfs:domain utt:WaargenomenKenmerken ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Outer diameter of the cable or pipe in millimeters."@en,
+        "Buitendiameter van de kabel of leiding in millimeters."@nl ;
+    utt:eenheid unit:MilliM .
+
+utt:waargenomenKleur a owl:DatatypeProperty ;
+    rdfs:label "observed color"@en,
+        "waargenomen kleur"@nl ;
+    rdfs:comment "Colour of the cable, pipe or marking as observed in the field."@en,
+        "Kleur van de kabel, leiding of markering zoals waargenomen in het veld."@nl ;
+    rdfs:domain utt:WaargenomenKenmerken ;
+    rdfs:range xsd:string ;
+    skos:definition "Colour of the cable, pipe or marking as observed in the field."@en,
+        "Kleur van de kabel, leiding of markering zoals waargenomen in het veld."@nl ;
+    skos:scopeNote "Colour of the cable, pipe, or marking as observed in the field."@en .
+
+utt:waargenomenMateriaal a owl:ObjectProperty ;
+    rdfs:label "observed material"@en,
+        "waargenomen materiaal"@nl ;
+    rdfs:comment "Records the material of the observed object using a local UTT material or cable-construction concept."@en,
+        "Legt het materiaal van het waargenomen object vast met een lokaal UTT-materiaal- of kabelconstructiebegrip."@nl ;
+    rdfs:domain utt:WaargenomenKenmerken ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( utt:ImklPipeMaterialTypeValue utt:KabelConstructieValue ) ] ;
+    skos:definition "Records the material of the observed object using a local UTT material or cable-construction concept."@en,
+        "Legt het materiaal van het waargenomen object vast met een lokaal UTT-materiaal- of kabelconstructiebegrip."@nl .
+
+utt:waargenomenObjectType a owl:ObjectProperty ;
+    rdfs:label "observed object type"@en,
+        "waargenomen objecttype"@nl ;
+    rdfs:comment "Connects an observation to the physical object category, independently of its utility discipline."@en,
+        "Verbindt een waarneming met de fysieke objectcategorie, onafhankelijk van de nutsdiscipline."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:WaargenomenObjectType ;
+    skos:definition "Connects an observation to the physical object category, independently of its utility discipline."@en,
+        "Verbindt een waarneming met de fysieke objectcategorie, onafhankelijk van de nutsdiscipline."@nl .
+
+utt:waargenomenType a owl:ObjectProperty ;
+    rdfs:label "observed utility discipline"@en,
+        "waargenomen nutsdiscipline"@nl ;
+    rdfs:comment "Classifies the utility discipline of a field observation using the local UTT discipline vocabulary. Physical object types are recorded separately."@en,
+        "Classificeert de nutsdiscipline van een veldwaarneming met de lokale UTT-waardelijst. Fysieke objecttypen worden afzonderlijk vastgelegd."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:ImklThema ;
+    skos:definition "Classifies the utility discipline of a field observation using the local UTT discipline vocabulary. Physical object types are recorded separately."@en,
+        "Classificeert de nutsdiscipline van een veldwaarneming met de lokale UTT-waardelijst. Fysieke objecttypen worden afzonderlijk vastgelegd."@nl .
+
+utt:waarnemingUitActiviteit a owl:ObjectProperty ;
+    rdfs:label "observation from activity"@en,
+        "waarneming uit activiteit"@nl ;
+    rdfs:comment "Links an individual field observation to the verification activity that produced it."@en,
+        "Verbindt een afzonderlijke veldwaarneming met de verificatieactiviteit waarin deze is vastgelegd."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:VerificatieActiviteit ;
+    skos:definition "Links an individual field observation to the verification activity that produced it."@en,
+        "Verbindt een afzonderlijke veldwaarneming met de verificatieactiviteit waarin deze is vastgelegd."@nl .
+
+uttvoc:cai a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "cable television"@en,
+        "CAI"@nl ;
+    rdfs:comment "Cable television network."@en,
+        "Centrale antenne inrichting, kabeltelevisienetwerk."@nl ;
+    skos:broader uttvoc:telecom ;
+    skos:definition "Cable television network."@en,
+        "Centrale antenne inrichting, kabeltelevisienetwerk."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "cable television"@en,
+        "CAI"@nl ;
+    utt:pmklKleur "#00ff00" .
+
+uttvoc:glasvezelNetwerk a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "fibre optic network"@en,
+        "glasvezelnetwerk"@nl ;
+    rdfs:comment "Telecom network built in fibre optic."@en,
+        "Telecomnet uitgevoerd in glasvezel."@nl ;
+    skos:broader uttvoc:telecom ;
+    skos:definition "Telecom network built in fibre optic."@en,
+        "Telecomnet uitgevoerd in glasvezel."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "fibre optic network"@en,
+        "glasvezelnetwerk"@nl ;
+    utt:pmklKleur "#00ff00" .
+
+uttvoc:hdpe a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "HDPE"@en,
+        "HDPE"@nl ;
+    rdfs:comment "High density polyethylene."@en,
+        "Hogedichtheid polyetheen."@nl ;
+    skos:broader uttvoc:pe ;
+    skos:definition "High density polyethylene."@en,
+        "Hogedichtheid polyetheen."@nl ;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/HDPE> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "HDPE"@en,
+        "HDPE"@nl .
+
+uttvoc:laagspanning a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "low voltage"@en,
+        "laagspanning"@nl ;
+    rdfs:comment "Electricity cable at low voltage level."@en,
+        "Elektriciteitskabel op laagspanningsniveau."@nl ;
+    skos:broader uttvoc:elektriciteit ;
+    skos:definition "Electricity cable at low voltage level."@en,
+        "Elektriciteitskabel op laagspanningsniveau."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "low voltage"@en,
+        "laagspanning"@nl ;
+    utt:pmklKleur "#960000" .
+
+uttvoc:middenspanning a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "medium voltage"@en,
+        "middenspanning"@nl ;
+    rdfs:comment "Electricity cable at medium voltage level."@en,
+        "Elektriciteitskabel op middenspanningsniveau."@nl ;
+    skos:broader uttvoc:elektriciteit ;
+    skos:definition "Electricity cable at medium voltage level."@en,
+        "Elektriciteitskabel op middenspanningsniveau."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "medium voltage"@en,
+        "middenspanning"@nl ;
+    utt:pmklKleur "#c80000" .
+
+uttvoc:openbareVerlichting a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "street lighting"@en,
+        "openbare verlichting"@nl ;
+    rdfs:comment "Cable serving street lighting."@en,
+        "Kabel voor openbare verlichting."@nl ;
+    skos:broader uttvoc:elektriciteit ;
+    skos:definition "Cable serving street lighting."@en,
+        "Kabel voor openbare verlichting."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "street lighting"@en,
+        "openbare verlichting"@nl ;
+    utt:pmklKleur "#960000" .
+
+unit:MilliM a qudt:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "millimetre"@en,
+        "millimeter"@nl ;
+    rdfs:seeAlso unit: .
+
+void:Dataset a owl:Class ;
+    rdfs:label "VoID Dataset"@en,
+        "VoID Dataset"@nl ;
+    rdfs:seeAlso <http://www.w3.org/TR/void/> .
+
+dcat:Dataset a owl:Class ;
+    rdfs:label "DCAT Dataset"@en,
+        "DCAT Dataset"@nl ;
+    rdfs:seeAlso <http://www.w3.org/TR/vocab-dcat-3/> .
+
+prov:Activity a owl:Class .
+
+prov:wasAssociatedWith a owl:ObjectProperty .
+
+utt:Aannemer a owl:Class ;
+    rdfs:label "Contractor"@en,
+        "Aannemer"@nl ;
+    rdfs:comment "Organisation responsible for the excavation work."@en,
+        "Organisatie verantwoordelijk voor de graafwerkzaamheden."@nl ;
+    rdfs:subClassOf prov:Agent ;
+    skos:definition "Organisation responsible for the excavation work."@en,
+        "Organisatie verantwoordelijk voor de graafwerkzaamheden."@nl ;
+    skos:scopeNote "Contractor organisation responsible for the excavation work."@en .
+
+utt:ImklKabelOfLeiding a owl:Class ;
+    rdfs:label "IMKL Cable or Pipe"@en,
+        "IMKL Kabel of Leiding"@nl ;
+    dcterms:isReplacedBy utt:GeregistreerdePositie ;
+    rdfs:comment "Legacy registered cable or pipe reference. Deprecated; use GeregistreerdePositie for registration context."@en,
+        "Verouderde verwijzing naar een geregistreerde kabel of leiding. Gebruik GeregistreerdePositie voor registratiecontext."@nl ;
+    owl:deprecated true ;
+    skos:definition "Legacy registered cable or pipe reference. Deprecated; use GeregistreerdePositie for registration context."@en,
+        "Verouderde verwijzing naar een geregistreerde kabel of leiding. Gebruik GeregistreerdePositie voor registratiecontext."@nl .
+
+utt:Mantelbuis a owl:Class ;
+    rdfs:label "Sleeve observation"@en,
+        "Mantelbuiswaarneming"@nl ;
+    rdfs:comment "A field observation record of a protective sleeve encountered in an excavation. Observations of its contents can be linked separately."@en,
+        "Een veldwaarnemingsrecord van een aangetroffen mantelbuis. Waarnemingen van de inhoud kunnen afzonderlijk worden gekoppeld."@nl ;
+    rdfs:seeAlso <http://data.gwsw.nl/1.7/totaal/Mantelbuis> ;
+    rdfs:subClassOf utt:Waarneming ;
+    skos:definition "A field observation record of a protective sleeve encountered in an excavation. Observations of its contents can be linked separately."@en,
+        "Een veldwaarnemingsrecord van een aangetroffen mantelbuis. Waarnemingen van de inhoud kunnen afzonderlijk worden gekoppeld."@nl .
+
+utt:UTTDataset a owl:Class ;
+    rdfs:label "UTT Dataset"@en,
+        "UTT Dataset"@nl ;
+    rdfs:comment "A published collection of UTT trench records held by one party."@en,
+        "Een gepubliceerde verzameling UTT proefsleufgegevens van één partij."@nl ;
+    rdfs:subClassOf void:Dataset,
+        dcat:Dataset ;
+    skos:definition "A published collection of UTT trench records held by one party."@en,
+        "Een gepubliceerde verzameling UTT proefsleufgegevens van één partij."@nl .
+
+utt:bronObjectId a owl:DatatypeProperty ;
+    rdfs:label "source object ID"@en,
+        "bron object ID"@nl ;
+    rdfs:comment "Identifier of the object in the source registry."@en,
+        "Identificatie van het object in de bronregistratie."@nl ;
+    rdfs:domain utt:GeregistreerdePositie ;
+    rdfs:range xsd:string ;
+    skos:definition "Identifier of the object in the source registry."@en,
+        "Identificatie van het object in de bronregistratie."@nl .
+
+utt:waargenomenIn a owl:ObjectProperty ;
+    rdfs:label "observed in"@en,
+        "waargenomen in"@nl ;
+    rdfs:comment "The test trench in which this observation was made."@en,
+        "De proefsleuf waarin deze waarneming is gedaan."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:Proefsleuf ;
+    skos:definition "The test trench in which this observation was made."@en,
+        "De proefsleuf waarin deze waarneming is gedaan."@nl ;
+    skos:scopeNote "Links an observation back to the trench in which it was made."@en .
+
+uttvoc:aangrijpingspuntOnbekend a owl:NamedIndividual,
+        skos:Concept,
+        utt:DiepteAangrijpingspuntValue ;
+    rdfs:label "unknown reference point"@en,
+        "onbekend aangrijpingspunt"@nl ;
+    rdfs:comment "The reference point was not recorded."@en,
+        "Het aangrijpingspunt is niet vastgelegd."@nl ;
+    skos:definition "The reference point was not recorded."@en,
+        "Het aangrijpingspunt is niet vastgelegd."@nl ;
+    skos:inScheme uttvoc:DiepteAangrijpingspuntScheme ;
+    skos:prefLabel "unknown reference point"@en,
+        "onbekend aangrijpingspunt"@nl ;
+    skos:topConceptOf uttvoc:DiepteAangrijpingspuntScheme .
+
+uttvoc:aansluitleiding a owl:NamedIndividual,
+        skos:Concept,
+        utt:WaargenomenObjectType ;
+    rdfs:label "service connection"@en,
+        "aansluitleiding"@nl ;
+    rdfs:comment "Service connection from property to main sewer."@en,
+        "Aansluitleiding van perceel naar hoofdriool."@nl ;
+    skos:broadMatch <http://data.gwsw.nl/1.7/totaal/Aansluitleiding> ;
+    skos:closeMatch <http://data.gwsw.nl/1.7/totaal/Perceelaansluitleiding> ;
+    skos:definition "Service connection from property to main sewer."@en,
+        "Aansluitleiding van perceel naar hoofdriool."@nl ;
+    skos:inScheme uttvoc:ObjectTypeScheme ;
+    skos:prefLabel "service connection"@en,
+        "aansluitleiding"@nl ;
+    skos:topConceptOf uttvoc:ObjectTypeScheme ;
+    utt:pmklKleur "#ba38a8" .
+
+uttvoc:aluminium a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "aluminium"@en,
+        "aluminium"@nl ;
+    rdfs:comment "Aluminium, common in medium voltage cables."@en,
+        "Aluminium, gangbaar in middenspanningskabels."@nl ;
+    skos:definition "Aluminium, common in medium voltage cables."@en,
+        "Aluminium, gangbaar in middenspanningskabels."@nl ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "aluminium"@en,
+        "aluminium"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:asbestcement a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "asbestos cement"@en,
+        "asbestcement"@nl ;
+    rdfs:comment "Asbestos cement. A find triggers a separate site safety procedure."@en,
+        "Asbestcement. Een vondst vereist een aparte veiligheidsprocedure op locatie."@nl ;
+    skos:definition "Asbestos cement. A find triggers a separate site safety procedure."@en,
+        "Asbestcement. Een vondst vereist een aparte veiligheidsprocedure op locatie."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/Asbestcement>,
+        <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/asbestos-cement> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "asbestos cement"@en,
+        "asbestcement"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:beheerderArchief a owl:NamedIndividual,
+        skos:Concept,
+        utt:RegistratieBron ;
+    rdfs:label "asset owner archive"@en,
+        "beheerderarchief"@nl ;
+    rdfs:comment "Archive or asset management system of the network operator or municipality."@en,
+        "Archief of beheersysteem van de netbeheerder of gemeente."@nl ;
+    skos:definition "Archive or asset management system of the network operator or municipality."@en,
+        "Archief of beheersysteem van de netbeheerder of gemeente."@nl ;
+    skos:inScheme uttvoc:RegistratieBronScheme ;
+    skos:prefLabel "asset owner archive"@en,
+        "beheerderarchief"@nl ;
+    skos:topConceptOf uttvoc:RegistratieBronScheme .
+
+uttvoc:beton a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "concrete"@en,
+        "beton"@nl ;
+    rdfs:comment "Concrete, plain or reinforced."@en,
+        "Beton, ongewapend of gewapend."@nl ;
+    skos:definition "Concrete, plain or reinforced."@en,
+        "Beton, ongewapend of gewapend."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/Beton>,
+        <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/concrete> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "concrete"@en,
+        "beton"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:bewerkt a owl:NamedIndividual,
+        skos:Concept,
+        utt:BronRol ;
+    rdfs:label "Processed source"@en,
+        "Bewerkte bron"@nl ;
+    rdfs:comment "Resource produced by processing an existing acquired or supplied resource."@en,
+        "Gegevensbron die ontstaat door bewerking van een bestaande verkregen of geleverde bron."@nl ;
+    skos:definition "Resource produced by processing an existing acquired or supplied resource."@en,
+        "Gegevensbron die ontstaat door bewerking van een bestaande verkregen of geleverde bron."@nl ;
+    skos:inScheme uttvoc:BronRolScheme ;
+    skos:prefLabel "Processed source"@en,
+        "Bewerkte bron"@nl ;
+    skos:topConceptOf uttvoc:BronRolScheme .
+
+uttvoc:bob a owl:NamedIndividual,
+        skos:Concept,
+        utt:DiepteAangrijpingspuntValue ;
+    rdfs:label "invert level"@en,
+        "BOB"@nl ;
+    rdfs:comment "Invert level, the reference point normally used for gravity sewers."@en,
+        "Binnenonderkant buis, het gangbare aangrijpingspunt voor vrijvervalriolering."@nl ;
+    rdfs:seeAlso <https://data.gwsw.nl/> ;
+    skos:definition "Invert level, the reference point normally used for gravity sewers."@en,
+        "Binnenonderkant buis, het gangbare aangrijpingspunt voor vrijvervalriolering."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/BinnenonderkantBuis> ;
+    skos:inScheme uttvoc:DiepteAangrijpingspuntScheme ;
+    skos:prefLabel "invert level"@en,
+        "BOB"@nl ;
+    skos:topConceptOf uttvoc:DiepteAangrijpingspuntScheme .
+
+uttvoc:bovenkant a owl:NamedIndividual,
+        skos:Concept,
+        utt:DiepteAangrijpingspuntValue ;
+    rdfs:label "top"@en,
+        "bovenkant"@nl ;
+    rdfs:comment "Depth measured to the top of the object."@en,
+        "Diepte gemeten tot de bovenkant van het object."@nl ;
+    skos:definition "Depth measured to the top of the object."@en,
+        "Diepte gemeten tot de bovenkant van het object."@nl ;
+    skos:inScheme uttvoc:DiepteAangrijpingspuntScheme ;
+    skos:prefLabel "top"@en,
+        "bovenkant"@nl ;
+    skos:topConceptOf uttvoc:DiepteAangrijpingspuntScheme .
+
+uttvoc:cadTekening a owl:NamedIndividual,
+        skos:Concept,
+        utt:DataFormaat ;
+    rdfs:label "CAD drawing"@en,
+        "CAD tekening"@nl ;
+    rdfs:comment "DWG, DXF format."@en,
+        "DWG, DXF formaat."@nl ;
+    skos:definition "DWG, DXF format."@en,
+        "DWG, DXF formaat."@nl ;
+    skos:inScheme uttvoc:DataFormaatScheme ;
+    skos:prefLabel "CAD drawing"@en,
+        "CAD tekening"@nl ;
+    skos:topConceptOf uttvoc:DataFormaatScheme .
+
+uttvoc:cityGmlBestand a owl:NamedIndividual,
+        skos:Concept,
+        utt:DataFormaat ;
+    rdfs:label "CityGML file"@en,
+        "CityGML bestand"@nl ;
+    rdfs:comment "CityGML or CityJSON city model."@en,
+        "CityGML of CityJSON stadsmodel."@nl ;
+    rdfs:seeAlso <https://www.ogc.org/standards/citygml> ;
+    skos:definition "CityGML or CityJSON city model."@en,
+        "CityGML of CityJSON stadsmodel."@nl ;
+    skos:inScheme uttvoc:DataFormaatScheme ;
+    skos:prefLabel "CityGML file"@en,
+        "CityGML bestand"@nl ;
+    skos:topConceptOf uttvoc:DataFormaatScheme .
+
+uttvoc:coax a owl:NamedIndividual,
+        skos:Concept,
+        utt:KabelConstructieValue ;
+    rdfs:label "coaxial cable"@en,
+        "coax"@nl ;
+    rdfs:comment "Coaxial cable."@en,
+        "Coaxiale kabel."@nl ;
+    skos:definition "Coaxial cable."@en,
+        "Coaxiale kabel."@nl ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "coaxial cable"@en,
+        "coax"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:diepteKlasse1 a owl:NamedIndividual,
+        skos:Concept,
+        utt:NauwkeurigheidDiepteValue ;
+    rdfs:label "depth better than 0.10 m"@en,
+        "diepte beter dan 0,10 m"@nl ;
+    rdfs:comment "Vertical accuracy better than 0.10 m."@en,
+        "Verticale nauwkeurigheid beter dan 0,10 m."@nl ;
+    skos:definition "Vertical accuracy better than 0.10 m."@en,
+        "Verticale nauwkeurigheid beter dan 0,10 m."@nl ;
+    skos:inScheme uttvoc:NauwkeurigheidDiepteScheme ;
+    skos:prefLabel "depth better than 0.10 m"@en,
+        "diepte beter dan 0,10 m"@nl ;
+    skos:topConceptOf uttvoc:NauwkeurigheidDiepteScheme .
+
+uttvoc:diepteKlasse2 a owl:NamedIndividual,
+        skos:Concept,
+        utt:NauwkeurigheidDiepteValue ;
+    rdfs:label "depth 0.10 m to 0.50 m"@en,
+        "diepte 0,10 m tot 0,50 m"@nl ;
+    rdfs:comment "Vertical accuracy between 0.10 m and 0.50 m."@en,
+        "Verticale nauwkeurigheid tussen 0,10 m en 0,50 m."@nl ;
+    skos:definition "Vertical accuracy between 0.10 m and 0.50 m."@en,
+        "Verticale nauwkeurigheid tussen 0,10 m en 0,50 m."@nl ;
+    skos:inScheme uttvoc:NauwkeurigheidDiepteScheme ;
+    skos:prefLabel "depth 0.10 m to 0.50 m"@en,
+        "diepte 0,10 m tot 0,50 m"@nl ;
+    skos:topConceptOf uttvoc:NauwkeurigheidDiepteScheme .
+
+uttvoc:diepteKlasse3 a owl:NamedIndividual,
+        skos:Concept,
+        utt:NauwkeurigheidDiepteValue ;
+    rdfs:label "depth worse than 0.50 m"@en,
+        "diepte slechter dan 0,50 m"@nl ;
+    rdfs:comment "Vertical accuracy worse than 0.50 m."@en,
+        "Verticale nauwkeurigheid slechter dan 0,50 m."@nl ;
+    skos:definition "Vertical accuracy worse than 0.50 m."@en,
+        "Verticale nauwkeurigheid slechter dan 0,50 m."@nl ;
+    skos:inScheme uttvoc:NauwkeurigheidDiepteScheme ;
+    skos:prefLabel "depth worse than 0.50 m"@en,
+        "diepte slechter dan 0,50 m"@nl ;
+    skos:topConceptOf uttvoc:NauwkeurigheidDiepteScheme .
+
+uttvoc:diepteOnbekend a owl:NamedIndividual,
+        skos:Concept,
+        utt:NauwkeurigheidDiepteValue ;
+    rdfs:label "depth unknown"@en,
+        "diepte onbekend"@nl ;
+    rdfs:comment "Vertical accuracy not recorded."@en,
+        "Verticale nauwkeurigheid niet vastgelegd."@nl ;
+    skos:definition "Vertical accuracy not recorded."@en,
+        "Verticale nauwkeurigheid niet vastgelegd."@nl ;
+    skos:inScheme uttvoc:NauwkeurigheidDiepteScheme ;
+    skos:prefLabel "depth unknown"@en,
+        "diepte onbekend"@nl ;
+    skos:topConceptOf uttvoc:NauwkeurigheidDiepteScheme .
+
+uttvoc:drainage a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "drainage"@en,
+        "drainage"@nl ;
+    rdfs:comment "Drainage pipe for groundwater control."@en,
+        "Drainageleiding voor grondwaterbeheersing."@nl ;
+    rdfs:seeAlso <http://data.gwsw.nl/1.7/totaal/Drain> ;
+    skos:definition "Drainage pipe for groundwater control."@en,
+        "Drainageleiding voor grondwaterbeheersing."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "drainage"@en,
+        "drainage"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#ba38a8" .
+
+uttvoc:drinkwater a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "drinking water"@en,
+        "drinkwater"@nl ;
+    rdfs:comment "Drinking water pipe."@en,
+        "Drinkwaterleiding."@nl ;
+    skos:definition "Drinking water pipe."@en,
+        "Drinkwaterleiding."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "drinking water"@en,
+        "drinkwater"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#0000ff" .
+
+uttvoc:etrs89 a owl:NamedIndividual,
+        skos:Concept,
+        utt:CoordinaatStelsel ;
+    rdfs:label "ETRS89"@en,
+        "ETRS89"@nl ;
+    rdfs:comment "European reference system, used for direct GNSS output."@en,
+        "Europees referentiestelsel, gebruikt bij directe GNSS uitlezing."@nl ;
+    skos:altLabel "EPSG:4258"@en ;
+    skos:definition "European reference system, used for direct GNSS output."@en,
+        "Europees referentiestelsel, gebruikt bij directe GNSS uitlezing."@nl ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/4258> ;
+    skos:inScheme uttvoc:CoordinaatStelselScheme ;
+    skos:prefLabel "ETRS89"@en,
+        "ETRS89"@nl ;
+    skos:topConceptOf uttvoc:CoordinaatStelselScheme .
+
+uttvoc:foto a owl:NamedIndividual,
+        skos:Concept,
+        utt:DataFormaat ;
+    rdfs:label "photograph"@en,
+        "foto"@nl ;
+    rdfs:comment "JPEG, TIFF, PNG format."@en,
+        "JPEG, TIFF, PNG formaat."@nl ;
+    skos:closeMatch <http://vocab.getty.edu/aat/300046300> ;
+    skos:definition "JPEG, TIFF, PNG format."@en,
+        "JPEG, TIFF, PNG formaat."@nl ;
+    skos:inScheme uttvoc:DataFormaatScheme ;
+    skos:prefLabel "photograph"@en,
+        "foto"@nl ;
+    skos:topConceptOf uttvoc:DataFormaatScheme .
+
+uttvoc:fotogrammetrie a owl:NamedIndividual,
+        skos:Concept,
+        utt:Meetmethode ;
+    rdfs:label "photogrammetry"@en,
+        "fotogrammetrie"@nl ;
+    rdfs:comment "3D reconstruction from photographs."@en,
+        "3D reconstructie uit foto's."@nl ;
+    skos:closeMatch <http://vocab.getty.edu/aat/300053580> ;
+    skos:definition "3D reconstruction from photographs."@en,
+        "3D reconstructie uit foto's."@nl ;
+    skos:inScheme uttvoc:MeetmethodeScheme ;
+    skos:prefLabel "photogrammetry"@en,
+        "fotogrammetrie"@nl ;
+    skos:topConceptOf uttvoc:MeetmethodeScheme .
+
+uttvoc:gas a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "gas"@en,
+        "gas"@nl ;
+    rdfs:comment "Gas pipe, low or high pressure."@en,
+        "Gasleiding, lage of hoge druk."@nl ;
+    skos:definition "Gas pipe, low or high pressure."@en,
+        "Gasleiding, lage of hoge druk."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "gas"@en,
+        "gas"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#ffd750" .
+
+uttvoc:gecombineerd a owl:NamedIndividual,
+        skos:Concept,
+        utt:Meetmethode ;
+    rdfs:label "combined methods"@en,
+        "gecombineerde methode"@nl ;
+    rdfs:comment "Multiple techniques combined."@en,
+        "Meerdere technieken gecombineerd."@nl ;
+    skos:definition "Multiple techniques combined."@en,
+        "Meerdere technieken gecombineerd."@nl ;
+    skos:inScheme uttvoc:MeetmethodeScheme ;
+    skos:prefLabel "combined methods"@en,
+        "gecombineerde methode"@nl ;
+    skos:topConceptOf uttvoc:MeetmethodeScheme .
+
+uttvoc:geenRegistratie a owl:NamedIndividual,
+        skos:Concept,
+        utt:RegistratieBron ;
+    rdfs:label "no registration"@en,
+        "geen registratie"@nl ;
+    rdfs:comment "No registration was found for the observed object."@en,
+        "Er is geen registratie gevonden voor het waargenomen object."@nl ;
+    skos:definition "No registration was found for the observed object."@en,
+        "Er is geen registratie gevonden voor het waargenomen object."@nl ;
+    skos:inScheme uttvoc:RegistratieBronScheme ;
+    skos:prefLabel "no registration"@en,
+        "geen registratie"@nl ;
+    skos:topConceptOf uttvoc:RegistratieBronScheme .
+
+uttvoc:gegenereerd a owl:NamedIndividual,
+        skos:Concept,
+        utt:BronRol ;
+    rdfs:label "Generated output"@en,
+        "Gegenereerde uitvoer"@nl ;
+    rdfs:comment "Output generated from recorded or processed information."@en,
+        "Uitvoer die is gegenereerd uit vastgelegde of bewerkte informatie."@nl ;
+    skos:definition "Output generated from recorded or processed information."@en,
+        "Uitvoer die is gegenereerd uit vastgelegde of bewerkte informatie."@nl ;
+    skos:inScheme uttvoc:BronRolScheme ;
+    skos:prefLabel "Generated output"@en,
+        "Gegenereerde uitvoer"@nl ;
+    skos:topConceptOf uttvoc:BronRolScheme .
+
+uttvoc:gelineerd a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "lined pipe"@en,
+        "gelinede leiding"@nl ;
+    rdfs:comment "Pipe with an applied internal lining."@en,
+        "Leiding met een aangebrachte binnenbekleding."@nl ;
+    skos:definition "Pipe with an applied internal lining."@en,
+        "Leiding met een aangebrachte binnenbekleding."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/Lining> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "lined pipe"@en,
+        "gelinede leiding"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:gietijzer a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "cast iron"@en,
+        "gietijzer"@nl ;
+    rdfs:comment "Cast iron, common in older gas and water mains."@en,
+        "Gietijzer, gangbaar in oudere gas- en drinkwaterleidingen."@nl ;
+    skos:definition "Cast iron, common in older gas and water mains."@en,
+        "Gietijzer, gangbaar in oudere gas- en drinkwaterleidingen."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/Gietijzer>,
+        <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/castIron> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "cast iron"@en,
+        "gietijzer"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:gisBestand a owl:NamedIndividual,
+        skos:Concept,
+        utt:DataFormaat ;
+    rdfs:label "GIS file"@en,
+        "GIS bestand"@nl ;
+    rdfs:comment "Shapefile, GeoJSON, GeoPackage format."@en,
+        "Shapefile, GeoJSON, GeoPackage formaat."@nl ;
+    skos:definition "Shapefile, GeoJSON, GeoPackage format."@en,
+        "Shapefile, GeoJSON, GeoPackage formaat."@nl ;
+    skos:inScheme uttvoc:DataFormaatScheme ;
+    skos:prefLabel "GIS file"@en,
+        "GIS bestand"@nl ;
+    skos:topConceptOf uttvoc:DataFormaatScheme .
+
+uttvoc:glasvezel a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "fibre optic"@en,
+        "glasvezel"@nl ;
+    rdfs:comment "Fibre optic, normally inside a plastic duct."@en,
+        "Glasvezel, doorgaans in een kunststof mantelbuis."@nl ;
+    skos:definition "Fibre optic, normally inside a plastic duct."@en,
+        "Glasvezel, doorgaans in een kunststof mantelbuis."@nl ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "fibre optic"@en,
+        "glasvezel"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:gmlBestand a owl:NamedIndividual,
+        skos:Concept,
+        utt:DataFormaat ;
+    rdfs:label "GML file"@en,
+        "GML bestand"@nl ;
+    rdfs:comment "Geography Markup Language."@en,
+        "Geography Markup Language."@nl ;
+    skos:definition "Geography Markup Language."@en,
+        "Geography Markup Language."@nl ;
+    skos:inScheme uttvoc:DataFormaatScheme ;
+    skos:prefLabel "GML file"@en,
+        "GML bestand"@nl ;
+    skos:topConceptOf uttvoc:DataFormaatScheme .
+
+uttvoc:gnssRtk a owl:NamedIndividual,
+        skos:Concept,
+        utt:Meetmethode ;
+    rdfs:label "GNSS/RTK"@en,
+        "GNSS/RTK"@nl ;
+    rdfs:comment "Satellite positioning with RTK corrections."@en,
+        "Satellietpositionering met RTK correcties."@nl ;
+    skos:definition "Satellite positioning with RTK corrections."@en,
+        "Satellietpositionering met RTK correcties."@nl ;
+    skos:inScheme uttvoc:MeetmethodeScheme ;
+    skos:prefLabel "GNSS/RTK"@en,
+        "GNSS/RTK"@nl ;
+    skos:topConceptOf uttvoc:MeetmethodeScheme .
+
+uttvoc:gplk a owl:NamedIndividual,
+        skos:Concept,
+        utt:KabelConstructieValue ;
+    rdfs:label "GPLK"@en,
+        "GPLK"@nl ;
+    rdfs:comment "Armoured paper lead cable."@en,
+        "Gepantserde papier lood kabel."@nl ;
+    skos:definition "Armoured paper lead cable."@en,
+        "Gepantserde papier lood kabel."@nl ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "GPLK"@en,
+        "GPLK"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:gres a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "vitrified clay"@en,
+        "gres"@nl ;
+    rdfs:comment "Vitrified clay, common in older gravity sewers."@en,
+        "Gres of aardewerk, gangbaar in oudere vrijvervalriolering."@nl ;
+    skos:definition "Vitrified clay, common in older gravity sewers."@en,
+        "Gres of aardewerk, gangbaar in oudere vrijvervalriolering."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/Gres> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "vitrified clay"@en,
+        "gres"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:gwswServer a owl:NamedIndividual,
+        skos:Concept,
+        utt:RegistratieBron ;
+    rdfs:label "GWSW Server"@en,
+        "GWSW Server"@nl ;
+    rdfs:comment "The GWSW Server of Stichting RIONED."@en,
+        "De GWSW Server van Stichting RIONED."@nl ;
+    rdfs:seeAlso <https://data.gwsw.nl/>,
+        <https://sparql.gwsw.nl> ;
+    skos:definition "The GWSW Server of Stichting RIONED."@en,
+        "De GWSW Server van Stichting RIONED."@nl ;
+    skos:inScheme uttvoc:RegistratieBronScheme ;
+    skos:prefLabel "GWSW Server"@en,
+        "GWSW Server"@nl ;
+    skos:topConceptOf uttvoc:RegistratieBronScheme .
+
+uttvoc:handmatig a owl:NamedIndividual,
+        skos:Concept,
+        utt:Meetmethode ;
+    rdfs:label "manual measurement"@en,
+        "handmatige meting"@nl ;
+    rdfs:comment "Physical tape measure or folding rule."@en,
+        "Fysieke lintmaat of duimstok."@nl ;
+    skos:definition "Physical tape measure or folding rule."@en,
+        "Fysieke lintmaat of duimstok."@nl ;
+    skos:inScheme uttvoc:MeetmethodeScheme ;
+    skos:prefLabel "manual measurement"@en,
+        "handmatige meting"@nl ;
+    skos:topConceptOf uttvoc:MeetmethodeScheme .
+
+uttvoc:hart a owl:NamedIndividual,
+        skos:Concept,
+        utt:DiepteAangrijpingspuntValue ;
+    rdfs:label "axis"@en,
+        "hart"@nl ;
+    rdfs:comment "Depth measured to the axis of the object."@en,
+        "Diepte gemeten tot de hartlijn van het object."@nl ;
+    skos:definition "Depth measured to the axis of the object."@en,
+        "Diepte gemeten tot de hartlijn van het object."@nl ;
+    skos:inScheme uttvoc:DiepteAangrijpingspuntScheme ;
+    skos:prefLabel "axis"@en,
+        "hart"@nl ;
+    skos:topConceptOf uttvoc:DiepteAangrijpingspuntScheme .
+
+uttvoc:inspectieput a owl:NamedIndividual,
+        skos:Concept,
+        utt:WaargenomenObjectType ;
+    rdfs:label "manhole"@en,
+        "inspectieput"@nl ;
+    rdfs:comment "Manhole in a sewer network."@en,
+        "Put in een rioolstelsel, toegankelijk voor inspectie."@nl ;
+    skos:closeMatch <http://data.gwsw.nl/1.7/totaal/Inspectieput> ;
+    skos:definition "Manhole in a sewer network."@en,
+        "Put in een rioolstelsel, toegankelijk voor inspectie."@nl ;
+    skos:inScheme uttvoc:ObjectTypeScheme ;
+    skos:prefLabel "manhole"@en,
+        "inspectieput"@nl ;
+    skos:topConceptOf uttvoc:ObjectTypeScheme ;
+    utt:pmklKleur "#ba38a8" .
+
+uttvoc:klicLevering a owl:NamedIndividual,
+        skos:Concept,
+        utt:RegistratieBron ;
+    rdfs:label "KLIC delivery"@en,
+        "KLIC levering"@nl ;
+    rdfs:comment "Data from a KLIC notification, delivered according to IMKL by the Kadaster."@en,
+        "Gegevens uit een KLIC melding, geleverd volgens IMKL door het Kadaster."@nl ;
+    skos:definition "Data from a KLIC notification, delivered according to IMKL by the Kadaster."@en,
+        "Gegevens uit een KLIC melding, geleverd volgens IMKL door het Kadaster."@nl ;
+    skos:inScheme uttvoc:RegistratieBronScheme ;
+    skos:prefLabel "KLIC delivery"@en,
+        "KLIC levering"@nl ;
+    skos:topConceptOf uttvoc:RegistratieBronScheme .
+
+uttvoc:klicVerificatie a owl:NamedIndividual,
+        skos:Concept,
+        utt:SleufDoel ;
+    rdfs:label "KLIC verification"@en,
+        "KLIC verificatie"@nl ;
+    rdfs:comment "Trench excavated to verify KLIC registration data."@en,
+        "Proefsleuf gegraven om KLIC gegevens te verifiëren."@nl ;
+    skos:definition "Trench excavated to verify KLIC registration data."@en,
+        "Proefsleuf gegraven om KLIC gegevens te verifiëren."@nl ;
+    skos:inScheme uttvoc:SleufDoelScheme ;
+    skos:prefLabel "KLIC verification"@en,
+        "KLIC verificatie"@nl ;
+    skos:topConceptOf uttvoc:SleufDoelScheme .
+
+uttvoc:kolk a owl:NamedIndividual,
+        skos:Concept,
+        utt:WaargenomenObjectType ;
+    rdfs:label "gully"@en,
+        "kolk"@nl ;
+    rdfs:comment "Street or kerb gully."@en,
+        "Straat- of trottoirkolk met bijbehorende aansluitleiding."@nl ;
+    skos:definition "Street or kerb gully."@en,
+        "Straat- of trottoirkolk met bijbehorende aansluitleiding."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/Kolk> ;
+    skos:inScheme uttvoc:ObjectTypeScheme ;
+    skos:prefLabel "gully"@en,
+        "kolk"@nl ;
+    skos:topConceptOf uttvoc:ObjectTypeScheme ;
+    utt:pmklKleur "#ba38a8" .
+
+uttvoc:koper a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "copper"@en,
+        "koper"@nl ;
+    rdfs:comment "Copper, common in older telecom and service connections."@en,
+        "Koper, gangbaar in oudere telecom- en huisaansluitingen."@nl ;
+    skos:definition "Copper, common in older telecom and service connections."@en,
+        "Koper, gangbaar in oudere telecom- en huisaansluitingen."@nl ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "copper"@en,
+        "koper"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:lidar a owl:NamedIndividual,
+        skos:Concept,
+        utt:Meetmethode ;
+    rdfs:label "LiDAR scanning"@en,
+        "LiDAR scan"@nl ;
+    rdfs:comment "Terrestrial or mobile laser scanning."@en,
+        "Terrestrische of mobiele laserscanning."@nl ;
+    skos:closeMatch <http://vocab.getty.edu/aat/300380469> ;
+    skos:definition "Terrestrial or mobile laser scanning."@en,
+        "Terrestrische of mobiele laserscanning."@nl ;
+    skos:inScheme uttvoc:MeetmethodeScheme ;
+    skos:prefLabel "LiDAR scanning"@en,
+        "LiDAR scan"@nl ;
+    skos:topConceptOf uttvoc:MeetmethodeScheme .
+
+uttvoc:lodIndicatief a owl:NamedIndividual,
+        skos:Concept,
+        utt:DetailNiveau ;
+    rdfs:label "indicative"@en,
+        "indicatief"@nl ;
+    rdfs:comment "Unstructured, indicative evidence. No usable geometry."@en,
+        "Ongestructureerd en indicatief bewijs. Geen bruikbare geometrie."@nl ;
+    skos:definition "Unstructured, indicative evidence. No usable geometry."@en,
+        "Ongestructureerd en indicatief bewijs. Geen bruikbare geometrie."@nl ;
+    skos:inScheme uttvoc:DetailNiveauScheme ;
+    skos:prefLabel "indicative"@en,
+        "indicatief"@nl ;
+    skos:scopeNote "COB level D."@en ;
+    skos:topConceptOf uttvoc:DetailNiveauScheme .
+
+uttvoc:lodLijn a owl:NamedIndividual,
+        skos:Concept,
+        utt:DetailNiveau ;
+    rdfs:label "centreline level"@en,
+        "lijnniveau"@nl ;
+    rdfs:comment "Centreline of the cable or pipe across the trench."@en,
+        "Hartlijn van de kabel of leiding over de lengte van de sleuf."@nl ;
+    skos:definition "Centreline of the cable or pipe across the trench."@en,
+        "Hartlijn van de kabel of leiding over de lengte van de sleuf."@nl ;
+    skos:inScheme uttvoc:DetailNiveauScheme ;
+    skos:prefLabel "centreline level"@en,
+        "lijnniveau"@nl ;
+    skos:scopeNote "COB level B. Comparable to CityGML LoD1."@en ;
+    skos:topConceptOf uttvoc:DetailNiveauScheme .
+
+uttvoc:lodOppervlak a owl:NamedIndividual,
+        skos:Concept,
+        utt:DetailNiveau ;
+    rdfs:label "surface level"@en,
+        "oppervlakniveau"@nl ;
+    rdfs:comment "Surface geometry from laser scan or photogrammetry."@en,
+        "Oppervlaktegeometrie uit laserscan of fotogrammetrie."@nl ;
+    skos:definition "Surface geometry from laser scan or photogrammetry."@en,
+        "Oppervlaktegeometrie uit laserscan of fotogrammetrie."@nl ;
+    skos:inScheme uttvoc:DetailNiveauScheme ;
+    skos:prefLabel "surface level"@en,
+        "oppervlakniveau"@nl ;
+    skos:scopeNote "COB level A. Comparable to CityGML LoD2."@en ;
+    skos:topConceptOf uttvoc:DetailNiveauScheme .
+
+uttvoc:lodPunt a owl:NamedIndividual,
+        skos:Concept,
+        utt:DetailNiveau ;
+    rdfs:label "point level"@en,
+        "puntniveau"@nl ;
+    rdfs:comment "Single point measurement per observed object."@en,
+        "Enkelvoudige puntmeting per waargenomen object."@nl ;
+    skos:definition "Single point measurement per observed object."@en,
+        "Enkelvoudige puntmeting per waargenomen object."@nl ;
+    skos:inScheme uttvoc:DetailNiveauScheme ;
+    skos:prefLabel "point level"@en,
+        "puntniveau"@nl ;
+    skos:scopeNote "COB level C. Comparable to CityGML LoD0."@en ;
+    skos:topConceptOf uttvoc:DetailNiveauScheme .
+
+uttvoc:lodVolume a owl:NamedIndividual,
+        skos:Concept,
+        utt:DetailNiveau ;
+    rdfs:label "volumetric level"@en,
+        "volumeniveau"@nl ;
+    rdfs:comment "Full volumetric representation."@en,
+        "Volledige volumetrische representatie."@nl ;
+    skos:definition "Full volumetric representation."@en,
+        "Volledige volumetrische representatie."@nl ;
+    skos:inScheme uttvoc:DetailNiveauScheme ;
+    skos:prefLabel "volumetric level"@en,
+        "volumeniveau"@nl ;
+    skos:scopeNote "COB level A+. Comparable to CityGML LoD3."@en ;
+    skos:topConceptOf uttvoc:DetailNiveauScheme .
+
+uttvoc:lokaalStelsel a owl:NamedIndividual,
+        skos:Concept,
+        utt:CoordinaatStelsel ;
+    rdfs:label "local frame"@en,
+        "lokaal stelsel"@nl ;
+    rdfs:comment "Non-georeferenced local frame."@en,
+        "Niet-gegeorefereerd lokaal stelsel."@nl ;
+    skos:definition "Non-georeferenced local frame."@en,
+        "Niet-gegeorefereerd lokaal stelsel."@nl ;
+    skos:inScheme uttvoc:CoordinaatStelselScheme ;
+    skos:prefLabel "local frame"@en,
+        "lokaal stelsel"@nl ;
+    skos:topConceptOf uttvoc:CoordinaatStelselScheme .
+
+uttvoc:materiaalOnbekend a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "unknown material"@en,
+        "materiaal onbekend"@nl ;
+    rdfs:comment "The material could not be established in the field."@en,
+        "Het materiaal kon in het veld niet worden vastgesteld."@nl ;
+    skos:definition "The material could not be established in the field."@en,
+        "Het materiaal kon in het veld niet worden vastgesteld."@nl ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "unknown material"@en,
+        "materiaal onbekend"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:nap a owl:NamedIndividual,
+        skos:Concept,
+        utt:CoordinaatStelsel ;
+    rdfs:label "NAP"@en,
+        "NAP"@nl ;
+    rdfs:comment "Normaal Amsterdams Peil, the Dutch vertical reference system."@en,
+        "Normaal Amsterdams Peil, het Nederlandse verticale referentiestelsel."@nl ;
+    skos:altLabel "EPSG:5709"@en ;
+    skos:definition "Normaal Amsterdams Peil, the Dutch vertical reference system."@en,
+        "Normaal Amsterdams Peil, het Nederlandse verticale referentiestelsel."@nl ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5709> ;
+    skos:inScheme uttvoc:CoordinaatStelselScheme ;
+    skos:prefLabel "NAP"@en,
+        "NAP"@nl ;
+    skos:topConceptOf uttvoc:CoordinaatStelselScheme .
+
+uttvoc:nieuweAanleg a owl:NamedIndividual,
+        skos:Concept,
+        utt:SleufDoel ;
+    rdfs:label "new installation"@en,
+        "nieuwe aanleg"@nl ;
+    rdfs:comment "Trench in preparation for new installation."@en,
+        "Proefsleuf ter voorbereiding op nieuwe aanleg."@nl ;
+    skos:definition "Trench in preparation for new installation."@en,
+        "Proefsleuf ter voorbereiding op nieuwe aanleg."@nl ;
+    skos:inScheme uttvoc:SleufDoelScheme ;
+    skos:prefLabel "new installation"@en,
+        "nieuwe aanleg"@nl ;
+    skos:topConceptOf uttvoc:SleufDoelScheme .
+
+uttvoc:onderhoud a owl:NamedIndividual,
+        skos:Concept,
+        utt:SleufDoel ;
+    rdfs:label "maintenance"@en,
+        "onderhoud"@nl ;
+    rdfs:comment "Trench for maintenance work."@en,
+        "Proefsleuf voor onderhoudswerkzaamheden."@nl ;
+    skos:definition "Trench for maintenance work."@en,
+        "Proefsleuf voor onderhoudswerkzaamheden."@nl ;
+    skos:inScheme uttvoc:SleufDoelScheme ;
+    skos:prefLabel "maintenance"@en,
+        "onderhoud"@nl ;
+    skos:topConceptOf uttvoc:SleufDoelScheme .
+
+uttvoc:onderkant a owl:NamedIndividual,
+        skos:Concept,
+        utt:DiepteAangrijpingspuntValue ;
+    rdfs:label "bottom"@en,
+        "onderkant"@nl ;
+    rdfs:comment "Depth measured to the bottom of the object."@en,
+        "Diepte gemeten tot de onderkant van het object."@nl ;
+    skos:definition "Depth measured to the bottom of the object."@en,
+        "Diepte gemeten tot de onderkant van het object."@nl ;
+    skos:inScheme uttvoc:DiepteAangrijpingspuntScheme ;
+    skos:prefLabel "bottom"@en,
+        "onderkant"@nl ;
+    skos:topConceptOf uttvoc:DiepteAangrijpingspuntScheme .
+
+uttvoc:ontwerpOnderzoek a owl:NamedIndividual,
+        skos:Concept,
+        utt:SleufDoel ;
+    rdfs:label "design investigation"@en,
+        "ontwerp onderzoek"@nl ;
+    rdfs:comment "Trench for design investigation."@en,
+        "Proefsleuf voor ontwerponderzoek."@nl ;
+    skos:definition "Trench for design investigation."@en,
+        "Proefsleuf voor ontwerponderzoek."@nl ;
+    skos:inScheme uttvoc:SleufDoelScheme ;
+    skos:prefLabel "design investigation"@en,
+        "ontwerp onderzoek"@nl ;
+    skos:topConceptOf uttvoc:SleufDoelScheme .
+
+uttvoc:origineel a owl:NamedIndividual,
+        skos:Concept,
+        utt:BronRol ;
+    rdfs:label "Original field source"@en,
+        "Originele veldbron"@nl ;
+    rdfs:comment "Resource as originally acquired or supplied, before subsequent processing."@en,
+        "Gegevensbron zoals oorspronkelijk verkregen of geleverd, vóór verdere bewerking."@nl ;
+    skos:definition "Resource as originally acquired or supplied, before subsequent processing."@en,
+        "Gegevensbron zoals oorspronkelijk verkregen of geleverd, vóór verdere bewerking."@nl ;
+    skos:inScheme uttvoc:BronRolScheme ;
+    skos:prefLabel "Original field source"@en,
+        "Originele veldbron"@nl ;
+    skos:topConceptOf uttvoc:BronRolScheme .
+
+uttvoc:pdfRapport a owl:NamedIndividual,
+        skos:Concept,
+        utt:DataFormaat ;
+    rdfs:label "PDF report"@en,
+        "PDF rapport"@nl ;
+    rdfs:comment "PDF verification report."@en,
+        "PDF verificatierapport."@nl ;
+    skos:definition "PDF verification report."@en,
+        "PDF verificatierapport."@nl ;
+    skos:inScheme uttvoc:DataFormaatScheme ;
+    skos:prefLabel "PDF report"@en,
+        "PDF rapport"@nl ;
+    skos:topConceptOf uttvoc:DataFormaatScheme .
+
+uttvoc:pdokStedelijkWater a owl:NamedIndividual,
+        skos:Concept,
+        utt:RegistratieBron ;
+    rdfs:label "PDOK Urban Water (GWSW)"@en,
+        "PDOK Stedelijk Water (GWSW)"@nl ;
+    rdfs:comment "PDOK dataset Stedelijk Water (Riolering), structured according to GWSW."@en,
+        "PDOK dataset Stedelijk Water (Riolering), gestructureerd volgens het GWSW."@nl ;
+    rdfs:seeAlso <https://api.pdok.nl/rioned/beheer-stedelijk-watersystemen-gwsw/ogc/v1>,
+        <https://creativecommons.org/publicdomain/zero/1.0/>,
+        <https://service.pdok.nl/rioned/beheerstedelijkwater/wfs/v1_0>,
+        <https://www.pdok.nl/introductie/-/article/stedelijk-water-riolering-> ;
+    skos:definition "PDOK dataset Stedelijk Water (Riolering), structured according to GWSW."@en,
+        "PDOK dataset Stedelijk Water (Riolering), gestructureerd volgens het GWSW."@nl ;
+    skos:inScheme uttvoc:RegistratieBronScheme ;
+    skos:prefLabel "PDOK Urban Water (GWSW)"@en,
+        "PDOK Stedelijk Water (GWSW)"@nl ;
+    skos:scopeNote "Published under CC0 1.0."@en ;
+    skos:topConceptOf uttvoc:RegistratieBronScheme .
+
+uttvoc:pp a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "PP"@en,
+        "PP"@nl ;
+    rdfs:comment "Polypropylene."@en,
+        "Polypropeen."@nl ;
+    skos:definition "Polypropylene."@en,
+        "Polypropeen."@nl ;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/PP> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "PP"@en,
+        "PP"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:puntAanvulling a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "backfill"@en,
+        "aanvulling"@nl ;
+    rdfs:comment "Point in backfill material."@en,
+        "Punt in aanvulmateriaal."@nl ;
+    skos:definition "Point in backfill material."@en,
+        "Punt in aanvulmateriaal."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "backfill"@en,
+        "aanvulling"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 7 .
+
+uttvoc:puntKabel a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "cable"@en,
+        "kabel"@nl ;
+    rdfs:comment "Point on a cable."@en,
+        "Punt op een kabel."@nl ;
+    skos:definition "Point on a cable."@en,
+        "Punt op een kabel."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "cable"@en,
+        "kabel"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 4 .
+
+uttvoc:puntLeiding a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "pipe"@en,
+        "leiding"@nl ;
+    rdfs:comment "Point on a pipe."@en,
+        "Punt op een leiding."@nl ;
+    skos:definition "Point on a pipe."@en,
+        "Punt op een leiding."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "pipe"@en,
+        "leiding"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 3 .
+
+uttvoc:puntMaaiveld a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "ground surface"@en,
+        "maaiveld"@nl ;
+    rdfs:comment "Point on the ground surface."@en,
+        "Punt op het maaiveld."@nl ;
+    skos:definition "Point on the ground surface."@en,
+        "Punt op het maaiveld."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "ground surface"@en,
+        "maaiveld"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 6 .
+
+uttvoc:puntMantelbuis a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "sleeve"@en,
+        "mantelbuis"@nl ;
+    rdfs:comment "Point on a sleeve."@en,
+        "Punt op een mantelbuis."@nl ;
+    skos:definition "Point on a sleeve."@en,
+        "Punt op een mantelbuis."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "sleeve"@en,
+        "mantelbuis"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 5 .
+
+uttvoc:puntOnbekend a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "unclassified"@en,
+        "niet geclassificeerd"@nl ;
+    rdfs:comment "Point without classification."@en,
+        "Punt zonder classificatie."@nl ;
+    skos:definition "Point without classification."@en,
+        "Punt zonder classificatie."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "unclassified"@en,
+        "niet geclassificeerd"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 0 .
+
+uttvoc:puntOverig a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "other object"@en,
+        "overig object"@nl ;
+    rdfs:comment "Point on another object."@en,
+        "Punt op een overig object."@nl ;
+    skos:definition "Point on another object."@en,
+        "Punt op een overig object."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "other object"@en,
+        "overig object"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 10 .
+
+uttvoc:puntRuis a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "noise"@en,
+        "ruis"@nl ;
+    rdfs:comment "Point marked as noise."@en,
+        "Punt gemarkeerd als ruis."@nl ;
+    skos:definition "Point marked as noise."@en,
+        "Punt gemarkeerd als ruis."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "noise"@en,
+        "ruis"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 255 .
+
+uttvoc:puntSleufbodem a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "trench floor"@en,
+        "sleufbodem"@nl ;
+    rdfs:comment "Point on the trench floor."@en,
+        "Punt op de bodem van de proefsleuf."@nl ;
+    skos:definition "Point on the trench floor."@en,
+        "Punt op de bodem van de proefsleuf."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "trench floor"@en,
+        "sleufbodem"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 2 .
+
+uttvoc:puntSleufwand a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "trench wall"@en,
+        "sleufwand"@nl ;
+    rdfs:comment "Point on the trench wall."@en,
+        "Punt op de wand van de proefsleuf."@nl ;
+    skos:definition "Point on the trench wall."@en,
+        "Punt op de wand van de proefsleuf."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "trench wall"@en,
+        "sleufwand"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 1 .
+
+uttvoc:puntWaarschuwingslint a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "warning tape"@en,
+        "waarschuwingslint"@nl ;
+    rdfs:comment "Point on warning tape."@en,
+        "Punt op waarschuwingslint."@nl ;
+    skos:definition "Point on warning tape."@en,
+        "Punt op waarschuwingslint."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "warning tape"@en,
+        "waarschuwingslint"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 9 .
+
+uttvoc:puntZandbed a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "sand bed"@en,
+        "zandbed"@nl ;
+    rdfs:comment "Point in the sand bed around a pipe."@en,
+        "Punt in het zandbed rondom een leiding."@nl ;
+    skos:definition "Point in the sand bed around a pipe."@en,
+        "Punt in het zandbed rondom een leiding."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "sand bed"@en,
+        "zandbed"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 8 .
+
+uttvoc:puntenwolk a owl:NamedIndividual,
+        skos:Concept,
+        utt:DataFormaat ;
+    rdfs:label "point cloud"@en,
+        "puntenwolk"@nl ;
+    rdfs:comment "LAS, LAZ, E57, PTX, PLY format."@en,
+        "LAS, LAZ, E57, PTX, PLY formaat."@nl ;
+    skos:definition "LAS, LAZ, E57, PTX, PLY format."@en,
+        "LAS, LAZ, E57, PTX, PLY formaat."@nl ;
+    skos:inScheme uttvoc:DataFormaatScheme ;
+    skos:prefLabel "point cloud"@en,
+        "puntenwolk"@nl ;
+    skos:topConceptOf uttvoc:DataFormaatScheme .
+
+uttvoc:pvc a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "PVC"@en,
+        "PVC"@nl ;
+    rdfs:comment "Polyvinyl chloride."@en,
+        "Polyvinylchloride."@nl ;
+    skos:definition "Polyvinyl chloride."@en,
+        "Polyvinylchloride."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/PVC>,
+        <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/PVC> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "PVC"@en,
+        "PVC"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:rdNew a owl:NamedIndividual,
+        skos:Concept,
+        utt:CoordinaatStelsel ;
+    rdfs:label "Amersfoort / RD New"@en,
+        "Amersfoort / RD New"@nl ;
+    rdfs:comment "Amersfoort / RD New, the Dutch national horizontal coordinate reference system."@en,
+        "Rijksdriehoeksstelsel (RD New), het Nederlandse horizontale coördinaatstelsel."@nl ;
+    skos:altLabel "EPSG:28992"@en ;
+    skos:definition "Amersfoort / RD New, the Dutch national horizontal coordinate reference system."@en,
+        "Rijksdriehoeksstelsel (RD New), het Nederlandse horizontale coördinaatstelsel."@nl ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/28992> ;
+    skos:inScheme uttvoc:CoordinaatStelselScheme ;
+    skos:prefLabel "Amersfoort / RD New"@en,
+        "Amersfoort / RD New"@nl ;
+    skos:topConceptOf uttvoc:CoordinaatStelselScheme .
+
+uttvoc:rdNewNap a owl:NamedIndividual,
+        skos:Concept,
+        utt:CoordinaatStelsel ;
+    rdfs:label "RD New + NAP"@en,
+        "RD New + NAP"@nl ;
+    rdfs:comment "Compound system: RD New horizontal with NAP elevation."@en,
+        "Samengesteld stelsel: RD New horizontaal met NAP hoogte."@nl ;
+    skos:altLabel "EPSG:7415"@en ;
+    skos:definition "Compound system: RD New horizontal with NAP elevation."@en,
+        "Samengesteld stelsel: RD New horizontaal met NAP hoogte."@nl ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/7415> ;
+    skos:inScheme uttvoc:CoordinaatStelselScheme ;
+    skos:prefLabel "RD New + NAP"@en,
+        "RD New + NAP"@nl ;
+    skos:topConceptOf uttvoc:CoordinaatStelselScheme .
+
+uttvoc:riolering a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "sewer"@en,
+        "riolering"@nl ;
+    rdfs:comment "Gravity or pressure sewer."@en,
+        "Vrijverval of persriool voor afvalwater of hemelwater."@nl ;
+    rdfs:seeAlso <http://data.gwsw.nl/1.7/totaal/Leiding>,
+        <http://data.gwsw.nl/1.7/totaal/Rioolleiding> ;
+    skos:definition "Gravity or pressure sewer."@en,
+        "Vrijverval of persriool voor afvalwater of hemelwater."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "sewer"@en,
+        "riolering"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#ba38a8" .
+
+uttvoc:staal a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "steel"@en,
+        "staal"@nl ;
+    rdfs:comment "Steel, coated or uncoated."@en,
+        "Staal, met of zonder coating."@nl ;
+    skos:definition "Steel, coated or uncoated."@en,
+        "Staal, met of zonder coating."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/Staal>,
+        <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/steel> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "steel"@en,
+        "staal"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+uttvoc:themaOnbekend a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "unknown theme"@en,
+        "thema onbekend"@nl ;
+    rdfs:comment "The type of utility could not be established in the field."@en,
+        "Het type nutsvoorziening kon in het veld niet worden vastgesteld."@nl ;
+    skos:definition "The type of utility could not be established in the field."@en,
+        "Het type nutsvoorziening kon in het veld niet worden vastgesteld."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "unknown theme"@en,
+        "thema onbekend"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#918a6f" .
+
+uttvoc:totaalstation a owl:NamedIndividual,
+        skos:Concept,
+        utt:Meetmethode ;
+    rdfs:label "total station"@en,
+        "totaalstation"@nl ;
+    rdfs:comment "Electronic surveying instrument."@en,
+        "Elektronisch landmeetkundig instrument."@nl ;
+    skos:definition "Electronic surveying instrument."@en,
+        "Elektronisch landmeetkundig instrument."@nl ;
+    skos:inScheme uttvoc:MeetmethodeScheme ;
+    skos:prefLabel "total station"@en,
+        "totaalstation"@nl ;
+    skos:topConceptOf uttvoc:MeetmethodeScheme .
+
+uttvoc:verplaatsing a owl:NamedIndividual,
+        skos:Concept,
+        utt:SleufDoel ;
+    rdfs:label "relocation"@en,
+        "verplaatsing"@nl ;
+    rdfs:comment "Trench to locate an existing utility for relocation."@en,
+        "Proefsleuf om een bestaande utiliteit te lokaliseren voor verplaatsing."@nl ;
+    skos:definition "Trench to locate an existing utility for relocation."@en,
+        "Proefsleuf om een bestaande utiliteit te lokaliseren voor verplaatsing."@nl ;
+    skos:inScheme uttvoc:SleufDoelScheme ;
+    skos:prefLabel "relocation"@en,
+        "verplaatsing"@nl ;
+    skos:topConceptOf uttvoc:SleufDoelScheme .
+
+uttvoc:warmte a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "district heating"@en,
+        "warmte"@nl ;
+    rdfs:comment "Heat or cooling transport pipe."@en,
+        "Warmte- of koudetransportleiding."@nl ;
+    skos:definition "Heat or cooling transport pipe."@en,
+        "Warmte- of koudetransportleiding."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "district heating"@en,
+        "warmte"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#008080" .
+
+uttvoc:xyKlasse1 a owl:NamedIndividual,
+        skos:Concept,
+        utt:NauwkeurigheidXYvalue ;
+    rdfs:label "XY better than 0.10 m"@en,
+        "XY beter dan 0,10 m"@nl ;
+    rdfs:comment "Horizontal accuracy better than 0.10 m."@en,
+        "Horizontale nauwkeurigheid beter dan 0,10 m."@nl ;
+    skos:definition "Horizontal accuracy better than 0.10 m."@en,
+        "Horizontale nauwkeurigheid beter dan 0,10 m."@nl ;
+    skos:inScheme uttvoc:NauwkeurigheidXYScheme ;
+    skos:prefLabel "XY better than 0.10 m"@en,
+        "XY beter dan 0,10 m"@nl ;
+    skos:topConceptOf uttvoc:NauwkeurigheidXYScheme .
+
+uttvoc:xyKlasse2 a owl:NamedIndividual,
+        skos:Concept,
+        utt:NauwkeurigheidXYvalue ;
+    rdfs:label "XY 0.10 m to 0.50 m"@en,
+        "XY 0,10 m tot 0,50 m"@nl ;
+    rdfs:comment "Horizontal accuracy between 0.10 m and 0.50 m."@en,
+        "Horizontale nauwkeurigheid tussen 0,10 m en 0,50 m."@nl ;
+    skos:definition "Horizontal accuracy between 0.10 m and 0.50 m."@en,
+        "Horizontale nauwkeurigheid tussen 0,10 m en 0,50 m."@nl ;
+    skos:inScheme uttvoc:NauwkeurigheidXYScheme ;
+    skos:prefLabel "XY 0.10 m to 0.50 m"@en,
+        "XY 0,10 m tot 0,50 m"@nl ;
+    skos:topConceptOf uttvoc:NauwkeurigheidXYScheme .
+
+uttvoc:xyKlasse3 a owl:NamedIndividual,
+        skos:Concept,
+        utt:NauwkeurigheidXYvalue ;
+    rdfs:label "XY worse than 0.50 m"@en,
+        "XY slechter dan 0,50 m"@nl ;
+    rdfs:comment "Horizontal accuracy worse than 0.50 m."@en,
+        "Horizontale nauwkeurigheid slechter dan 0,50 m."@nl ;
+    skos:definition "Horizontal accuracy worse than 0.50 m."@en,
+        "Horizontale nauwkeurigheid slechter dan 0,50 m."@nl ;
+    skos:inScheme uttvoc:NauwkeurigheidXYScheme ;
+    skos:prefLabel "XY worse than 0.50 m"@en,
+        "XY slechter dan 0,50 m"@nl ;
+    skos:topConceptOf uttvoc:NauwkeurigheidXYScheme .
+
+uttvoc:xyOnbekend a owl:NamedIndividual,
+        skos:Concept,
+        utt:NauwkeurigheidXYvalue ;
+    rdfs:label "XY unknown"@en,
+        "XY onbekend"@nl ;
+    rdfs:comment "Horizontal accuracy not recorded."@en,
+        "Horizontale nauwkeurigheid niet vastgelegd."@nl ;
+    skos:definition "Horizontal accuracy not recorded."@en,
+        "Horizontale nauwkeurigheid niet vastgelegd."@nl ;
+    skos:inScheme uttvoc:NauwkeurigheidXYScheme ;
+    skos:prefLabel "XY unknown"@en,
+        "XY onbekend"@nl ;
+    skos:topConceptOf uttvoc:NauwkeurigheidXYScheme .
+
+xsd:anyURI a rdfs:Datatype .
+
+xsd:dateTime a rdfs:Datatype .
+
+utt:Graafpolygoon a owl:Class ;
+    rdfs:label "Excavation Polygon"@en,
+        "Graafpolygoon"@nl ;
+    rdfs:comment "The polygon delineating the area for which underground utility information is requested."@en,
+        "Het polygoon dat het gebied afbakent waarvoor informatie over ondergrondse kabels en leidingen wordt opgevraagd."@nl ;
+    rdfs:seeAlso <https://docs.geostandaarden.nl/kl/pmkl30/> ;
+    rdfs:subClassOf geo:Feature ;
+    skos:definition "The polygon delineating the area for which underground utility information is requested."@en,
+        "Het polygoon dat het gebied afbakent waarvoor informatie over ondergrondse kabels en leidingen wordt opgevraagd."@nl ;
+    skos:scopeNote "The polygon delineating the area for which underground utility information is requested. Declared as a subclass of geo:Feature so its geometry is carried via geo:hasGeometry."@en .
+
+uttvoc:pe a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "PE"@en,
+        "PE"@nl ;
+    rdfs:comment "Polyethylene, including HDPE and MDPE."@en,
+        "Polyetheen, inclusief HDPE en MDPE."@nl ;
+    skos:definition "Polyethylene, including HDPE and MDPE."@en,
+        "Polyetheen, inclusief HDPE en MDPE."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/PE>,
+        <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/PE> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "PE"@en,
+        "PE"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+
+qudt:Unit a owl:Class ;
+    rdfs:label "QUDT Unit"@en,
+        "QUDT Eenheid"@nl ;
+    rdfs:seeAlso qudt: .
+
+geo:Feature a owl:Class .
+
+geo:hasGeometry a owl:ObjectProperty .
+
+xsd:date a rdfs:Datatype .
+
+utt:KabelConstructieValue a owl:Class ;
+    rdfs:label "cable construction value"@en,
+        "kabelconstructie waarde"@nl ;
+    rdfs:comment "Value list for cable constructions."@en,
+        "Waardelijst voor kabelconstructies."@nl ;
+    skos:definition "Value list for cable constructions."@en,
+        "Waardelijst voor kabelconstructies."@nl ;
+    skos:scopeNote "Value list for cable constructions such as GPLK and coaxial cable."@en .
+
+utt:Project a owl:Class ;
+    rdfs:label "Project"@en,
+        "Project"@nl ;
+    rdfs:comment "The construction project under which the test trench was excavated."@en,
+        "Het bouwproject waarbinnen de proefsleuf is gegraven."@nl ;
+    skos:definition "The construction project under which the test trench was excavated."@en,
+        "Het bouwproject waarbinnen de proefsleuf is gegraven."@nl ;
+    skos:scopeNote "The excavation project under which one or more test trenches are dug."@en .
+
+uttvoc:telecom a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "telecom"@en,
+        "telecom"@nl ;
+    rdfs:comment "Telecom cable, copper or fibre optic."@en,
+        "Telecomkabel, koper of glasvezel."@nl ;
+    rdfs:seeAlso <http://data.gwsw.nl/1.7/totaal/Datakabel> ;
+    skos:definition "Telecom cable, copper or fibre optic."@en,
+        "Telecomkabel, koper of glasvezel."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "telecom"@en,
+        "telecom"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#00ff00" .
+
+utt:BronRol a owl:Class ;
+    rdfs:label "Supporting-data role"@en,
+        "Rol van ondersteunende data"@nl ;
+    rdfs:comment "Classification of the origin or processing status of a supporting resource."@en,
+        "Indeling van de herkomst of bewerkingsstatus van een ondersteunende gegevensbron."@nl ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Classification of the origin or processing status of a supporting resource."@en,
+        "Indeling van de herkomst of bewerkingsstatus van een ondersteunende gegevensbron."@nl .
+
+utt:OndersteunendeData a owl:Class ;
+    rdfs:label "Supporting Data"@en,
+        "Ondersteunende Data"@nl ;
+    rdfs:comment "Reference to external data files."@en,
+        "Verwijzing naar externe databestanden."@nl ;
+    rdfs:subClassOf prov:Entity ;
+    skos:definition "Reference to external data files."@en,
+        "Verwijzing naar externe databestanden."@nl ;
+    skos:scopeNote "External supporting data such as point clouds, photos, CAD drawings, or reports."@en .
+
+utt:WaargenomenObjectType a owl:Class ;
+    rdfs:label "Observed object type"@en,
+        "Waargenomen objecttype"@nl ;
+    rdfs:comment "Local classification of physical object types recorded during a test-trench observation."@en,
+        "Lokale indeling van fysieke objecttypen die tijdens een proefsleufwaarneming worden vastgelegd."@nl ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Local classification of physical object types recorded during a test-trench observation."@en,
+        "Lokale indeling van fysieke objecttypen die tijdens een proefsleufwaarneming worden vastgelegd."@nl .
+
+uttvoc:elektriciteit a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "electricity"@en,
+        "elektriciteit"@nl ;
+    rdfs:comment "Electricity cable, low, medium or high voltage."@en,
+        "Elektriciteitskabel, laag-, midden- of hoogspanning."@nl ;
+    rdfs:seeAlso <http://data.gwsw.nl/1.7/totaal/Voedingskabel> ;
+    skos:definition "Electricity cable, low, medium or high voltage."@en,
+        "Elektriciteitskabel, laag-, midden- of hoogspanning."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "electricity"@en,
+        "elektriciteit"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#ff0000" .
+
+geo:Geometry a owl:Class .
+
+utt:GrondCondities a owl:Class ;
+    rdfs:label "Ground Conditions"@en,
+        "Grond Condities"@nl ;
+    rdfs:comment "Ground conditions at the trench site."@en,
+        "Grondcondities ter plaatse van de proefsleuf."@nl ;
+    skos:definition "Ground conditions at the trench site."@en,
+        "Grondcondities ter plaatse van de proefsleuf."@nl ;
+    skos:scopeNote "Captures ground condition information at the trench."@en .
+
+utt:Meetpunt a owl:Class ;
+    rdfs:label "survey point"@en,
+        "meetpunt"@nl ;
+    rdfs:comment "A single point measured in the field, carrying its own point number, survey date and uncertainty."@en,
+        "Een enkel in het veld ingemeten punt, met eigen puntnummer, opnamedatum en onzekerheid."@nl ;
+    rdfs:subClassOf geo:Feature,
+        prov:Entity ;
+    skos:definition "A single point measured in the field, carrying its own point number, survey date and uncertainty."@en,
+        "Een enkel in het veld ingemeten punt, met eigen puntnummer, opnamedatum en onzekerheid."@nl ;
+    skos:scopeNote "A single point measured in the field, with its own number, its own survey date and its own uncertainty figure."@en .
+
+utt:Nauwkeurigheid a owl:Class ;
+    rdfs:label "Accuracy"@en,
+        "Nauwkeurigheid"@nl ;
+    rdfs:comment "Quantitative uncertainty of the measured position."@en,
+        "Kwantitatieve onzekerheid van de gemeten positie."@nl ;
+    skos:definition "Quantitative uncertainty of the measured position."@en,
+        "Kwantitatieve onzekerheid van de gemeten positie."@nl ;
+    skos:scopeNote "Measurement accuracy indicator."@en .
+
+utt:NauwkeurigheidDiepteValue a owl:Class ;
+    rdfs:label "Vertical accuracy class (UTT)"@en,
+        "Verticale nauwkeurigheidsklasse (UTT)"@nl ;
+    rdfs:comment "Local classification of reported vertical measurement uncertainty in metres. It does not assert IMKL equivalence."@en,
+        "Lokale indeling van gerapporteerde verticale meetonzekerheid in meters. Deze indeling stelt geen gelijkwaardigheid met IMKL vast."@nl ;
+    rdfs:seeAlso <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/NauwkeurigheidDiepteValue> ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Local classification of reported vertical measurement uncertainty in metres. It does not assert IMKL equivalence."@en,
+        "Lokale indeling van gerapporteerde verticale meetonzekerheid in meters. Deze indeling stelt geen gelijkwaardigheid met IMKL vast."@nl ;
+    skos:scopeNote "Assign the class from reported vertical uncertainty (one standard deviation if supplied); use unknown when unavailable."@en,
+        "Ken de klasse toe op basis van gerapporteerde verticale onzekerheid (één standaardafwijking indien beschikbaar); gebruik onbekend wanneer deze ontbreekt."@nl .
+
+utt:NauwkeurigheidXYvalue a owl:Class ;
+    rdfs:label "Horizontal accuracy class (UTT)"@en,
+        "Horizontale nauwkeurigheidsklasse (UTT)"@nl ;
+    rdfs:comment "Local classification of reported horizontal measurement uncertainty in metres. The thresholds differ from the official IMKL classifications."@en,
+        "Lokale indeling van gerapporteerde horizontale meetonzekerheid in meters. De grenzen wijken af van de officiële IMKL-indeling."@nl ;
+    rdfs:seeAlso <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/NauwkeurigheidXYvalue> ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Local classification of reported horizontal measurement uncertainty in metres. The thresholds differ from the official IMKL classifications."@en,
+        "Lokale indeling van gerapporteerde horizontale meetonzekerheid in meters. De grenzen wijken af van de officiële IMKL-indeling."@nl ;
+    skos:scopeNote "Assign the class from reported horizontal uncertainty (one standard deviation if supplied by the measurement method); use unknown when no defensible uncertainty value exists. The class does not establish fitness for use."@en,
+        "Ken de klasse toe op basis van gerapporteerde horizontale onzekerheid (één standaardafwijking indien beschikbaar); gebruik onbekend wanneer geen onderbouwde onzekerheidswaarde beschikbaar is. De klasse bepaalt niet de geschiktheid voor gebruik."@nl .
+
+utt:WaargenomenKenmerken a owl:Class ;
+    rdfs:label "Observed Characteristics"@en,
+        "Waargenomen Kenmerken"@nl ;
+    rdfs:comment "Physical properties of the cable or pipe as observed in the field."@en,
+        "Fysieke eigenschappen van de kabel of leiding zoals waargenomen in het veld."@nl ;
+    skos:definition "Physical properties of the cable or pipe as observed in the field."@en,
+        "Fysieke eigenschappen van de kabel of leiding zoals waargenomen in het veld."@nl ;
+    skos:scopeNote "Physical characteristics of the cable or pipe as observed in the field."@en .
+
+prov:Entity a owl:Class .
+
+utt:CoordinaatStelsel a owl:Class ;
+    rdfs:label "Coordinate Reference System"@en,
+        "Coördinaatstelsel"@nl ;
+    rdfs:comment "Coordinate reference system in which geometry is expressed."@en,
+        "Coördinaatstelsel waarin geometrie is uitgedrukt."@nl ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Coordinate reference system in which geometry is expressed."@en,
+        "Coördinaatstelsel waarin geometrie is uitgedrukt."@nl .
+
+utt:DetailNiveau a owl:Class ;
+    rdfs:label "Level of Detail"@en,
+        "Detail Niveau"@nl ;
+    rdfs:comment "Level of detail of captured geometry."@en,
+        "Detailniveau van vastgelegde geometrie."@nl ;
+    rdfs:seeAlso <https://www.ogc.org/standards/citygml> ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Level of detail of captured geometry."@en,
+        "Detailniveau van vastgelegde geometrie."@nl .
+
+utt:RegistratieBron a owl:Class ;
+    rdfs:label "Registration Source"@en,
+        "Registratie Bron"@nl ;
+    rdfs:comment "Registry from which an expected position was obtained."@en,
+        "Registratie waaruit een verwachte positie afkomstig is."@nl ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Registry from which an expected position was obtained."@en,
+        "Registratie waaruit een verwachte positie afkomstig is."@nl .
+
+utt:SleufDoel a owl:Class ;
+    rdfs:label "Purpose of Trench"@en,
+        "Sleuf Doel"@nl ;
+    rdfs:comment "Reason the test trench was excavated."@en,
+        "Reden waarom een proefsleuf wordt gegraven."@nl ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Reason the test trench was excavated."@en,
+        "Reden waarom een proefsleuf wordt gegraven."@nl .
+
+uttvoc:BronRolScheme a skos:ConceptScheme ;
+    rdfs:label "Supporting-data roles"@en,
+        "Rollen van ondersteunende data"@nl ;
+    rdfs:comment "Controlled vocabulary for supporting-data roles."@en,
+        "Gecontroleerde waardelijst: Rollen van ondersteunende data."@nl ;
+    skos:definition "Controlled vocabulary for supporting-data roles."@en,
+        "Gecontroleerde waardelijst: Rollen van ondersteunende data."@nl ;
+    skos:hasTopConcept uttvoc:bewerkt,
+        uttvoc:gegenereerd,
+        uttvoc:origineel .
+
+uttvoc:ObjectTypeScheme a skos:ConceptScheme ;
+    rdfs:label "UTT observed object types"@en,
+        "UTT waargenomen objecttypen"@nl ;
+    rdfs:comment "Controlled categories of observed physical objects."@en,
+        "Gecontroleerde categorieën van waargenomen fysieke objecten."@nl ;
+    skos:definition "Controlled categories of observed physical objects."@en,
+        "Gecontroleerde categorieën van waargenomen fysieke objecten."@nl ;
+    skos:hasTopConcept uttvoc:aansluitleiding,
+        uttvoc:inspectieput,
+        uttvoc:kolk .
+
+prov:Agent a owl:Class .
+
+utt:DataFormaat a owl:Class ;
+    rdfs:label "Data Format"@en,
+        "Data Formaat"@nl ;
+    rdfs:comment "Format of a supporting data file."@en,
+        "Formaat van ondersteunend data bestand."@nl ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Format of a supporting data file."@en,
+        "Formaat van ondersteunend data bestand."@nl .
+
+utt:DiepteAangrijpingspuntValue a owl:Class ;
+    rdfs:label "Depth reference point (UTT)"@en,
+        "Diepteaangrijpingspunt (UTT)"@nl ;
+    rdfs:comment "Local depth reference points. Top and invert correspond to IMKL values; axis, bottom and unknown extend the list for field observations."@en,
+        "Lokale diepteaangrijpingspunten. Bovenkant en BOB komen overeen met IMKL-waarden; hart, onderkant en onbekend breiden de lijst uit voor veldwaarnemingen."@nl ;
+    rdfs:seeAlso <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/DiepteAangrijpingspuntValue> ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Local depth reference points. Top and invert correspond to IMKL values; axis, bottom and unknown extend the list for field observations."@en,
+        "Lokale diepteaangrijpingspunten. Bovenkant en BOB komen overeen met IMKL-waarden; hart, onderkant en onbekend breiden de lijst uit voor veldwaarnemingen."@nl .
+
+utt:Meetapparatuur a owl:Class ;
+    rdfs:label "Measurement Equipment"@en,
+        "Meetapparatuur"@nl ;
+    rdfs:comment "The physical instrument used to measure."@en,
+        "Het fysieke instrument waarmee is gemeten."@nl ;
+    rdfs:subClassOf prov:Entity ;
+    skos:definition "The physical instrument used to measure."@en,
+        "Het fysieke instrument waarmee is gemeten."@nl ;
+    skos:scopeNote "The physical instrument used to take a measurement."@en .
+
+utt:Meetmethode a owl:Class ;
+    rdfs:label "Measurement Method"@en,
+        "Meetmethode"@nl ;
+    rdfs:comment "Technique used for position determination."@en,
+        "Techniek gebruikt voor positiebepaling."@nl ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Technique used for position determination."@en,
+        "Techniek gebruikt voor positiebepaling."@nl .
+
+utt:VerificatieActiviteit a owl:Class ;
+    rdfs:label "Verification Activity"@en,
+        "Verificatie Activiteit"@nl ;
+    rdfs:comment "The act of measuring and verifying the observations in a trench."@en,
+        "De handeling van meten en verifiëren van de waarnemingen in een proefsleuf."@nl ;
+    rdfs:subClassOf prov:Activity ;
+    skos:definition "The act of measuring and verifying the observations in a trench."@en,
+        "De handeling van meten en verifiëren van de waarnemingen in een proefsleuf."@nl ;
+    skos:scopeNote "The act of measuring and verifying the utilities observed in a trench."@en .
+
+utt:WaargenomenPositie a owl:Class ;
+    rdfs:label "Observed Position"@en,
+        "Waargenomen Positie"@nl ;
+    rdfs:comment "The field-measured 3D position of a cable or pipe."@en,
+        "De in het veld gemeten 3D positie van een kabel of leiding."@nl ;
+    rdfs:subClassOf prov:Entity ;
+    skos:definition "The field-measured 3D position of a cable or pipe."@en,
+        "De in het veld gemeten 3D positie van een kabel of leiding."@nl ;
+    skos:scopeNote "The field-observed 3D position of a utility."@en .
+
+uttvoc:NauwkeurigheidDiepteScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Depth Accuracy Vocabulary"@en,
+        "UTT Nauwkeurigheid Diepte Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for depth accuracy."@en,
+        "Gecontroleerde waardelijst: Nauwkeurigheid Diepte Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for depth accuracy."@en,
+        "Gecontroleerde waardelijst: Nauwkeurigheid Diepte Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:diepteKlasse1,
+        uttvoc:diepteKlasse2,
+        uttvoc:diepteKlasse3,
+        uttvoc:diepteOnbekend .
+
+uttvoc:NauwkeurigheidXYScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT XY Accuracy Vocabulary"@en,
+        "UTT Nauwkeurigheid XY Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for xy accuracy."@en,
+        "Gecontroleerde waardelijst: Nauwkeurigheid XY Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for xy accuracy."@en,
+        "Gecontroleerde waardelijst: Nauwkeurigheid XY Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:xyKlasse1,
+        uttvoc:xyKlasse2,
+        uttvoc:xyKlasse3,
+        uttvoc:xyOnbekend .
+
+uttvoc:CoordinaatStelselScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Coordinate Reference System Vocabulary"@en,
+        "UTT Coördinaatstelsel Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for coordinate reference system."@en,
+        "Gecontroleerde waardelijst: Coördinaatstelsel Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for coordinate reference system."@en,
+        "Gecontroleerde waardelijst: Coördinaatstelsel Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:etrs89,
+        uttvoc:lokaalStelsel,
+        uttvoc:nap,
+        uttvoc:rdNew,
+        uttvoc:rdNewNap .
+
+uttvoc:DetailNiveauScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Level of Detail Vocabulary"@en,
+        "UTT Detail Niveau Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for level of detail."@en,
+        "Gecontroleerde waardelijst: Detail Niveau Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for level of detail."@en,
+        "Gecontroleerde waardelijst: Detail Niveau Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:lodIndicatief,
+        uttvoc:lodLijn,
+        uttvoc:lodOppervlak,
+        uttvoc:lodPunt,
+        uttvoc:lodVolume .
+
+uttvoc:DiepteAangrijpingspuntScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Depth Reference Point Vocabulary"@en,
+        "UTT Diepte Aangrijpingspunt Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for depth reference point."@en,
+        "Gecontroleerde waardelijst: Diepte Aangrijpingspunt Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for depth reference point."@en,
+        "Gecontroleerde waardelijst: Diepte Aangrijpingspunt Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:aangrijpingspuntOnbekend,
+        uttvoc:bob,
+        uttvoc:bovenkant,
+        uttvoc:hart,
+        uttvoc:onderkant .
+
+uttvoc:RegistratieBronScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Registration Source Vocabulary"@en,
+        "UTT Registratie Bron Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for registration source."@en,
+        "Gecontroleerde waardelijst: Registratie Bron Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for registration source."@en,
+        "Gecontroleerde waardelijst: Registratie Bron Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:beheerderArchief,
+        uttvoc:geenRegistratie,
+        uttvoc:gwswServer,
+        uttvoc:klicLevering,
+        uttvoc:pdokStedelijkWater .
+
+uttvoc:SleufDoelScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Trench Purpose Vocabulary"@en,
+        "UTT Sleuf Doel Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for trench purpose."@en,
+        "Gecontroleerde waardelijst: Sleuf Doel Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for trench purpose."@en,
+        "Gecontroleerde waardelijst: Sleuf Doel Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:klicVerificatie,
+        uttvoc:nieuweAanleg,
+        uttvoc:onderhoud,
+        uttvoc:ontwerpOnderzoek,
+        uttvoc:verplaatsing .
+
+utt:GeregistreerdePositie a owl:Class ;
+    rdfs:label "Registered Position"@en,
+        "Geregistreerde Positie"@nl ;
+    rdfs:comment "A utility position obtained from an existing registration, retained with source information for traceability. Automated discrepancy analysis is outside the ontology scope."@en,
+        "Een positie van een kabel of leiding uit een bestaande registratie, met broninformatie voor herleidbaarheid. Geautomatiseerde afwijkingsanalyse valt buiten de scope van de ontologie."@nl ;
+    rdfs:subClassOf prov:Entity ;
+    skos:definition "A utility position obtained from an existing registration, retained with source information for traceability. Automated discrepancy analysis is outside the ontology scope."@en,
+        "Een positie van een kabel of leiding uit een bestaande registratie, met broninformatie voor herleidbaarheid. Geautomatiseerde afwijkingsanalyse valt buiten de scope van de ontologie."@nl .
+
+uttvoc:MeetmethodeScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Measurement Methods Vocabulary"@en,
+        "UTT Meetmethode Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for measurement methods."@en,
+        "Gecontroleerde waardelijst: Meetmethode Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for measurement methods."@en,
+        "Gecontroleerde waardelijst: Meetmethode Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:fotogrammetrie,
+        uttvoc:gecombineerd,
+        uttvoc:gnssRtk,
+        uttvoc:handmatig,
+        uttvoc:lidar,
+        uttvoc:totaalstation .
+
+unit:M a qudt:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "metre"@en,
+        "meter"@nl ;
+    rdfs:seeAlso unit: .
+
+utt:PuntClassificatie a owl:Class ;
+    rdfs:label "Point Classification"@en,
+        "Puntclassificatie"@nl ;
+    rdfs:comment "Classification of a point in a point cloud."@en,
+        "Classificatie van een punt in een puntenwolk."@nl ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Classification of a point in a point cloud."@en,
+        "Classificatie van een punt in een puntenwolk."@nl .
+
+xsd:decimal a rdfs:Datatype .
+
+xsd:string a rdfs:Datatype .
+
+skos:ConceptScheme a owl:Class .
+
+utt:ImklThema a owl:Class ;
+    rdfs:label "Utility discipline (UTT)"@en,
+        "Nutsdiscipline (UTT)"@nl ;
+    rdfs:comment "Local classification of utility disciplines, including more detailed field categories. It is not the official IMKL Thema list."@en,
+        "Lokale indeling van nutsdisciplines, met aanvullende veldcategorieën. Dit is niet de officiële IMKL-themalijst."@nl ;
+    rdfs:seeAlso <http://definities.geostandaarden.nl/imkl/id/begrip/Thema> ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Local classification of utility disciplines, including more detailed field categories. It is not the official IMKL Thema list."@en,
+        "Lokale indeling van nutsdisciplines, met aanvullende veldcategorieën. Dit is niet de officiële IMKL-themalijst."@nl .
+
+uttvoc:DataFormaatScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Data Format Vocabulary"@en,
+        "UTT Data Formaat Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for data format."@en,
+        "Gecontroleerde waardelijst: Data Formaat Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for data format."@en,
+        "Gecontroleerde waardelijst: Data Formaat Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:cadTekening,
+        uttvoc:cityGmlBestand,
+        uttvoc:foto,
+        uttvoc:gisBestand,
+        uttvoc:gmlBestand,
+        uttvoc:pdfRapport,
+        uttvoc:puntenwolk .
+
+utt:ImklPipeMaterialTypeValue a owl:Class ;
+    rdfs:label "Pipe material (UTT)"@en,
+        "Leidingmateriaal (UTT)"@nl ;
+    rdfs:comment "Local material classification for observed cables and pipes, linked to external concepts where their meaning corresponds."@en,
+        "Lokale materiaalindeling voor waargenomen kabels en leidingen, gekoppeld aan externe begrippen wanneer de betekenis overeenkomt."@nl ;
+    rdfs:seeAlso <http://data.gwsw.nl/1.7/totaal/MateriaalLeiding>,
+        <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeIMKLValue> ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Local material classification for observed cables and pipes, linked to external concepts where their meaning corresponds."@en,
+        "Lokale materiaalindeling voor waargenomen kabels en leidingen, gekoppeld aan externe begrippen wanneer de betekenis overeenkomt."@nl .
+
+utt:Proefsleuf a owl:Class ;
+    rdfs:label "Test Trench"@en,
+        "Proefsleuf"@nl ;
+    rdfs:comment "A physical excavation made to verify the location, depth and condition of underground cables and pipes."@en,
+        "Een fysieke uitgraving gemaakt om de locatie, diepte en conditie van ondergrondse kabels en leidingen te verifiëren."@nl ;
+    rdfs:seeAlso <https://www.ogc.org/standards/citygml> ;
+    rdfs:subClassOf geo:Feature ;
+    skos:definition "A physical excavation made to verify the location, depth and condition of underground cables and pipes."@en,
+        "Een fysieke uitgraving gemaakt om de locatie, diepte en conditie van ondergrondse kabels en leidingen te verifiëren."@nl ;
+    skos:scopeNote "Central class of UTT."@en .
+
+utt:Waarneming a owl:Class ;
+    rdfs:label "Observation"@en,
+        "Waarneming"@nl ;
+    rdfs:comment "A record of a physically observed utility, sleeve, bundle, protective element or other finding during excavation. A missing registry link does not prove that a utility is unregistered."@en,
+        "Een registratie van een fysiek waargenomen kabel, leiding, mantelbuis, bundel, beschermingsvoorziening of andere bevinding tijdens de ontgraving. Een ontbrekende registratiekoppeling bewijst niet dat een kabel of leiding ongeregistreerd is."@nl ;
+    rdfs:subClassOf prov:Entity ;
+    skos:definition "A record of a physically observed utility, sleeve, bundle, protective element or other finding during excavation. A missing registry link does not prove that a utility is unregistered."@en,
+        "Een registratie van een fysiek waargenomen kabel, leiding, mantelbuis, bundel, beschermingsvoorziening of andere bevinding tijdens de ontgraving. Een ontbrekende registratiekoppeling bewijst niet dat een kabel of leiding ongeregistreerd is."@nl .
+
+uttvoc:ThemaScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT utility disciplines"@en,
+        "UTT nutsdisciplines"@nl ;
+    rdfs:comment "Controlled vocabulary for utility disciplines."@en,
+        "Gecontroleerde waardelijst: nutsdisciplines."@nl ;
+    skos:definition "Controlled vocabulary for utility disciplines."@en,
+        "Gecontroleerde waardelijst: nutsdisciplines."@nl ;
+    skos:hasTopConcept uttvoc:drainage,
+        uttvoc:drinkwater,
+        uttvoc:elektriciteit,
+        uttvoc:gas,
+        uttvoc:riolering,
+        uttvoc:telecom,
+        uttvoc:themaOnbekend,
+        uttvoc:warmte .
+
+uttvoc:PuntClassificatieScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Point Classification Vocabulary"@en,
+        "UTT Puntclassificatie Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for point classification."@en,
+        "Gecontroleerde waardelijst: Puntclassificatie Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for point classification."@en,
+        "Gecontroleerde waardelijst: Puntclassificatie Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:puntAanvulling,
+        uttvoc:puntKabel,
+        uttvoc:puntLeiding,
+        uttvoc:puntMaaiveld,
+        uttvoc:puntMantelbuis,
+        uttvoc:puntOnbekend,
+        uttvoc:puntOverig,
+        uttvoc:puntRuis,
+        uttvoc:puntSleufbodem,
+        uttvoc:puntSleufwand,
+        uttvoc:puntWaarschuwingslint,
+        uttvoc:puntZandbed .
+
+uttvoc:MateriaalScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Material Vocabulary"@en,
+        "UTT Materiaal Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for material."@en,
+        "Gecontroleerde waardelijst: Materiaal Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for material."@en,
+        "Gecontroleerde waardelijst: Materiaal Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:aluminium,
+        uttvoc:asbestcement,
+        uttvoc:beton,
+        uttvoc:coax,
+        uttvoc:gelineerd,
+        uttvoc:gietijzer,
+        uttvoc:glasvezel,
+        uttvoc:gplk,
+        uttvoc:gres,
+        uttvoc:koper,
+        uttvoc:materiaalOnbekend,
+        uttvoc:pe,
+        uttvoc:pp,
+        uttvoc:pvc,
+        uttvoc:staal .
+
+skos:Concept a owl:Class .
+
