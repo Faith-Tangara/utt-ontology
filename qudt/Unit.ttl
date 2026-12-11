@@ -1,0 +1,9 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+qudt:Unit a owl:Class ;
+    rdfs:label "QUDT Unit"@en,
+        "QUDT Eenheid"@nl ;
+    rdfs:seeAlso qudt: .
+
