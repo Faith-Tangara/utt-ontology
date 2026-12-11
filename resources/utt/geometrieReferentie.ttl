@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:geometrieReferentie a owl:ObjectProperty ;
+    rdfs:label "geometry reference point"@en,
+        "geometriereferentie"@nl ;
+    rdfs:comment "Specifies whether a measured utility geometry represents the top, centre, bottom or other documented reference. Reuses the existing depth-reference vocabulary."@en,
+        "Geeft aan of de ingemeten geometrie de bovenkant, hartlijn, onderkant of een andere vastgelegde referentie weergeeft. Hergebruikt de bestaande dieptewaardelijst."@nl ;
+    rdfs:domain utt:WaargenomenPositie ;
+    rdfs:range utt:DiepteAangrijpingspuntValue ;
+    skos:definition "Specifies whether a measured utility geometry represents the top, centre, bottom or other documented reference. Reuses the existing depth-reference vocabulary."@en,
+        "Geeft aan of de ingemeten geometrie de bovenkant, hartlijn, onderkant of een andere vastgelegde referentie weergeeft. Hergebruikt de bestaande dieptewaardelijst."@nl .
+

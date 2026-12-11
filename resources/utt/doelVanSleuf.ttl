@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:doelVanSleuf a owl:ObjectProperty ;
+    rdfs:label "purpose of trench"@en,
+        "doel van sleuf"@nl ;
+    rdfs:comment "Reason the test trench was excavated (KLIC verification, new installation, maintenance, design investigation)."@en,
+        "Reden waarom de proefsleuf is gegraven (KLIC verificatie, nieuwe aanleg, onderhoud, ontwerp onderzoek)."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range utt:SleufDoel ;
+    skos:definition "Reason the test trench was excavated (KLIC verification, new installation, maintenance, design investigation)."@en,
+        "Reden waarom de proefsleuf is gegraven (KLIC verificatie, nieuwe aanleg, onderhoud, ontwerp onderzoek)."@nl ;
+    skos:scopeNote "Captures why the trench was excavated. The purpose drives the type and resolution of data that can be expected from the observation."@en .
+

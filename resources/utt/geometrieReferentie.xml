@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/geometrieReferentie">
+    <rdfs:comment xml:lang="nl">Geeft aan of de ingemeten geometrie de bovenkant, hartlijn, onderkant of een andere vastgelegde referentie weergeeft. Hergebruikt de bestaande dieptewaardelijst.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Specifies whether a measured utility geometry represents the top, centre, bottom or other documented reference. Reuses the existing depth-reference vocabulary.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/WaargenomenPositie"/>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/DiepteAangrijpingspuntValue"/>
+    <rdfs:label xml:lang="en">geometry reference point</rdfs:label>
+    <rdfs:label xml:lang="nl">geometriereferentie</rdfs:label>
+    <skos:definition xml:lang="nl">Geeft aan of de ingemeten geometrie de bovenkant, hartlijn, onderkant of een andere vastgelegde referentie weergeeft. Hergebruikt de bestaande dieptewaardelijst.</skos:definition>
+    <skos:definition xml:lang="en">Specifies whether a measured utility geometry represents the top, centre, bottom or other documented reference. Reuses the existing depth-reference vocabulary.</skos:definition>
+  </rdf:Description>
+</rdf:RDF>

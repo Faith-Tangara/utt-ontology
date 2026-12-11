@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/geregistreerdeGeometrie> <http://www.w3.org/2004/02/skos/core#definition> "Geometry of the position as held in the registry."@en .
+<https://w3id.org/utt/def/geregistreerdeGeometrie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/geregistreerdeGeometrie> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/GeregistreerdePositie> .
+<https://w3id.org/utt/def/geregistreerdeGeometrie> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.opengis.net/ont/geosparql#Geometry> .
+<https://w3id.org/utt/def/geregistreerdeGeometrie> <http://www.w3.org/2000/01/rdf-schema#comment> "Geometrie van de positie zoals vastgelegd in de registratie."@nl .
+<https://w3id.org/utt/def/geregistreerdeGeometrie> <http://www.w3.org/2004/02/skos/core#definition> "Geometrie van de positie zoals vastgelegd in de registratie."@nl .
+<https://w3id.org/utt/def/geregistreerdeGeometrie> <http://www.w3.org/2000/01/rdf-schema#label> "registered geometry"@en .
+<https://w3id.org/utt/def/geregistreerdeGeometrie> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.opengis.net/ont/geosparql#hasGeometry> .
+<https://w3id.org/utt/def/geregistreerdeGeometrie> <http://www.w3.org/2000/01/rdf-schema#comment> "Geometry of the position as held in the registry."@en .
+<https://w3id.org/utt/def/geregistreerdeGeometrie> <http://www.w3.org/2000/01/rdf-schema#label> "geregistreerde geometrie"@nl .

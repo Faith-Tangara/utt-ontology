@@ -1,0 +1,15 @@
+<https://w3id.org/utt/def/diepteAangrijpingspunt> <http://www.w3.org/2000/01/rdf-schema#label> "diepte aangrijpingspunt"@nl .
+<https://w3id.org/utt/def/diepteAangrijpingspunt> <http://www.w3.org/2004/02/skos/core#definition> "Specifies the reference point on the observed object at which depth was measured, using the local UTT vocabulary."@en .
+_:n020bc03d5fe74c14975f4ea37042b6d5b4 <http://www.w3.org/2002/07/owl#unionOf> _:n020bc03d5fe74c14975f4ea37042b6d5b5 .
+_:n020bc03d5fe74c14975f4ea37042b6d5b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/WaargenomenPositie> .
+<https://w3id.org/utt/def/diepteAangrijpingspunt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/diepteAangrijpingspunt> <http://www.w3.org/2000/01/rdf-schema#label> "depth reference point"@en .
+_:n020bc03d5fe74c14975f4ea37042b6d5b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:n020bc03d5fe74c14975f4ea37042b6d5b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/GeregistreerdePositie> .
+<https://w3id.org/utt/def/diepteAangrijpingspunt> <http://www.w3.org/2000/01/rdf-schema#domain> _:n020bc03d5fe74c14975f4ea37042b6d5b4 .
+<https://w3id.org/utt/def/diepteAangrijpingspunt> <http://www.w3.org/2004/02/skos/core#definition> "Specificeert het aangrijpingspunt op het waargenomen object waarop de diepte is gemeten, met de lokale UTT-waardelijst."@nl .
+_:n020bc03d5fe74c14975f4ea37042b6d5b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n020bc03d5fe74c14975f4ea37042b6d5b6 .
+<https://w3id.org/utt/def/diepteAangrijpingspunt> <http://www.w3.org/2000/01/rdf-schema#comment> "Specificeert het aangrijpingspunt op het waargenomen object waarop de diepte is gemeten, met de lokale UTT-waardelijst."@nl .
+_:n020bc03d5fe74c14975f4ea37042b6d5b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/diepteAangrijpingspunt> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/DiepteAangrijpingspuntValue> .
+<https://w3id.org/utt/def/diepteAangrijpingspunt> <http://www.w3.org/2000/01/rdf-schema#comment> "Specifies the reference point on the observed object at which depth was measured, using the local UTT vocabulary."@en .

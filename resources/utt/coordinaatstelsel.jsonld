@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/coordinaatstelsel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The coordinate reference system in which this geometry is expressed."
+      },
+      {
+        "@language": "nl",
+        "@value": "Het coördinaatstelsel waarin deze geometrie is uitgedrukt."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.opengis.net/ont/geosparql#Geometry"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "coördinaatstelsel"
+      },
+      {
+        "@language": "en",
+        "@value": "coordinate reference system"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/CoordinaatStelsel"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Het coördinaatstelsel waarin deze geometrie is uitgedrukt."
+      },
+      {
+        "@language": "en",
+        "@value": "The coordinate reference system in which this geometry is expressed."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Declares the coordinate reference system of a geometry as a first-class resource, in addition to the CRS URI carried inside the geo:asWKT literal. Stated explicitly because UTT data combines a horizontal frame (RD New) with a separate vertical datum (NAP), which a single WKT CRS prefix does not always express."
+      }
+    ]
+  }
+]

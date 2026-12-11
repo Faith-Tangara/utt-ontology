@@ -1,0 +1,18 @@
+<https://w3id.org/utt/def/diepteNAP> <http://www.w3.org/2000/01/rdf-schema#comment> "Hoogte van het aangrijpingspunt van de kabel/leiding ten opzichte van NAP, in meters. Bron van waarheid voor diepte."@nl .
+<https://w3id.org/utt/def/diepteNAP> <http://www.w3.org/2000/01/rdf-schema#domain> _:n020bc03d5fe74c14975f4ea37042b6d5b7 .
+<https://w3id.org/utt/def/diepteNAP> <http://www.w3.org/2000/01/rdf-schema#label> "depth NAP"@en .
+<https://w3id.org/utt/def/diepteNAP> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+_:n020bc03d5fe74c14975f4ea37042b6d5b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3id.org/utt/def/diepteNAP> <http://www.w3.org/2004/02/skos/core#definition> "Elevation of the utility reference point relative to NAP, in meters. Source of truth for depth."@en .
+<https://w3id.org/utt/def/diepteNAP> <http://www.w3.org/2004/02/skos/core#scopeNote> "Both diepteNAP and diepteTovMaaiveld are retained because NAP elevation is the stable registration value that survives surface changes, while depth-of-cover relative to ground level is the value contractors actually collect and record in DXF deliveries. IMKL carries both. Removing depth-of-cover would leave the database empty wherever a contractor records only cover, while removing NAP would make values non-comparable across sites with different surface levels."@en .
+<https://w3id.org/utt/def/diepteNAP> <http://www.w3.org/2000/01/rdf-schema#label> "diepte NAP"@nl .
+_:n020bc03d5fe74c14975f4ea37042b6d5b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n020bc03d5fe74c14975f4ea37042b6d5b9 .
+<https://w3id.org/utt/def/diepteNAP> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/diepteNAP> <http://www.w3.org/2004/02/skos/core#definition> "Hoogte van het aangrijpingspunt van de kabel/leiding ten opzichte van NAP, in meters. Bron van waarheid voor diepte."@nl .
+<https://w3id.org/utt/def/diepteNAP> <http://www.w3.org/2004/02/skos/core#scopeNote> "Elevation of the utility reference point relative to NAP (Normaal Amsterdams Peil), in meters."@en .
+_:n020bc03d5fe74c14975f4ea37042b6d5b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/WaargenomenPositie> .
+<https://w3id.org/utt/def/diepteNAP> <http://www.w3.org/2000/01/rdf-schema#comment> "Elevation of the utility reference point relative to NAP, in meters. Source of truth for depth."@en .
+<https://w3id.org/utt/def/diepteNAP> <https://w3id.org/utt/def/eenheid> <http://qudt.org/vocab/unit/M> .
+_:n020bc03d5fe74c14975f4ea37042b6d5b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/GeregistreerdePositie> .
+_:n020bc03d5fe74c14975f4ea37042b6d5b7 <http://www.w3.org/2002/07/owl#unionOf> _:n020bc03d5fe74c14975f4ea37042b6d5b8 .
+_:n020bc03d5fe74c14975f4ea37042b6d5b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .

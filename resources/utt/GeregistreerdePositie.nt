@@ -1,0 +1,8 @@
+<https://w3id.org/utt/def/GeregistreerdePositie> <http://www.w3.org/2000/01/rdf-schema#label> "Registered Position"@en .
+<https://w3id.org/utt/def/GeregistreerdePositie> <http://www.w3.org/2000/01/rdf-schema#comment> "Een positie van een kabel of leiding uit een bestaande registratie, met broninformatie voor herleidbaarheid. Geautomatiseerde afwijkingsanalyse valt buiten de scope van de ontologie."@nl .
+<https://w3id.org/utt/def/GeregistreerdePositie> <http://www.w3.org/2004/02/skos/core#definition> "A utility position obtained from an existing registration, retained with source information for traceability. Automated discrepancy analysis is outside the ontology scope."@en .
+<https://w3id.org/utt/def/GeregistreerdePositie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/GeregistreerdePositie> <http://www.w3.org/2000/01/rdf-schema#comment> "A utility position obtained from an existing registration, retained with source information for traceability. Automated discrepancy analysis is outside the ontology scope."@en .
+<https://w3id.org/utt/def/GeregistreerdePositie> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/utt/def/GeregistreerdePositie> <http://www.w3.org/2004/02/skos/core#definition> "Een positie van een kabel of leiding uit een bestaande registratie, met broninformatie voor herleidbaarheid. Geautomatiseerde afwijkingsanalyse valt buiten de scope van de ontologie."@nl .
+<https://w3id.org/utt/def/GeregistreerdePositie> <http://www.w3.org/2000/01/rdf-schema#label> "Geregistreerde Positie"@nl .

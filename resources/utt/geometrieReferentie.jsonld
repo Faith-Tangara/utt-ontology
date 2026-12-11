@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/geometrieReferentie",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Geeft aan of de ingemeten geometrie de bovenkant, hartlijn, onderkant of een andere vastgelegde referentie weergeeft. Hergebruikt de bestaande dieptewaardelijst."
+      },
+      {
+        "@language": "en",
+        "@value": "Specifies whether a measured utility geometry represents the top, centre, bottom or other documented reference. Reuses the existing depth-reference vocabulary."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/WaargenomenPositie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "geometry reference point"
+      },
+      {
+        "@language": "nl",
+        "@value": "geometriereferentie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/DiepteAangrijpingspuntValue"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Geeft aan of de ingemeten geometrie de bovenkant, hartlijn, onderkant of een andere vastgelegde referentie weergeeft. Hergebruikt de bestaande dieptewaardelijst."
+      },
+      {
+        "@language": "en",
+        "@value": "Specifies whether a measured utility geometry represents the top, centre, bottom or other documented reference. Reuses the existing depth-reference vocabulary."
+      }
+    ]
+  }
+]

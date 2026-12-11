@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:diepteAangrijpingspunt a owl:ObjectProperty ;
+    rdfs:label "depth reference point"@en,
+        "diepte aangrijpingspunt"@nl ;
+    rdfs:comment "Specifies the reference point on the observed object at which depth was measured, using the local UTT vocabulary."@en,
+        "Specificeert het aangrijpingspunt op het waargenomen object waarop de diepte is gemeten, met de lokale UTT-waardelijst."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:WaargenomenPositie utt:GeregistreerdePositie ) ] ;
+    rdfs:range utt:DiepteAangrijpingspuntValue ;
+    skos:definition "Specifies the reference point on the observed object at which depth was measured, using the local UTT vocabulary."@en,
+        "Specificeert het aangrijpingspunt op het waargenomen object waarop de diepte is gemeten, met de lokale UTT-waardelijst."@nl .
+

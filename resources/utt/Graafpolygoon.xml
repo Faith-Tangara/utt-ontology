@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/Graafpolygoon">
+    <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+    <rdfs:label xml:lang="nl">Graafpolygoon</rdfs:label>
+    <rdfs:label xml:lang="en">Excavation Polygon</rdfs:label>
+    <skos:scopeNote xml:lang="en">The polygon delineating the area for which underground utility information is requested. Declared as a subclass of geo:Feature so its geometry is carried via geo:hasGeometry.</skos:scopeNote>
+    <skos:definition xml:lang="nl">Het polygoon dat het gebied afbakent waarvoor informatie over ondergrondse kabels en leidingen wordt opgevraagd.</skos:definition>
+    <skos:definition xml:lang="en">The polygon delineating the area for which underground utility information is requested.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:seeAlso rdf:resource="https://docs.geostandaarden.nl/kl/pmkl30/"/>
+    <rdfs:comment xml:lang="en">The polygon delineating the area for which underground utility information is requested.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Het polygoon dat het gebied afbakent waarvoor informatie over ondergrondse kabels en leidingen wordt opgevraagd.</rdfs:comment>
+  </rdf:Description>
+</rdf:RDF>

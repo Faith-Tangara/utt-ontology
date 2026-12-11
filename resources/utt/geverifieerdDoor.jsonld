@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/geverifieerdDoor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "De verificatie activiteit die deze proefsleuf heeft aangemaakt."
+      },
+      {
+        "@language": "en",
+        "@value": "The verification activity that produced this test trench record."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Proefsleuf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "geverifieerd door"
+      },
+      {
+        "@language": "en",
+        "@value": "verified by"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/VerificatieActiviteit"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The verification activity that produced this test trench record."
+      },
+      {
+        "@language": "nl",
+        "@value": "De verificatie activiteit die deze proefsleuf heeft aangemaakt."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links a test trench to the verification activity that produced its data."
+      }
+    ]
+  }
+]

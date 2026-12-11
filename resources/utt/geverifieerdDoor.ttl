@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:geverifieerdDoor a owl:ObjectProperty ;
+    rdfs:label "verified by"@en,
+        "geverifieerd door"@nl ;
+    rdfs:comment "The verification activity that produced this test trench record."@en,
+        "De verificatie activiteit die deze proefsleuf heeft aangemaakt."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range utt:VerificatieActiviteit ;
+    skos:definition "The verification activity that produced this test trench record."@en,
+        "De verificatie activiteit die deze proefsleuf heeft aangemaakt."@nl ;
+    skos:scopeNote "Links a test trench to the verification activity that produced its data."@en .
+

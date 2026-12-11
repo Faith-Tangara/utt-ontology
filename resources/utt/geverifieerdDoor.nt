@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/geverifieerdDoor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/geverifieerdDoor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Proefsleuf> .
+<https://w3id.org/utt/def/geverifieerdDoor> <http://www.w3.org/2004/02/skos/core#definition> "De verificatie activiteit die deze proefsleuf heeft aangemaakt."@nl .
+<https://w3id.org/utt/def/geverifieerdDoor> <http://www.w3.org/2000/01/rdf-schema#comment> "De verificatie activiteit die deze proefsleuf heeft aangemaakt."@nl .
+<https://w3id.org/utt/def/geverifieerdDoor> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links a test trench to the verification activity that produced its data."@en .
+<https://w3id.org/utt/def/geverifieerdDoor> <http://www.w3.org/2000/01/rdf-schema#label> "geverifieerd door"@nl .
+<https://w3id.org/utt/def/geverifieerdDoor> <http://www.w3.org/2000/01/rdf-schema#label> "verified by"@en .
+<https://w3id.org/utt/def/geverifieerdDoor> <http://www.w3.org/2004/02/skos/core#definition> "The verification activity that produced this test trench record."@en .
+<https://w3id.org/utt/def/geverifieerdDoor> <http://www.w3.org/2000/01/rdf-schema#comment> "The verification activity that produced this test trench record."@en .
+<https://w3id.org/utt/def/geverifieerdDoor> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/VerificatieActiviteit> .

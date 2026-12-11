@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/eenheid">
+    <skos:definition xml:lang="en">Specifies the expected QUDT measurement unit of values of an annotated datatype property.</skos:definition>
+    <skos:definition xml:lang="nl">Specificeert de verwachte QUDT-meeteenheid van waarden van een geannoteerde datatype-eigenschap.</skos:definition>
+    <rdfs:comment xml:lang="en">Specifies the expected QUDT measurement unit of values of an annotated datatype property.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Specificeert de verwachte QUDT-meeteenheid van waarden van een geannoteerde datatype-eigenschap.</rdfs:comment>
+    <rdfs:label xml:lang="en">unit</rdfs:label>
+    <rdfs:label xml:lang="nl">eenheid</rdfs:label>
+    <rdfs:range rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <skos:scopeNote xml:lang="nl">Meetwaarden worden opgeslagen als decimale literals; deze annotatie documenteert de eenheid en impliceert geen eenheidsconversie.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Measurement values are stored as decimal literals; this annotation documents the unit and does not entail unit conversion.</skos:scopeNote>
+  </rdf:Description>
+</rdf:RDF>

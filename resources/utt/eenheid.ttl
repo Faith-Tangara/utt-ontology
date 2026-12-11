@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:eenheid a owl:AnnotationProperty ;
+    rdfs:label "unit"@en,
+        "eenheid"@nl ;
+    rdfs:comment "Specifies the expected QUDT measurement unit of values of an annotated datatype property."@en,
+        "Specificeert de verwachte QUDT-meeteenheid van waarden van een geannoteerde datatype-eigenschap."@nl ;
+    rdfs:range qudt:Unit ;
+    skos:definition "Specifies the expected QUDT measurement unit of values of an annotated datatype property."@en,
+        "Specificeert de verwachte QUDT-meeteenheid van waarden van een geannoteerde datatype-eigenschap."@nl ;
+    skos:scopeNote "Measurement values are stored as decimal literals; this annotation documents the unit and does not entail unit conversion."@en,
+        "Meetwaarden worden opgeslagen als decimale literals; deze annotatie documenteert de eenheid en impliceert geen eenheidsconversie."@nl .
+

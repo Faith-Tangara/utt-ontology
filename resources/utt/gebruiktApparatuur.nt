@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/gebruiktApparatuur> <http://www.w3.org/2004/02/skos/core#definition> "The instrument with which the measurement was taken."@en .
+<https://w3id.org/utt/def/gebruiktApparatuur> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/Meetapparatuur> .
+<https://w3id.org/utt/def/gebruiktApparatuur> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/VerificatieActiviteit> .
+<https://w3id.org/utt/def/gebruiktApparatuur> <http://www.w3.org/2000/01/rdf-schema#label> "used equipment"@en .
+<https://w3id.org/utt/def/gebruiktApparatuur> <http://www.w3.org/2000/01/rdf-schema#comment> "The instrument with which the measurement was taken."@en .
+<https://w3id.org/utt/def/gebruiktApparatuur> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links a verification activity to the specific instrument used. Distinct from gebruiktMethode: the method is the technique (LiDAR), the equipment is the device (Leica BLK2GO)."@en .
+<https://w3id.org/utt/def/gebruiktApparatuur> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/gebruiktApparatuur> <http://www.w3.org/2000/01/rdf-schema#label> "gebruikt apparatuur"@nl .
+<https://w3id.org/utt/def/gebruiktApparatuur> <http://www.w3.org/2004/02/skos/core#definition> "Het instrument waarmee de meting is uitgevoerd."@nl .
+<https://w3id.org/utt/def/gebruiktApparatuur> <http://www.w3.org/2000/01/rdf-schema#comment> "Het instrument waarmee de meting is uitgevoerd."@nl .

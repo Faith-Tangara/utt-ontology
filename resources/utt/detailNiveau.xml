@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/detailNiveau">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <skos:definition xml:lang="nl">Detailniveau van de vastgelegde geometrie, aansluitend op het CityGML LoD concept.</skos:definition>
+    <skos:definition xml:lang="en">Level of detail of the captured geometry, aligned to the CityGML LoD concept.</skos:definition>
+    <skos:scopeNote xml:lang="en">Level of detail of the captured geometry, following the CityGML LoD concept.</skos:scopeNote>
+    <rdfs:comment xml:lang="nl">Detailniveau van de vastgelegde geometrie, aansluitend op het CityGML LoD concept.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Level of detail of the captured geometry, aligned to the CityGML LoD concept.</rdfs:comment>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/DetailNiveau"/>
+    <rdfs:label xml:lang="en">level of detail</rdfs:label>
+    <rdfs:label xml:lang="nl">detail niveau</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/OndersteunendeData"/>
+  </rdf:Description>
+</rdf:RDF>

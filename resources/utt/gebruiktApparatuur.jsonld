@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/gebruiktApparatuur",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The instrument with which the measurement was taken."
+      },
+      {
+        "@language": "nl",
+        "@value": "Het instrument waarmee de meting is uitgevoerd."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/VerificatieActiviteit"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "used equipment"
+      },
+      {
+        "@language": "nl",
+        "@value": "gebruikt apparatuur"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/Meetapparatuur"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The instrument with which the measurement was taken."
+      },
+      {
+        "@language": "nl",
+        "@value": "Het instrument waarmee de meting is uitgevoerd."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links a verification activity to the specific instrument used. Distinct from gebruiktMethode: the method is the technique (LiDAR), the equipment is the device (Leica BLK2GO)."
+      }
+    ]
+  }
+]

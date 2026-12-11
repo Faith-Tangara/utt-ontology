@@ -1,0 +1,17 @@
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:coordinaatstelsel a owl:ObjectProperty ;
+    rdfs:label "coordinate reference system"@en,
+        "coördinaatstelsel"@nl ;
+    rdfs:comment "The coordinate reference system in which this geometry is expressed."@en,
+        "Het coördinaatstelsel waarin deze geometrie is uitgedrukt."@nl ;
+    rdfs:domain geo:Geometry ;
+    rdfs:range utt:CoordinaatStelsel ;
+    skos:definition "The coordinate reference system in which this geometry is expressed."@en,
+        "Het coördinaatstelsel waarin deze geometrie is uitgedrukt."@nl ;
+    skos:scopeNote "Declares the coordinate reference system of a geometry as a first-class resource, in addition to the CRS URI carried inside the geo:asWKT literal. Stated explicitly because UTT data combines a horizontal frame (RD New) with a separate vertical datum (NAP), which a single WKT CRS prefix does not always express."@en .
+

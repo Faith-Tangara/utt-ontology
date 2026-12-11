@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/GeregistreerdePositie">
+    <rdfs:label xml:lang="en">Registered Position</rdfs:label>
+    <rdfs:label xml:lang="nl">Geregistreerde Positie</rdfs:label>
+    <rdfs:comment xml:lang="nl">Een positie van een kabel of leiding uit een bestaande registratie, met broninformatie voor herleidbaarheid. Geautomatiseerde afwijkingsanalyse valt buiten de scope van de ontologie.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A utility position obtained from an existing registration, retained with source information for traceability. Automated discrepancy analysis is outside the ontology scope.</rdfs:comment>
+    <skos:definition xml:lang="en">A utility position obtained from an existing registration, retained with source information for traceability. Automated discrepancy analysis is outside the ontology scope.</skos:definition>
+    <skos:definition xml:lang="nl">Een positie van een kabel of leiding uit een bestaande registratie, met broninformatie voor herleidbaarheid. Geautomatiseerde afwijkingsanalyse valt buiten de scope van de ontologie.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+</rdf:RDF>

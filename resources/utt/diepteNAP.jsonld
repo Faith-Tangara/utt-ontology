@@ -1,0 +1,81 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/diepteNAP",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Hoogte van het aangrijpingspunt van de kabel/leiding ten opzichte van NAP, in meters. Bron van waarheid voor diepte."
+      },
+      {
+        "@language": "en",
+        "@value": "Elevation of the utility reference point relative to NAP, in meters. Source of truth for depth."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b7"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "depth NAP"
+      },
+      {
+        "@language": "nl",
+        "@value": "diepte NAP"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Elevation of the utility reference point relative to NAP, in meters. Source of truth for depth."
+      },
+      {
+        "@language": "nl",
+        "@value": "Hoogte van het aangrijpingspunt van de kabel/leiding ten opzichte van NAP, in meters. Bron van waarheid voor diepte."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Both diepteNAP and diepteTovMaaiveld are retained because NAP elevation is the stable registration value that survives surface changes, while depth-of-cover relative to ground level is the value contractors actually collect and record in DXF deliveries. IMKL carries both. Removing depth-of-cover would leave the database empty wherever a contractor records only cover, while removing NAP would make values non-comparable across sites with different surface levels."
+      },
+      {
+        "@language": "en",
+        "@value": "Elevation of the utility reference point relative to NAP (Normaal Amsterdams Peil), in meters."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M"
+      }
+    ]
+  },
+  {
+    "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b7",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/utt/def/WaargenomenPositie"
+          },
+          {
+            "@id": "https://w3id.org/utt/def/GeregistreerdePositie"
+          }
+        ]
+      }
+    ]
+  }
+]

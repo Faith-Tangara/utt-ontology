@@ -1,0 +1,81 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/diepteTovMaaiveld",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Diepte van het aangrijpingspunt van de kabel/leiding ten opzichte van het lokale maaiveld, in meters. Afgeleid; kan wijzigen bij maaiveldverandering."
+      },
+      {
+        "@language": "en",
+        "@value": "Depth of the utility reference point relative to the local ground surface, in meters. Derived; may shift if the ground surface changes."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b10"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "diepte t.o.v. maaiveld"
+      },
+      {
+        "@language": "en",
+        "@value": "depth relative to ground level"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Diepte van het aangrijpingspunt van de kabel/leiding ten opzichte van het lokale maaiveld, in meters. Afgeleid; kan wijzigen bij maaiveldverandering."
+      },
+      {
+        "@language": "en",
+        "@value": "Depth of the utility reference point relative to the local ground surface, in meters. Derived; may shift if the ground surface changes."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Retained alongside diepteNAP because contractor DXF deliveries record depth-of-cover relative to ground level, not NAP elevation. The authoritative value is diepteNAP; this property preserves the field-recorded value so the conversion can be audited."
+      },
+      {
+        "@language": "en",
+        "@value": "Depth of the utility reference point relative to the local ground surface, in meters. This is the value normally carried in contractor DXF and CAD output. The authoritative depth is diepteNAP."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M"
+      }
+    ]
+  },
+  {
+    "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b10",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/utt/def/WaargenomenPositie"
+          },
+          {
+            "@id": "https://w3id.org/utt/def/GeregistreerdePositie"
+          }
+        ]
+      }
+    ]
+  }
+]

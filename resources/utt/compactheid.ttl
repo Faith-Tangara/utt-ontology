@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:compactheid a owl:DatatypeProperty ;
+    rdfs:label "compaction"@en,
+        "compactheid"@nl ;
+    rdfs:comment "Qualitative or quantitative description of soil compaction."@en,
+        "Kwalitatieve of kwantitatieve beschrijving van de grondverdichting."@nl ;
+    rdfs:domain utt:GrondCondities ;
+    rdfs:range xsd:string ;
+    skos:definition "Qualitative or quantitative description of soil compaction."@en,
+        "Kwalitatieve of kwantitatieve beschrijving van de grondverdichting."@nl ;
+    skos:scopeNote "Qualitative or quantitative description of soil compaction at the trench."@en .
+

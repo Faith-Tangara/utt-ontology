@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/Graafpolygoon",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The polygon delineating the area for which underground utility information is requested."
+      },
+      {
+        "@language": "nl",
+        "@value": "Het polygoon dat het gebied afbakent waarvoor informatie over ondergrondse kabels en leidingen wordt opgevraagd."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Graafpolygoon"
+      },
+      {
+        "@language": "en",
+        "@value": "Excavation Polygon"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://docs.geostandaarden.nl/kl/pmkl30/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.opengis.net/ont/geosparql#Feature"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Het polygoon dat het gebied afbakent waarvoor informatie over ondergrondse kabels en leidingen wordt opgevraagd."
+      },
+      {
+        "@language": "en",
+        "@value": "The polygon delineating the area for which underground utility information is requested."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "The polygon delineating the area for which underground utility information is requested. Declared as a subclass of geo:Feature so its geometry is carried via geo:hasGeometry."
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:DataFormaat a owl:Class ;
+    rdfs:label "Data Format"@en,
+        "Data Formaat"@nl ;
+    rdfs:comment "Format of a supporting data file."@en,
+        "Formaat van ondersteunend data bestand."@nl ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Format of a supporting data file."@en,
+        "Formaat van ondersteunend data bestand."@nl .
+

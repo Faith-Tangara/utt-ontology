@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/DiepteAangrijpingspuntValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Local depth reference points. Top and invert correspond to IMKL values; axis, bottom and unknown extend the list for field observations."
+      },
+      {
+        "@language": "nl",
+        "@value": "Lokale diepteaangrijpingspunten. Bovenkant en BOB komen overeen met IMKL-waarden; hart, onderkant en onbekend breiden de lijst uit voor veldwaarnemingen."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Diepteaangrijpingspunt (UTT)"
+      },
+      {
+        "@language": "en",
+        "@value": "Depth reference point (UTT)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://definities.geostandaarden.nl/imkl2015/id/waardelijst/DiepteAangrijpingspuntValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2004/02/skos/core#Concept"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Local depth reference points. Top and invert correspond to IMKL values; axis, bottom and unknown extend the list for field observations."
+      },
+      {
+        "@language": "nl",
+        "@value": "Lokale diepteaangrijpingspunten. Bovenkant en BOB komen overeen met IMKL-waarden; hart, onderkant en onbekend breiden de lijst uit voor veldwaarnemingen."
+      }
+    ]
+  }
+]

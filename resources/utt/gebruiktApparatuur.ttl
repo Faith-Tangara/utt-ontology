@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:gebruiktApparatuur a owl:ObjectProperty ;
+    rdfs:label "used equipment"@en,
+        "gebruikt apparatuur"@nl ;
+    rdfs:comment "The instrument with which the measurement was taken."@en,
+        "Het instrument waarmee de meting is uitgevoerd."@nl ;
+    rdfs:domain utt:VerificatieActiviteit ;
+    rdfs:range utt:Meetapparatuur ;
+    skos:definition "The instrument with which the measurement was taken."@en,
+        "Het instrument waarmee de meting is uitgevoerd."@nl ;
+    skos:scopeNote "Links a verification activity to the specific instrument used. Distinct from gebruiktMethode: the method is the technique (LiDAR), the equipment is the device (Leica BLK2GO)."@en .
+

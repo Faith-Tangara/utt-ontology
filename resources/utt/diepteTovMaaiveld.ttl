@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:diepteTovMaaiveld a owl:DatatypeProperty ;
+    rdfs:label "depth relative to ground level"@en,
+        "diepte t.o.v. maaiveld"@nl ;
+    rdfs:comment "Depth of the utility reference point relative to the local ground surface, in meters. Derived; may shift if the ground surface changes."@en,
+        "Diepte van het aangrijpingspunt van de kabel/leiding ten opzichte van het lokale maaiveld, in meters. Afgeleid; kan wijzigen bij maaiveldverandering."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:WaargenomenPositie utt:GeregistreerdePositie ) ] ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Depth of the utility reference point relative to the local ground surface, in meters. Derived; may shift if the ground surface changes."@en,
+        "Diepte van het aangrijpingspunt van de kabel/leiding ten opzichte van het lokale maaiveld, in meters. Afgeleid; kan wijzigen bij maaiveldverandering."@nl ;
+    skos:scopeNote "Depth of the utility reference point relative to the local ground surface, in meters. This is the value normally carried in contractor DXF and CAD output. The authoritative depth is diepteNAP."@en,
+        "Retained alongside diepteNAP because contractor DXF deliveries record depth-of-cover relative to ground level, not NAP elevation. The authoritative value is diepteNAP; this property preserves the field-recorded value so the conversion can be audited."@en ;
+    utt:eenheid unit:M .
+

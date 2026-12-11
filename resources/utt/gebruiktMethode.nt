@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/gebruiktMethode> <http://www.w3.org/2000/01/rdf-schema#comment> "The measurement method that was used."@en .
+<https://w3id.org/utt/def/gebruiktMethode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/VerificatieActiviteit> .
+<https://w3id.org/utt/def/gebruiktMethode> <http://www.w3.org/2000/01/rdf-schema#label> "gebruikt methode"@nl .
+<https://w3id.org/utt/def/gebruiktMethode> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links the verification activity to the measurement method used."@en .
+<https://w3id.org/utt/def/gebruiktMethode> <http://www.w3.org/2000/01/rdf-schema#label> "used method"@en .
+<https://w3id.org/utt/def/gebruiktMethode> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/Meetmethode> .
+<https://w3id.org/utt/def/gebruiktMethode> <http://www.w3.org/2000/01/rdf-schema#comment> "De meetmethode die is gebruikt."@nl .
+<https://w3id.org/utt/def/gebruiktMethode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/gebruiktMethode> <http://www.w3.org/2004/02/skos/core#definition> "De meetmethode die is gebruikt."@nl .
+<https://w3id.org/utt/def/gebruiktMethode> <http://www.w3.org/2004/02/skos/core#definition> "The measurement method that was used."@en .

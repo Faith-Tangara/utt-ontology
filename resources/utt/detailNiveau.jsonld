@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/detailNiveau",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Detailniveau van de vastgelegde geometrie, aansluitend op het CityGML LoD concept."
+      },
+      {
+        "@language": "en",
+        "@value": "Level of detail of the captured geometry, aligned to the CityGML LoD concept."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/OndersteunendeData"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "level of detail"
+      },
+      {
+        "@language": "nl",
+        "@value": "detail niveau"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/DetailNiveau"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Detailniveau van de vastgelegde geometrie, aansluitend op het CityGML LoD concept."
+      },
+      {
+        "@language": "en",
+        "@value": "Level of detail of the captured geometry, aligned to the CityGML LoD concept."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Level of detail of the captured geometry, following the CityGML LoD concept."
+      }
+    ]
+  }
+]

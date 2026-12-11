@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/DiepteAangrijpingspuntValue> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/DiepteAangrijpingspuntValue> .
+<https://w3id.org/utt/def/DiepteAangrijpingspuntValue> <http://www.w3.org/2000/01/rdf-schema#comment> "Lokale diepteaangrijpingspunten. Bovenkant en BOB komen overeen met IMKL-waarden; hart, onderkant en onbekend breiden de lijst uit voor veldwaarnemingen."@nl .
+<https://w3id.org/utt/def/DiepteAangrijpingspuntValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/def/DiepteAangrijpingspuntValue> <http://www.w3.org/2004/02/skos/core#definition> "Local depth reference points. Top and invert correspond to IMKL values; axis, bottom and unknown extend the list for field observations."@en .
+<https://w3id.org/utt/def/DiepteAangrijpingspuntValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/DiepteAangrijpingspuntValue> <http://www.w3.org/2004/02/skos/core#definition> "Lokale diepteaangrijpingspunten. Bovenkant en BOB komen overeen met IMKL-waarden; hart, onderkant en onbekend breiden de lijst uit voor veldwaarnemingen."@nl .
+<https://w3id.org/utt/def/DiepteAangrijpingspuntValue> <http://www.w3.org/2000/01/rdf-schema#label> "Diepteaangrijpingspunt (UTT)"@nl .
+<https://w3id.org/utt/def/DiepteAangrijpingspuntValue> <http://www.w3.org/2000/01/rdf-schema#label> "Depth reference point (UTT)"@en .
+<https://w3id.org/utt/def/DiepteAangrijpingspuntValue> <http://www.w3.org/2000/01/rdf-schema#comment> "Local depth reference points. Top and invert correspond to IMKL values; axis, bottom and unknown extend the list for field observations."@en .

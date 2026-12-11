@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/coordinaatstelsel">
+    <rdfs:comment xml:lang="en">The coordinate reference system in which this geometry is expressed.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Het coördinaatstelsel waarin deze geometrie is uitgedrukt.</rdfs:comment>
+    <rdfs:label xml:lang="nl">coördinaatstelsel</rdfs:label>
+    <rdfs:label xml:lang="en">coordinate reference system</rdfs:label>
+    <skos:definition xml:lang="nl">Het coördinaatstelsel waarin deze geometrie is uitgedrukt.</skos:definition>
+    <skos:definition xml:lang="en">The coordinate reference system in which this geometry is expressed.</skos:definition>
+    <skos:scopeNote xml:lang="en">Declares the coordinate reference system of a geometry as a first-class resource, in addition to the CRS URI carried inside the geo:asWKT literal. Stated explicitly because UTT data combines a horizontal frame (RD New) with a separate vertical datum (NAP), which a single WKT CRS prefix does not always express.</skos:scopeNote>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/CoordinaatStelsel"/>
+    <rdfs:domain rdf:resource="http://www.opengis.net/ont/geosparql#Geometry"/>
+  </rdf:Description>
+</rdf:RDF>

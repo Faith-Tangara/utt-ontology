@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:diepteNAP a owl:DatatypeProperty ;
+    rdfs:label "depth NAP"@en,
+        "diepte NAP"@nl ;
+    rdfs:comment "Elevation of the utility reference point relative to NAP, in meters. Source of truth for depth."@en,
+        "Hoogte van het aangrijpingspunt van de kabel/leiding ten opzichte van NAP, in meters. Bron van waarheid voor diepte."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:WaargenomenPositie utt:GeregistreerdePositie ) ] ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Elevation of the utility reference point relative to NAP, in meters. Source of truth for depth."@en,
+        "Hoogte van het aangrijpingspunt van de kabel/leiding ten opzichte van NAP, in meters. Bron van waarheid voor diepte."@nl ;
+    skos:scopeNote "Both diepteNAP and diepteTovMaaiveld are retained because NAP elevation is the stable registration value that survives surface changes, while depth-of-cover relative to ground level is the value contractors actually collect and record in DXF deliveries. IMKL carries both. Removing depth-of-cover would leave the database empty wherever a contractor records only cover, while removing NAP would make values non-comparable across sites with different surface levels."@en,
+        "Elevation of the utility reference point relative to NAP (Normaal Amsterdams Peil), in meters."@en ;
+    utt:eenheid unit:M .
+

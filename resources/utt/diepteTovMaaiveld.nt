@@ -1,0 +1,18 @@
+_:n020bc03d5fe74c14975f4ea37042b6d5b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <http://www.w3.org/2000/01/rdf-schema#label> "diepte t.o.v. maaiveld"@nl .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+_:n020bc03d5fe74c14975f4ea37042b6d5b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n020bc03d5fe74c14975f4ea37042b6d5b12 .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <http://www.w3.org/2004/02/skos/core#scopeNote> "Retained alongside diepteNAP because contractor DXF deliveries record depth-of-cover relative to ground level, not NAP elevation. The authoritative value is diepteNAP; this property preserves the field-recorded value so the conversion can be audited."@en .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <http://www.w3.org/2000/01/rdf-schema#comment> "Diepte van het aangrijpingspunt van de kabel/leiding ten opzichte van het lokale maaiveld, in meters. Afgeleid; kan wijzigen bij maaiveldverandering."@nl .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <http://www.w3.org/2000/01/rdf-schema#comment> "Depth of the utility reference point relative to the local ground surface, in meters. Derived; may shift if the ground surface changes."@en .
+_:n020bc03d5fe74c14975f4ea37042b6d5b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <http://www.w3.org/2004/02/skos/core#definition> "Diepte van het aangrijpingspunt van de kabel/leiding ten opzichte van het lokale maaiveld, in meters. Afgeleid; kan wijzigen bij maaiveldverandering."@nl .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <http://www.w3.org/2000/01/rdf-schema#label> "depth relative to ground level"@en .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <http://www.w3.org/2000/01/rdf-schema#domain> _:n020bc03d5fe74c14975f4ea37042b6d5b10 .
+_:n020bc03d5fe74c14975f4ea37042b6d5b10 <http://www.w3.org/2002/07/owl#unionOf> _:n020bc03d5fe74c14975f4ea37042b6d5b11 .
+_:n020bc03d5fe74c14975f4ea37042b6d5b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/GeregistreerdePositie> .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <http://www.w3.org/2004/02/skos/core#definition> "Depth of the utility reference point relative to the local ground surface, in meters. Derived; may shift if the ground surface changes."@en .
+_:n020bc03d5fe74c14975f4ea37042b6d5b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/WaargenomenPositie> .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <https://w3id.org/utt/def/eenheid> <http://qudt.org/vocab/unit/M> .
+<https://w3id.org/utt/def/diepteTovMaaiveld> <http://www.w3.org/2004/02/skos/core#scopeNote> "Depth of the utility reference point relative to the local ground surface, in meters. This is the value normally carried in contractor DXF and CAD output. The authoritative depth is diepteNAP."@en .

@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:gebruiktMethode a owl:ObjectProperty ;
+    rdfs:label "used method"@en,
+        "gebruikt methode"@nl ;
+    rdfs:comment "The measurement method that was used."@en,
+        "De meetmethode die is gebruikt."@nl ;
+    rdfs:domain utt:VerificatieActiviteit ;
+    rdfs:range utt:Meetmethode ;
+    skos:definition "The measurement method that was used."@en,
+        "De meetmethode die is gebruikt."@nl ;
+    skos:scopeNote "Links the verification activity to the measurement method used."@en .
+

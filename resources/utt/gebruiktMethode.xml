@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/gebruiktMethode">
+    <rdfs:comment xml:lang="en">The measurement method that was used.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">De meetmethode die is gebruikt.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/VerificatieActiviteit"/>
+    <skos:definition xml:lang="en">The measurement method that was used.</skos:definition>
+    <skos:definition xml:lang="nl">De meetmethode die is gebruikt.</skos:definition>
+    <rdfs:label xml:lang="nl">gebruikt methode</rdfs:label>
+    <rdfs:label xml:lang="en">used method</rdfs:label>
+    <skos:scopeNote xml:lang="en">Links the verification activity to the measurement method used.</skos:scopeNote>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/Meetmethode"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

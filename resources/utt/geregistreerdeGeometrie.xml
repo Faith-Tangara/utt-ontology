@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/geregistreerdeGeometrie">
+    <skos:definition xml:lang="en">Geometry of the position as held in the registry.</skos:definition>
+    <skos:definition xml:lang="nl">Geometrie van de positie zoals vastgelegd in de registratie.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/GeregistreerdePositie"/>
+    <rdfs:comment xml:lang="nl">Geometrie van de positie zoals vastgelegd in de registratie.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Geometry of the position as held in the registry.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.opengis.net/ont/geosparql#Geometry"/>
+    <rdfs:label xml:lang="en">registered geometry</rdfs:label>
+    <rdfs:label xml:lang="nl">geregistreerde geometrie</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://www.opengis.net/ont/geosparql#hasGeometry"/>
+  </rdf:Description>
+</rdf:RDF>

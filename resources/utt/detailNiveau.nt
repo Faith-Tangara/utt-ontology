@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/detailNiveau> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/detailNiveau> <http://www.w3.org/2004/02/skos/core#definition> "Detailniveau van de vastgelegde geometrie, aansluitend op het CityGML LoD concept."@nl .
+<https://w3id.org/utt/def/detailNiveau> <http://www.w3.org/2004/02/skos/core#scopeNote> "Level of detail of the captured geometry, following the CityGML LoD concept."@en .
+<https://w3id.org/utt/def/detailNiveau> <http://www.w3.org/2000/01/rdf-schema#comment> "Detailniveau van de vastgelegde geometrie, aansluitend op het CityGML LoD concept."@nl .
+<https://w3id.org/utt/def/detailNiveau> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/DetailNiveau> .
+<https://w3id.org/utt/def/detailNiveau> <http://www.w3.org/2000/01/rdf-schema#label> "level of detail"@en .
+<https://w3id.org/utt/def/detailNiveau> <http://www.w3.org/2000/01/rdf-schema#label> "detail niveau"@nl .
+<https://w3id.org/utt/def/detailNiveau> <http://www.w3.org/2000/01/rdf-schema#comment> "Level of detail of the captured geometry, aligned to the CityGML LoD concept."@en .
+<https://w3id.org/utt/def/detailNiveau> <http://www.w3.org/2004/02/skos/core#definition> "Level of detail of the captured geometry, aligned to the CityGML LoD concept."@en .
+<https://w3id.org/utt/def/detailNiveau> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/OndersteunendeData> .

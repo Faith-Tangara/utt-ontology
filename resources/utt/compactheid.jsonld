@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/compactheid",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Kwalitatieve of kwantitatieve beschrijving van de grondverdichting."
+      },
+      {
+        "@language": "en",
+        "@value": "Qualitative or quantitative description of soil compaction."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/GrondCondities"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "compactheid"
+      },
+      {
+        "@language": "en",
+        "@value": "compaction"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Kwalitatieve of kwantitatieve beschrijving van de grondverdichting."
+      },
+      {
+        "@language": "en",
+        "@value": "Qualitative or quantitative description of soil compaction."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Qualitative or quantitative description of soil compaction at the trench."
+      }
+    ]
+  }
+]

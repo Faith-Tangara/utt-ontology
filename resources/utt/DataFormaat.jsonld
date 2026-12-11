@@ -1,0 +1,43 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/DataFormaat",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Format of a supporting data file."
+      },
+      {
+        "@language": "nl",
+        "@value": "Formaat van ondersteunend data bestand."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Data Formaat"
+      },
+      {
+        "@language": "en",
+        "@value": "Data Format"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2004/02/skos/core#Concept"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Formaat van ondersteunend data bestand."
+      },
+      {
+        "@language": "en",
+        "@value": "Format of a supporting data file."
+      }
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/gebruiktMethode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The measurement method that was used."
+      },
+      {
+        "@language": "nl",
+        "@value": "De meetmethode die is gebruikt."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/VerificatieActiviteit"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "gebruikt methode"
+      },
+      {
+        "@language": "en",
+        "@value": "used method"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/Meetmethode"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The measurement method that was used."
+      },
+      {
+        "@language": "nl",
+        "@value": "De meetmethode die is gebruikt."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links the verification activity to the measurement method used."
+      }
+    ]
+  }
+]

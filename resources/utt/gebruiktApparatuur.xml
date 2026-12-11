@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/gebruiktApparatuur">
+    <skos:definition xml:lang="en">The instrument with which the measurement was taken.</skos:definition>
+    <skos:definition xml:lang="nl">Het instrument waarmee de meting is uitgevoerd.</skos:definition>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/Meetapparatuur"/>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/VerificatieActiviteit"/>
+    <rdfs:label xml:lang="en">used equipment</rdfs:label>
+    <rdfs:label xml:lang="nl">gebruikt apparatuur</rdfs:label>
+    <rdfs:comment xml:lang="en">The instrument with which the measurement was taken.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Het instrument waarmee de meting is uitgevoerd.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Links a verification activity to the specific instrument used. Distinct from gebruiktMethode: the method is the technique (LiDAR), the equipment is the device (Leica BLK2GO).</skos:scopeNote>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

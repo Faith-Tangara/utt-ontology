@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/doelVanSleuf> <http://www.w3.org/2000/01/rdf-schema#label> "purpose of trench"@en .
+<https://w3id.org/utt/def/doelVanSleuf> <http://www.w3.org/2004/02/skos/core#definition> "Reason the test trench was excavated (KLIC verification, new installation, maintenance, design investigation)."@en .
+<https://w3id.org/utt/def/doelVanSleuf> <http://www.w3.org/2000/01/rdf-schema#label> "doel van sleuf"@nl .
+<https://w3id.org/utt/def/doelVanSleuf> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Proefsleuf> .
+<https://w3id.org/utt/def/doelVanSleuf> <http://www.w3.org/2004/02/skos/core#definition> "Reden waarom de proefsleuf is gegraven (KLIC verificatie, nieuwe aanleg, onderhoud, ontwerp onderzoek)."@nl .
+<https://w3id.org/utt/def/doelVanSleuf> <http://www.w3.org/2000/01/rdf-schema#comment> "Reason the test trench was excavated (KLIC verification, new installation, maintenance, design investigation)."@en .
+<https://w3id.org/utt/def/doelVanSleuf> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/SleufDoel> .
+<https://w3id.org/utt/def/doelVanSleuf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/doelVanSleuf> <http://www.w3.org/2000/01/rdf-schema#comment> "Reden waarom de proefsleuf is gegraven (KLIC verificatie, nieuwe aanleg, onderhoud, ontwerp onderzoek)."@nl .
+<https://w3id.org/utt/def/doelVanSleuf> <http://www.w3.org/2004/02/skos/core#scopeNote> "Captures why the trench was excavated. The purpose drives the type and resolution of data that can be expected from the observation."@en .

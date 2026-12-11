@@ -1,0 +1,66 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/diepteAangrijpingspunt",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Specifies the reference point on the observed object at which depth was measured, using the local UTT vocabulary."
+      },
+      {
+        "@language": "nl",
+        "@value": "Specificeert het aangrijpingspunt op het waargenomen object waarop de diepte is gemeten, met de lokale UTT-waardelijst."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b4"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "diepte aangrijpingspunt"
+      },
+      {
+        "@language": "en",
+        "@value": "depth reference point"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/DiepteAangrijpingspuntValue"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Specifies the reference point on the observed object at which depth was measured, using the local UTT vocabulary."
+      },
+      {
+        "@language": "nl",
+        "@value": "Specificeert het aangrijpingspunt op het waargenomen object waarop de diepte is gemeten, met de lokale UTT-waardelijst."
+      }
+    ]
+  },
+  {
+    "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b4",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/utt/def/WaargenomenPositie"
+          },
+          {
+            "@id": "https://w3id.org/utt/def/GeregistreerdePositie"
+          }
+        ]
+      }
+    ]
+  }
+]

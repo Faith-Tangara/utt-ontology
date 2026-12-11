@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/eenheid> <http://www.w3.org/2004/02/skos/core#definition> "Specifies the expected QUDT measurement unit of values of an annotated datatype property."@en .
+<https://w3id.org/utt/def/eenheid> <http://www.w3.org/2000/01/rdf-schema#comment> "Specifies the expected QUDT measurement unit of values of an annotated datatype property."@en .
+<https://w3id.org/utt/def/eenheid> <http://www.w3.org/2000/01/rdf-schema#label> "unit"@en .
+<https://w3id.org/utt/def/eenheid> <http://www.w3.org/2000/01/rdf-schema#label> "eenheid"@nl .
+<https://w3id.org/utt/def/eenheid> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/Unit> .
+<https://w3id.org/utt/def/eenheid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/utt/def/eenheid> <http://www.w3.org/2004/02/skos/core#definition> "Specificeert de verwachte QUDT-meeteenheid van waarden van een geannoteerde datatype-eigenschap."@nl .
+<https://w3id.org/utt/def/eenheid> <http://www.w3.org/2004/02/skos/core#scopeNote> "Meetwaarden worden opgeslagen als decimale literals; deze annotatie documenteert de eenheid en impliceert geen eenheidsconversie."@nl .
+<https://w3id.org/utt/def/eenheid> <http://www.w3.org/2004/02/skos/core#scopeNote> "Measurement values are stored as decimal literals; this annotation documents the unit and does not entail unit conversion."@en .
+<https://w3id.org/utt/def/eenheid> <http://www.w3.org/2000/01/rdf-schema#comment> "Specificeert de verwachte QUDT-meeteenheid van waarden van een geannoteerde datatype-eigenschap."@nl .

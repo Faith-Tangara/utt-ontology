@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/doelVanSleuf">
+    <rdfs:label xml:lang="en">purpose of trench</rdfs:label>
+    <rdfs:label xml:lang="nl">doel van sleuf</rdfs:label>
+    <skos:definition xml:lang="en">Reason the test trench was excavated (KLIC verification, new installation, maintenance, design investigation).</skos:definition>
+    <skos:definition xml:lang="nl">Reden waarom de proefsleuf is gegraven (KLIC verificatie, nieuwe aanleg, onderhoud, ontwerp onderzoek).</skos:definition>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Proefsleuf"/>
+    <rdfs:comment xml:lang="en">Reason the test trench was excavated (KLIC verification, new installation, maintenance, design investigation).</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Reden waarom de proefsleuf is gegraven (KLIC verificatie, nieuwe aanleg, onderhoud, ontwerp onderzoek).</rdfs:comment>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/SleufDoel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <skos:scopeNote xml:lang="en">Captures why the trench was excavated. The purpose drives the type and resolution of data that can be expected from the observation.</skos:scopeNote>
+  </rdf:Description>
+</rdf:RDF>
