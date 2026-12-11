@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/gmlBestand",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/utt/def/DataFormaat",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Geography Markup Language."
+      },
+      {
+        "@language": "en",
+        "@value": "Geography Markup Language."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "GML file"
+      },
+      {
+        "@language": "nl",
+        "@value": "GML bestand"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Geography Markup Language."
+      },
+      {
+        "@language": "en",
+        "@value": "Geography Markup Language."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/DataFormaatScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "GML bestand"
+      },
+      {
+        "@language": "en",
+        "@value": "GML file"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/DataFormaatScheme"
+      }
+    ]
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/hart",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/DiepteAangrijpingspuntValue",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Depth measured to the axis of the object."
+      },
+      {
+        "@language": "nl",
+        "@value": "Diepte gemeten tot de hartlijn van het object."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "axis"
+      },
+      {
+        "@language": "nl",
+        "@value": "hart"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Depth measured to the axis of the object."
+      },
+      {
+        "@language": "nl",
+        "@value": "Diepte gemeten tot de hartlijn van het object."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "hart"
+      },
+      {
+        "@language": "en",
+        "@value": "axis"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/hart">
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/DiepteAangrijpingspuntValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">axis</rdfs:label>
+    <rdfs:label xml:lang="nl">hart</rdfs:label>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"/>
+    <rdfs:comment xml:lang="en">Depth measured to the axis of the object.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Diepte gemeten tot de hartlijn van het object.</rdfs:comment>
+    <skos:prefLabel xml:lang="nl">hart</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">axis</skos:prefLabel>
+    <skos:definition xml:lang="en">Depth measured to the axis of the object.</skos:definition>
+    <skos:definition xml:lang="nl">Diepte gemeten tot de hartlijn van het object.</skos:definition>
+  </rdf:Description>
+</rdf:RDF>

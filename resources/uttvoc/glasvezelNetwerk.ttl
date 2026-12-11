@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:glasvezelNetwerk a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "fibre optic network"@en,
+        "glasvezelnetwerk"@nl ;
+    rdfs:comment "Telecom network built in fibre optic."@en,
+        "Telecomnet uitgevoerd in glasvezel."@nl ;
+    skos:broader uttvoc:telecom ;
+    skos:definition "Telecom network built in fibre optic."@en,
+        "Telecomnet uitgevoerd in glasvezel."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "fibre optic network"@en,
+        "glasvezelnetwerk"@nl ;
+    utt:pmklKleur "#00ff00" .
+

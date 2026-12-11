@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/SleufDoel> .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/2000/01/rdf-schema#label> "KLIC verificatie"@nl .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/2004/02/skos/core#definition> "Trench excavated to verify KLIC registration data."@en .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/2004/02/skos/core#prefLabel> "KLIC verificatie"@nl .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/SleufDoelScheme> .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/2004/02/skos/core#definition> "Proefsleuf gegraven om KLIC gegevens te verifiëren."@nl .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/2000/01/rdf-schema#comment> "Trench excavated to verify KLIC registration data."@en .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/2000/01/rdf-schema#label> "KLIC verification"@en .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/2000/01/rdf-schema#comment> "Proefsleuf gegraven om KLIC gegevens te verifiëren."@nl .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/SleufDoelScheme> .
+<https://w3id.org/utt/voc/klicVerificatie> <http://www.w3.org/2004/02/skos/core#prefLabel> "KLIC verification"@en .

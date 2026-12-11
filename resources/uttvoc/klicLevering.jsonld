@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/klicLevering",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/RegistratieBron"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Data from a KLIC notification, delivered according to IMKL by the Kadaster."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gegevens uit een KLIC melding, geleverd volgens IMKL door het Kadaster."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "KLIC levering"
+      },
+      {
+        "@language": "en",
+        "@value": "KLIC delivery"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Data from a KLIC notification, delivered according to IMKL by the Kadaster."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gegevens uit een KLIC melding, geleverd volgens IMKL door het Kadaster."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/RegistratieBronScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "KLIC delivery"
+      },
+      {
+        "@language": "nl",
+        "@value": "KLIC levering"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/RegistratieBronScheme"
+      }
+    ]
+  }
+]

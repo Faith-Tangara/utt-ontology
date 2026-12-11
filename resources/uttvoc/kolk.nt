@@ -1,0 +1,15 @@
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/2000/01/rdf-schema#label> "kolk"@nl .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/ObjectTypeScheme> .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/WaargenomenObjectType> .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/2004/02/skos/core#definition> "Straat- of trottoirkolk met bijbehorende aansluitleiding."@nl .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/2004/02/skos/core#definition> "Street or kerb gully."@en .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://data.gwsw.nl/1.7/totaal/Kolk> .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/2004/02/skos/core#prefLabel> "gully"@en .
+<https://w3id.org/utt/voc/kolk> <https://w3id.org/utt/def/pmklKleur> "#ba38a8" .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/2004/02/skos/core#prefLabel> "kolk"@nl .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/2000/01/rdf-schema#comment> "Straat- of trottoirkolk met bijbehorende aansluitleiding."@nl .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/2000/01/rdf-schema#comment> "Street or kerb gully."@en .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/ObjectTypeScheme> .
+<https://w3id.org/utt/voc/kolk> <http://www.w3.org/2000/01/rdf-schema#label> "gully"@en .

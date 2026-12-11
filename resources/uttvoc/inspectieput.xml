@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:utt="https://w3id.org/utt/def/"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/inspectieput">
+    <rdf:type rdf:resource="https://w3id.org/utt/def/WaargenomenObjectType"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <skos:definition xml:lang="en">Manhole in a sewer network.</skos:definition>
+    <skos:definition xml:lang="nl">Put in een rioolstelsel, toegankelijk voor inspectie.</skos:definition>
+    <skos:closeMatch rdf:resource="http://data.gwsw.nl/1.7/totaal/Inspectieput"/>
+    <utt:pmklKleur>#ba38a8</utt:pmklKleur>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/ObjectTypeScheme"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/ObjectTypeScheme"/>
+    <skos:prefLabel xml:lang="en">manhole</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">inspectieput</skos:prefLabel>
+    <rdfs:label xml:lang="en">manhole</rdfs:label>
+    <rdfs:label xml:lang="nl">inspectieput</rdfs:label>
+    <rdfs:comment xml:lang="en">Manhole in a sewer network.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Put in een rioolstelsel, toegankelijk voor inspectie.</rdfs:comment>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/glasvezelNetwerk> <https://w3id.org/utt/def/pmklKleur> "#00ff00" .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/2004/02/skos/core#definition> "Telecomnet uitgevoerd in glasvezel."@nl .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/ImklThema> .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/2000/01/rdf-schema#label> "glasvezelnetwerk"@nl .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/2000/01/rdf-schema#label> "fibre optic network"@en .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/2004/02/skos/core#prefLabel> "glasvezelnetwerk"@nl .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/2000/01/rdf-schema#comment> "Telecom network built in fibre optic."@en .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/utt/voc/telecom> .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/2004/02/skos/core#definition> "Telecom network built in fibre optic."@en .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/2004/02/skos/core#prefLabel> "fibre optic network"@en .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/2000/01/rdf-schema#comment> "Telecomnet uitgevoerd in glasvezel."@nl .
+<https://w3id.org/utt/voc/glasvezelNetwerk> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/ThemaScheme> .

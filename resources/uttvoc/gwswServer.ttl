@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:gwswServer a owl:NamedIndividual,
+        skos:Concept,
+        utt:RegistratieBron ;
+    rdfs:label "GWSW Server"@en,
+        "GWSW Server"@nl ;
+    rdfs:comment "The GWSW Server of Stichting RIONED."@en,
+        "De GWSW Server van Stichting RIONED."@nl ;
+    rdfs:seeAlso <https://data.gwsw.nl/>,
+        <https://sparql.gwsw.nl> ;
+    skos:definition "The GWSW Server of Stichting RIONED."@en,
+        "De GWSW Server van Stichting RIONED."@nl ;
+    skos:inScheme uttvoc:RegistratieBronScheme ;
+    skos:prefLabel "GWSW Server"@en,
+        "GWSW Server"@nl ;
+    skos:topConceptOf uttvoc:RegistratieBronScheme .
+

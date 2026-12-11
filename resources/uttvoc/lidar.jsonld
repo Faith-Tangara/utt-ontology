@@ -1,0 +1,65 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/lidar",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/Meetmethode"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Terrestrische of mobiele laserscanning."
+      },
+      {
+        "@language": "en",
+        "@value": "Terrestrial or mobile laser scanning."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "LiDAR scan"
+      },
+      {
+        "@language": "en",
+        "@value": "LiDAR scanning"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://vocab.getty.edu/aat/300380469"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Terrestrische of mobiele laserscanning."
+      },
+      {
+        "@language": "en",
+        "@value": "Terrestrial or mobile laser scanning."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/MeetmethodeScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "LiDAR scan"
+      },
+      {
+        "@language": "en",
+        "@value": "LiDAR scanning"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/MeetmethodeScheme"
+      }
+    ]
+  }
+]

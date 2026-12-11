@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/klicVerificatie",
+    "@type": [
+      "https://w3id.org/utt/def/SleufDoel",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Trench excavated to verify KLIC registration data."
+      },
+      {
+        "@language": "nl",
+        "@value": "Proefsleuf gegraven om KLIC gegevens te verifiëren."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "KLIC verificatie"
+      },
+      {
+        "@language": "en",
+        "@value": "KLIC verification"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Trench excavated to verify KLIC registration data."
+      },
+      {
+        "@language": "nl",
+        "@value": "Proefsleuf gegraven om KLIC gegevens te verifiëren."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/SleufDoelScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "KLIC verificatie"
+      },
+      {
+        "@language": "en",
+        "@value": "KLIC verification"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/SleufDoelScheme"
+      }
+    ]
+  }
+]

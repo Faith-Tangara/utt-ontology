@@ -1,0 +1,20 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:koper a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "copper"@en,
+        "koper"@nl ;
+    rdfs:comment "Copper, common in older telecom and service connections."@en,
+        "Koper, gangbaar in oudere telecom- en huisaansluitingen."@nl ;
+    skos:definition "Copper, common in older telecom and service connections."@en,
+        "Koper, gangbaar in oudere telecom- en huisaansluitingen."@nl ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "copper"@en,
+        "koper"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+

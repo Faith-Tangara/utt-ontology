@@ -1,0 +1,20 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:glasvezel a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "fibre optic"@en,
+        "glasvezel"@nl ;
+    rdfs:comment "Fibre optic, normally inside a plastic duct."@en,
+        "Glasvezel, doorgaans in een kunststof mantelbuis."@nl ;
+    skos:definition "Fibre optic, normally inside a plastic duct."@en,
+        "Glasvezel, doorgaans in een kunststof mantelbuis."@nl ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "fibre optic"@en,
+        "glasvezel"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+

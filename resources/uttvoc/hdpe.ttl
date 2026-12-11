@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:hdpe a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "HDPE"@en,
+        "HDPE"@nl ;
+    rdfs:comment "High density polyethylene."@en,
+        "Hogedichtheid polyetheen."@nl ;
+    skos:broader uttvoc:pe ;
+    skos:definition "High density polyethylene."@en,
+        "Hogedichtheid polyetheen."@nl ;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/HDPE> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "HDPE"@en,
+        "HDPE"@nl .
+

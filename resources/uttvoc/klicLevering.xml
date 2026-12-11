@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/klicLevering">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/RegistratieBron"/>
+    <skos:prefLabel xml:lang="en">KLIC delivery</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">KLIC levering</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/RegistratieBronScheme"/>
+    <rdfs:comment xml:lang="en">Data from a KLIC notification, delivered according to IMKL by the Kadaster.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Gegevens uit een KLIC melding, geleverd volgens IMKL door het Kadaster.</rdfs:comment>
+    <rdfs:label xml:lang="nl">KLIC levering</rdfs:label>
+    <rdfs:label xml:lang="en">KLIC delivery</rdfs:label>
+    <skos:definition xml:lang="en">Data from a KLIC notification, delivered according to IMKL by the Kadaster.</skos:definition>
+    <skos:definition xml:lang="nl">Gegevens uit een KLIC melding, geleverd volgens IMKL door het Kadaster.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/RegistratieBronScheme"/>
+  </rdf:Description>
+</rdf:RDF>

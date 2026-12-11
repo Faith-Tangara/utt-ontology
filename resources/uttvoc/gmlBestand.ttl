@@ -1,0 +1,20 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:gmlBestand a owl:NamedIndividual,
+        skos:Concept,
+        utt:DataFormaat ;
+    rdfs:label "GML file"@en,
+        "GML bestand"@nl ;
+    rdfs:comment "Geography Markup Language."@en,
+        "Geography Markup Language."@nl ;
+    skos:definition "Geography Markup Language."@en,
+        "Geography Markup Language."@nl ;
+    skos:inScheme uttvoc:DataFormaatScheme ;
+    skos:prefLabel "GML file"@en,
+        "GML bestand"@nl ;
+    skos:topConceptOf uttvoc:DataFormaatScheme .
+

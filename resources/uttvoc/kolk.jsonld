@@ -1,0 +1,70 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/kolk",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/WaargenomenObjectType"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Straat- of trottoirkolk met bijbehorende aansluitleiding."
+      },
+      {
+        "@language": "en",
+        "@value": "Street or kerb gully."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "kolk"
+      },
+      {
+        "@language": "en",
+        "@value": "gully"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Straat- of trottoirkolk met bijbehorende aansluitleiding."
+      },
+      {
+        "@language": "en",
+        "@value": "Street or kerb gully."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://data.gwsw.nl/1.7/totaal/Kolk"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/ObjectTypeScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "gully"
+      },
+      {
+        "@language": "nl",
+        "@value": "kolk"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/ObjectTypeScheme"
+      }
+    ],
+    "https://w3id.org/utt/def/pmklKleur": [
+      {
+        "@value": "#ba38a8"
+      }
+    ]
+  }
+]

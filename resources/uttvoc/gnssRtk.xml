@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/gnssRtk">
+    <rdfs:comment xml:lang="nl">Satellietpositionering met RTK correcties.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Satellite positioning with RTK corrections.</rdfs:comment>
+    <skos:definition xml:lang="nl">Satellietpositionering met RTK correcties.</skos:definition>
+    <skos:definition xml:lang="en">Satellite positioning with RTK corrections.</skos:definition>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/MeetmethodeScheme"/>
+    <rdfs:label xml:lang="nl">GNSS/RTK</rdfs:label>
+    <rdfs:label xml:lang="en">GNSS/RTK</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/Meetmethode"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:prefLabel xml:lang="nl">GNSS/RTK</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">GNSS/RTK</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/MeetmethodeScheme"/>
+  </rdf:Description>
+</rdf:RDF>

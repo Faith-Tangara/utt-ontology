@@ -1,0 +1,70 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/inspectieput",
+    "@type": [
+      "https://w3id.org/utt/def/WaargenomenObjectType",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Manhole in a sewer network."
+      },
+      {
+        "@language": "nl",
+        "@value": "Put in een rioolstelsel, toegankelijk voor inspectie."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "manhole"
+      },
+      {
+        "@language": "nl",
+        "@value": "inspectieput"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.gwsw.nl/1.7/totaal/Inspectieput"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Manhole in a sewer network."
+      },
+      {
+        "@language": "nl",
+        "@value": "Put in een rioolstelsel, toegankelijk voor inspectie."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/ObjectTypeScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "manhole"
+      },
+      {
+        "@language": "nl",
+        "@value": "inspectieput"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/ObjectTypeScheme"
+      }
+    ],
+    "https://w3id.org/utt/def/pmklKleur": [
+      {
+        "@value": "#ba38a8"
+      }
+    ]
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/handmatig",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/Meetmethode"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Physical tape measure or folding rule."
+      },
+      {
+        "@language": "nl",
+        "@value": "Fysieke lintmaat of duimstok."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "manual measurement"
+      },
+      {
+        "@language": "nl",
+        "@value": "handmatige meting"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Fysieke lintmaat of duimstok."
+      },
+      {
+        "@language": "en",
+        "@value": "Physical tape measure or folding rule."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/MeetmethodeScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "manual measurement"
+      },
+      {
+        "@language": "nl",
+        "@value": "handmatige meting"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/MeetmethodeScheme"
+      }
+    ]
+  }
+]

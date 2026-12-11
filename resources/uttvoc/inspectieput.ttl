@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:inspectieput a owl:NamedIndividual,
+        skos:Concept,
+        utt:WaargenomenObjectType ;
+    rdfs:label "manhole"@en,
+        "inspectieput"@nl ;
+    rdfs:comment "Manhole in a sewer network."@en,
+        "Put in een rioolstelsel, toegankelijk voor inspectie."@nl ;
+    skos:closeMatch <http://data.gwsw.nl/1.7/totaal/Inspectieput> ;
+    skos:definition "Manhole in a sewer network."@en,
+        "Put in een rioolstelsel, toegankelijk voor inspectie."@nl ;
+    skos:inScheme uttvoc:ObjectTypeScheme ;
+    skos:prefLabel "manhole"@en,
+        "inspectieput"@nl ;
+    skos:topConceptOf uttvoc:ObjectTypeScheme ;
+    utt:pmklKleur "#ba38a8" .
+

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/klicVerificatie">
+    <rdf:type rdf:resource="https://w3id.org/utt/def/SleufDoel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="nl">KLIC verificatie</rdfs:label>
+    <rdfs:label xml:lang="en">KLIC verification</rdfs:label>
+    <skos:definition xml:lang="en">Trench excavated to verify KLIC registration data.</skos:definition>
+    <skos:definition xml:lang="nl">Proefsleuf gegraven om KLIC gegevens te verifiëren.</skos:definition>
+    <skos:prefLabel xml:lang="nl">KLIC verificatie</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">KLIC verification</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/SleufDoelScheme"/>
+    <rdfs:comment xml:lang="en">Trench excavated to verify KLIC registration data.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Proefsleuf gegraven om KLIC gegevens te verifiëren.</rdfs:comment>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/SleufDoelScheme"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/gnssRtk",
+    "@type": [
+      "https://w3id.org/utt/def/Meetmethode",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Satellietpositionering met RTK correcties."
+      },
+      {
+        "@language": "en",
+        "@value": "Satellite positioning with RTK corrections."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "GNSS/RTK"
+      },
+      {
+        "@language": "en",
+        "@value": "GNSS/RTK"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Satellietpositionering met RTK correcties."
+      },
+      {
+        "@language": "en",
+        "@value": "Satellite positioning with RTK corrections."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/MeetmethodeScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "GNSS/RTK"
+      },
+      {
+        "@language": "en",
+        "@value": "GNSS/RTK"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/MeetmethodeScheme"
+      }
+    ]
+  }
+]

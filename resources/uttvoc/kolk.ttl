@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:kolk a owl:NamedIndividual,
+        skos:Concept,
+        utt:WaargenomenObjectType ;
+    rdfs:label "gully"@en,
+        "kolk"@nl ;
+    rdfs:comment "Street or kerb gully."@en,
+        "Straat- of trottoirkolk met bijbehorende aansluitleiding."@nl ;
+    skos:definition "Street or kerb gully."@en,
+        "Straat- of trottoirkolk met bijbehorende aansluitleiding."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/Kolk> ;
+    skos:inScheme uttvoc:ObjectTypeScheme ;
+    skos:prefLabel "gully"@en,
+        "kolk"@nl ;
+    skos:topConceptOf uttvoc:ObjectTypeScheme ;
+    utt:pmklKleur "#ba38a8" .
+

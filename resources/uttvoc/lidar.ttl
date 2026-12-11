@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:lidar a owl:NamedIndividual,
+        skos:Concept,
+        utt:Meetmethode ;
+    rdfs:label "LiDAR scanning"@en,
+        "LiDAR scan"@nl ;
+    rdfs:comment "Terrestrial or mobile laser scanning."@en,
+        "Terrestrische of mobiele laserscanning."@nl ;
+    skos:closeMatch <http://vocab.getty.edu/aat/300380469> ;
+    skos:definition "Terrestrial or mobile laser scanning."@en,
+        "Terrestrische of mobiele laserscanning."@nl ;
+    skos:inScheme uttvoc:MeetmethodeScheme ;
+    skos:prefLabel "LiDAR scanning"@en,
+        "LiDAR scan"@nl ;
+    skos:topConceptOf uttvoc:MeetmethodeScheme .
+

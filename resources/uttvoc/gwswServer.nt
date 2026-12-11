@@ -1,0 +1,15 @@
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://sparql.gwsw.nl> .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2004/02/skos/core#definition> "De GWSW Server van Stichting RIONED."@nl .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/RegistratieBron> .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2000/01/rdf-schema#label> "GWSW Server"@en .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2000/01/rdf-schema#comment> "The GWSW Server of Stichting RIONED."@en .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2004/02/skos/core#prefLabel> "GWSW Server"@nl .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/RegistratieBronScheme> .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2004/02/skos/core#definition> "The GWSW Server of Stichting RIONED."@en .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://data.gwsw.nl/> .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/RegistratieBronScheme> .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2000/01/rdf-schema#label> "GWSW Server"@nl .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2004/02/skos/core#prefLabel> "GWSW Server"@en .
+<https://w3id.org/utt/voc/gwswServer> <http://www.w3.org/2000/01/rdf-schema#comment> "De GWSW Server van Stichting RIONED."@nl .

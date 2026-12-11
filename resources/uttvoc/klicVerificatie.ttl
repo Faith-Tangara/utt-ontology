@@ -1,0 +1,20 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:klicVerificatie a owl:NamedIndividual,
+        skos:Concept,
+        utt:SleufDoel ;
+    rdfs:label "KLIC verification"@en,
+        "KLIC verificatie"@nl ;
+    rdfs:comment "Trench excavated to verify KLIC registration data."@en,
+        "Proefsleuf gegraven om KLIC gegevens te verifiëren."@nl ;
+    skos:definition "Trench excavated to verify KLIC registration data."@en,
+        "Proefsleuf gegraven om KLIC gegevens te verifiëren."@nl ;
+    skos:inScheme uttvoc:SleufDoelScheme ;
+    skos:prefLabel "KLIC verification"@en,
+        "KLIC verificatie"@nl ;
+    skos:topConceptOf uttvoc:SleufDoelScheme .
+

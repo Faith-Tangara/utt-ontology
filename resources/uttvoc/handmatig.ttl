@@ -1,0 +1,20 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:handmatig a owl:NamedIndividual,
+        skos:Concept,
+        utt:Meetmethode ;
+    rdfs:label "manual measurement"@en,
+        "handmatige meting"@nl ;
+    rdfs:comment "Physical tape measure or folding rule."@en,
+        "Fysieke lintmaat of duimstok."@nl ;
+    skos:definition "Physical tape measure or folding rule."@en,
+        "Fysieke lintmaat of duimstok."@nl ;
+    skos:inScheme uttvoc:MeetmethodeScheme ;
+    skos:prefLabel "manual measurement"@en,
+        "handmatige meting"@nl ;
+    skos:topConceptOf uttvoc:MeetmethodeScheme .
+

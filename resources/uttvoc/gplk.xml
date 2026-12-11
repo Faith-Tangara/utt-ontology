@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/gplk">
+    <skos:definition xml:lang="en">Armoured paper lead cable.</skos:definition>
+    <skos:definition xml:lang="nl">Gepantserde papier lood kabel.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/KabelConstructieValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="nl">GPLK</rdfs:label>
+    <rdfs:label xml:lang="en">GPLK</rdfs:label>
+    <rdfs:comment xml:lang="nl">Gepantserde papier lood kabel.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Armoured paper lead cable.</rdfs:comment>
+    <skos:prefLabel xml:lang="nl">GPLK</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">GPLK</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+  </rdf:Description>
+</rdf:RDF>

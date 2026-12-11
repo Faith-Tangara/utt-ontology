@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/2000/01/rdf-schema#comment> "Copper, common in older telecom and service connections."@en .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/2004/02/skos/core#prefLabel> "copper"@en .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/2004/02/skos/core#definition> "Copper, common in older telecom and service connections."@en .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/MateriaalScheme> .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/2000/01/rdf-schema#comment> "Koper, gangbaar in oudere telecom- en huisaansluitingen."@nl .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/2000/01/rdf-schema#label> "koper"@nl .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/2004/02/skos/core#definition> "Koper, gangbaar in oudere telecom- en huisaansluitingen."@nl .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/2004/02/skos/core#prefLabel> "koper"@nl .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/MateriaalScheme> .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/ImklPipeMaterialTypeValue> .
+<https://w3id.org/utt/voc/koper> <http://www.w3.org/2000/01/rdf-schema#label> "copper"@en .
