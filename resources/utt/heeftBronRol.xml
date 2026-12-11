@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/heeftBronRol">
+    <rdfs:comment xml:lang="nl">Geeft aan of een ondersteunende gegevensbron origineel, bewerkt of gegenereerd is.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Identifies whether a supporting resource is original, processed or generated.</rdfs:comment>
+    <rdfs:label xml:lang="nl">heeft bronrol</rdfs:label>
+    <rdfs:label xml:lang="en">has source-data role</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/OndersteunendeData"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <skos:definition xml:lang="en">Identifies whether a supporting resource is original, processed or generated.</skos:definition>
+    <skos:definition xml:lang="nl">Geeft aan of een ondersteunende gegevensbron origineel, bewerkt of gegenereerd is.</skos:definition>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/BronRol"/>
+  </rdf:Description>
+</rdf:RDF>

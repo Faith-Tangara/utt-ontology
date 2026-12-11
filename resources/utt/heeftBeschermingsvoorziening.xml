@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/heeftBeschermingsvoorziening">
+    <skos:definition xml:lang="nl">Verbindt een waarneming van een kabel of leiding met een apart waargenomen waarschuwingslint of beschermingsplaat, indien de samenhang is onderbouwd.</skos:definition>
+    <skos:definition xml:lang="en">Links a field observation of a utility to a separately observed warning band or protective slab, when their association is supported by evidence.</skos:definition>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/Waarneming"/>
+    <rdfs:comment xml:lang="nl">Verbindt een waarneming van een kabel of leiding met een apart waargenomen waarschuwingslint of beschermingsplaat, indien de samenhang is onderbouwd.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Links a field observation of a utility to a separately observed warning band or protective slab, when their association is supported by evidence.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="nl">heeft beschermingsvoorziening</rdfs:label>
+    <rdfs:label xml:lang="en">has observed protective feature</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Waarneming"/>
+  </rdf:Description>
+</rdf:RDF>

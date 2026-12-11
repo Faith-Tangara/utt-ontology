@@ -1,0 +1,49 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/ImklKabelOfLeiding",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/isReplacedBy": [
+      {
+        "@id": "https://w3id.org/utt/def/GeregistreerdePositie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Legacy registered cable or pipe reference. Deprecated; use GeregistreerdePositie for registration context."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verouderde verwijzing naar een geregistreerde kabel of leiding. Gebruik GeregistreerdePositie voor registratiecontext."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "IMKL Kabel of Leiding"
+      },
+      {
+        "@language": "en",
+        "@value": "IMKL Cable or Pipe"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#deprecated": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean",
+        "@value": true
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Verouderde verwijzing naar een geregistreerde kabel of leiding. Gebruik GeregistreerdePositie voor registratiecontext."
+      },
+      {
+        "@language": "en",
+        "@value": "Legacy registered cable or pipe reference. Deprecated; use GeregistreerdePositie for registration context."
+      }
+    ]
+  }
+]

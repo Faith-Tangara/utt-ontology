@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/heeftPositie">
+    <rdfs:label xml:lang="en">has position</rdfs:label>
+    <rdfs:label xml:lang="nl">heeft positie</rdfs:label>
+    <skos:scopeNote xml:lang="en">Links an observation to its field-verified position.</skos:scopeNote>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Waarneming"/>
+    <skos:definition xml:lang="nl">De geverifieerde positie van deze waarneming.</skos:definition>
+    <skos:definition xml:lang="en">The verified position of this observation.</skos:definition>
+    <rdfs:comment xml:lang="nl">De geverifieerde positie van deze waarneming.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The verified position of this observation.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/WaargenomenPositie"/>
+  </rdf:Description>
+</rdf:RDF>

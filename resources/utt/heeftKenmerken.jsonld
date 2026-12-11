@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/heeftKenmerken",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Observed physical characteristics."
+      },
+      {
+        "@language": "nl",
+        "@value": "Waargenomen fysieke kenmerken."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has characteristics"
+      },
+      {
+        "@language": "nl",
+        "@value": "heeft kenmerken"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/WaargenomenKenmerken"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Waargenomen fysieke kenmerken."
+      },
+      {
+        "@language": "en",
+        "@value": "Observed physical characteristics."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links an observation to its observed physical characteristics."
+      }
+    ]
+  }
+]

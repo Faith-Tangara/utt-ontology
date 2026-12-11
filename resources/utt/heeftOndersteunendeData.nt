@@ -1,0 +1,16 @@
+_:n020bc03d5fe74c14975f4ea37042b6d5b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/Waarneming> .
+_:n020bc03d5fe74c14975f4ea37042b6d5b16 <http://www.w3.org/2002/07/owl#unionOf> _:n020bc03d5fe74c14975f4ea37042b6d5b17 .
+_:n020bc03d5fe74c14975f4ea37042b6d5b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3id.org/utt/def/heeftOndersteunendeData> <http://www.w3.org/2000/01/rdf-schema#label> "has supporting data"@en .
+<https://w3id.org/utt/def/heeftOndersteunendeData> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/heeftOndersteunendeData> <http://www.w3.org/2004/02/skos/core#definition> "Reference to supporting data files."@en .
+<https://w3id.org/utt/def/heeftOndersteunendeData> <http://www.w3.org/2000/01/rdf-schema#comment> "Reference to supporting data files."@en .
+_:n020bc03d5fe74c14975f4ea37042b6d5b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/heeftOndersteunendeData> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links an observation or a whole trench to external supporting files such as photos, point clouds, or CAD drawings."@en .
+<https://w3id.org/utt/def/heeftOndersteunendeData> <http://www.w3.org/2004/02/skos/core#definition> "Verwijzing naar ondersteunende databestanden."@nl .
+<https://w3id.org/utt/def/heeftOndersteunendeData> <http://www.w3.org/2000/01/rdf-schema#label> "heeft ondersteunende data"@nl .
+<https://w3id.org/utt/def/heeftOndersteunendeData> <http://www.w3.org/2000/01/rdf-schema#comment> "Verwijzing naar ondersteunende databestanden."@nl .
+<https://w3id.org/utt/def/heeftOndersteunendeData> <http://www.w3.org/2000/01/rdf-schema#domain> _:n020bc03d5fe74c14975f4ea37042b6d5b16 .
+_:n020bc03d5fe74c14975f4ea37042b6d5b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n020bc03d5fe74c14975f4ea37042b6d5b18 .
+<https://w3id.org/utt/def/heeftOndersteunendeData> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/OndersteunendeData> .
+_:n020bc03d5fe74c14975f4ea37042b6d5b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/Proefsleuf> .

@@ -1,0 +1,8 @@
+<https://w3id.org/utt/def/GrondCondities> <http://www.w3.org/2000/01/rdf-schema#label> "Ground Conditions"@en .
+<https://w3id.org/utt/def/GrondCondities> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/GrondCondities> <http://www.w3.org/2000/01/rdf-schema#label> "Grond Condities"@nl .
+<https://w3id.org/utt/def/GrondCondities> <http://www.w3.org/2004/02/skos/core#definition> "Ground conditions at the trench site."@en .
+<https://w3id.org/utt/def/GrondCondities> <http://www.w3.org/2000/01/rdf-schema#comment> "Ground conditions at the trench site."@en .
+<https://w3id.org/utt/def/GrondCondities> <http://www.w3.org/2004/02/skos/core#definition> "Grondcondities ter plaatse van de proefsleuf."@nl .
+<https://w3id.org/utt/def/GrondCondities> <http://www.w3.org/2000/01/rdf-schema#comment> "Grondcondities ter plaatse van de proefsleuf."@nl .
+<https://w3id.org/utt/def/GrondCondities> <http://www.w3.org/2004/02/skos/core#scopeNote> "Captures ground condition information at the trench."@en .

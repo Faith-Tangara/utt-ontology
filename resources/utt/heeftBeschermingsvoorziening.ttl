@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:heeftBeschermingsvoorziening a owl:ObjectProperty ;
+    rdfs:label "has observed protective feature"@en,
+        "heeft beschermingsvoorziening"@nl ;
+    rdfs:comment "Links a field observation of a utility to a separately observed warning band or protective slab, when their association is supported by evidence."@en,
+        "Verbindt een waarneming van een kabel of leiding met een apart waargenomen waarschuwingslint of beschermingsplaat, indien de samenhang is onderbouwd."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:Waarneming ;
+    skos:definition "Links a field observation of a utility to a separately observed warning band or protective slab, when their association is supported by evidence."@en,
+        "Verbindt een waarneming van een kabel of leiding met een apart waargenomen waarschuwingslint of beschermingsplaat, indien de samenhang is onderbouwd."@nl .
+

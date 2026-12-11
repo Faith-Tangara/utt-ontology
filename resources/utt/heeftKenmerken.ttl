@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:heeftKenmerken a owl:ObjectProperty ;
+    rdfs:label "has characteristics"@en,
+        "heeft kenmerken"@nl ;
+    rdfs:comment "Observed physical characteristics."@en,
+        "Waargenomen fysieke kenmerken."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:WaargenomenKenmerken ;
+    skos:definition "Observed physical characteristics."@en,
+        "Waargenomen fysieke kenmerken."@nl ;
+    skos:scopeNote "Links an observation to its observed physical characteristics."@en .
+

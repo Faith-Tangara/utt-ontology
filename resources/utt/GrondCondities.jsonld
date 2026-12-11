@@ -1,0 +1,44 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/GrondCondities",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Ground conditions at the trench site."
+      },
+      {
+        "@language": "nl",
+        "@value": "Grondcondities ter plaatse van de proefsleuf."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Ground Conditions"
+      },
+      {
+        "@language": "nl",
+        "@value": "Grond Condities"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Ground conditions at the trench site."
+      },
+      {
+        "@language": "nl",
+        "@value": "Grondcondities ter plaatse van de proefsleuf."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Captures ground condition information at the trench."
+      }
+    ]
+  }
+]

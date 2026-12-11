@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/heeftWaarneming",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Observations made in this test trench."
+      },
+      {
+        "@language": "nl",
+        "@value": "Waarnemingen gedaan in deze proefsleuf."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Proefsleuf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "heeft waarneming"
+      },
+      {
+        "@language": "en",
+        "@value": "has observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://w3id.org/utt/def/waargenomenIn"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Observations made in this test trench."
+      },
+      {
+        "@language": "nl",
+        "@value": "Waarnemingen gedaan in deze proefsleuf."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links a trench to the observations made within it."
+      }
+    ]
+  }
+]

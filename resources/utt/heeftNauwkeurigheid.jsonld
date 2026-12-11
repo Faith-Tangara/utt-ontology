@@ -1,0 +1,72 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/heeftNauwkeurigheid",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Accuracy indicator for this position."
+      },
+      {
+        "@language": "nl",
+        "@value": "Nauwkeurigheidsindicator voor deze positie."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b13"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "heeft nauwkeurigheid"
+      },
+      {
+        "@language": "en",
+        "@value": "has accuracy"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/Nauwkeurigheid"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Accuracy indicator for this position."
+      },
+      {
+        "@language": "nl",
+        "@value": "Nauwkeurigheidsindicator voor deze positie."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Accuracy is a property of the measured or registered position, not of the trench itself."
+      }
+    ]
+  },
+  {
+    "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b13",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/utt/def/WaargenomenPositie"
+          },
+          {
+            "@id": "https://w3id.org/utt/def/GeregistreerdePositie"
+          }
+        ]
+      }
+    ]
+  }
+]

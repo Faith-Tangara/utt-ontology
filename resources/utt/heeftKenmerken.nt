@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/heeftKenmerken> <http://www.w3.org/2004/02/skos/core#definition> "Waargenomen fysieke kenmerken."@nl .
+<https://w3id.org/utt/def/heeftKenmerken> <http://www.w3.org/2000/01/rdf-schema#comment> "Observed physical characteristics."@en .
+<https://w3id.org/utt/def/heeftKenmerken> <http://www.w3.org/2000/01/rdf-schema#label> "has characteristics"@en .
+<https://w3id.org/utt/def/heeftKenmerken> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/WaargenomenKenmerken> .
+<https://w3id.org/utt/def/heeftKenmerken> <http://www.w3.org/2004/02/skos/core#definition> "Observed physical characteristics."@en .
+<https://w3id.org/utt/def/heeftKenmerken> <http://www.w3.org/2000/01/rdf-schema#label> "heeft kenmerken"@nl .
+<https://w3id.org/utt/def/heeftKenmerken> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/heeftKenmerken> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links an observation to its observed physical characteristics."@en .
+<https://w3id.org/utt/def/heeftKenmerken> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/heeftKenmerken> <http://www.w3.org/2000/01/rdf-schema#comment> "Waargenomen fysieke kenmerken."@nl .

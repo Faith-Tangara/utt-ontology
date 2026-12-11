@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/heeftGrondCondities">
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/GrondCondities"/>
+    <rdfs:label xml:lang="en">has ground conditions</rdfs:label>
+    <rdfs:label xml:lang="nl">heeft grond condities</rdfs:label>
+    <rdfs:comment xml:lang="nl">De waargenomen grondcondities ter plaatse van de proefsleuf.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The observed ground conditions at the site of the test trench.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Links a test trench to the observed ground conditions at the site (soil type, groundwater, compaction).</skos:scopeNote>
+    <skos:definition xml:lang="nl">De waargenomen grondcondities ter plaatse van de proefsleuf.</skos:definition>
+    <skos:definition xml:lang="en">The observed ground conditions at the site of the test trench.</skos:definition>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Proefsleuf"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

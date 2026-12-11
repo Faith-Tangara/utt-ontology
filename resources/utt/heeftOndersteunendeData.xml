@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b17">
+    <rdf:first rdf:resource="https://w3id.org/utt/def/Waarneming"/>
+    <rdf:rest rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b18"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b16">
+    <owl:unionOf rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b17"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b18">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/utt/def/Proefsleuf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/heeftOndersteunendeData">
+    <rdfs:label xml:lang="en">has supporting data</rdfs:label>
+    <rdfs:label xml:lang="nl">heeft ondersteunende data</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <skos:definition xml:lang="en">Reference to supporting data files.</skos:definition>
+    <skos:definition xml:lang="nl">Verwijzing naar ondersteunende databestanden.</skos:definition>
+    <rdfs:comment xml:lang="en">Reference to supporting data files.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Verwijzing naar ondersteunende databestanden.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Links an observation or a whole trench to external supporting files such as photos, point clouds, or CAD drawings.</skos:scopeNote>
+    <rdfs:domain rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b16"/>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/OndersteunendeData"/>
+  </rdf:Description>
+</rdf:RDF>

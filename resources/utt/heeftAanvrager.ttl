@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:heeftAanvrager a owl:ObjectProperty ;
+    rdfs:label "has requesting party"@en,
+        "heeft aanvrager"@nl ;
+    rdfs:comment "The party that submitted the area request."@en,
+        "De partij die het gebiedsverzoek heeft ingediend."@nl ;
+    rdfs:domain utt:Graafpolygoon ;
+    rdfs:range prov:Agent ;
+    skos:definition "The party that submitted the area request."@en,
+        "De partij die het gebiedsverzoek heeft ingediend."@nl .
+

@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:grondwaterOpnameDatum a owl:DatatypeProperty ;
+    rdfs:label "groundwater observation date"@en,
+        "datum grondwaterwaarneming"@nl ;
+    rdfs:comment "Date when the groundwater level was observed. The level may change over time."@en,
+        "Datum waarop de grondwaterstand is waargenomen. De stand kan in de tijd veranderen."@nl ;
+    rdfs:domain utt:GrondCondities ;
+    rdfs:range xsd:date ;
+    skos:definition "Date when the groundwater level was observed. The level may change over time."@en,
+        "Datum waarop de grondwaterstand is waargenomen. De stand kan in de tijd veranderen."@nl .
+

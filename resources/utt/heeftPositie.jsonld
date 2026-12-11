@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/heeftPositie",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "De geverifieerde positie van deze waarneming."
+      },
+      {
+        "@language": "en",
+        "@value": "The verified position of this observation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has position"
+      },
+      {
+        "@language": "nl",
+        "@value": "heeft positie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/WaargenomenPositie"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "De geverifieerde positie van deze waarneming."
+      },
+      {
+        "@language": "en",
+        "@value": "The verified position of this observation."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links an observation to its field-verified position."
+      }
+    ]
+  }
+]

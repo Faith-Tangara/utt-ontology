@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:heeftMeetapparatuur a owl:ObjectProperty ;
+    rdfs:label "measured with equipment"@en,
+        "gemeten met apparatuur"@nl ;
+    rdfs:comment "Links a survey point to the equipment used."@en,
+        "Koppelt een meetpunt aan de gebruikte meetapparatuur."@nl ;
+    rdfs:domain utt:Meetpunt ;
+    rdfs:range utt:Meetapparatuur ;
+    skos:definition "Links a survey point to the equipment used."@en,
+        "Koppelt een meetpunt aan de gebruikte meetapparatuur."@nl ;
+    skos:scopeNote "Links a survey point to the equipment used for that point."@en .
+

@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/grondwaterNiveau",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Observed groundwater level relative to NAP in meters."
+      },
+      {
+        "@language": "nl",
+        "@value": "Waargenomen grondwaterstand t.o.v. NAP in meters."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/GrondCondities"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "grondwater niveau"
+      },
+      {
+        "@language": "en",
+        "@value": "groundwater level"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Observed groundwater level relative to NAP in meters."
+      },
+      {
+        "@language": "nl",
+        "@value": "Waargenomen grondwaterstand t.o.v. NAP in meters."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Observed groundwater level at the trench, expressed as elevation relative to NAP in meters."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M"
+      }
+    ]
+  }
+]

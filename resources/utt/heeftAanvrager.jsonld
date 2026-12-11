@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/heeftAanvrager",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "De partij die het gebiedsverzoek heeft ingediend."
+      },
+      {
+        "@language": "en",
+        "@value": "The party that submitted the area request."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Graafpolygoon"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "heeft aanvrager"
+      },
+      {
+        "@language": "en",
+        "@value": "has requesting party"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Agent"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "De partij die het gebiedsverzoek heeft ingediend."
+      },
+      {
+        "@language": "en",
+        "@value": "The party that submitted the area request."
+      }
+    ]
+  }
+]

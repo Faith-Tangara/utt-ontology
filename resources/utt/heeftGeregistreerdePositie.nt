@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/heeftGeregistreerdePositie> <http://www.w3.org/2000/01/rdf-schema#label> "has registered position"@en .
+<https://w3id.org/utt/def/heeftGeregistreerdePositie> <http://www.w3.org/2000/01/rdf-schema#comment> "Links an observation to the corresponding existing registration position when correspondence has been established. Absence of the link does not prove that the utility is unregistered."@en .
+<https://w3id.org/utt/def/heeftGeregistreerdePositie> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/GeregistreerdePositie> .
+<https://w3id.org/utt/def/heeftGeregistreerdePositie> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/heeftGeregistreerdePositie> <http://www.w3.org/2004/02/skos/core#definition> "Links an observation to the corresponding existing registration position when correspondence has been established. Absence of the link does not prove that the utility is unregistered."@en .
+<https://w3id.org/utt/def/heeftGeregistreerdePositie> <http://www.w3.org/2000/01/rdf-schema#comment> "Verbindt een waarneming met de bijbehorende bestaande geregistreerde positie wanneer de overeenkomst is vastgesteld. Het ontbreken van de relatie bewijst niet dat de kabel of leiding ongeregistreerd is."@nl .
+<https://w3id.org/utt/def/heeftGeregistreerdePositie> <http://www.w3.org/2000/01/rdf-schema#label> "heeft geregistreerde positie"@nl .
+<https://w3id.org/utt/def/heeftGeregistreerdePositie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/heeftGeregistreerdePositie> <http://www.w3.org/2004/02/skos/core#definition> "Verbindt een waarneming met de bijbehorende bestaande geregistreerde positie wanneer de overeenkomst is vastgesteld. Het ontbreken van de relatie bewijst niet dat de kabel of leiding ongeregistreerd is."@nl .

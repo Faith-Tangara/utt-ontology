@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/heeftMeetapparatuur> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/Meetapparatuur> .
+<https://w3id.org/utt/def/heeftMeetapparatuur> <http://www.w3.org/2004/02/skos/core#definition> "Koppelt een meetpunt aan de gebruikte meetapparatuur."@nl .
+<https://w3id.org/utt/def/heeftMeetapparatuur> <http://www.w3.org/2004/02/skos/core#definition> "Links a survey point to the equipment used."@en .
+<https://w3id.org/utt/def/heeftMeetapparatuur> <http://www.w3.org/2000/01/rdf-schema#comment> "Koppelt een meetpunt aan de gebruikte meetapparatuur."@nl .
+<https://w3id.org/utt/def/heeftMeetapparatuur> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Meetpunt> .
+<https://w3id.org/utt/def/heeftMeetapparatuur> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a survey point to the equipment used."@en .
+<https://w3id.org/utt/def/heeftMeetapparatuur> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/heeftMeetapparatuur> <http://www.w3.org/2000/01/rdf-schema#label> "measured with equipment"@en .
+<https://w3id.org/utt/def/heeftMeetapparatuur> <http://www.w3.org/2000/01/rdf-schema#label> "gemeten met apparatuur"@nl .
+<https://w3id.org/utt/def/heeftMeetapparatuur> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links a survey point to the equipment used for that point."@en .

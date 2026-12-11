@@ -1,0 +1,18 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:heeftOndersteunendeData a owl:ObjectProperty ;
+    rdfs:label "has supporting data"@en,
+        "heeft ondersteunende data"@nl ;
+    rdfs:comment "Reference to supporting data files."@en,
+        "Verwijzing naar ondersteunende databestanden."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:Waarneming utt:Proefsleuf ) ] ;
+    rdfs:range utt:OndersteunendeData ;
+    skos:definition "Reference to supporting data files."@en,
+        "Verwijzing naar ondersteunende databestanden."@nl ;
+    skos:scopeNote "Links an observation or a whole trench to external supporting files such as photos, point clouds, or CAD drawings."@en .
+

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/heeftKenmerken">
+    <skos:definition xml:lang="nl">Waargenomen fysieke kenmerken.</skos:definition>
+    <skos:definition xml:lang="en">Observed physical characteristics.</skos:definition>
+    <rdfs:label xml:lang="en">has characteristics</rdfs:label>
+    <rdfs:label xml:lang="nl">heeft kenmerken</rdfs:label>
+    <rdfs:comment xml:lang="en">Observed physical characteristics.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Waargenomen fysieke kenmerken.</rdfs:comment>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/WaargenomenKenmerken"/>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Waarneming"/>
+    <skos:scopeNote xml:lang="en">Links an observation to its observed physical characteristics.</skos:scopeNote>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,11 @@
+<https://w3id.org/utt/def/heeftWaarneming> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/heeftWaarneming> <http://www.w3.org/2002/07/owl#inverseOf> <https://w3id.org/utt/def/waargenomenIn> .
+<https://w3id.org/utt/def/heeftWaarneming> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Proefsleuf> .
+<https://w3id.org/utt/def/heeftWaarneming> <http://www.w3.org/2000/01/rdf-schema#label> "heeft waarneming"@nl .
+<https://w3id.org/utt/def/heeftWaarneming> <http://www.w3.org/2000/01/rdf-schema#comment> "Observations made in this test trench."@en .
+<https://w3id.org/utt/def/heeftWaarneming> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/heeftWaarneming> <http://www.w3.org/2004/02/skos/core#definition> "Observations made in this test trench."@en .
+<https://w3id.org/utt/def/heeftWaarneming> <http://www.w3.org/2000/01/rdf-schema#comment> "Waarnemingen gedaan in deze proefsleuf."@nl .
+<https://w3id.org/utt/def/heeftWaarneming> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links a trench to the observations made within it."@en .
+<https://w3id.org/utt/def/heeftWaarneming> <http://www.w3.org/2004/02/skos/core#definition> "Waarnemingen gedaan in deze proefsleuf."@nl .
+<https://w3id.org/utt/def/heeftWaarneming> <http://www.w3.org/2000/01/rdf-schema#label> "has observation"@en .

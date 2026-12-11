@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/heeftBijdrager">
+    <rdfs:comment xml:lang="en">A party that contributed trench data in response to the area request.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Een partij die proefsleufinformatie heeft bijgedragen in reactie op het gebiedsverzoek.</rdfs:comment>
+    <rdfs:label xml:lang="nl">heeft bijdrager</rdfs:label>
+    <rdfs:label xml:lang="en">has contributing party</rdfs:label>
+    <skos:definition xml:lang="en">A party that contributed trench data in response to the area request.</skos:definition>
+    <skos:definition xml:lang="nl">Een partij die proefsleufinformatie heeft bijgedragen in reactie op het gebiedsverzoek.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Graafpolygoon"/>
+    <skos:scopeNote xml:lang="en">A party that contributed trench data in response to the area request. Multiple contributors are expected.</skos:scopeNote>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/grondwaterOpnameDatum",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Date when the groundwater level was observed. The level may change over time."
+      },
+      {
+        "@language": "nl",
+        "@value": "Datum waarop de grondwaterstand is waargenomen. De stand kan in de tijd veranderen."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/GrondCondities"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "datum grondwaterwaarneming"
+      },
+      {
+        "@language": "en",
+        "@value": "groundwater observation date"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Date when the groundwater level was observed. The level may change over time."
+      },
+      {
+        "@language": "nl",
+        "@value": "Datum waarop de grondwaterstand is waargenomen. De stand kan in de tijd veranderen."
+      }
+    ]
+  }
+]

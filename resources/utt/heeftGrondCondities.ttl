@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:heeftGrondCondities a owl:ObjectProperty ;
+    rdfs:label "has ground conditions"@en,
+        "heeft grond condities"@nl ;
+    rdfs:comment "The observed ground conditions at the site of the test trench."@en,
+        "De waargenomen grondcondities ter plaatse van de proefsleuf."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range utt:GrondCondities ;
+    skos:definition "The observed ground conditions at the site of the test trench."@en,
+        "De waargenomen grondcondities ter plaatse van de proefsleuf."@nl ;
+    skos:scopeNote "Links a test trench to the observed ground conditions at the site (soil type, groundwater, compaction)."@en .
+

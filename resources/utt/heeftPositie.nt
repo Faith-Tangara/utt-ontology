@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/heeftPositie> <http://www.w3.org/2000/01/rdf-schema#label> "has position"@en .
+<https://w3id.org/utt/def/heeftPositie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/heeftPositie> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links an observation to its field-verified position."@en .
+<https://w3id.org/utt/def/heeftPositie> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/heeftPositie> <http://www.w3.org/2004/02/skos/core#definition> "De geverifieerde positie van deze waarneming."@nl .
+<https://w3id.org/utt/def/heeftPositie> <http://www.w3.org/2004/02/skos/core#definition> "The verified position of this observation."@en .
+<https://w3id.org/utt/def/heeftPositie> <http://www.w3.org/2000/01/rdf-schema#comment> "De geverifieerde positie van deze waarneming."@nl .
+<https://w3id.org/utt/def/heeftPositie> <http://www.w3.org/2000/01/rdf-schema#comment> "The verified position of this observation."@en .
+<https://w3id.org/utt/def/heeftPositie> <http://www.w3.org/2000/01/rdf-schema#label> "heeft positie"@nl .
+<https://w3id.org/utt/def/heeftPositie> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/WaargenomenPositie> .

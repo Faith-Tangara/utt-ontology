@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/heeftBronRol",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Geeft aan of een ondersteunende gegevensbron origineel, bewerkt of gegenereerd is."
+      },
+      {
+        "@language": "en",
+        "@value": "Identifies whether a supporting resource is original, processed or generated."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/OndersteunendeData"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "heeft bronrol"
+      },
+      {
+        "@language": "en",
+        "@value": "has source-data role"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/BronRol"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Identifies whether a supporting resource is original, processed or generated."
+      },
+      {
+        "@language": "nl",
+        "@value": "Geeft aan of een ondersteunende gegevensbron origineel, bewerkt of gegenereerd is."
+      }
+    ]
+  }
+]

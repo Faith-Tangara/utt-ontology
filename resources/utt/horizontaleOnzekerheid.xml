@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:utt="https://w3id.org/utt/def/"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/horizontaleOnzekerheid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="nl">horizontale onzekerheid</rdfs:label>
+    <rdfs:label xml:lang="en">horizontal uncertainty</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Nauwkeurigheid"/>
+    <skos:definition xml:lang="nl">Horizontale (XY) onzekerheid in meters (1 sigma).</skos:definition>
+    <skos:definition xml:lang="en">Horizontal (XY) uncertainty in meters (1 sigma).</skos:definition>
+    <rdfs:comment xml:lang="nl">Horizontale (XY) onzekerheid in meters (1 sigma).</rdfs:comment>
+    <rdfs:comment xml:lang="en">Horizontal (XY) uncertainty in meters (1 sigma).</rdfs:comment>
+    <utt:eenheid rdf:resource="http://qudt.org/vocab/unit/M"/>
+    <skos:scopeNote xml:lang="en">Horizontal (XY) measurement uncertainty in meters (1 sigma).</skos:scopeNote>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+</rdf:RDF>

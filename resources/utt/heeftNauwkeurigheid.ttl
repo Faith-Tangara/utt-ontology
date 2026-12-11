@@ -1,0 +1,18 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:heeftNauwkeurigheid a owl:ObjectProperty ;
+    rdfs:label "has accuracy"@en,
+        "heeft nauwkeurigheid"@nl ;
+    rdfs:comment "Accuracy indicator for this position."@en,
+        "Nauwkeurigheidsindicator voor deze positie."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:WaargenomenPositie utt:GeregistreerdePositie ) ] ;
+    rdfs:range utt:Nauwkeurigheid ;
+    skos:definition "Accuracy indicator for this position."@en,
+        "Nauwkeurigheidsindicator voor deze positie."@nl ;
+    skos:scopeNote "Accuracy is a property of the measured or registered position, not of the trench itself."@en .
+

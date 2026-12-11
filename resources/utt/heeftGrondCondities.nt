@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/heeftGrondCondities> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/GrondCondities> .
+<https://w3id.org/utt/def/heeftGrondCondities> <http://www.w3.org/2000/01/rdf-schema#label> "has ground conditions"@en .
+<https://w3id.org/utt/def/heeftGrondCondities> <http://www.w3.org/2000/01/rdf-schema#comment> "De waargenomen grondcondities ter plaatse van de proefsleuf."@nl .
+<https://w3id.org/utt/def/heeftGrondCondities> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links a test trench to the observed ground conditions at the site (soil type, groundwater, compaction)."@en .
+<https://w3id.org/utt/def/heeftGrondCondities> <http://www.w3.org/2004/02/skos/core#definition> "De waargenomen grondcondities ter plaatse van de proefsleuf."@nl .
+<https://w3id.org/utt/def/heeftGrondCondities> <http://www.w3.org/2000/01/rdf-schema#label> "heeft grond condities"@nl .
+<https://w3id.org/utt/def/heeftGrondCondities> <http://www.w3.org/2000/01/rdf-schema#comment> "The observed ground conditions at the site of the test trench."@en .
+<https://w3id.org/utt/def/heeftGrondCondities> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Proefsleuf> .
+<https://w3id.org/utt/def/heeftGrondCondities> <http://www.w3.org/2004/02/skos/core#definition> "The observed ground conditions at the site of the test trench."@en .
+<https://w3id.org/utt/def/heeftGrondCondities> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .

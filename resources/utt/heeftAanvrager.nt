@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/heeftAanvrager> <http://www.w3.org/2000/01/rdf-schema#label> "heeft aanvrager"@nl .
+<https://w3id.org/utt/def/heeftAanvrager> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/heeftAanvrager> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/ns/prov#Agent> .
+<https://w3id.org/utt/def/heeftAanvrager> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Graafpolygoon> .
+<https://w3id.org/utt/def/heeftAanvrager> <http://www.w3.org/2000/01/rdf-schema#comment> "De partij die het gebiedsverzoek heeft ingediend."@nl .
+<https://w3id.org/utt/def/heeftAanvrager> <http://www.w3.org/2000/01/rdf-schema#comment> "The party that submitted the area request."@en .
+<https://w3id.org/utt/def/heeftAanvrager> <http://www.w3.org/2000/01/rdf-schema#label> "has requesting party"@en .
+<https://w3id.org/utt/def/heeftAanvrager> <http://www.w3.org/2004/02/skos/core#definition> "De partij die het gebiedsverzoek heeft ingediend."@nl .
+<https://w3id.org/utt/def/heeftAanvrager> <http://www.w3.org/2004/02/skos/core#definition> "The party that submitted the area request."@en .

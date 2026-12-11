@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/heeftMeetapparatuur">
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/Meetapparatuur"/>
+    <skos:definition xml:lang="nl">Koppelt een meetpunt aan de gebruikte meetapparatuur.</skos:definition>
+    <skos:definition xml:lang="en">Links a survey point to the equipment used.</skos:definition>
+    <rdfs:comment xml:lang="nl">Koppelt een meetpunt aan de gebruikte meetapparatuur.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Links a survey point to the equipment used.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Meetpunt"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">measured with equipment</rdfs:label>
+    <rdfs:label xml:lang="nl">gemeten met apparatuur</rdfs:label>
+    <skos:scopeNote xml:lang="en">Links a survey point to the equipment used for that point.</skos:scopeNote>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:heeftBronRol a owl:ObjectProperty ;
+    rdfs:label "has source-data role"@en,
+        "heeft bronrol"@nl ;
+    rdfs:comment "Identifies whether a supporting resource is original, processed or generated."@en,
+        "Geeft aan of een ondersteunende gegevensbron origineel, bewerkt of gegenereerd is."@nl ;
+    rdfs:domain utt:OndersteunendeData ;
+    rdfs:range utt:BronRol ;
+    skos:definition "Identifies whether a supporting resource is original, processed or generated."@en,
+        "Geeft aan of een ondersteunende gegevensbron origineel, bewerkt of gegenereerd is."@nl .
+

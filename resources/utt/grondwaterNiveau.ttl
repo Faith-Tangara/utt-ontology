@@ -1,0 +1,19 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:grondwaterNiveau a owl:DatatypeProperty ;
+    rdfs:label "groundwater level"@en,
+        "grondwater niveau"@nl ;
+    rdfs:comment "Observed groundwater level relative to NAP in meters."@en,
+        "Waargenomen grondwaterstand t.o.v. NAP in meters."@nl ;
+    rdfs:domain utt:GrondCondities ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Observed groundwater level relative to NAP in meters."@en,
+        "Waargenomen grondwaterstand t.o.v. NAP in meters."@nl ;
+    skos:scopeNote "Observed groundwater level at the trench, expressed as elevation relative to NAP in meters."@en ;
+    utt:eenheid unit:M .
+

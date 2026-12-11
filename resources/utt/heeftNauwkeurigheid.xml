@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/heeftNauwkeurigheid">
+    <rdfs:comment xml:lang="en">Accuracy indicator for this position.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Nauwkeurigheidsindicator voor deze positie.</rdfs:comment>
+    <rdfs:label xml:lang="nl">heeft nauwkeurigheid</rdfs:label>
+    <rdfs:label xml:lang="en">has accuracy</rdfs:label>
+    <rdfs:domain rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b13"/>
+    <skos:definition xml:lang="en">Accuracy indicator for this position.</skos:definition>
+    <skos:definition xml:lang="nl">Nauwkeurigheidsindicator voor deze positie.</skos:definition>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/Nauwkeurigheid"/>
+    <skos:scopeNote xml:lang="en">Accuracy is a property of the measured or registered position, not of the trench itself.</skos:scopeNote>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b15">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/utt/def/GeregistreerdePositie"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b13">
+    <owl:unionOf rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b14"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b14">
+    <rdf:rest rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b15"/>
+    <rdf:first rdf:resource="https://w3id.org/utt/def/WaargenomenPositie"/>
+  </rdf:Description>
+</rdf:RDF>

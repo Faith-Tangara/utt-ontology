@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/heeftGeregistreerdePositie">
+    <rdfs:label xml:lang="en">has registered position</rdfs:label>
+    <rdfs:label xml:lang="nl">heeft geregistreerde positie</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an observation to the corresponding existing registration position when correspondence has been established. Absence of the link does not prove that the utility is unregistered.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Verbindt een waarneming met de bijbehorende bestaande geregistreerde positie wanneer de overeenkomst is vastgesteld. Het ontbreken van de relatie bewijst niet dat de kabel of leiding ongeregistreerd is.</rdfs:comment>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/GeregistreerdePositie"/>
+    <skos:definition xml:lang="en">Links an observation to the corresponding existing registration position when correspondence has been established. Absence of the link does not prove that the utility is unregistered.</skos:definition>
+    <skos:definition xml:lang="nl">Verbindt een waarneming met de bijbehorende bestaande geregistreerde positie wanneer de overeenkomst is vastgesteld. Het ontbreken van de relatie bewijst niet dat de kabel of leiding ongeregistreerd is.</skos:definition>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Waarneming"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

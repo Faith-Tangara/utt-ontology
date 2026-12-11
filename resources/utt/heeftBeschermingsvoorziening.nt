@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/heeftBeschermingsvoorziening> <http://www.w3.org/2004/02/skos/core#definition> "Verbindt een waarneming van een kabel of leiding met een apart waargenomen waarschuwingslint of beschermingsplaat, indien de samenhang is onderbouwd."@nl .
+<https://w3id.org/utt/def/heeftBeschermingsvoorziening> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/heeftBeschermingsvoorziening> <http://www.w3.org/2000/01/rdf-schema#comment> "Verbindt een waarneming van een kabel of leiding met een apart waargenomen waarschuwingslint of beschermingsplaat, indien de samenhang is onderbouwd."@nl .
+<https://w3id.org/utt/def/heeftBeschermingsvoorziening> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/heeftBeschermingsvoorziening> <http://www.w3.org/2000/01/rdf-schema#label> "heeft beschermingsvoorziening"@nl .
+<https://w3id.org/utt/def/heeftBeschermingsvoorziening> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/heeftBeschermingsvoorziening> <http://www.w3.org/2004/02/skos/core#definition> "Links a field observation of a utility to a separately observed warning band or protective slab, when their association is supported by evidence."@en .
+<https://w3id.org/utt/def/heeftBeschermingsvoorziening> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a field observation of a utility to a separately observed warning band or protective slab, when their association is supported by evidence."@en .
+<https://w3id.org/utt/def/heeftBeschermingsvoorziening> <http://www.w3.org/2000/01/rdf-schema#label> "has observed protective feature"@en .

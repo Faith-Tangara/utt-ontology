@@ -1,0 +1,11 @@
+<https://w3id.org/utt/def/grondwaterNiveau> <http://www.w3.org/2004/02/skos/core#scopeNote> "Observed groundwater level at the trench, expressed as elevation relative to NAP in meters."@en .
+<https://w3id.org/utt/def/grondwaterNiveau> <http://www.w3.org/2000/01/rdf-schema#comment> "Observed groundwater level relative to NAP in meters."@en .
+<https://w3id.org/utt/def/grondwaterNiveau> <http://www.w3.org/2004/02/skos/core#definition> "Observed groundwater level relative to NAP in meters."@en .
+<https://w3id.org/utt/def/grondwaterNiveau> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/utt/def/grondwaterNiveau> <http://www.w3.org/2000/01/rdf-schema#comment> "Waargenomen grondwaterstand t.o.v. NAP in meters."@nl .
+<https://w3id.org/utt/def/grondwaterNiveau> <http://www.w3.org/2004/02/skos/core#definition> "Waargenomen grondwaterstand t.o.v. NAP in meters."@nl .
+<https://w3id.org/utt/def/grondwaterNiveau> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/grondwaterNiveau> <http://www.w3.org/2000/01/rdf-schema#label> "grondwater niveau"@nl .
+<https://w3id.org/utt/def/grondwaterNiveau> <http://www.w3.org/2000/01/rdf-schema#label> "groundwater level"@en .
+<https://w3id.org/utt/def/grondwaterNiveau> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/GrondCondities> .
+<https://w3id.org/utt/def/grondwaterNiveau> <https://w3id.org/utt/def/eenheid> <http://qudt.org/vocab/unit/M> .

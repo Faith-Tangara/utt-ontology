@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:heeftPositie a owl:ObjectProperty ;
+    rdfs:label "has position"@en,
+        "heeft positie"@nl ;
+    rdfs:comment "The verified position of this observation."@en,
+        "De geverifieerde positie van deze waarneming."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:WaargenomenPositie ;
+    skos:definition "The verified position of this observation."@en,
+        "De geverifieerde positie van deze waarneming."@nl ;
+    skos:scopeNote "Links an observation to its field-verified position."@en .
+

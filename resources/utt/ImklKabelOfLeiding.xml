@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/ImklKabelOfLeiding">
+    <rdfs:label xml:lang="nl">IMKL Kabel of Leiding</rdfs:label>
+    <rdfs:label xml:lang="en">IMKL Cable or Pipe</rdfs:label>
+    <rdfs:comment xml:lang="en">Legacy registered cable or pipe reference. Deprecated; use GeregistreerdePositie for registration context.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Verouderde verwijzing naar een geregistreerde kabel of leiding. Gebruik GeregistreerdePositie voor registratiecontext.</rdfs:comment>
+    <skos:definition xml:lang="nl">Verouderde verwijzing naar een geregistreerde kabel of leiding. Gebruik GeregistreerdePositie voor registratiecontext.</skos:definition>
+    <skos:definition xml:lang="en">Legacy registered cable or pipe reference. Deprecated; use GeregistreerdePositie for registration context.</skos:definition>
+    <dcterms:isReplacedBy rdf:resource="https://w3id.org/utt/def/GeregistreerdePositie"/>
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

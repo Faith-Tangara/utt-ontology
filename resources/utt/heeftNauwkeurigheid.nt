@@ -1,0 +1,16 @@
+<https://w3id.org/utt/def/heeftNauwkeurigheid> <http://www.w3.org/2000/01/rdf-schema#comment> "Accuracy indicator for this position."@en .
+_:n020bc03d5fe74c14975f4ea37042b6d5b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3id.org/utt/def/heeftNauwkeurigheid> <http://www.w3.org/2000/01/rdf-schema#label> "heeft nauwkeurigheid"@nl .
+<https://w3id.org/utt/def/heeftNauwkeurigheid> <http://www.w3.org/2000/01/rdf-schema#label> "has accuracy"@en .
+_:n020bc03d5fe74c14975f4ea37042b6d5b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/GeregistreerdePositie> .
+<https://w3id.org/utt/def/heeftNauwkeurigheid> <http://www.w3.org/2000/01/rdf-schema#domain> _:n020bc03d5fe74c14975f4ea37042b6d5b13 .
+<https://w3id.org/utt/def/heeftNauwkeurigheid> <http://www.w3.org/2004/02/skos/core#definition> "Accuracy indicator for this position."@en .
+<https://w3id.org/utt/def/heeftNauwkeurigheid> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/Nauwkeurigheid> .
+<https://w3id.org/utt/def/heeftNauwkeurigheid> <http://www.w3.org/2000/01/rdf-schema#comment> "Nauwkeurigheidsindicator voor deze positie."@nl .
+<https://w3id.org/utt/def/heeftNauwkeurigheid> <http://www.w3.org/2004/02/skos/core#scopeNote> "Accuracy is a property of the measured or registered position, not of the trench itself."@en .
+_:n020bc03d5fe74c14975f4ea37042b6d5b13 <http://www.w3.org/2002/07/owl#unionOf> _:n020bc03d5fe74c14975f4ea37042b6d5b14 .
+_:n020bc03d5fe74c14975f4ea37042b6d5b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n020bc03d5fe74c14975f4ea37042b6d5b15 .
+_:n020bc03d5fe74c14975f4ea37042b6d5b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:n020bc03d5fe74c14975f4ea37042b6d5b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/WaargenomenPositie> .
+<https://w3id.org/utt/def/heeftNauwkeurigheid> <http://www.w3.org/2004/02/skos/core#definition> "Nauwkeurigheidsindicator voor deze positie."@nl .
+<https://w3id.org/utt/def/heeftNauwkeurigheid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .

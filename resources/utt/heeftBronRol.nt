@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/heeftBronRol> <http://www.w3.org/2000/01/rdf-schema#comment> "Geeft aan of een ondersteunende gegevensbron origineel, bewerkt of gegenereerd is."@nl .
+<https://w3id.org/utt/def/heeftBronRol> <http://www.w3.org/2000/01/rdf-schema#label> "heeft bronrol"@nl .
+<https://w3id.org/utt/def/heeftBronRol> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/OndersteunendeData> .
+<https://w3id.org/utt/def/heeftBronRol> <http://www.w3.org/2004/02/skos/core#definition> "Identifies whether a supporting resource is original, processed or generated."@en .
+<https://w3id.org/utt/def/heeftBronRol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/heeftBronRol> <http://www.w3.org/2000/01/rdf-schema#label> "has source-data role"@en .
+<https://w3id.org/utt/def/heeftBronRol> <http://www.w3.org/2004/02/skos/core#definition> "Geeft aan of een ondersteunende gegevensbron origineel, bewerkt of gegenereerd is."@nl .
+<https://w3id.org/utt/def/heeftBronRol> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies whether a supporting resource is original, processed or generated."@en .
+<https://w3id.org/utt/def/heeftBronRol> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/BronRol> .

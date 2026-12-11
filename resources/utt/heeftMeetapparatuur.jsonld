@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/heeftMeetapparatuur",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Koppelt een meetpunt aan de gebruikte meetapparatuur."
+      },
+      {
+        "@language": "en",
+        "@value": "Links a survey point to the equipment used."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Meetpunt"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "measured with equipment"
+      },
+      {
+        "@language": "nl",
+        "@value": "gemeten met apparatuur"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/Meetapparatuur"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Koppelt een meetpunt aan de gebruikte meetapparatuur."
+      },
+      {
+        "@language": "en",
+        "@value": "Links a survey point to the equipment used."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links a survey point to the equipment used for that point."
+      }
+    ]
+  }
+]

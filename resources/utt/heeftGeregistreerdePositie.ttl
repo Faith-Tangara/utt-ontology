@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:heeftGeregistreerdePositie a owl:ObjectProperty ;
+    rdfs:label "has registered position"@en,
+        "heeft geregistreerde positie"@nl ;
+    rdfs:comment "Links an observation to the corresponding existing registration position when correspondence has been established. Absence of the link does not prove that the utility is unregistered."@en,
+        "Verbindt een waarneming met de bijbehorende bestaande geregistreerde positie wanneer de overeenkomst is vastgesteld. Het ontbreken van de relatie bewijst niet dat de kabel of leiding ongeregistreerd is."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:GeregistreerdePositie ;
+    skos:definition "Links an observation to the corresponding existing registration position when correspondence has been established. Absence of the link does not prove that the utility is unregistered."@en,
+        "Verbindt een waarneming met de bijbehorende bestaande geregistreerde positie wanneer de overeenkomst is vastgesteld. Het ontbreken van de relatie bewijst niet dat de kabel of leiding ongeregistreerd is."@nl .
+

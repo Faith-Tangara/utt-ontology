@@ -1,0 +1,72 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/heeftOndersteunendeData",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Reference to supporting data files."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verwijzing naar ondersteunende databestanden."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b16"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has supporting data"
+      },
+      {
+        "@language": "nl",
+        "@value": "heeft ondersteunende data"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/OndersteunendeData"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Reference to supporting data files."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verwijzing naar ondersteunende databestanden."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links an observation or a whole trench to external supporting files such as photos, point clouds, or CAD drawings."
+      }
+    ]
+  },
+  {
+    "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b16",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/utt/def/Waarneming"
+          },
+          {
+            "@id": "https://w3id.org/utt/def/Proefsleuf"
+          }
+        ]
+      }
+    ]
+  }
+]

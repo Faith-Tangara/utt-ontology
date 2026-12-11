@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/horizontaleOnzekerheid",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Horizontale (XY) onzekerheid in meters (1 sigma)."
+      },
+      {
+        "@language": "en",
+        "@value": "Horizontal (XY) uncertainty in meters (1 sigma)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Nauwkeurigheid"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "horizontale onzekerheid"
+      },
+      {
+        "@language": "en",
+        "@value": "horizontal uncertainty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Horizontale (XY) onzekerheid in meters (1 sigma)."
+      },
+      {
+        "@language": "en",
+        "@value": "Horizontal (XY) uncertainty in meters (1 sigma)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Horizontal (XY) measurement uncertainty in meters (1 sigma)."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M"
+      }
+    ]
+  }
+]

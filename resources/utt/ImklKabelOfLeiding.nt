@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/ImklKabelOfLeiding> <http://www.w3.org/2000/01/rdf-schema#comment> "Legacy registered cable or pipe reference. Deprecated; use GeregistreerdePositie for registration context."@en .
+<https://w3id.org/utt/def/ImklKabelOfLeiding> <http://www.w3.org/2000/01/rdf-schema#label> "IMKL Kabel of Leiding"@nl .
+<https://w3id.org/utt/def/ImklKabelOfLeiding> <http://www.w3.org/2004/02/skos/core#definition> "Verouderde verwijzing naar een geregistreerde kabel of leiding. Gebruik GeregistreerdePositie voor registratiecontext."@nl .
+<https://w3id.org/utt/def/ImklKabelOfLeiding> <http://www.w3.org/2004/02/skos/core#definition> "Legacy registered cable or pipe reference. Deprecated; use GeregistreerdePositie for registration context."@en .
+<https://w3id.org/utt/def/ImklKabelOfLeiding> <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/utt/def/GeregistreerdePositie> .
+<https://w3id.org/utt/def/ImklKabelOfLeiding> <http://www.w3.org/2000/01/rdf-schema#label> "IMKL Cable or Pipe"@en .
+<https://w3id.org/utt/def/ImklKabelOfLeiding> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/utt/def/ImklKabelOfLeiding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/ImklKabelOfLeiding> <http://www.w3.org/2000/01/rdf-schema#comment> "Verouderde verwijzing naar een geregistreerde kabel of leiding. Gebruik GeregistreerdePositie voor registratiecontext."@nl .
