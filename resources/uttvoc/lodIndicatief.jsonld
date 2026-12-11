@@ -1,0 +1,66 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/lodIndicatief",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/DetailNiveau"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Ongestructureerd en indicatief bewijs. Geen bruikbare geometrie."
+      },
+      {
+        "@language": "en",
+        "@value": "Unstructured, indicative evidence. No usable geometry."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "indicative"
+      },
+      {
+        "@language": "nl",
+        "@value": "indicatief"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Ongestructureerd en indicatief bewijs. Geen bruikbare geometrie."
+      },
+      {
+        "@language": "en",
+        "@value": "Unstructured, indicative evidence. No usable geometry."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/DetailNiveauScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "indicative"
+      },
+      {
+        "@language": "nl",
+        "@value": "indicatief"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "COB level D."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/DetailNiveauScheme"
+      }
+    ]
+  }
+]

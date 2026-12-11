@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:lodIndicatief a owl:NamedIndividual,
+        skos:Concept,
+        utt:DetailNiveau ;
+    rdfs:label "indicative"@en,
+        "indicatief"@nl ;
+    rdfs:comment "Unstructured, indicative evidence. No usable geometry."@en,
+        "Ongestructureerd en indicatief bewijs. Geen bruikbare geometrie."@nl ;
+    skos:definition "Unstructured, indicative evidence. No usable geometry."@en,
+        "Ongestructureerd en indicatief bewijs. Geen bruikbare geometrie."@nl ;
+    skos:inScheme uttvoc:DetailNiveauScheme ;
+    skos:prefLabel "indicative"@en,
+        "indicatief"@nl ;
+    skos:scopeNote "COB level D."@en ;
+    skos:topConceptOf uttvoc:DetailNiveauScheme .
+

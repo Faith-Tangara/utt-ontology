@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/ThemaScheme> .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/middenspanning> <https://w3id.org/utt/def/pmklKleur> "#c80000" .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/2000/01/rdf-schema#comment> "Elektriciteitskabel op middenspanningsniveau."@nl .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/ImklThema> .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/2000/01/rdf-schema#label> "middenspanning"@nl .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/2004/02/skos/core#definition> "Elektriciteitskabel op middenspanningsniveau."@nl .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/2000/01/rdf-schema#comment> "Electricity cable at medium voltage level."@en .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/2004/02/skos/core#prefLabel> "middenspanning"@nl .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/utt/voc/elektriciteit> .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/2000/01/rdf-schema#label> "medium voltage"@en .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/2004/02/skos/core#definition> "Electricity cable at medium voltage level."@en .
+<https://w3id.org/utt/voc/middenspanning> <http://www.w3.org/2004/02/skos/core#prefLabel> "medium voltage"@en .

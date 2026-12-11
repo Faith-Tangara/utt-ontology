@@ -1,0 +1,18 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:NauwkeurigheidDiepteScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Depth Accuracy Vocabulary"@en,
+        "UTT Nauwkeurigheid Diepte Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for depth accuracy."@en,
+        "Gecontroleerde waardelijst: Nauwkeurigheid Diepte Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for depth accuracy."@en,
+        "Gecontroleerde waardelijst: Nauwkeurigheid Diepte Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:diepteKlasse1,
+        uttvoc:diepteKlasse2,
+        uttvoc:diepteKlasse3,
+        uttvoc:diepteOnbekend .
+

@@ -1,0 +1,66 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/lodPunt",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/DetailNiveau",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Single point measurement per observed object."
+      },
+      {
+        "@language": "nl",
+        "@value": "Enkelvoudige puntmeting per waargenomen object."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "point level"
+      },
+      {
+        "@language": "nl",
+        "@value": "puntniveau"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Enkelvoudige puntmeting per waargenomen object."
+      },
+      {
+        "@language": "en",
+        "@value": "Single point measurement per observed object."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/DetailNiveauScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "puntniveau"
+      },
+      {
+        "@language": "en",
+        "@value": "point level"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "COB level C. Comparable to CityGML LoD0."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/DetailNiveauScheme"
+      }
+    ]
+  }
+]

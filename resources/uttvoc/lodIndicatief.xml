@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/lodIndicatief">
+    <rdfs:comment xml:lang="nl">Ongestructureerd en indicatief bewijs. Geen bruikbare geometrie.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Unstructured, indicative evidence. No usable geometry.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/DetailNiveau"/>
+    <rdfs:label xml:lang="en">indicative</rdfs:label>
+    <rdfs:label xml:lang="nl">indicatief</rdfs:label>
+    <skos:prefLabel xml:lang="en">indicative</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">indicatief</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/DetailNiveauScheme"/>
+    <skos:definition xml:lang="nl">Ongestructureerd en indicatief bewijs. Geen bruikbare geometrie.</skos:definition>
+    <skos:definition xml:lang="en">Unstructured, indicative evidence. No usable geometry.</skos:definition>
+    <skos:scopeNote xml:lang="en">COB level D.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/DetailNiveauScheme"/>
+  </rdf:Description>
+</rdf:RDF>

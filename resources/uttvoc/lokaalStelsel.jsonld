@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/lokaalStelsel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/CoordinaatStelsel"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Non-georeferenced local frame."
+      },
+      {
+        "@language": "nl",
+        "@value": "Niet-gegeorefereerd lokaal stelsel."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "local frame"
+      },
+      {
+        "@language": "nl",
+        "@value": "lokaal stelsel"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Non-georeferenced local frame."
+      },
+      {
+        "@language": "nl",
+        "@value": "Niet-gegeorefereerd lokaal stelsel."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/CoordinaatStelselScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "lokaal stelsel"
+      },
+      {
+        "@language": "en",
+        "@value": "local frame"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/CoordinaatStelselScheme"
+      }
+    ]
+  }
+]

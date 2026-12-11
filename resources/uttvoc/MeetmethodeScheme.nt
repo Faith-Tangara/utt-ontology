@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/totaalstation> .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled vocabulary for measurement methods."@en .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Meetmethode Waardelijst"@nl .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2004/02/skos/core#definition> "Gecontroleerde waardelijst: Meetmethode Waardelijst."@nl .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2004/02/skos/core#definition> "Controlled vocabulary for measurement methods."@en .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/handmatig> .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/gecombineerd> .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/gnssRtk> .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/lidar> .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Measurement Methods Vocabulary"@en .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/fotogrammetrie> .
+<https://w3id.org/utt/voc/MeetmethodeScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Gecontroleerde waardelijst: Meetmethode Waardelijst."@nl .

@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/2004/02/skos/core#prefLabel> "materiaal onbekend"@nl .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/ImklPipeMaterialTypeValue> .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/2004/02/skos/core#definition> "Het materiaal kon in het veld niet worden vastgesteld."@nl .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/2000/01/rdf-schema#comment> "The material could not be established in the field."@en .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/MateriaalScheme> .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/2000/01/rdf-schema#comment> "Het materiaal kon in het veld niet worden vastgesteld."@nl .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/2000/01/rdf-schema#label> "unknown material"@en .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/2000/01/rdf-schema#label> "materiaal onbekend"@nl .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/MateriaalScheme> .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/2004/02/skos/core#definition> "The material could not be established in the field."@en .
+<https://w3id.org/utt/voc/materiaalOnbekend> <http://www.w3.org/2004/02/skos/core#prefLabel> "unknown material"@en .

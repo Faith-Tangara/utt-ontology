@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/MeetmethodeScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for measurement methods."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Meetmethode Waardelijst."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "UTT Meetmethode Waardelijst"
+      },
+      {
+        "@language": "en",
+        "@value": "UTT Measurement Methods Vocabulary"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Meetmethode Waardelijst."
+      },
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for measurement methods."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://w3id.org/utt/voc/totaalstation"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/handmatig"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/gecombineerd"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/gnssRtk"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/lidar"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/fotogrammetrie"
+      }
+    ]
+  }
+]

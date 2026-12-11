@@ -1,0 +1,12 @@
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/diepteKlasse2> .
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/2004/02/skos/core#definition> "Gecontroleerde waardelijst: Nauwkeurigheid Diepte Waardelijst."@nl .
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/diepteKlasse1> .
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Depth Accuracy Vocabulary"@en .
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/diepteOnbekend> .
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/diepteKlasse3> .
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Nauwkeurigheid Diepte Waardelijst"@nl .
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/2004/02/skos/core#definition> "Controlled vocabulary for depth accuracy."@en .
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled vocabulary for depth accuracy."@en .
+<https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Gecontroleerde waardelijst: Nauwkeurigheid Diepte Waardelijst."@nl .

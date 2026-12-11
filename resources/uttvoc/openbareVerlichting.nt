@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/ImklThema> .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/2000/01/rdf-schema#label> "street lighting"@en .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/2004/02/skos/core#definition> "Cable serving street lighting."@en .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/2004/02/skos/core#definition> "Kabel voor openbare verlichting."@nl .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/2000/01/rdf-schema#label> "openbare verlichting"@nl .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/ThemaScheme> .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/2004/02/skos/core#prefLabel> "openbare verlichting"@nl .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/2000/01/rdf-schema#comment> "Cable serving street lighting."@en .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/2000/01/rdf-schema#comment> "Kabel voor openbare verlichting."@nl .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/2004/02/skos/core#prefLabel> "street lighting"@en .
+<https://w3id.org/utt/voc/openbareVerlichting> <https://w3id.org/utt/def/pmklKleur> "#960000" .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/openbareVerlichting> <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/utt/voc/elektriciteit> .

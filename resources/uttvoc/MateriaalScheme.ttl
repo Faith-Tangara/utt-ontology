@@ -1,0 +1,29 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:MateriaalScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Material Vocabulary"@en,
+        "UTT Materiaal Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for material."@en,
+        "Gecontroleerde waardelijst: Materiaal Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for material."@en,
+        "Gecontroleerde waardelijst: Materiaal Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:aluminium,
+        uttvoc:asbestcement,
+        uttvoc:beton,
+        uttvoc:coax,
+        uttvoc:gelineerd,
+        uttvoc:gietijzer,
+        uttvoc:glasvezel,
+        uttvoc:gplk,
+        uttvoc:gres,
+        uttvoc:koper,
+        uttvoc:materiaalOnbekend,
+        uttvoc:pe,
+        uttvoc:pp,
+        uttvoc:pvc,
+        uttvoc:staal .
+

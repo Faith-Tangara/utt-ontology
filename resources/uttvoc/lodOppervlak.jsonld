@@ -1,0 +1,66 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/lodOppervlak",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/DetailNiveau"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Oppervlaktegeometrie uit laserscan of fotogrammetrie."
+      },
+      {
+        "@language": "en",
+        "@value": "Surface geometry from laser scan or photogrammetry."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "surface level"
+      },
+      {
+        "@language": "nl",
+        "@value": "oppervlakniveau"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Surface geometry from laser scan or photogrammetry."
+      },
+      {
+        "@language": "nl",
+        "@value": "Oppervlaktegeometrie uit laserscan of fotogrammetrie."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/DetailNiveauScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "oppervlakniveau"
+      },
+      {
+        "@language": "en",
+        "@value": "surface level"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "COB level A. Comparable to CityGML LoD2."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/DetailNiveauScheme"
+      }
+    ]
+  }
+]

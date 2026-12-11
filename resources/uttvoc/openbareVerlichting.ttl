@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:openbareVerlichting a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "street lighting"@en,
+        "openbare verlichting"@nl ;
+    rdfs:comment "Cable serving street lighting."@en,
+        "Kabel voor openbare verlichting."@nl ;
+    skos:broader uttvoc:elektriciteit ;
+    skos:definition "Cable serving street lighting."@en,
+        "Kabel voor openbare verlichting."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "street lighting"@en,
+        "openbare verlichting"@nl ;
+    utt:pmklKleur "#960000" .
+

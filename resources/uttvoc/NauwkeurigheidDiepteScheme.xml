@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/diepteKlasse2"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/diepteKlasse1"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/diepteOnbekend"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/diepteKlasse3"/>
+    <skos:definition xml:lang="nl">Gecontroleerde waardelijst: Nauwkeurigheid Diepte Waardelijst.</skos:definition>
+    <skos:definition xml:lang="en">Controlled vocabulary for depth accuracy.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">UTT Depth Accuracy Vocabulary</rdfs:label>
+    <rdfs:label xml:lang="nl">UTT Nauwkeurigheid Diepte Waardelijst</rdfs:label>
+    <rdfs:comment xml:lang="en">Controlled vocabulary for depth accuracy.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Gecontroleerde waardelijst: Nauwkeurigheid Diepte Waardelijst.</rdfs:comment>
+  </rdf:Description>
+</rdf:RDF>

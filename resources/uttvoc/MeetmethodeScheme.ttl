@@ -1,0 +1,20 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:MeetmethodeScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Measurement Methods Vocabulary"@en,
+        "UTT Meetmethode Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for measurement methods."@en,
+        "Gecontroleerde waardelijst: Meetmethode Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for measurement methods."@en,
+        "Gecontroleerde waardelijst: Meetmethode Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:fotogrammetrie,
+        uttvoc:gecombineerd,
+        uttvoc:gnssRtk,
+        uttvoc:handmatig,
+        uttvoc:lidar,
+        uttvoc:totaalstation .
+

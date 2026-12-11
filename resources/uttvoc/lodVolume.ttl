@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:lodVolume a owl:NamedIndividual,
+        skos:Concept,
+        utt:DetailNiveau ;
+    rdfs:label "volumetric level"@en,
+        "volumeniveau"@nl ;
+    rdfs:comment "Full volumetric representation."@en,
+        "Volledige volumetrische representatie."@nl ;
+    skos:definition "Full volumetric representation."@en,
+        "Volledige volumetrische representatie."@nl ;
+    skos:inScheme uttvoc:DetailNiveauScheme ;
+    skos:prefLabel "volumetric level"@en,
+        "volumeniveau"@nl ;
+    skos:scopeNote "COB level A+. Comparable to CityGML LoD3."@en ;
+    skos:topConceptOf uttvoc:DetailNiveauScheme .
+

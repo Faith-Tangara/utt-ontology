@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/nieuweAanleg">
+    <skos:definition xml:lang="en">Trench in preparation for new installation.</skos:definition>
+    <skos:definition xml:lang="nl">Proefsleuf ter voorbereiding op nieuwe aanleg.</skos:definition>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/SleufDoel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/SleufDoelScheme"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/SleufDoelScheme"/>
+    <rdfs:comment xml:lang="nl">Proefsleuf ter voorbereiding op nieuwe aanleg.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Trench in preparation for new installation.</rdfs:comment>
+    <rdfs:label xml:lang="nl">nieuwe aanleg</rdfs:label>
+    <rdfs:label xml:lang="en">new installation</rdfs:label>
+    <skos:prefLabel xml:lang="nl">nieuwe aanleg</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">new installation</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

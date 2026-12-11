@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/2000/01/rdf-schema#label> "lijnniveau"@nl .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/2000/01/rdf-schema#comment> "Centreline of the cable or pipe across the trench."@en .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/2000/01/rdf-schema#label> "centreline level"@en .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/2004/02/skos/core#prefLabel> "lijnniveau"@nl .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/DetailNiveauScheme> .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/2004/02/skos/core#definition> "Hartlijn van de kabel of leiding over de lengte van de sleuf."@nl .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/2004/02/skos/core#scopeNote> "COB level B. Comparable to CityGML LoD1."@en .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/DetailNiveau> .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/2004/02/skos/core#prefLabel> "centreline level"@en .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/DetailNiveauScheme> .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/2004/02/skos/core#definition> "Centreline of the cable or pipe across the trench."@en .
+<https://w3id.org/utt/voc/lodLijn> <http://www.w3.org/2000/01/rdf-schema#comment> "Hartlijn van de kabel of leiding over de lengte van de sleuf."@nl .

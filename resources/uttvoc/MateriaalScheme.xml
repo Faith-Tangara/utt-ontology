@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/MateriaalScheme">
+    <rdfs:label xml:lang="en">UTT Material Vocabulary</rdfs:label>
+    <rdfs:label xml:lang="nl">UTT Materiaal Waardelijst</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:comment xml:lang="en">Controlled vocabulary for material.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Gecontroleerde waardelijst: Materiaal Waardelijst.</rdfs:comment>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/gietijzer"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/aluminium"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/staal"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/pvc"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/materiaalOnbekend"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/coax"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/glasvezel"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/gplk"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/pe"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/asbestcement"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/pp"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/koper"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/beton"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/gelineerd"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/gres"/>
+    <skos:definition xml:lang="nl">Gecontroleerde waardelijst: Materiaal Waardelijst.</skos:definition>
+    <skos:definition xml:lang="en">Controlled vocabulary for material.</skos:definition>
+  </rdf:Description>
+</rdf:RDF>

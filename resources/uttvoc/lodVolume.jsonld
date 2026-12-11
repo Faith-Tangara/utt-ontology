@@ -1,0 +1,66 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/lodVolume",
+    "@type": [
+      "https://w3id.org/utt/def/DetailNiveau",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Full volumetric representation."
+      },
+      {
+        "@language": "nl",
+        "@value": "Volledige volumetrische representatie."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "volumetric level"
+      },
+      {
+        "@language": "nl",
+        "@value": "volumeniveau"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Volledige volumetrische representatie."
+      },
+      {
+        "@language": "en",
+        "@value": "Full volumetric representation."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/DetailNiveauScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "volumeniveau"
+      },
+      {
+        "@language": "en",
+        "@value": "volumetric level"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "COB level A+. Comparable to CityGML LoD3."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/DetailNiveauScheme"
+      }
+    ]
+  }
+]

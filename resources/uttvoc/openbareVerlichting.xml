@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:utt="https://w3id.org/utt/def/"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/openbareVerlichting">
+    <rdf:type rdf:resource="https://w3id.org/utt/def/ImklThema"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">street lighting</rdfs:label>
+    <rdfs:label xml:lang="nl">openbare verlichting</rdfs:label>
+    <skos:definition xml:lang="en">Cable serving street lighting.</skos:definition>
+    <skos:definition xml:lang="nl">Kabel voor openbare verlichting.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/ThemaScheme"/>
+    <skos:prefLabel xml:lang="nl">openbare verlichting</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">street lighting</skos:prefLabel>
+    <rdfs:comment xml:lang="en">Cable serving street lighting.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Kabel voor openbare verlichting.</rdfs:comment>
+    <utt:pmklKleur>#960000</utt:pmklKleur>
+    <skos:broader rdf:resource="https://w3id.org/utt/voc/elektriciteit"/>
+  </rdf:Description>
+</rdf:RDF>

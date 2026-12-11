@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/ontwerpOnderzoek",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/SleufDoel"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Proefsleuf voor ontwerponderzoek."
+      },
+      {
+        "@language": "en",
+        "@value": "Trench for design investigation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "design investigation"
+      },
+      {
+        "@language": "nl",
+        "@value": "ontwerp onderzoek"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Proefsleuf voor ontwerponderzoek."
+      },
+      {
+        "@language": "en",
+        "@value": "Trench for design investigation."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/SleufDoelScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "design investigation"
+      },
+      {
+        "@language": "nl",
+        "@value": "ontwerp onderzoek"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/SleufDoelScheme"
+      }
+    ]
+  }
+]

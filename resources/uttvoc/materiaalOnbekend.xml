@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/materiaalOnbekend">
+    <skos:prefLabel xml:lang="nl">materiaal onbekend</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">unknown material</skos:prefLabel>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/ImklPipeMaterialTypeValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <skos:definition xml:lang="nl">Het materiaal kon in het veld niet worden vastgesteld.</skos:definition>
+    <skos:definition xml:lang="en">The material could not be established in the field.</skos:definition>
+    <rdfs:comment xml:lang="en">The material could not be established in the field.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Het materiaal kon in het veld niet worden vastgesteld.</rdfs:comment>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+    <rdfs:label xml:lang="en">unknown material</rdfs:label>
+    <rdfs:label xml:lang="nl">materiaal onbekend</rdfs:label>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+  </rdf:Description>
+</rdf:RDF>

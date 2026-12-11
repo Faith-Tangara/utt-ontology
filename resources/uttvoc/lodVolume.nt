@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/DetailNiveau> .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/2000/01/rdf-schema#label> "volumetric level"@en .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/DetailNiveauScheme> .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/2004/02/skos/core#prefLabel> "volumetric level"@en .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/2004/02/skos/core#definition> "Volledige volumetrische representatie."@nl .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/2004/02/skos/core#definition> "Full volumetric representation."@en .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/2000/01/rdf-schema#comment> "Full volumetric representation."@en .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/DetailNiveauScheme> .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/2000/01/rdf-schema#label> "volumeniveau"@nl .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/2000/01/rdf-schema#comment> "Volledige volumetrische representatie."@nl .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/2004/02/skos/core#prefLabel> "volumeniveau"@nl .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/2004/02/skos/core#scopeNote> "COB level A+. Comparable to CityGML LoD3."@en .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/lodVolume> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .

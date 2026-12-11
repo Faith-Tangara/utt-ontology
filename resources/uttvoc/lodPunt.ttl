@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:lodPunt a owl:NamedIndividual,
+        skos:Concept,
+        utt:DetailNiveau ;
+    rdfs:label "point level"@en,
+        "puntniveau"@nl ;
+    rdfs:comment "Single point measurement per observed object."@en,
+        "Enkelvoudige puntmeting per waargenomen object."@nl ;
+    skos:definition "Single point measurement per observed object."@en,
+        "Enkelvoudige puntmeting per waargenomen object."@nl ;
+    skos:inScheme uttvoc:DetailNiveauScheme ;
+    skos:prefLabel "point level"@en,
+        "puntniveau"@nl ;
+    skos:scopeNote "COB level C. Comparable to CityGML LoD0."@en ;
+    skos:topConceptOf uttvoc:DetailNiveauScheme .
+

@@ -1,0 +1,71 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/nap",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/CoordinaatStelsel"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Normaal Amsterdams Peil, the Dutch vertical reference system."
+      },
+      {
+        "@language": "nl",
+        "@value": "Normaal Amsterdams Peil, het Nederlandse verticale referentiestelsel."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "NAP"
+      },
+      {
+        "@language": "en",
+        "@value": "NAP"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "EPSG:5709"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Normaal Amsterdams Peil, the Dutch vertical reference system."
+      },
+      {
+        "@language": "nl",
+        "@value": "Normaal Amsterdams Peil, het Nederlandse verticale referentiestelsel."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.opengis.net/def/crs/EPSG/0/5709"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/CoordinaatStelselScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "NAP"
+      },
+      {
+        "@language": "nl",
+        "@value": "NAP"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/CoordinaatStelselScheme"
+      }
+    ]
+  }
+]

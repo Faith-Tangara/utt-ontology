@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:lodOppervlak a owl:NamedIndividual,
+        skos:Concept,
+        utt:DetailNiveau ;
+    rdfs:label "surface level"@en,
+        "oppervlakniveau"@nl ;
+    rdfs:comment "Surface geometry from laser scan or photogrammetry."@en,
+        "Oppervlaktegeometrie uit laserscan of fotogrammetrie."@nl ;
+    skos:definition "Surface geometry from laser scan or photogrammetry."@en,
+        "Oppervlaktegeometrie uit laserscan of fotogrammetrie."@nl ;
+    skos:inScheme uttvoc:DetailNiveauScheme ;
+    skos:prefLabel "surface level"@en,
+        "oppervlakniveau"@nl ;
+    skos:scopeNote "COB level A. Comparable to CityGML LoD2."@en ;
+    skos:topConceptOf uttvoc:DetailNiveauScheme .
+

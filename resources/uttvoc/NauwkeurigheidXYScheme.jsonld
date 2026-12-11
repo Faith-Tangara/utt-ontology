@@ -1,0 +1,53 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/NauwkeurigheidXYScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Nauwkeurigheid XY Waardelijst."
+      },
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for xy accuracy."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "UTT Nauwkeurigheid XY Waardelijst"
+      },
+      {
+        "@language": "en",
+        "@value": "UTT XY Accuracy Vocabulary"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for xy accuracy."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Nauwkeurigheid XY Waardelijst."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://w3id.org/utt/voc/xyKlasse2"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/xyKlasse3"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/xyKlasse1"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/xyOnbekend"
+      }
+    ]
+  }
+]

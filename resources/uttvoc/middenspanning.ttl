@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:middenspanning a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "medium voltage"@en,
+        "middenspanning"@nl ;
+    rdfs:comment "Electricity cable at medium voltage level."@en,
+        "Elektriciteitskabel op middenspanningsniveau."@nl ;
+    skos:broader uttvoc:elektriciteit ;
+    skos:definition "Electricity cable at medium voltage level."@en,
+        "Elektriciteitskabel op middenspanningsniveau."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "medium voltage"@en,
+        "middenspanning"@nl ;
+    utt:pmklKleur "#c80000" .
+

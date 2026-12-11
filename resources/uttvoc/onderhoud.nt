@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/2004/02/skos/core#definition> "Proefsleuf voor onderhoudswerkzaamheden."@nl .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/2000/01/rdf-schema#comment> "Trench for maintenance work."@en .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/2000/01/rdf-schema#label> "maintenance"@en .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/2000/01/rdf-schema#comment> "Proefsleuf voor onderhoudswerkzaamheden."@nl .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/2000/01/rdf-schema#label> "onderhoud"@nl .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/2004/02/skos/core#prefLabel> "maintenance"@en .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/SleufDoel> .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/SleufDoelScheme> .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/2004/02/skos/core#prefLabel> "onderhoud"@nl .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/SleufDoelScheme> .
+<https://w3id.org/utt/voc/onderhoud> <http://www.w3.org/2004/02/skos/core#definition> "Trench for maintenance work."@en .

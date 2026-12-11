@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/2004/02/skos/core#definition> "Depth measured to the bottom of the object."@en .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/2000/01/rdf-schema#comment> "Depth measured to the bottom of the object."@en .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/2000/01/rdf-schema#label> "onderkant"@nl .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/2000/01/rdf-schema#comment> "Diepte gemeten tot de onderkant van het object."@nl .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/2000/01/rdf-schema#label> "bottom"@en .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/2004/02/skos/core#prefLabel> "onderkant"@nl .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/2004/02/skos/core#definition> "Diepte gemeten tot de onderkant van het object."@nl .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/2004/02/skos/core#prefLabel> "bottom"@en .
+<https://w3id.org/utt/voc/onderkant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/DiepteAangrijpingspuntValue> .

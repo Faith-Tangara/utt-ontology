@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/lodPunt">
+    <rdfs:label xml:lang="en">point level</rdfs:label>
+    <rdfs:label xml:lang="nl">puntniveau</rdfs:label>
+    <rdfs:comment xml:lang="en">Single point measurement per observed object.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Enkelvoudige puntmeting per waargenomen object.</rdfs:comment>
+    <skos:definition xml:lang="nl">Enkelvoudige puntmeting per waargenomen object.</skos:definition>
+    <skos:definition xml:lang="en">Single point measurement per observed object.</skos:definition>
+    <skos:scopeNote xml:lang="en">COB level C. Comparable to CityGML LoD0.</skos:scopeNote>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/DetailNiveau"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/DetailNiveauScheme"/>
+    <skos:prefLabel xml:lang="nl">puntniveau</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">point level</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/DetailNiveauScheme"/>
+  </rdf:Description>
+</rdf:RDF>

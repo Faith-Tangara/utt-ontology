@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/nieuweAanleg",
+    "@type": [
+      "https://w3id.org/utt/def/SleufDoel",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Proefsleuf ter voorbereiding op nieuwe aanleg."
+      },
+      {
+        "@language": "en",
+        "@value": "Trench in preparation for new installation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "nieuwe aanleg"
+      },
+      {
+        "@language": "en",
+        "@value": "new installation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Trench in preparation for new installation."
+      },
+      {
+        "@language": "nl",
+        "@value": "Proefsleuf ter voorbereiding op nieuwe aanleg."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/SleufDoelScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "nieuwe aanleg"
+      },
+      {
+        "@language": "en",
+        "@value": "new installation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/SleufDoelScheme"
+      }
+    ]
+  }
+]
