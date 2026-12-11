@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/nauwkeurigheidDiepteklasse">
+    <rdfs:comment xml:lang="nl">Classificeert gerapporteerde verticale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Classifies reported vertical uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown.</rdfs:comment>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/NauwkeurigheidDiepteValue"/>
+    <rdfs:label xml:lang="en">accuracy depth class</rdfs:label>
+    <rdfs:label xml:lang="nl">nauwkeurigheid diepte klasse</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Nauwkeurigheid"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <skos:definition xml:lang="en">Classifies reported vertical uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown.</skos:definition>
+    <skos:definition xml:lang="nl">Classificeert gerapporteerde verticale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend.</skos:definition>
+  </rdf:Description>
+</rdf:RDF>

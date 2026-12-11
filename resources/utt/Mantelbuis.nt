@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/Mantelbuis> <http://www.w3.org/2004/02/skos/core#definition> "A field observation record of a protective sleeve encountered in an excavation. Observations of its contents can be linked separately."@en .
+<https://w3id.org/utt/def/Mantelbuis> <http://www.w3.org/2000/01/rdf-schema#comment> "Een veldwaarnemingsrecord van een aangetroffen mantelbuis. Waarnemingen van de inhoud kunnen afzonderlijk worden gekoppeld."@nl .
+<https://w3id.org/utt/def/Mantelbuis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/Mantelbuis> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://data.gwsw.nl/1.7/totaal/Mantelbuis> .
+<https://w3id.org/utt/def/Mantelbuis> <http://www.w3.org/2000/01/rdf-schema#label> "Mantelbuiswaarneming"@nl .
+<https://w3id.org/utt/def/Mantelbuis> <http://www.w3.org/2000/01/rdf-schema#label> "Sleeve observation"@en .
+<https://w3id.org/utt/def/Mantelbuis> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/Mantelbuis> <http://www.w3.org/2000/01/rdf-schema#comment> "A field observation record of a protective sleeve encountered in an excavation. Observations of its contents can be linked separately."@en .
+<https://w3id.org/utt/def/Mantelbuis> <http://www.w3.org/2004/02/skos/core#definition> "Een veldwaarnemingsrecord van een aangetroffen mantelbuis. Waarnemingen van de inhoud kunnen afzonderlijk worden gekoppeld."@nl .

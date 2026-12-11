@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/Landmeter> <http://www.w3.org/2004/02/skos/core#scopeNote> "Person or organisation performing the field measurements."@en .
+<https://w3id.org/utt/def/Landmeter> <http://www.w3.org/2000/01/rdf-schema#label> "Surveyor"@en .
+<https://w3id.org/utt/def/Landmeter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Agent> .
+<https://w3id.org/utt/def/Landmeter> <http://www.w3.org/2004/02/skos/core#definition> "Persoon of organisatie die de metingen uitvoert."@nl .
+<https://w3id.org/utt/def/Landmeter> <http://www.w3.org/2000/01/rdf-schema#label> "Landmeter"@nl .
+<https://w3id.org/utt/def/Landmeter> <http://www.w3.org/2004/02/skos/core#definition> "Person or organisation performing the measurements."@en .
+<https://w3id.org/utt/def/Landmeter> <http://www.w3.org/2000/01/rdf-schema#comment> "Persoon of organisatie die de metingen uitvoert."@nl .
+<https://w3id.org/utt/def/Landmeter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/Landmeter> <http://www.w3.org/2000/01/rdf-schema#comment> "Person or organisation performing the measurements."@en .

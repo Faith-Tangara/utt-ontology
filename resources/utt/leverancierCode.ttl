@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:leverancierCode a owl:DatatypeProperty ;
+    rdfs:label "supplier code"@en,
+        "leverancierscode"@nl ;
+    rdfs:comment "The contractor's own classification code, retained verbatim."@en,
+        "De eigen classificatiecode van de aannemer, letterlijk bewaard."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range xsd:string ;
+    skos:definition "The contractor's own classification code, retained verbatim."@en,
+        "De eigen classificatiecode van de aannemer, letterlijk bewaard."@nl ;
+    skos:scopeNote "The contractor's own classification code for the observation, retained verbatim."@en .
+

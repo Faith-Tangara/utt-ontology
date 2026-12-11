@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/leverancierCode> <http://www.w3.org/2004/02/skos/core#definition> "De eigen classificatiecode van de aannemer, letterlijk bewaard."@nl .
+<https://w3id.org/utt/def/leverancierCode> <http://www.w3.org/2000/01/rdf-schema#label> "leverancierscode"@nl .
+<https://w3id.org/utt/def/leverancierCode> <http://www.w3.org/2000/01/rdf-schema#comment> "De eigen classificatiecode van de aannemer, letterlijk bewaard."@nl .
+<https://w3id.org/utt/def/leverancierCode> <http://www.w3.org/2004/02/skos/core#definition> "The contractor's own classification code, retained verbatim."@en .
+<https://w3id.org/utt/def/leverancierCode> <http://www.w3.org/2000/01/rdf-schema#label> "supplier code"@en .
+<https://w3id.org/utt/def/leverancierCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/leverancierCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/utt/def/leverancierCode> <http://www.w3.org/2000/01/rdf-schema#comment> "The contractor's own classification code, retained verbatim."@en .
+<https://w3id.org/utt/def/leverancierCode> <http://www.w3.org/2004/02/skos/core#scopeNote> "The contractor's own classification code for the observation, retained verbatim."@en .
+<https://w3id.org/utt/def/leverancierCode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Waarneming> .

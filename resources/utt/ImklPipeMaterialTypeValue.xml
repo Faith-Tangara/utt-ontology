@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/ImklPipeMaterialTypeValue">
+    <rdfs:label xml:lang="nl">Leidingmateriaal (UTT)</rdfs:label>
+    <rdfs:label xml:lang="en">Pipe material (UTT)</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:seeAlso rdf:resource="http://data.gwsw.nl/1.7/totaal/MateriaalLeiding"/>
+    <rdfs:seeAlso rdf:resource="http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeIMKLValue"/>
+    <rdfs:comment xml:lang="nl">Lokale materiaalindeling voor waargenomen kabels en leidingen, gekoppeld aan externe begrippen wanneer de betekenis overeenkomt.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Local material classification for observed cables and pipes, linked to external concepts where their meaning corresponds.</rdfs:comment>
+    <skos:definition xml:lang="nl">Lokale materiaalindeling voor waargenomen kabels en leidingen, gekoppeld aan externe begrippen wanneer de betekenis overeenkomt.</skos:definition>
+    <skos:definition xml:lang="en">Local material classification for observed cables and pipes, linked to external concepts where their meaning corresponds.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+</rdf:RDF>

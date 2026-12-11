@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/nauwkeurigheidDiepteklasse",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Classificeert gerapporteerde verticale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend."
+      },
+      {
+        "@language": "en",
+        "@value": "Classifies reported vertical uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Nauwkeurigheid"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "accuracy depth class"
+      },
+      {
+        "@language": "nl",
+        "@value": "nauwkeurigheid diepte klasse"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/NauwkeurigheidDiepteValue"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Classifies reported vertical uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown."
+      },
+      {
+        "@language": "nl",
+        "@value": "Classificeert gerapporteerde verticale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend."
+      }
+    ]
+  }
+]

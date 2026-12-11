@@ -1,0 +1,44 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/KabelConstructieValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Waardelijst voor kabelconstructies."
+      },
+      {
+        "@language": "en",
+        "@value": "Value list for cable constructions."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "cable construction value"
+      },
+      {
+        "@language": "nl",
+        "@value": "kabelconstructie waarde"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Waardelijst voor kabelconstructies."
+      },
+      {
+        "@language": "en",
+        "@value": "Value list for cable constructions."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Value list for cable constructions such as GPLK and coaxial cable."
+      }
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/NauwkeurigheidDiepteValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Local classification of reported vertical measurement uncertainty in metres. It does not assert IMKL equivalence."
+      },
+      {
+        "@language": "nl",
+        "@value": "Lokale indeling van gerapporteerde verticale meetonzekerheid in meters. Deze indeling stelt geen gelijkwaardigheid met IMKL vast."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Verticale nauwkeurigheidsklasse (UTT)"
+      },
+      {
+        "@language": "en",
+        "@value": "Vertical accuracy class (UTT)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://definities.geostandaarden.nl/imkl2015/id/waardelijst/NauwkeurigheidDiepteValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2004/02/skos/core#Concept"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Lokale indeling van gerapporteerde verticale meetonzekerheid in meters. Deze indeling stelt geen gelijkwaardigheid met IMKL vast."
+      },
+      {
+        "@language": "en",
+        "@value": "Local classification of reported vertical measurement uncertainty in metres. It does not assert IMKL equivalence."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Assign the class from reported vertical uncertainty (one standard deviation if supplied); use unknown when unavailable."
+      },
+      {
+        "@language": "nl",
+        "@value": "Ken de klasse toe op basis van gerapporteerde verticale onzekerheid (één standaardafwijking indien beschikbaar); gebruik onbekend wanneer deze ontbreekt."
+      }
+    ]
+  }
+]

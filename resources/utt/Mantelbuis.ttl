@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:Mantelbuis a owl:Class ;
+    rdfs:label "Sleeve observation"@en,
+        "Mantelbuiswaarneming"@nl ;
+    rdfs:comment "A field observation record of a protective sleeve encountered in an excavation. Observations of its contents can be linked separately."@en,
+        "Een veldwaarnemingsrecord van een aangetroffen mantelbuis. Waarnemingen van de inhoud kunnen afzonderlijk worden gekoppeld."@nl ;
+    rdfs:seeAlso <http://data.gwsw.nl/1.7/totaal/Mantelbuis> ;
+    rdfs:subClassOf utt:Waarneming ;
+    skos:definition "A field observation record of a protective sleeve encountered in an excavation. Observations of its contents can be linked separately."@en,
+        "Een veldwaarnemingsrecord van een aangetroffen mantelbuis. Waarnemingen van de inhoud kunnen afzonderlijk worden gekoppeld."@nl .
+

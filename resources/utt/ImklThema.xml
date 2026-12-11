@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/ImklThema">
+    <rdfs:comment xml:lang="nl">Lokale indeling van nutsdisciplines, met aanvullende veldcategorieën. Dit is niet de officiële IMKL-themalijst.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Local classification of utility disciplines, including more detailed field categories. It is not the official IMKL Thema list.</rdfs:comment>
+    <rdfs:label xml:lang="en">Utility discipline (UTT)</rdfs:label>
+    <rdfs:label xml:lang="nl">Nutsdiscipline (UTT)</rdfs:label>
+    <skos:definition xml:lang="nl">Lokale indeling van nutsdisciplines, met aanvullende veldcategorieën. Dit is niet de officiële IMKL-themalijst.</skos:definition>
+    <skos:definition xml:lang="en">Local classification of utility disciplines, including more detailed field categories. It is not the official IMKL Thema list.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:seeAlso rdf:resource="http://definities.geostandaarden.nl/imkl/id/begrip/Thema"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

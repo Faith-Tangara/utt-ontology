@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/ImklPipeMaterialTypeValue> <http://www.w3.org/2000/01/rdf-schema#label> "Leidingmateriaal (UTT)"@nl .
+<https://w3id.org/utt/def/ImklPipeMaterialTypeValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/ImklPipeMaterialTypeValue> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://data.gwsw.nl/1.7/totaal/MateriaalLeiding> .
+<https://w3id.org/utt/def/ImklPipeMaterialTypeValue> <http://www.w3.org/2000/01/rdf-schema#comment> "Lokale materiaalindeling voor waargenomen kabels en leidingen, gekoppeld aan externe begrippen wanneer de betekenis overeenkomt."@nl .
+<https://w3id.org/utt/def/ImklPipeMaterialTypeValue> <http://www.w3.org/2004/02/skos/core#definition> "Lokale materiaalindeling voor waargenomen kabels en leidingen, gekoppeld aan externe begrippen wanneer de betekenis overeenkomt."@nl .
+<https://w3id.org/utt/def/ImklPipeMaterialTypeValue> <http://www.w3.org/2000/01/rdf-schema#comment> "Local material classification for observed cables and pipes, linked to external concepts where their meaning corresponds."@en .
+<https://w3id.org/utt/def/ImklPipeMaterialTypeValue> <http://www.w3.org/2000/01/rdf-schema#label> "Pipe material (UTT)"@en .
+<https://w3id.org/utt/def/ImklPipeMaterialTypeValue> <http://www.w3.org/2004/02/skos/core#definition> "Local material classification for observed cables and pipes, linked to external concepts where their meaning corresponds."@en .
+<https://w3id.org/utt/def/ImklPipeMaterialTypeValue> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeIMKLValue> .
+<https://w3id.org/utt/def/ImklPipeMaterialTypeValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2004/02/skos/core#Concept> .

@@ -1,0 +1,52 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/Meetpunt",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Een enkel in het veld ingemeten punt, met eigen puntnummer, opnamedatum en onzekerheid."
+      },
+      {
+        "@language": "en",
+        "@value": "A single point measured in the field, carrying its own point number, survey date and uncertainty."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "survey point"
+      },
+      {
+        "@language": "nl",
+        "@value": "meetpunt"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      },
+      {
+        "@id": "http://www.opengis.net/ont/geosparql#Feature"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Een enkel in het veld ingemeten punt, met eigen puntnummer, opnamedatum en onzekerheid."
+      },
+      {
+        "@language": "en",
+        "@value": "A single point measured in the field, carrying its own point number, survey date and uncertainty."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "A single point measured in the field, with its own number, its own survey date and its own uncertainty figure."
+      }
+    ]
+  }
+]

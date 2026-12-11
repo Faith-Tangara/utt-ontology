@@ -1,0 +1,43 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/Meetmethode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Techniek gebruikt voor positiebepaling."
+      },
+      {
+        "@language": "en",
+        "@value": "Technique used for position determination."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Meetmethode"
+      },
+      {
+        "@language": "en",
+        "@value": "Measurement Method"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2004/02/skos/core#Concept"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Technique used for position determination."
+      },
+      {
+        "@language": "nl",
+        "@value": "Techniek gebruikt voor positiebepaling."
+      }
+    ]
+  }
+]

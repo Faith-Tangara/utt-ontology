@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/leverancierCode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "De eigen classificatiecode van de aannemer, letterlijk bewaard."
+      },
+      {
+        "@language": "en",
+        "@value": "The contractor's own classification code, retained verbatim."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "leverancierscode"
+      },
+      {
+        "@language": "en",
+        "@value": "supplier code"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The contractor's own classification code, retained verbatim."
+      },
+      {
+        "@language": "nl",
+        "@value": "De eigen classificatiecode van de aannemer, letterlijk bewaard."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "The contractor's own classification code for the observation, retained verbatim."
+      }
+    ]
+  }
+]

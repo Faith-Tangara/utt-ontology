@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/Nauwkeurigheid">
+    <rdfs:label xml:lang="nl">Nauwkeurigheid</rdfs:label>
+    <rdfs:label xml:lang="en">Accuracy</rdfs:label>
+    <skos:scopeNote xml:lang="en">Measurement accuracy indicator.</skos:scopeNote>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Quantitative uncertainty of the measured position.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Kwantitatieve onzekerheid van de gemeten positie.</rdfs:comment>
+    <skos:definition xml:lang="en">Quantitative uncertainty of the measured position.</skos:definition>
+    <skos:definition xml:lang="nl">Kwantitatieve onzekerheid van de gemeten positie.</skos:definition>
+  </rdf:Description>
+</rdf:RDF>

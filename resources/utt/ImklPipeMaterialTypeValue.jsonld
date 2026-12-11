@@ -1,0 +1,51 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/ImklPipeMaterialTypeValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Lokale materiaalindeling voor waargenomen kabels en leidingen, gekoppeld aan externe begrippen wanneer de betekenis overeenkomt."
+      },
+      {
+        "@language": "en",
+        "@value": "Local material classification for observed cables and pipes, linked to external concepts where their meaning corresponds."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Leidingmateriaal (UTT)"
+      },
+      {
+        "@language": "en",
+        "@value": "Pipe material (UTT)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://data.gwsw.nl/1.7/totaal/MateriaalLeiding"
+      },
+      {
+        "@id": "http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeIMKLValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2004/02/skos/core#Concept"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Lokale materiaalindeling voor waargenomen kabels en leidingen, gekoppeld aan externe begrippen wanneer de betekenis overeenkomt."
+      },
+      {
+        "@language": "en",
+        "@value": "Local material classification for observed cables and pipes, linked to external concepts where their meaning corresponds."
+      }
+    ]
+  }
+]

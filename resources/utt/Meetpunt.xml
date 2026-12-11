@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/Meetpunt">
+    <rdfs:label xml:lang="en">survey point</rdfs:label>
+    <rdfs:label xml:lang="nl">meetpunt</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+    <skos:definition xml:lang="nl">Een enkel in het veld ingemeten punt, met eigen puntnummer, opnamedatum en onzekerheid.</skos:definition>
+    <skos:definition xml:lang="en">A single point measured in the field, carrying its own point number, survey date and uncertainty.</skos:definition>
+    <skos:scopeNote xml:lang="en">A single point measured in the field, with its own number, its own survey date and its own uncertainty figure.</skos:scopeNote>
+    <rdfs:comment xml:lang="nl">Een enkel in het veld ingemeten punt, met eigen puntnummer, opnamedatum en onzekerheid.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A single point measured in the field, carrying its own point number, survey date and uncertainty.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

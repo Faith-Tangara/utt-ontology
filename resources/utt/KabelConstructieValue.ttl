@@ -1,0 +1,14 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:KabelConstructieValue a owl:Class ;
+    rdfs:label "cable construction value"@en,
+        "kabelconstructie waarde"@nl ;
+    rdfs:comment "Value list for cable constructions."@en,
+        "Waardelijst voor kabelconstructies."@nl ;
+    skos:definition "Value list for cable constructions."@en,
+        "Waardelijst voor kabelconstructies."@nl ;
+    skos:scopeNote "Value list for cable constructions such as GPLK and coaxial cable."@en .
+

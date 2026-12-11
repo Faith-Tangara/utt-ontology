@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:ImklPipeMaterialTypeValue a owl:Class ;
+    rdfs:label "Pipe material (UTT)"@en,
+        "Leidingmateriaal (UTT)"@nl ;
+    rdfs:comment "Local material classification for observed cables and pipes, linked to external concepts where their meaning corresponds."@en,
+        "Lokale materiaalindeling voor waargenomen kabels en leidingen, gekoppeld aan externe begrippen wanneer de betekenis overeenkomt."@nl ;
+    rdfs:seeAlso <http://data.gwsw.nl/1.7/totaal/MateriaalLeiding>,
+        <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/PipeMaterialTypeIMKLValue> ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Local material classification for observed cables and pipes, linked to external concepts where their meaning corresponds."@en,
+        "Lokale materiaalindeling voor waargenomen kabels en leidingen, gekoppeld aan externe begrippen wanneer de betekenis overeenkomt."@nl .
+

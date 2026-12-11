@@ -1,0 +1,8 @@
+<https://w3id.org/utt/def/KabelConstructieValue> <http://www.w3.org/2004/02/skos/core#scopeNote> "Value list for cable constructions such as GPLK and coaxial cable."@en .
+<https://w3id.org/utt/def/KabelConstructieValue> <http://www.w3.org/2000/01/rdf-schema#label> "cable construction value"@en .
+<https://w3id.org/utt/def/KabelConstructieValue> <http://www.w3.org/2000/01/rdf-schema#comment> "Waardelijst voor kabelconstructies."@nl .
+<https://w3id.org/utt/def/KabelConstructieValue> <http://www.w3.org/2000/01/rdf-schema#comment> "Value list for cable constructions."@en .
+<https://w3id.org/utt/def/KabelConstructieValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/KabelConstructieValue> <http://www.w3.org/2004/02/skos/core#definition> "Waardelijst voor kabelconstructies."@nl .
+<https://w3id.org/utt/def/KabelConstructieValue> <http://www.w3.org/2004/02/skos/core#definition> "Value list for cable constructions."@en .
+<https://w3id.org/utt/def/KabelConstructieValue> <http://www.w3.org/2000/01/rdf-schema#label> "kabelconstructie waarde"@nl .

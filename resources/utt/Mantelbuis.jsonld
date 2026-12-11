@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/Mantelbuis",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Een veldwaarnemingsrecord van een aangetroffen mantelbuis. Waarnemingen van de inhoud kunnen afzonderlijk worden gekoppeld."
+      },
+      {
+        "@language": "en",
+        "@value": "A field observation record of a protective sleeve encountered in an excavation. Observations of its contents can be linked separately."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Mantelbuiswaarneming"
+      },
+      {
+        "@language": "en",
+        "@value": "Sleeve observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://data.gwsw.nl/1.7/totaal/Mantelbuis"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "A field observation record of a protective sleeve encountered in an excavation. Observations of its contents can be linked separately."
+      },
+      {
+        "@language": "nl",
+        "@value": "Een veldwaarnemingsrecord van een aangetroffen mantelbuis. Waarnemingen van de inhoud kunnen afzonderlijk worden gekoppeld."
+      }
+    ]
+  }
+]

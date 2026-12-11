@@ -1,0 +1,49 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/Meetapparatuur",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The physical instrument used to measure."
+      },
+      {
+        "@language": "nl",
+        "@value": "Het fysieke instrument waarmee is gemeten."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Measurement Equipment"
+      },
+      {
+        "@language": "nl",
+        "@value": "Meetapparatuur"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Het fysieke instrument waarmee is gemeten."
+      },
+      {
+        "@language": "en",
+        "@value": "The physical instrument used to measure."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "The physical instrument used to take a measurement."
+      }
+    ]
+  }
+]

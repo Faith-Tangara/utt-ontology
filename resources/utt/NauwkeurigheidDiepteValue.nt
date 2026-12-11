@@ -1,0 +1,11 @@
+<https://w3id.org/utt/def/NauwkeurigheidDiepteValue> <http://www.w3.org/2004/02/skos/core#definition> "Lokale indeling van gerapporteerde verticale meetonzekerheid in meters. Deze indeling stelt geen gelijkwaardigheid met IMKL vast."@nl .
+<https://w3id.org/utt/def/NauwkeurigheidDiepteValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/NauwkeurigheidDiepteValue> <http://www.w3.org/2004/02/skos/core#scopeNote> "Assign the class from reported vertical uncertainty (one standard deviation if supplied); use unknown when unavailable."@en .
+<https://w3id.org/utt/def/NauwkeurigheidDiepteValue> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/NauwkeurigheidDiepteValue> .
+<https://w3id.org/utt/def/NauwkeurigheidDiepteValue> <http://www.w3.org/2000/01/rdf-schema#label> "Verticale nauwkeurigheidsklasse (UTT)"@nl .
+<https://w3id.org/utt/def/NauwkeurigheidDiepteValue> <http://www.w3.org/2000/01/rdf-schema#comment> "Local classification of reported vertical measurement uncertainty in metres. It does not assert IMKL equivalence."@en .
+<https://w3id.org/utt/def/NauwkeurigheidDiepteValue> <http://www.w3.org/2000/01/rdf-schema#label> "Vertical accuracy class (UTT)"@en .
+<https://w3id.org/utt/def/NauwkeurigheidDiepteValue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/def/NauwkeurigheidDiepteValue> <http://www.w3.org/2004/02/skos/core#definition> "Local classification of reported vertical measurement uncertainty in metres. It does not assert IMKL equivalence."@en .
+<https://w3id.org/utt/def/NauwkeurigheidDiepteValue> <http://www.w3.org/2000/01/rdf-schema#comment> "Lokale indeling van gerapporteerde verticale meetonzekerheid in meters. Deze indeling stelt geen gelijkwaardigheid met IMKL vast."@nl .
+<https://w3id.org/utt/def/NauwkeurigheidDiepteValue> <http://www.w3.org/2004/02/skos/core#scopeNote> "Ken de klasse toe op basis van gerapporteerde verticale onzekerheid (één standaardafwijking indien beschikbaar); gebruik onbekend wanneer deze ontbreekt."@nl .

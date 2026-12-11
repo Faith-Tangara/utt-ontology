@@ -1,0 +1,19 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:maaiveldElevatieNAP a owl:DatatypeProperty ;
+    rdfs:label "ground surface elevation NAP"@en,
+        "maaiveld elevatie NAP"@nl ;
+    rdfs:comment "Ground surface elevation at the trench relative to NAP in meters."@en,
+        "Hoogte van het maaiveld ter plaatse van de proefsleuf t.o.v. NAP in meters."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Ground surface elevation at the trench relative to NAP in meters."@en,
+        "Hoogte van het maaiveld ter plaatse van de proefsleuf t.o.v. NAP in meters."@nl ;
+    skos:scopeNote "Elevation of the ground surface at the trench, relative to NAP in meters."@en ;
+    utt:eenheid unit:M .
+

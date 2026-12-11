@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/kalibratieDatum> <http://www.w3.org/2004/02/skos/core#definition> "Date of last calibration."@en .
+<https://w3id.org/utt/def/kalibratieDatum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/kalibratieDatum> <http://www.w3.org/2000/01/rdf-schema#label> "calibration date"@en .
+<https://w3id.org/utt/def/kalibratieDatum> <http://www.w3.org/2000/01/rdf-schema#comment> "Datum van laatste kalibratie."@nl .
+<https://w3id.org/utt/def/kalibratieDatum> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/utt/def/kalibratieDatum> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Meetapparatuur> .
+<https://w3id.org/utt/def/kalibratieDatum> <http://www.w3.org/2004/02/skos/core#definition> "Datum van laatste kalibratie."@nl .
+<https://w3id.org/utt/def/kalibratieDatum> <http://www.w3.org/2000/01/rdf-schema#label> "kalibratie datum"@nl .
+<https://w3id.org/utt/def/kalibratieDatum> <http://www.w3.org/2000/01/rdf-schema#comment> "Date of last calibration."@en .

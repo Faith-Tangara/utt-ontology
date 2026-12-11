@@ -1,0 +1,8 @@
+<https://w3id.org/utt/def/Nauwkeurigheid> <http://www.w3.org/2000/01/rdf-schema#label> "Nauwkeurigheid"@nl .
+<https://w3id.org/utt/def/Nauwkeurigheid> <http://www.w3.org/2000/01/rdf-schema#label> "Accuracy"@en .
+<https://w3id.org/utt/def/Nauwkeurigheid> <http://www.w3.org/2004/02/skos/core#scopeNote> "Measurement accuracy indicator."@en .
+<https://w3id.org/utt/def/Nauwkeurigheid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/Nauwkeurigheid> <http://www.w3.org/2000/01/rdf-schema#comment> "Quantitative uncertainty of the measured position."@en .
+<https://w3id.org/utt/def/Nauwkeurigheid> <http://www.w3.org/2000/01/rdf-schema#comment> "Kwantitatieve onzekerheid van de gemeten positie."@nl .
+<https://w3id.org/utt/def/Nauwkeurigheid> <http://www.w3.org/2004/02/skos/core#definition> "Quantitative uncertainty of the measured position."@en .
+<https://w3id.org/utt/def/Nauwkeurigheid> <http://www.w3.org/2004/02/skos/core#definition> "Kwantitatieve onzekerheid van de gemeten positie."@nl .

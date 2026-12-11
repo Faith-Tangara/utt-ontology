@@ -1,0 +1,18 @@
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:Meetpunt a owl:Class ;
+    rdfs:label "survey point"@en,
+        "meetpunt"@nl ;
+    rdfs:comment "A single point measured in the field, carrying its own point number, survey date and uncertainty."@en,
+        "Een enkel in het veld ingemeten punt, met eigen puntnummer, opnamedatum en onzekerheid."@nl ;
+    rdfs:subClassOf geo:Feature,
+        prov:Entity ;
+    skos:definition "A single point measured in the field, carrying its own point number, survey date and uncertainty."@en,
+        "Een enkel in het veld ingemeten punt, met eigen puntnummer, opnamedatum en onzekerheid."@nl ;
+    skos:scopeNote "A single point measured in the field, with its own number, its own survey date and its own uncertainty figure."@en .
+

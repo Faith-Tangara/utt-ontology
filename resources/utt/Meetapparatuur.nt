@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/Meetapparatuur> <http://www.w3.org/2004/02/skos/core#definition> "Het fysieke instrument waarmee is gemeten."@nl .
+<https://w3id.org/utt/def/Meetapparatuur> <http://www.w3.org/2000/01/rdf-schema#label> "Measurement Equipment"@en .
+<https://w3id.org/utt/def/Meetapparatuur> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/Meetapparatuur> <http://www.w3.org/2000/01/rdf-schema#comment> "The physical instrument used to measure."@en .
+<https://w3id.org/utt/def/Meetapparatuur> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/utt/def/Meetapparatuur> <http://www.w3.org/2004/02/skos/core#definition> "The physical instrument used to measure."@en .
+<https://w3id.org/utt/def/Meetapparatuur> <http://www.w3.org/2004/02/skos/core#scopeNote> "The physical instrument used to take a measurement."@en .
+<https://w3id.org/utt/def/Meetapparatuur> <http://www.w3.org/2000/01/rdf-schema#label> "Meetapparatuur"@nl .
+<https://w3id.org/utt/def/Meetapparatuur> <http://www.w3.org/2000/01/rdf-schema#comment> "Het fysieke instrument waarmee is gemeten."@nl .

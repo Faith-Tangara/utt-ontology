@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/Mantelbuis">
+    <skos:definition xml:lang="en">A field observation record of a protective sleeve encountered in an excavation. Observations of its contents can be linked separately.</skos:definition>
+    <skos:definition xml:lang="nl">Een veldwaarnemingsrecord van een aangetroffen mantelbuis. Waarnemingen van de inhoud kunnen afzonderlijk worden gekoppeld.</skos:definition>
+    <rdfs:comment xml:lang="nl">Een veldwaarnemingsrecord van een aangetroffen mantelbuis. Waarnemingen van de inhoud kunnen afzonderlijk worden gekoppeld.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A field observation record of a protective sleeve encountered in an excavation. Observations of its contents can be linked separately.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:seeAlso rdf:resource="http://data.gwsw.nl/1.7/totaal/Mantelbuis"/>
+    <rdfs:label xml:lang="nl">Mantelbuiswaarneming</rdfs:label>
+    <rdfs:label xml:lang="en">Sleeve observation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/utt/def/Waarneming"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/Meetpunt> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/utt/def/Meetpunt> <http://www.w3.org/2004/02/skos/core#definition> "Een enkel in het veld ingemeten punt, met eigen puntnummer, opnamedatum en onzekerheid."@nl .
+<https://w3id.org/utt/def/Meetpunt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/Meetpunt> <http://www.w3.org/2004/02/skos/core#definition> "A single point measured in the field, carrying its own point number, survey date and uncertainty."@en .
+<https://w3id.org/utt/def/Meetpunt> <http://www.w3.org/2004/02/skos/core#scopeNote> "A single point measured in the field, with its own number, its own survey date and its own uncertainty figure."@en .
+<https://w3id.org/utt/def/Meetpunt> <http://www.w3.org/2000/01/rdf-schema#comment> "Een enkel in het veld ingemeten punt, met eigen puntnummer, opnamedatum en onzekerheid."@nl .
+<https://w3id.org/utt/def/Meetpunt> <http://www.w3.org/2000/01/rdf-schema#comment> "A single point measured in the field, carrying its own point number, survey date and uncertainty."@en .
+<https://w3id.org/utt/def/Meetpunt> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Feature> .
+<https://w3id.org/utt/def/Meetpunt> <http://www.w3.org/2000/01/rdf-schema#label> "survey point"@en .
+<https://w3id.org/utt/def/Meetpunt> <http://www.w3.org/2000/01/rdf-schema#label> "meetpunt"@nl .

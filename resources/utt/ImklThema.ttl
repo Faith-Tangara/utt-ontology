@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:ImklThema a owl:Class ;
+    rdfs:label "Utility discipline (UTT)"@en,
+        "Nutsdiscipline (UTT)"@nl ;
+    rdfs:comment "Local classification of utility disciplines, including more detailed field categories. It is not the official IMKL Thema list."@en,
+        "Lokale indeling van nutsdisciplines, met aanvullende veldcategorieën. Dit is niet de officiële IMKL-themalijst."@nl ;
+    rdfs:seeAlso <http://definities.geostandaarden.nl/imkl/id/begrip/Thema> ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Local classification of utility disciplines, including more detailed field categories. It is not the official IMKL Thema list."@en,
+        "Lokale indeling van nutsdisciplines, met aanvullende veldcategorieën. Dit is niet de officiële IMKL-themalijst."@nl .
+

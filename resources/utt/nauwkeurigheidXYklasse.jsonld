@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/nauwkeurigheidXYklasse",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Classificeert gerapporteerde horizontale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend."
+      },
+      {
+        "@language": "en",
+        "@value": "Classifies reported horizontal uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Nauwkeurigheid"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "nauwkeurigheid XY klasse"
+      },
+      {
+        "@language": "en",
+        "@value": "accuracy XY class"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/NauwkeurigheidXYvalue"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Classificeert gerapporteerde horizontale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend."
+      },
+      {
+        "@language": "en",
+        "@value": "Classifies reported horizontal uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown."
+      }
+    ]
+  }
+]

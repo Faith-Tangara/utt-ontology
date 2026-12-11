@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/NauwkeurigheidDiepteValue">
+    <skos:definition xml:lang="nl">Lokale indeling van gerapporteerde verticale meetonzekerheid in meters. Deze indeling stelt geen gelijkwaardigheid met IMKL vast.</skos:definition>
+    <skos:definition xml:lang="en">Local classification of reported vertical measurement uncertainty in metres. It does not assert IMKL equivalence.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:seeAlso rdf:resource="http://definities.geostandaarden.nl/imkl2015/id/waardelijst/NauwkeurigheidDiepteValue"/>
+    <skos:scopeNote xml:lang="en">Assign the class from reported vertical uncertainty (one standard deviation if supplied); use unknown when unavailable.</skos:scopeNote>
+    <skos:scopeNote xml:lang="nl">Ken de klasse toe op basis van gerapporteerde verticale onzekerheid (één standaardafwijking indien beschikbaar); gebruik onbekend wanneer deze ontbreekt.</skos:scopeNote>
+    <rdfs:label xml:lang="nl">Verticale nauwkeurigheidsklasse (UTT)</rdfs:label>
+    <rdfs:label xml:lang="en">Vertical accuracy class (UTT)</rdfs:label>
+    <rdfs:comment xml:lang="en">Local classification of reported vertical measurement uncertainty in metres. It does not assert IMKL equivalence.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Lokale indeling van gerapporteerde verticale meetonzekerheid in meters. Deze indeling stelt geen gelijkwaardigheid met IMKL vast.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+</rdf:RDF>

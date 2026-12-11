@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/ImklThema",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Lokale indeling van nutsdisciplines, met aanvullende veldcategorieën. Dit is niet de officiële IMKL-themalijst."
+      },
+      {
+        "@language": "en",
+        "@value": "Local classification of utility disciplines, including more detailed field categories. It is not the official IMKL Thema list."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Utility discipline (UTT)"
+      },
+      {
+        "@language": "nl",
+        "@value": "Nutsdiscipline (UTT)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://definities.geostandaarden.nl/imkl/id/begrip/Thema"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2004/02/skos/core#Concept"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Lokale indeling van nutsdisciplines, met aanvullende veldcategorieën. Dit is niet de officiële IMKL-themalijst."
+      },
+      {
+        "@language": "en",
+        "@value": "Local classification of utility disciplines, including more detailed field categories. It is not the official IMKL Thema list."
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:NauwkeurigheidDiepteValue a owl:Class ;
+    rdfs:label "Vertical accuracy class (UTT)"@en,
+        "Verticale nauwkeurigheidsklasse (UTT)"@nl ;
+    rdfs:comment "Local classification of reported vertical measurement uncertainty in metres. It does not assert IMKL equivalence."@en,
+        "Lokale indeling van gerapporteerde verticale meetonzekerheid in meters. Deze indeling stelt geen gelijkwaardigheid met IMKL vast."@nl ;
+    rdfs:seeAlso <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/NauwkeurigheidDiepteValue> ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Local classification of reported vertical measurement uncertainty in metres. It does not assert IMKL equivalence."@en,
+        "Lokale indeling van gerapporteerde verticale meetonzekerheid in meters. Deze indeling stelt geen gelijkwaardigheid met IMKL vast."@nl ;
+    skos:scopeNote "Assign the class from reported vertical uncertainty (one standard deviation if supplied); use unknown when unavailable."@en,
+        "Ken de klasse toe op basis van gerapporteerde verticale onzekerheid (één standaardafwijking indien beschikbaar); gebruik onbekend wanneer deze ontbreekt."@nl .
+

@@ -1,0 +1,14 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:Nauwkeurigheid a owl:Class ;
+    rdfs:label "Accuracy"@en,
+        "Nauwkeurigheid"@nl ;
+    rdfs:comment "Quantitative uncertainty of the measured position."@en,
+        "Kwantitatieve onzekerheid van de gemeten positie."@nl ;
+    skos:definition "Quantitative uncertainty of the measured position."@en,
+        "Kwantitatieve onzekerheid van de gemeten positie."@nl ;
+    skos:scopeNote "Measurement accuracy indicator."@en .
+

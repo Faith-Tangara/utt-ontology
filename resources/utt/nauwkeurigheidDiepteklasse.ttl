@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:nauwkeurigheidDiepteklasse a owl:ObjectProperty ;
+    rdfs:label "accuracy depth class"@en,
+        "nauwkeurigheid diepte klasse"@nl ;
+    rdfs:comment "Classifies reported vertical uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown."@en,
+        "Classificeert gerapporteerde verticale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend."@nl ;
+    rdfs:domain utt:Nauwkeurigheid ;
+    rdfs:range utt:NauwkeurigheidDiepteValue ;
+    skos:definition "Classifies reported vertical uncertainty using UTT-specific thresholds: below 0.10 m, 0.10–0.50 m inclusive, above 0.50 m, or unknown."@en,
+        "Classificeert gerapporteerde verticale onzekerheid met UTT-grenzen: onder 0,10 m, 0,10–0,50 m inclusief, boven 0,50 m, of onbekend."@nl .
+

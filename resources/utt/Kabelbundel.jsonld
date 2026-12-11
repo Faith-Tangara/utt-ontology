@@ -1,0 +1,43 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/Kabelbundel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Een veldwaarnemingsrecord van een groep kabels die samen in een ontgraving is aangetroffen."
+      },
+      {
+        "@language": "en",
+        "@value": "A field observation record of a group of cables encountered together in an excavation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Kabelbundelwaarneming"
+      },
+      {
+        "@language": "en",
+        "@value": "Cable bundle observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Een veldwaarnemingsrecord van een groep kabels die samen in een ontgraving is aangetroffen."
+      },
+      {
+        "@language": "en",
+        "@value": "A field observation record of a group of cables encountered together in an excavation."
+      }
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/maaiveldElevatieNAP",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Ground surface elevation at the trench relative to NAP in meters."
+      },
+      {
+        "@language": "nl",
+        "@value": "Hoogte van het maaiveld ter plaatse van de proefsleuf t.o.v. NAP in meters."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Proefsleuf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "maaiveld elevatie NAP"
+      },
+      {
+        "@language": "en",
+        "@value": "ground surface elevation NAP"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Ground surface elevation at the trench relative to NAP in meters."
+      },
+      {
+        "@language": "nl",
+        "@value": "Hoogte van het maaiveld ter plaatse van de proefsleuf t.o.v. NAP in meters."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Elevation of the ground surface at the trench, relative to NAP in meters."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M"
+      }
+    ]
+  }
+]

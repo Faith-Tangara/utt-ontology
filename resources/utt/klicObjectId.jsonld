@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/klicObjectId",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/isReplacedBy": [
+      {
+        "@id": "https://w3id.org/utt/def/bronObjectId"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Legacy identifier of a registered cable or pipe. Deprecated; use bronObjectId on a GeregistreerdePositie."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verouderde identificatie van een geregistreerde kabel of leiding. Gebruik bronObjectId bij een GeregistreerdePositie."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/ImklKabelOfLeiding"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "KLIC object ID"
+      },
+      {
+        "@language": "en",
+        "@value": "KLIC object ID"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#deprecated": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#boolean",
+        "@value": true
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Verouderde identificatie van een geregistreerde kabel of leiding. Gebruik bronObjectId bij een GeregistreerdePositie."
+      },
+      {
+        "@language": "en",
+        "@value": "Legacy identifier of a registered cable or pipe. Deprecated; use bronObjectId on a GeregistreerdePositie."
+      }
+    ]
+  }
+]
