@@ -1,0 +1,49 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/Aannemer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Organisatie verantwoordelijk voor de graafwerkzaamheden."
+      },
+      {
+        "@language": "en",
+        "@value": "Organisation responsible for the excavation work."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Contractor"
+      },
+      {
+        "@language": "nl",
+        "@value": "Aannemer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Agent"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Organisation responsible for the excavation work."
+      },
+      {
+        "@language": "nl",
+        "@value": "Organisatie verantwoordelijk voor de graafwerkzaamheden."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Contractor organisation responsible for the excavation work."
+      }
+    ]
+  }
+]

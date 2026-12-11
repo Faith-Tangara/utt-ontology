@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/antenneHoogte> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/antenneHoogte> <http://www.w3.org/2000/01/rdf-schema#comment> "Height of the GNSS antenna above the measured point."@en .
+<https://w3id.org/utt/def/antenneHoogte> <http://www.w3.org/2004/02/skos/core#definition> "Height of the GNSS antenna above the measured point."@en .
+<https://w3id.org/utt/def/antenneHoogte> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Meetapparatuur> .
+<https://w3id.org/utt/def/antenneHoogte> <http://www.w3.org/2000/01/rdf-schema#label> "antenna height"@en .
+<https://w3id.org/utt/def/antenneHoogte> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/utt/def/antenneHoogte> <http://www.w3.org/2000/01/rdf-schema#comment> "Hoogte van de GNSS antenne boven het ingemeten punt."@nl .
+<https://w3id.org/utt/def/antenneHoogte> <http://www.w3.org/2004/02/skos/core#definition> "Hoogte van de GNSS antenne boven het ingemeten punt."@nl .
+<https://w3id.org/utt/def/antenneHoogte> <http://www.w3.org/2000/01/rdf-schema#label> "antennehoogte"@nl .
+<https://w3id.org/utt/def/antenneHoogte> <https://w3id.org/utt/def/eenheid> <http://qudt.org/vocab/unit/M> .

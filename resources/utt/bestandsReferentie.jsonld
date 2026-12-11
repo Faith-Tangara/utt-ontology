@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/bestandsReferentie",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "URI verwijzing naar het externe bestand."
+      },
+      {
+        "@language": "en",
+        "@value": "URI reference to the external file."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/OndersteunendeData"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "file reference"
+      },
+      {
+        "@language": "nl",
+        "@value": "bestands referentie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#anyURI"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "URI verwijzing naar het externe bestand."
+      },
+      {
+        "@language": "en",
+        "@value": "URI reference to the external file."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "URI reference to the external supporting data file."
+      }
+    ]
+  }
+]

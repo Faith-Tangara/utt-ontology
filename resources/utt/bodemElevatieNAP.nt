@@ -1,0 +1,11 @@
+<https://w3id.org/utt/def/bodemElevatieNAP> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Proefsleuf> .
+<https://w3id.org/utt/def/bodemElevatieNAP> <http://www.w3.org/2000/01/rdf-schema#label> "trench floor elevation NAP"@en .
+<https://w3id.org/utt/def/bodemElevatieNAP> <https://w3id.org/utt/def/eenheid> <http://qudt.org/vocab/unit/M> .
+<https://w3id.org/utt/def/bodemElevatieNAP> <http://www.w3.org/2004/02/skos/core#definition> "Hoogte van de bodem van de proefsleuf ten opzichte van NAP."@nl .
+<https://w3id.org/utt/def/bodemElevatieNAP> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/bodemElevatieNAP> <http://www.w3.org/2004/02/skos/core#scopeNote> "Elevation of the excavation floor relative to NAP."@en .
+<https://w3id.org/utt/def/bodemElevatieNAP> <http://www.w3.org/2000/01/rdf-schema#label> "bodemhoogte NAP"@nl .
+<https://w3id.org/utt/def/bodemElevatieNAP> <http://www.w3.org/2000/01/rdf-schema#comment> "Hoogte van de bodem van de proefsleuf ten opzichte van NAP."@nl .
+<https://w3id.org/utt/def/bodemElevatieNAP> <http://www.w3.org/2004/02/skos/core#definition> "Elevation of the trench floor relative to NAP."@en .
+<https://w3id.org/utt/def/bodemElevatieNAP> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/utt/def/bodemElevatieNAP> <http://www.w3.org/2000/01/rdf-schema#comment> "Elevation of the trench floor relative to NAP."@en .

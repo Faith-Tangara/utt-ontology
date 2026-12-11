@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/bestaatUitMeetpunt">
+    <rdfs:label xml:lang="nl">bestaat uit meetpunt</rdfs:label>
+    <rdfs:label xml:lang="en">consists of survey point</rdfs:label>
+    <skos:definition xml:lang="nl">Koppelt een waargenomen positie aan de afzonderlijke meetpunten waaruit de geometrie is opgebouwd.</skos:definition>
+    <skos:definition xml:lang="en">Links an observed position to the individual survey points from which its geometry was constructed.</skos:definition>
+    <rdfs:comment xml:lang="nl">Koppelt een waargenomen positie aan de afzonderlijke meetpunten waaruit de geometrie is opgebouwd.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Links an observed position to the individual survey points from which its geometry was constructed.</rdfs:comment>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/Meetpunt"/>
+    <rdfs:domain rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <skos:scopeNote xml:lang="en">Links an observed position to the individual survey points from which its geometry was constructed, so that a per point date and uncertainty stay traceable after the points have been joined into a line.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b3">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/utt/def/Proefsleuf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b1">
+    <owl:unionOf rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b2"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b2">
+    <rdf:first rdf:resource="https://w3id.org/utt/def/WaargenomenPositie"/>
+    <rdf:rest rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b3"/>
+  </rdf:Description>
+</rdf:RDF>

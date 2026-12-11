@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/bevatWaarneming">
+    <rdfs:comment xml:lang="nl">Waarneming van een kabel of leiding die binnen deze mantelbuis is waargenomen.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Observation of a cable or pipe observed inside this sleeve.</rdfs:comment>
+    <rdfs:label xml:lang="nl">bevat waarneming</rdfs:label>
+    <rdfs:label xml:lang="en">contains observation</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/Waarneming"/>
+    <skos:scopeNote xml:lang="en">Used to represent nested utilities, where a sleeve (mantelbuis) physically contains other cables or pipes observed inside it.</skos:scopeNote>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <skos:definition xml:lang="en">Observation of a cable or pipe observed inside this sleeve.</skos:definition>
+    <skos:definition xml:lang="nl">Waarneming van een kabel of leiding die binnen deze mantelbuis is waargenomen.</skos:definition>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Mantelbuis"/>
+  </rdf:Description>
+</rdf:RDF>

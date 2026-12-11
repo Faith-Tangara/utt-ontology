@@ -1,0 +1,16 @@
+<https://w3id.org/utt/def/bestaatUitMeetpunt> <http://www.w3.org/2000/01/rdf-schema#label> "bestaat uit meetpunt"@nl .
+_:n020bc03d5fe74c14975f4ea37042b6d5b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:n020bc03d5fe74c14975f4ea37042b6d5b1 <http://www.w3.org/2002/07/owl#unionOf> _:n020bc03d5fe74c14975f4ea37042b6d5b2 .
+_:n020bc03d5fe74c14975f4ea37042b6d5b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/WaargenomenPositie> .
+_:n020bc03d5fe74c14975f4ea37042b6d5b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/bestaatUitMeetpunt> <http://www.w3.org/2004/02/skos/core#definition> "Koppelt een waargenomen positie aan de afzonderlijke meetpunten waaruit de geometrie is opgebouwd."@nl .
+<https://w3id.org/utt/def/bestaatUitMeetpunt> <http://www.w3.org/2000/01/rdf-schema#comment> "Koppelt een waargenomen positie aan de afzonderlijke meetpunten waaruit de geometrie is opgebouwd."@nl .
+<https://w3id.org/utt/def/bestaatUitMeetpunt> <http://www.w3.org/2004/02/skos/core#definition> "Links an observed position to the individual survey points from which its geometry was constructed."@en .
+<https://w3id.org/utt/def/bestaatUitMeetpunt> <http://www.w3.org/2000/01/rdf-schema#comment> "Links an observed position to the individual survey points from which its geometry was constructed."@en .
+<https://w3id.org/utt/def/bestaatUitMeetpunt> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/Meetpunt> .
+<https://w3id.org/utt/def/bestaatUitMeetpunt> <http://www.w3.org/2000/01/rdf-schema#domain> _:n020bc03d5fe74c14975f4ea37042b6d5b1 .
+_:n020bc03d5fe74c14975f4ea37042b6d5b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/utt/def/Proefsleuf> .
+<https://w3id.org/utt/def/bestaatUitMeetpunt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/bestaatUitMeetpunt> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links an observed position to the individual survey points from which its geometry was constructed, so that a per point date and uncertainty stay traceable after the points have been joined into a line."@en .
+<https://w3id.org/utt/def/bestaatUitMeetpunt> <http://www.w3.org/2000/01/rdf-schema#label> "consists of survey point"@en .
+_:n020bc03d5fe74c14975f4ea37042b6d5b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n020bc03d5fe74c14975f4ea37042b6d5b3 .

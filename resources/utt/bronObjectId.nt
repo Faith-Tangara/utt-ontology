@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/bronObjectId> <http://www.w3.org/2000/01/rdf-schema#label> "bron object ID"@nl .
+<https://w3id.org/utt/def/bronObjectId> <http://www.w3.org/2004/02/skos/core#definition> "Identificatie van het object in de bronregistratie."@nl .
+<https://w3id.org/utt/def/bronObjectId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/bronObjectId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/GeregistreerdePositie> .
+<https://w3id.org/utt/def/bronObjectId> <http://www.w3.org/2004/02/skos/core#definition> "Identifier of the object in the source registry."@en .
+<https://w3id.org/utt/def/bronObjectId> <http://www.w3.org/2000/01/rdf-schema#comment> "Identificatie van het object in de bronregistratie."@nl .
+<https://w3id.org/utt/def/bronObjectId> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifier of the object in the source registry."@en .
+<https://w3id.org/utt/def/bronObjectId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/utt/def/bronObjectId> <http://www.w3.org/2000/01/rdf-schema#label> "source object ID"@en .

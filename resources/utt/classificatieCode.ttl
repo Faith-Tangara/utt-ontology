@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:classificatieCode a owl:DatatypeProperty ;
+    rdfs:label "classification code"@en,
+        "classificatiecode"@nl ;
+    rdfs:comment "The integer value stored in the PLY class property."@en,
+        "De integerwaarde opgeslagen in de PLY class eigenschap."@nl ;
+    rdfs:domain utt:PuntClassificatie ;
+    rdfs:range xsd:integer ;
+    skos:definition "The integer value stored in the PLY class property."@en,
+        "De integerwaarde opgeslagen in de PLY class eigenschap."@nl ;
+    skos:scopeNote "The integer value stored in the PLY class property for this category."@en .
+

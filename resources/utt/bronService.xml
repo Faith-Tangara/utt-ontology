@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/bronService">
+    <skos:definition xml:lang="en">URI of the service from which the registered position was retrieved.</skos:definition>
+    <skos:definition xml:lang="nl">URI van de service waaruit de geregistreerde positie is opgehaald.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="nl">URI van de service waaruit de geregistreerde positie is opgehaald.</rdfs:comment>
+    <rdfs:comment xml:lang="en">URI of the service from which the registered position was retrieved.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/GeregistreerdePositie"/>
+    <rdfs:label xml:lang="en">source service</rdfs:label>
+    <rdfs:label xml:lang="nl">bron service</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <skos:scopeNote xml:lang="en">URI of the specific service endpoint the registered position was retrieved from.</skos:scopeNote>
+  </rdf:Description>
+</rdf:RDF>

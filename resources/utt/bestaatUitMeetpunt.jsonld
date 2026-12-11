@@ -1,0 +1,72 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/bestaatUitMeetpunt",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Koppelt een waargenomen positie aan de afzonderlijke meetpunten waaruit de geometrie is opgebouwd."
+      },
+      {
+        "@language": "en",
+        "@value": "Links an observed position to the individual survey points from which its geometry was constructed."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b1"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "bestaat uit meetpunt"
+      },
+      {
+        "@language": "en",
+        "@value": "consists of survey point"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/Meetpunt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Koppelt een waargenomen positie aan de afzonderlijke meetpunten waaruit de geometrie is opgebouwd."
+      },
+      {
+        "@language": "en",
+        "@value": "Links an observed position to the individual survey points from which its geometry was constructed."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links an observed position to the individual survey points from which its geometry was constructed, so that a per point date and uncertainty stay traceable after the points have been joined into a line."
+      }
+    ]
+  },
+  {
+    "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b1",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/utt/def/WaargenomenPositie"
+          },
+          {
+            "@id": "https://w3id.org/utt/def/Proefsleuf"
+          }
+        ]
+      }
+    ]
+  }
+]

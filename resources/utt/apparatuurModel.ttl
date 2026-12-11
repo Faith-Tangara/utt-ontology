@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:apparatuurModel a owl:DatatypeProperty ;
+    rdfs:label "equipment model"@en,
+        "apparatuur model"@nl ;
+    rdfs:comment "Manufacturer and model of the instrument."@en,
+        "Fabrikant en model van het instrument."@nl ;
+    rdfs:domain utt:Meetapparatuur ;
+    rdfs:range xsd:string ;
+    skos:definition "Manufacturer and model of the instrument."@en,
+        "Fabrikant en model van het instrument."@nl .
+

@@ -1,0 +1,18 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:actorNaam a owl:DatatypeProperty ;
+    rdfs:label "actor name"@en,
+        "actor naam"@nl ;
+    rdfs:comment "Name of the person or organisation."@en,
+        "Naam van de persoon of organisatie."@nl ;
+    rdfs:domain prov:Agent ;
+    rdfs:range xsd:string ;
+    skos:definition "Name of the person or organisation."@en,
+        "Naam van de persoon of organisatie."@nl ;
+    skos:scopeNote "Name of the person or organisation acting in the verification process."@en .
+

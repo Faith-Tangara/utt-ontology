@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/bronPeildatum> <http://www.w3.org/2000/01/rdf-schema#label> "bron peildatum"@nl .
+<https://w3id.org/utt/def/bronPeildatum> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/utt/def/bronPeildatum> <http://www.w3.org/2004/02/skos/core#definition> "Date and time at which the registered position was retrieved from its source."@en .
+<https://w3id.org/utt/def/bronPeildatum> <http://www.w3.org/2000/01/rdf-schema#comment> "Datum en tijd waarop de geregistreerde positie uit de bron is opgehaald."@nl .
+<https://w3id.org/utt/def/bronPeildatum> <http://www.w3.org/2000/01/rdf-schema#comment> "Date and time at which the registered position was retrieved from its source."@en .
+<https://w3id.org/utt/def/bronPeildatum> <http://www.w3.org/2004/02/skos/core#definition> "Datum en tijd waarop de geregistreerde positie uit de bron is opgehaald."@nl .
+<https://w3id.org/utt/def/bronPeildatum> <http://www.w3.org/2000/01/rdf-schema#label> "source reference date"@en .
+<https://w3id.org/utt/def/bronPeildatum> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/GeregistreerdePositie> .
+<https://w3id.org/utt/def/bronPeildatum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .

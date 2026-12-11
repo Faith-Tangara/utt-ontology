@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/bodemGeometrie">
+    <skos:scopeNote xml:lang="en">The excavation floor outline, as distinct from the ground level outline carried by utt:sleufGeometrie. Added in v0.4 because contractor drawings deliver both outlines and a single geometry property cannot say which is which. The pair gives the excavated volume rather than only a footprint, and the floor level records how far the excavation actually reached, which is the exclusion evidence for utilities that could have been present but were not found.</skos:scopeNote>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Proefsleuf"/>
+    <rdfs:range rdf:resource="http://www.opengis.net/ont/geosparql#Geometry"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <skos:definition xml:lang="en">Outline of the floor of the test trench.</skos:definition>
+    <skos:definition xml:lang="nl">Omtrek van de bodem van de proefsleuf.</skos:definition>
+    <rdfs:comment xml:lang="en">Outline of the floor of the test trench.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Omtrek van de bodem van de proefsleuf.</rdfs:comment>
+    <rdfs:label xml:lang="en">trench floor geometry</rdfs:label>
+    <rdfs:label xml:lang="nl">bodemgeometrie</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

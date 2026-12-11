@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:bevatWaarneming a owl:ObjectProperty ;
+    rdfs:label "contains observation"@en,
+        "bevat waarneming"@nl ;
+    rdfs:comment "Observation of a cable or pipe observed inside this sleeve."@en,
+        "Waarneming van een kabel of leiding die binnen deze mantelbuis is waargenomen."@nl ;
+    rdfs:domain utt:Mantelbuis ;
+    rdfs:range utt:Waarneming ;
+    skos:definition "Observation of a cable or pipe observed inside this sleeve."@en,
+        "Waarneming van een kabel of leiding die binnen deze mantelbuis is waargenomen."@nl ;
+    skos:scopeNote "Used to represent nested utilities, where a sleeve (mantelbuis) physically contains other cables or pipes observed inside it."@en .
+

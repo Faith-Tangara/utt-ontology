@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:bodemType a owl:DatatypeProperty ;
+    rdfs:label "soil type"@en,
+        "bodem type"@nl ;
+    rdfs:comment "Observed soil type (e.g. sand, clay, peat, mixed)."@en,
+        "Waargenomen bodemtype (bijv. zand, klei, veen, gemengd)."@nl ;
+    rdfs:domain utt:GrondCondities ;
+    rdfs:range xsd:string ;
+    skos:definition "Observed soil type (e.g. sand, clay, peat, mixed)."@en,
+        "Waargenomen bodemtype (bijv. zand, klei, veen, gemengd)."@nl ;
+    skos:scopeNote "Observed soil type at the trench location."@en .
+

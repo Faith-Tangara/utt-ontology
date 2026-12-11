@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/bevatWaarneming",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Waarneming van een kabel of leiding die binnen deze mantelbuis is waargenomen."
+      },
+      {
+        "@language": "en",
+        "@value": "Observation of a cable or pipe observed inside this sleeve."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Mantelbuis"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "bevat waarneming"
+      },
+      {
+        "@language": "en",
+        "@value": "contains observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Observation of a cable or pipe observed inside this sleeve."
+      },
+      {
+        "@language": "nl",
+        "@value": "Waarneming van een kabel of leiding die binnen deze mantelbuis is waargenomen."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Used to represent nested utilities, where a sleeve (mantelbuis) physically contains other cables or pipes observed inside it."
+      }
+    ]
+  }
+]

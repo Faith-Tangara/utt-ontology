@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/bronService",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "URI van de service waaruit de geregistreerde positie is opgehaald."
+      },
+      {
+        "@language": "en",
+        "@value": "URI of the service from which the registered position was retrieved."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/GeregistreerdePositie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "source service"
+      },
+      {
+        "@language": "nl",
+        "@value": "bron service"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#anyURI"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "URI of the service from which the registered position was retrieved."
+      },
+      {
+        "@language": "nl",
+        "@value": "URI van de service waaruit de geregistreerde positie is opgehaald."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "URI of the specific service endpoint the registered position was retrieved from."
+      }
+    ]
+  }
+]

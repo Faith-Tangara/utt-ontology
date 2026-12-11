@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/bevatWaarneming> <http://www.w3.org/2000/01/rdf-schema#comment> "Waarneming van een kabel of leiding die binnen deze mantelbuis is waargenomen."@nl .
+<https://w3id.org/utt/def/bevatWaarneming> <http://www.w3.org/2000/01/rdf-schema#label> "bevat waarneming"@nl .
+<https://w3id.org/utt/def/bevatWaarneming> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/bevatWaarneming> <http://www.w3.org/2000/01/rdf-schema#label> "contains observation"@en .
+<https://w3id.org/utt/def/bevatWaarneming> <http://www.w3.org/2004/02/skos/core#scopeNote> "Used to represent nested utilities, where a sleeve (mantelbuis) physically contains other cables or pipes observed inside it."@en .
+<https://w3id.org/utt/def/bevatWaarneming> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/bevatWaarneming> <http://www.w3.org/2004/02/skos/core#definition> "Observation of a cable or pipe observed inside this sleeve."@en .
+<https://w3id.org/utt/def/bevatWaarneming> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Mantelbuis> .
+<https://w3id.org/utt/def/bevatWaarneming> <http://www.w3.org/2000/01/rdf-schema#comment> "Observation of a cable or pipe observed inside this sleeve."@en .
+<https://w3id.org/utt/def/bevatWaarneming> <http://www.w3.org/2004/02/skos/core#definition> "Waarneming van een kabel of leiding die binnen deze mantelbuis is waargenomen."@nl .

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/bronPeildatum">
+    <rdfs:label xml:lang="nl">bron peildatum</rdfs:label>
+    <rdfs:label xml:lang="en">source reference date</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <skos:definition xml:lang="en">Date and time at which the registered position was retrieved from its source.</skos:definition>
+    <skos:definition xml:lang="nl">Datum en tijd waarop de geregistreerde positie uit de bron is opgehaald.</skos:definition>
+    <rdfs:comment xml:lang="nl">Datum en tijd waarop de geregistreerde positie uit de bron is opgehaald.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Date and time at which the registered position was retrieved from its source.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/GeregistreerdePositie"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

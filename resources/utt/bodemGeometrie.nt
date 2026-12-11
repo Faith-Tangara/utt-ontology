@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/bodemGeometrie> <http://www.w3.org/2004/02/skos/core#scopeNote> "The excavation floor outline, as distinct from the ground level outline carried by utt:sleufGeometrie. Added in v0.4 because contractor drawings deliver both outlines and a single geometry property cannot say which is which. The pair gives the excavated volume rather than only a footprint, and the floor level records how far the excavation actually reached, which is the exclusion evidence for utilities that could have been present but were not found."@en .
+<https://w3id.org/utt/def/bodemGeometrie> <http://www.w3.org/2004/02/skos/core#definition> "Outline of the floor of the test trench."@en .
+<https://w3id.org/utt/def/bodemGeometrie> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Proefsleuf> .
+<https://w3id.org/utt/def/bodemGeometrie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/bodemGeometrie> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.opengis.net/ont/geosparql#Geometry> .
+<https://w3id.org/utt/def/bodemGeometrie> <http://www.w3.org/2004/02/skos/core#definition> "Omtrek van de bodem van de proefsleuf."@nl .
+<https://w3id.org/utt/def/bodemGeometrie> <http://www.w3.org/2000/01/rdf-schema#comment> "Outline of the floor of the test trench."@en .
+<https://w3id.org/utt/def/bodemGeometrie> <http://www.w3.org/2000/01/rdf-schema#label> "trench floor geometry"@en .
+<https://w3id.org/utt/def/bodemGeometrie> <http://www.w3.org/2000/01/rdf-schema#comment> "Omtrek van de bodem van de proefsleuf."@nl .
+<https://w3id.org/utt/def/bodemGeometrie> <http://www.w3.org/2000/01/rdf-schema#label> "bodemgeometrie"@nl .

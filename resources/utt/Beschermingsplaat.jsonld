@@ -1,0 +1,43 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/Beschermingsplaat",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen beschermingsplaat."
+      },
+      {
+        "@language": "en",
+        "@value": "A field observation record of a protective slab or plate encountered during excavation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Beschermingsplaatwaarneming"
+      },
+      {
+        "@language": "en",
+        "@value": "Protective slab observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "A field observation record of a protective slab or plate encountered during excavation."
+      },
+      {
+        "@language": "nl",
+        "@value": "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen beschermingsplaat."
+      }
+    ]
+  }
+]

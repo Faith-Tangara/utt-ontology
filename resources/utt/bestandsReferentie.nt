@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/bestandsReferentie> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/OndersteunendeData> .
+<https://w3id.org/utt/def/bestandsReferentie> <http://www.w3.org/2000/01/rdf-schema#label> "file reference"@en .
+<https://w3id.org/utt/def/bestandsReferentie> <http://www.w3.org/2000/01/rdf-schema#comment> "URI verwijzing naar het externe bestand."@nl .
+<https://w3id.org/utt/def/bestandsReferentie> <http://www.w3.org/2004/02/skos/core#scopeNote> "URI reference to the external supporting data file."@en .
+<https://w3id.org/utt/def/bestandsReferentie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/bestandsReferentie> <http://www.w3.org/2004/02/skos/core#definition> "URI verwijzing naar het externe bestand."@nl .
+<https://w3id.org/utt/def/bestandsReferentie> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://w3id.org/utt/def/bestandsReferentie> <http://www.w3.org/2000/01/rdf-schema#comment> "URI reference to the external file."@en .
+<https://w3id.org/utt/def/bestandsReferentie> <http://www.w3.org/2004/02/skos/core#definition> "URI reference to the external file."@en .
+<https://w3id.org/utt/def/bestandsReferentie> <http://www.w3.org/2000/01/rdf-schema#label> "bestands referentie"@nl .

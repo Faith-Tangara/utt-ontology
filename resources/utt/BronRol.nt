@@ -1,0 +1,8 @@
+<https://w3id.org/utt/def/BronRol> <http://www.w3.org/2000/01/rdf-schema#label> "Supporting-data role"@en .
+<https://w3id.org/utt/def/BronRol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/BronRol> <http://www.w3.org/2000/01/rdf-schema#comment> "Classification of the origin or processing status of a supporting resource."@en .
+<https://w3id.org/utt/def/BronRol> <http://www.w3.org/2000/01/rdf-schema#label> "Rol van ondersteunende data"@nl .
+<https://w3id.org/utt/def/BronRol> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/def/BronRol> <http://www.w3.org/2004/02/skos/core#definition> "Classification of the origin or processing status of a supporting resource."@en .
+<https://w3id.org/utt/def/BronRol> <http://www.w3.org/2004/02/skos/core#definition> "Indeling van de herkomst of bewerkingsstatus van een ondersteunende gegevensbron."@nl .
+<https://w3id.org/utt/def/BronRol> <http://www.w3.org/2000/01/rdf-schema#comment> "Indeling van de herkomst of bewerkingsstatus van een ondersteunende gegevensbron."@nl .

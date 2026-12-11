@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/bodemElevatieNAP",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Hoogte van de bodem van de proefsleuf ten opzichte van NAP."
+      },
+      {
+        "@language": "en",
+        "@value": "Elevation of the trench floor relative to NAP."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Proefsleuf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "trench floor elevation NAP"
+      },
+      {
+        "@language": "nl",
+        "@value": "bodemhoogte NAP"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Hoogte van de bodem van de proefsleuf ten opzichte van NAP."
+      },
+      {
+        "@language": "en",
+        "@value": "Elevation of the trench floor relative to NAP."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Elevation of the excavation floor relative to NAP."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M"
+      }
+    ]
+  }
+]

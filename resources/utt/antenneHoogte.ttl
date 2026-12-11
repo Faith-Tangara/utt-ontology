@@ -1,0 +1,18 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:antenneHoogte a owl:DatatypeProperty ;
+    rdfs:label "antenna height"@en,
+        "antennehoogte"@nl ;
+    rdfs:comment "Height of the GNSS antenna above the measured point."@en,
+        "Hoogte van de GNSS antenne boven het ingemeten punt."@nl ;
+    rdfs:domain utt:Meetapparatuur ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Height of the GNSS antenna above the measured point."@en,
+        "Hoogte van de GNSS antenne boven het ingemeten punt."@nl ;
+    utt:eenheid unit:M .
+

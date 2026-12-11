@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/classificatieCode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The integer value stored in the PLY class property."
+      },
+      {
+        "@language": "nl",
+        "@value": "De integerwaarde opgeslagen in de PLY class eigenschap."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/PuntClassificatie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "classification code"
+      },
+      {
+        "@language": "nl",
+        "@value": "classificatiecode"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The integer value stored in the PLY class property."
+      },
+      {
+        "@language": "nl",
+        "@value": "De integerwaarde opgeslagen in de PLY class eigenschap."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "The integer value stored in the PLY class property for this category."
+      }
+    ]
+  }
+]

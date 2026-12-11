@@ -1,0 +1,18 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:bestaatUitMeetpunt a owl:ObjectProperty ;
+    rdfs:label "consists of survey point"@en,
+        "bestaat uit meetpunt"@nl ;
+    rdfs:comment "Links an observed position to the individual survey points from which its geometry was constructed."@en,
+        "Koppelt een waargenomen positie aan de afzonderlijke meetpunten waaruit de geometrie is opgebouwd."@nl ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( utt:WaargenomenPositie utt:Proefsleuf ) ] ;
+    rdfs:range utt:Meetpunt ;
+    skos:definition "Links an observed position to the individual survey points from which its geometry was constructed."@en,
+        "Koppelt een waargenomen positie aan de afzonderlijke meetpunten waaruit de geometrie is opgebouwd."@nl ;
+    skos:scopeNote "Links an observed position to the individual survey points from which its geometry was constructed, so that a per point date and uncertainty stay traceable after the points have been joined into a line."@en .
+

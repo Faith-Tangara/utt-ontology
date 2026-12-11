@@ -1,0 +1,53 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/antenneHoogte",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Hoogte van de GNSS antenne boven het ingemeten punt."
+      },
+      {
+        "@language": "en",
+        "@value": "Height of the GNSS antenna above the measured point."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Meetapparatuur"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "antenna height"
+      },
+      {
+        "@language": "nl",
+        "@value": "antennehoogte"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Height of the GNSS antenna above the measured point."
+      },
+      {
+        "@language": "nl",
+        "@value": "Hoogte van de GNSS antenne boven het ingemeten punt."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M"
+      }
+    ]
+  }
+]

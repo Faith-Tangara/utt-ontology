@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/Beschermingsplaat">
+    <rdfs:label xml:lang="nl">Beschermingsplaatwaarneming</rdfs:label>
+    <rdfs:label xml:lang="en">Protective slab observation</rdfs:label>
+    <skos:definition xml:lang="en">A field observation record of a protective slab or plate encountered during excavation.</skos:definition>
+    <skos:definition xml:lang="nl">Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen beschermingsplaat.</skos:definition>
+    <rdfs:comment xml:lang="nl">Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen beschermingsplaat.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A field observation record of a protective slab or plate encountered during excavation.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/utt/def/Waarneming"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

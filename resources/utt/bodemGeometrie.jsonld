@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/bodemGeometrie",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Outline of the floor of the test trench."
+      },
+      {
+        "@language": "nl",
+        "@value": "Omtrek van de bodem van de proefsleuf."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Proefsleuf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "trench floor geometry"
+      },
+      {
+        "@language": "nl",
+        "@value": "bodemgeometrie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.opengis.net/ont/geosparql#Geometry"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Outline of the floor of the test trench."
+      },
+      {
+        "@language": "nl",
+        "@value": "Omtrek van de bodem van de proefsleuf."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "The excavation floor outline, as distinct from the ground level outline carried by utt:sleufGeometrie. Added in v0.4 because contractor drawings deliver both outlines and a single geometry property cannot say which is which. The pair gives the excavated volume rather than only a footprint, and the floor level records how far the excavation actually reached, which is the exclusion evidence for utilities that could have been present but were not found."
+      }
+    ]
+  }
+]

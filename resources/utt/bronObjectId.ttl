@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:bronObjectId a owl:DatatypeProperty ;
+    rdfs:label "source object ID"@en,
+        "bron object ID"@nl ;
+    rdfs:comment "Identifier of the object in the source registry."@en,
+        "Identificatie van het object in de bronregistratie."@nl ;
+    rdfs:domain utt:GeregistreerdePositie ;
+    rdfs:range xsd:string ;
+    skos:definition "Identifier of the object in the source registry."@en,
+        "Identificatie van het object in de bronregistratie."@nl .
+

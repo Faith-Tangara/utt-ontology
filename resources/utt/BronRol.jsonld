@@ -1,0 +1,43 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/BronRol",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Classification of the origin or processing status of a supporting resource."
+      },
+      {
+        "@language": "nl",
+        "@value": "Indeling van de herkomst of bewerkingsstatus van een ondersteunende gegevensbron."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Rol van ondersteunende data"
+      },
+      {
+        "@language": "en",
+        "@value": "Supporting-data role"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2004/02/skos/core#Concept"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Classification of the origin or processing status of a supporting resource."
+      },
+      {
+        "@language": "nl",
+        "@value": "Indeling van de herkomst of bewerkingsstatus van een ondersteunende gegevensbron."
+      }
+    ]
+  }
+]

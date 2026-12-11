@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/classificatieCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/classificatieCode> <http://www.w3.org/2000/01/rdf-schema#label> "classification code"@en .
+<https://w3id.org/utt/def/classificatieCode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/PuntClassificatie> .
+<https://w3id.org/utt/def/classificatieCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://w3id.org/utt/def/classificatieCode> <http://www.w3.org/2004/02/skos/core#scopeNote> "The integer value stored in the PLY class property for this category."@en .
+<https://w3id.org/utt/def/classificatieCode> <http://www.w3.org/2000/01/rdf-schema#comment> "The integer value stored in the PLY class property."@en .
+<https://w3id.org/utt/def/classificatieCode> <http://www.w3.org/2000/01/rdf-schema#comment> "De integerwaarde opgeslagen in de PLY class eigenschap."@nl .
+<https://w3id.org/utt/def/classificatieCode> <http://www.w3.org/2000/01/rdf-schema#label> "classificatiecode"@nl .
+<https://w3id.org/utt/def/classificatieCode> <http://www.w3.org/2004/02/skos/core#definition> "The integer value stored in the PLY class property."@en .
+<https://w3id.org/utt/def/classificatieCode> <http://www.w3.org/2004/02/skos/core#definition> "De integerwaarde opgeslagen in de PLY class eigenschap."@nl .

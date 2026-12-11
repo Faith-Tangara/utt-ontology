@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/bronPeildatum",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Datum en tijd waarop de geregistreerde positie uit de bron is opgehaald."
+      },
+      {
+        "@language": "en",
+        "@value": "Date and time at which the registered position was retrieved from its source."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/GeregistreerdePositie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "bron peildatum"
+      },
+      {
+        "@language": "en",
+        "@value": "source reference date"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Date and time at which the registered position was retrieved from its source."
+      },
+      {
+        "@language": "nl",
+        "@value": "Datum en tijd waarop de geregistreerde positie uit de bron is opgehaald."
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:BronRol a owl:Class ;
+    rdfs:label "Supporting-data role"@en,
+        "Rol van ondersteunende data"@nl ;
+    rdfs:comment "Classification of the origin or processing status of a supporting resource."@en,
+        "Indeling van de herkomst of bewerkingsstatus van een ondersteunende gegevensbron."@nl ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Classification of the origin or processing status of a supporting resource."@en,
+        "Indeling van de herkomst of bewerkingsstatus van een ondersteunende gegevensbron."@nl .
+

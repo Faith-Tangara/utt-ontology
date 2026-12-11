@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:utt="https://w3id.org/utt/def/"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/antenneHoogte">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <skos:definition xml:lang="en">Height of the GNSS antenna above the measured point.</skos:definition>
+    <skos:definition xml:lang="nl">Hoogte van de GNSS antenne boven het ingemeten punt.</skos:definition>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Meetapparatuur"/>
+    <rdfs:label xml:lang="en">antenna height</rdfs:label>
+    <rdfs:label xml:lang="nl">antennehoogte</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <utt:eenheid rdf:resource="http://qudt.org/vocab/unit/M"/>
+    <rdfs:comment xml:lang="nl">Hoogte van de GNSS antenne boven het ingemeten punt.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Height of the GNSS antenna above the measured point.</rdfs:comment>
+  </rdf:Description>
+</rdf:RDF>
