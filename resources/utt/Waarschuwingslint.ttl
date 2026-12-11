@@ -1,0 +1,14 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:Waarschuwingslint a owl:Class ;
+    rdfs:label "Warning band observation"@en,
+        "Waarschuwingslintwaarneming"@nl ;
+    rdfs:comment "A field observation record of warning tape or band encountered during excavation."@en,
+        "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen waarschuwingslint."@nl ;
+    rdfs:subClassOf utt:Waarneming ;
+    skos:definition "A field observation record of warning tape or band encountered during excavation."@en,
+        "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen waarschuwingslint."@nl .
+

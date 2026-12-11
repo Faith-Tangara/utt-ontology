@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/waargenomenObjectType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Connects an observation to the physical object category, independently of its utility discipline."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verbindt een waarneming met de fysieke objectcategorie, onafhankelijk van de nutsdiscipline."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "observed object type"
+      },
+      {
+        "@language": "nl",
+        "@value": "waargenomen objecttype"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/WaargenomenObjectType"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Verbindt een waarneming met de fysieke objectcategorie, onafhankelijk van de nutsdiscipline."
+      },
+      {
+        "@language": "en",
+        "@value": "Connects an observation to the physical object category, independently of its utility discipline."
+      }
+    ]
+  }
+]

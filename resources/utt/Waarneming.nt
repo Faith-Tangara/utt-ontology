@@ -1,0 +1,8 @@
+<https://w3id.org/utt/def/Waarneming> <http://www.w3.org/2000/01/rdf-schema#label> "Observation"@en .
+<https://w3id.org/utt/def/Waarneming> <http://www.w3.org/2004/02/skos/core#definition> "Een registratie van een fysiek waargenomen kabel, leiding, mantelbuis, bundel, beschermingsvoorziening of andere bevinding tijdens de ontgraving. Een ontbrekende registratiekoppeling bewijst niet dat een kabel of leiding ongeregistreerd is."@nl .
+<https://w3id.org/utt/def/Waarneming> <http://www.w3.org/2004/02/skos/core#definition> "A record of a physically observed utility, sleeve, bundle, protective element or other finding during excavation. A missing registry link does not prove that a utility is unregistered."@en .
+<https://w3id.org/utt/def/Waarneming> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/Waarneming> <http://www.w3.org/2000/01/rdf-schema#label> "Waarneming"@nl .
+<https://w3id.org/utt/def/Waarneming> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/utt/def/Waarneming> <http://www.w3.org/2000/01/rdf-schema#comment> "Een registratie van een fysiek waargenomen kabel, leiding, mantelbuis, bundel, beschermingsvoorziening of andere bevinding tijdens de ontgraving. Een ontbrekende registratiekoppeling bewijst niet dat een kabel of leiding ongeregistreerd is."@nl .
+<https://w3id.org/utt/def/Waarneming> <http://www.w3.org/2000/01/rdf-schema#comment> "A record of a physically observed utility, sleeve, bundle, protective element or other finding during excavation. A missing registry link does not prove that a utility is unregistered."@en .

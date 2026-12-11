@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:WaargenomenPositie a owl:Class ;
+    rdfs:label "Observed Position"@en,
+        "Waargenomen Positie"@nl ;
+    rdfs:comment "The field-measured 3D position of a cable or pipe."@en,
+        "De in het veld gemeten 3D positie van een kabel of leiding."@nl ;
+    rdfs:subClassOf prov:Entity ;
+    skos:definition "The field-measured 3D position of a cable or pipe."@en,
+        "De in het veld gemeten 3D positie van een kabel of leiding."@nl ;
+    skos:scopeNote "The field-observed 3D position of a utility."@en .
+

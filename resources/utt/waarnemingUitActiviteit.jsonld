@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/waarnemingUitActiviteit",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links an individual field observation to the verification activity that produced it."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verbindt een afzonderlijke veldwaarneming met de verificatieactiviteit waarin deze is vastgelegd."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "observation from activity"
+      },
+      {
+        "@language": "nl",
+        "@value": "waarneming uit activiteit"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/VerificatieActiviteit"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Verbindt een afzonderlijke veldwaarneming met de verificatieactiviteit waarin deze is vastgelegd."
+      },
+      {
+        "@language": "en",
+        "@value": "Links an individual field observation to the verification activity that produced it."
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/WaargenomenPositie> <http://www.w3.org/2004/02/skos/core#definition> "The field-measured 3D position of a cable or pipe."@en .
+<https://w3id.org/utt/def/WaargenomenPositie> <http://www.w3.org/2000/01/rdf-schema#label> "Waargenomen Positie"@nl .
+<https://w3id.org/utt/def/WaargenomenPositie> <http://www.w3.org/2004/02/skos/core#scopeNote> "The field-observed 3D position of a utility."@en .
+<https://w3id.org/utt/def/WaargenomenPositie> <http://www.w3.org/2000/01/rdf-schema#comment> "De in het veld gemeten 3D positie van een kabel of leiding."@nl .
+<https://w3id.org/utt/def/WaargenomenPositie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/WaargenomenPositie> <http://www.w3.org/2000/01/rdf-schema#comment> "The field-measured 3D position of a cable or pipe."@en .
+<https://w3id.org/utt/def/WaargenomenPositie> <http://www.w3.org/2000/01/rdf-schema#label> "Observed Position"@en .
+<https://w3id.org/utt/def/WaargenomenPositie> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/utt/def/WaargenomenPositie> <http://www.w3.org/2004/02/skos/core#definition> "De in het veld gemeten 3D positie van een kabel of leiding."@nl .

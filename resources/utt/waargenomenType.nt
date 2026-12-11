@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/waargenomenType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/waargenomenType> <http://www.w3.org/2000/01/rdf-schema#comment> "Classificeert de nutsdiscipline van een veldwaarneming met de lokale UTT-waardelijst. Fysieke objecttypen worden afzonderlijk vastgelegd."@nl .
+<https://w3id.org/utt/def/waargenomenType> <http://www.w3.org/2000/01/rdf-schema#label> "waargenomen nutsdiscipline"@nl .
+<https://w3id.org/utt/def/waargenomenType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/waargenomenType> <http://www.w3.org/2004/02/skos/core#definition> "Classificeert de nutsdiscipline van een veldwaarneming met de lokale UTT-waardelijst. Fysieke objecttypen worden afzonderlijk vastgelegd."@nl .
+<https://w3id.org/utt/def/waargenomenType> <http://www.w3.org/2000/01/rdf-schema#comment> "Classifies the utility discipline of a field observation using the local UTT discipline vocabulary. Physical object types are recorded separately."@en .
+<https://w3id.org/utt/def/waargenomenType> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/ImklThema> .
+<https://w3id.org/utt/def/waargenomenType> <http://www.w3.org/2000/01/rdf-schema#label> "observed utility discipline"@en .
+<https://w3id.org/utt/def/waargenomenType> <http://www.w3.org/2004/02/skos/core#definition> "Classifies the utility discipline of a field observation using the local UTT discipline vocabulary. Physical object types are recorded separately."@en .

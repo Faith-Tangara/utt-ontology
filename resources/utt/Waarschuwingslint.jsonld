@@ -1,0 +1,43 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/Waarschuwingslint",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A field observation record of warning tape or band encountered during excavation."
+      },
+      {
+        "@language": "nl",
+        "@value": "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen waarschuwingslint."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Waarschuwingslintwaarneming"
+      },
+      {
+        "@language": "en",
+        "@value": "Warning band observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "A field observation record of warning tape or band encountered during excavation."
+      },
+      {
+        "@language": "nl",
+        "@value": "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen waarschuwingslint."
+      }
+    ]
+  }
+]

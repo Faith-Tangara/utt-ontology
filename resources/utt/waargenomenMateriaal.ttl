@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:waargenomenMateriaal a owl:ObjectProperty ;
+    rdfs:label "observed material"@en,
+        "waargenomen materiaal"@nl ;
+    rdfs:comment "Records the material of the observed object using a local UTT material or cable-construction concept."@en,
+        "Legt het materiaal van het waargenomen object vast met een lokaal UTT-materiaal- of kabelconstructiebegrip."@nl ;
+    rdfs:domain utt:WaargenomenKenmerken ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( utt:ImklPipeMaterialTypeValue utt:KabelConstructieValue ) ] ;
+    skos:definition "Records the material of the observed object using a local UTT material or cable-construction concept."@en,
+        "Legt het materiaal van het waargenomen object vast met een lokaal UTT-materiaal- of kabelconstructiebegrip."@nl .
+

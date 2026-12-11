@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:waargenomenObjectType a owl:ObjectProperty ;
+    rdfs:label "observed object type"@en,
+        "waargenomen objecttype"@nl ;
+    rdfs:comment "Connects an observation to the physical object category, independently of its utility discipline."@en,
+        "Verbindt een waarneming met de fysieke objectcategorie, onafhankelijk van de nutsdiscipline."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:WaargenomenObjectType ;
+    skos:definition "Connects an observation to the physical object category, independently of its utility discipline."@en,
+        "Verbindt een waarneming met de fysieke objectcategorie, onafhankelijk van de nutsdiscipline."@nl .
+

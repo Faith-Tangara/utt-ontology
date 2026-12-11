@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/waargenomenType">
+    <skos:definition xml:lang="en">Classifies the utility discipline of a field observation using the local UTT discipline vocabulary. Physical object types are recorded separately.</skos:definition>
+    <skos:definition xml:lang="nl">Classificeert de nutsdiscipline van een veldwaarneming met de lokale UTT-waardelijst. Fysieke objecttypen worden afzonderlijk vastgelegd.</skos:definition>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Waarneming"/>
+    <rdfs:comment xml:lang="nl">Classificeert de nutsdiscipline van een veldwaarneming met de lokale UTT-waardelijst. Fysieke objecttypen worden afzonderlijk vastgelegd.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Classifies the utility discipline of a field observation using the local UTT discipline vocabulary. Physical object types are recorded separately.</rdfs:comment>
+    <rdfs:label xml:lang="nl">waargenomen nutsdiscipline</rdfs:label>
+    <rdfs:label xml:lang="en">observed utility discipline</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/ImklThema"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

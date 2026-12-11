@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:waarnemingUitActiviteit a owl:ObjectProperty ;
+    rdfs:label "observation from activity"@en,
+        "waarneming uit activiteit"@nl ;
+    rdfs:comment "Links an individual field observation to the verification activity that produced it."@en,
+        "Verbindt een afzonderlijke veldwaarneming met de verificatieactiviteit waarin deze is vastgelegd."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:VerificatieActiviteit ;
+    skos:definition "Links an individual field observation to the verification activity that produced it."@en,
+        "Verbindt een afzonderlijke veldwaarneming met de verificatieactiviteit waarin deze is vastgelegd."@nl .
+

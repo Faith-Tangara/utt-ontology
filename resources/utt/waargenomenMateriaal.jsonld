@@ -1,0 +1,66 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/waargenomenMateriaal",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Legt het materiaal van het waargenomen object vast met een lokaal UTT-materiaal- of kabelconstructiebegrip."
+      },
+      {
+        "@language": "en",
+        "@value": "Records the material of the observed object using a local UTT material or cable-construction concept."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/WaargenomenKenmerken"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "observed material"
+      },
+      {
+        "@language": "nl",
+        "@value": "waargenomen materiaal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b19"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Legt het materiaal van het waargenomen object vast met een lokaal UTT-materiaal- of kabelconstructiebegrip."
+      },
+      {
+        "@language": "en",
+        "@value": "Records the material of the observed object using a local UTT material or cable-construction concept."
+      }
+    ]
+  },
+  {
+    "@id": "_:n020bc03d5fe74c14975f4ea37042b6d5b19",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/utt/def/ImklPipeMaterialTypeValue"
+          },
+          {
+            "@id": "https://w3id.org/utt/def/KabelConstructieValue"
+          }
+        ]
+      }
+    ]
+  }
+]

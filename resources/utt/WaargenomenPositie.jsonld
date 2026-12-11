@@ -1,0 +1,49 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/WaargenomenPositie",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "De in het veld gemeten 3D positie van een kabel of leiding."
+      },
+      {
+        "@language": "en",
+        "@value": "The field-measured 3D position of a cable or pipe."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Waargenomen Positie"
+      },
+      {
+        "@language": "en",
+        "@value": "Observed Position"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The field-measured 3D position of a cable or pipe."
+      },
+      {
+        "@language": "nl",
+        "@value": "De in het veld gemeten 3D positie van een kabel of leiding."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "The field-observed 3D position of a utility."
+      }
+    ]
+  }
+]

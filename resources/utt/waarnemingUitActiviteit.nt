@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/waarnemingUitActiviteit> <http://www.w3.org/2000/01/rdf-schema#comment> "Links an individual field observation to the verification activity that produced it."@en .
+<https://w3id.org/utt/def/waarnemingUitActiviteit> <http://www.w3.org/2004/02/skos/core#definition> "Verbindt een afzonderlijke veldwaarneming met de verificatieactiviteit waarin deze is vastgelegd."@nl .
+<https://w3id.org/utt/def/waarnemingUitActiviteit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/waarnemingUitActiviteit> <http://www.w3.org/2004/02/skos/core#definition> "Links an individual field observation to the verification activity that produced it."@en .
+<https://w3id.org/utt/def/waarnemingUitActiviteit> <http://www.w3.org/2000/01/rdf-schema#label> "observation from activity"@en .
+<https://w3id.org/utt/def/waarnemingUitActiviteit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/waarnemingUitActiviteit> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/VerificatieActiviteit> .
+<https://w3id.org/utt/def/waarnemingUitActiviteit> <http://www.w3.org/2000/01/rdf-schema#comment> "Verbindt een afzonderlijke veldwaarneming met de verificatieactiviteit waarin deze is vastgelegd."@nl .
+<https://w3id.org/utt/def/waarnemingUitActiviteit> <http://www.w3.org/2000/01/rdf-schema#label> "waarneming uit activiteit"@nl .

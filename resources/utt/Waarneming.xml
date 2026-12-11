@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/Waarneming">
+    <rdfs:label xml:lang="en">Observation</rdfs:label>
+    <rdfs:label xml:lang="nl">Waarneming</rdfs:label>
+    <skos:definition xml:lang="nl">Een registratie van een fysiek waargenomen kabel, leiding, mantelbuis, bundel, beschermingsvoorziening of andere bevinding tijdens de ontgraving. Een ontbrekende registratiekoppeling bewijst niet dat een kabel of leiding ongeregistreerd is.</skos:definition>
+    <skos:definition xml:lang="en">A record of a physically observed utility, sleeve, bundle, protective element or other finding during excavation. A missing registry link does not prove that a utility is unregistered.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:comment xml:lang="nl">Een registratie van een fysiek waargenomen kabel, leiding, mantelbuis, bundel, beschermingsvoorziening of andere bevinding tijdens de ontgraving. Een ontbrekende registratiekoppeling bewijst niet dat een kabel of leiding ongeregistreerd is.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A record of a physically observed utility, sleeve, bundle, protective element or other finding during excavation. A missing registry link does not prove that a utility is unregistered.</rdfs:comment>
+  </rdf:Description>
+</rdf:RDF>

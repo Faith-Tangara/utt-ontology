@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/waargenomenMateriaal">
+    <skos:definition xml:lang="nl">Legt het materiaal van het waargenomen object vast met een lokaal UTT-materiaal- of kabelconstructiebegrip.</skos:definition>
+    <skos:definition xml:lang="en">Records the material of the observed object using a local UTT material or cable-construction concept.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">observed material</rdfs:label>
+    <rdfs:label xml:lang="nl">waargenomen materiaal</rdfs:label>
+    <rdfs:comment xml:lang="nl">Legt het materiaal van het waargenomen object vast met een lokaal UTT-materiaal- of kabelconstructiebegrip.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Records the material of the observed object using a local UTT material or cable-construction concept.</rdfs:comment>
+    <rdfs:range rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b19"/>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/WaargenomenKenmerken"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b21">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/utt/def/KabelConstructieValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b20"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b20">
+    <rdf:first rdf:resource="https://w3id.org/utt/def/ImklPipeMaterialTypeValue"/>
+    <rdf:rest rdf:nodeID="n020bc03d5fe74c14975f4ea37042b6d5b21"/>
+  </rdf:Description>
+</rdf:RDF>

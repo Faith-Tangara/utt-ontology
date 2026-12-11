@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/waargenomenType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Classificeert de nutsdiscipline van een veldwaarneming met de lokale UTT-waardelijst. Fysieke objecttypen worden afzonderlijk vastgelegd."
+      },
+      {
+        "@language": "en",
+        "@value": "Classifies the utility discipline of a field observation using the local UTT discipline vocabulary. Physical object types are recorded separately."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "waargenomen nutsdiscipline"
+      },
+      {
+        "@language": "en",
+        "@value": "observed utility discipline"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/ImklThema"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Classifies the utility discipline of a field observation using the local UTT discipline vocabulary. Physical object types are recorded separately."
+      },
+      {
+        "@language": "nl",
+        "@value": "Classificeert de nutsdiscipline van een veldwaarneming met de lokale UTT-waardelijst. Fysieke objecttypen worden afzonderlijk vastgelegd."
+      }
+    ]
+  }
+]

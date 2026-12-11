@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/waargenomenObjectType">
+    <skos:definition xml:lang="nl">Verbindt een waarneming met de fysieke objectcategorie, onafhankelijk van de nutsdiscipline.</skos:definition>
+    <skos:definition xml:lang="en">Connects an observation to the physical object category, independently of its utility discipline.</skos:definition>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/WaargenomenObjectType"/>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Waarneming"/>
+    <rdfs:comment xml:lang="en">Connects an observation to the physical object category, independently of its utility discipline.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Verbindt een waarneming met de fysieke objectcategorie, onafhankelijk van de nutsdiscipline.</rdfs:comment>
+    <rdfs:label xml:lang="en">observed object type</rdfs:label>
+    <rdfs:label xml:lang="nl">waargenomen objecttype</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

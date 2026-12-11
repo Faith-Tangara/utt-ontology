@@ -1,0 +1,8 @@
+<https://w3id.org/utt/def/Waarschuwingslint> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/Waarschuwingslint> <http://www.w3.org/2000/01/rdf-schema#label> "Waarschuwingslintwaarneming"@nl .
+<https://w3id.org/utt/def/Waarschuwingslint> <http://www.w3.org/2004/02/skos/core#definition> "A field observation record of warning tape or band encountered during excavation."@en .
+<https://w3id.org/utt/def/Waarschuwingslint> <http://www.w3.org/2004/02/skos/core#definition> "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen waarschuwingslint."@nl .
+<https://w3id.org/utt/def/Waarschuwingslint> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/Waarschuwingslint> <http://www.w3.org/2000/01/rdf-schema#comment> "A field observation record of warning tape or band encountered during excavation."@en .
+<https://w3id.org/utt/def/Waarschuwingslint> <http://www.w3.org/2000/01/rdf-schema#comment> "Een veldwaarnemingsrecord van een tijdens de ontgraving aangetroffen waarschuwingslint."@nl .
+<https://w3id.org/utt/def/Waarschuwingslint> <http://www.w3.org/2000/01/rdf-schema#label> "Warning band observation"@en .

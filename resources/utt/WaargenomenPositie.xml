@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/WaargenomenPositie">
+    <skos:definition xml:lang="en">The field-measured 3D position of a cable or pipe.</skos:definition>
+    <skos:definition xml:lang="nl">De in het veld gemeten 3D positie van een kabel of leiding.</skos:definition>
+    <rdfs:label xml:lang="nl">Waargenomen Positie</rdfs:label>
+    <rdfs:label xml:lang="en">Observed Position</rdfs:label>
+    <skos:scopeNote xml:lang="en">The field-observed 3D position of a utility.</skos:scopeNote>
+    <rdfs:comment xml:lang="nl">De in het veld gemeten 3D positie van een kabel of leiding.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The field-measured 3D position of a cable or pipe.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+</rdf:RDF>

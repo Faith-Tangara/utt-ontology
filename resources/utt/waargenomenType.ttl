@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:waargenomenType a owl:ObjectProperty ;
+    rdfs:label "observed utility discipline"@en,
+        "waargenomen nutsdiscipline"@nl ;
+    rdfs:comment "Classifies the utility discipline of a field observation using the local UTT discipline vocabulary. Physical object types are recorded separately."@en,
+        "Classificeert de nutsdiscipline van een veldwaarneming met de lokale UTT-waardelijst. Fysieke objecttypen worden afzonderlijk vastgelegd."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:ImklThema ;
+    skos:definition "Classifies the utility discipline of a field observation using the local UTT discipline vocabulary. Physical object types are recorded separately."@en,
+        "Classificeert de nutsdiscipline van een veldwaarneming met de lokale UTT-waardelijst. Fysieke objecttypen worden afzonderlijk vastgelegd."@nl .
+
