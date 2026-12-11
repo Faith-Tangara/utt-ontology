@@ -1,0 +1,53 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/waargenomenDiameter",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Buitendiameter van de kabel of leiding in millimeters."
+      },
+      {
+        "@language": "en",
+        "@value": "Outer diameter of the cable or pipe in millimeters."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/WaargenomenKenmerken"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "observed diameter"
+      },
+      {
+        "@language": "nl",
+        "@value": "waargenomen diameter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Outer diameter of the cable or pipe in millimeters."
+      },
+      {
+        "@language": "nl",
+        "@value": "Buitendiameter van de kabel of leiding in millimeters."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/MilliM"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+utt:UTTDataset a owl:Class ;
+    rdfs:label "UTT Dataset"@en,
+        "UTT Dataset"@nl ;
+    rdfs:comment "A published collection of UTT trench records held by one party."@en,
+        "Een gepubliceerde verzameling UTT proefsleufgegevens van één partij."@nl ;
+    rdfs:subClassOf void:Dataset,
+        dcat:Dataset ;
+    skos:definition "A published collection of UTT trench records held by one party."@en,
+        "Een gepubliceerde verzameling UTT proefsleufgegevens van één partij."@nl .
+

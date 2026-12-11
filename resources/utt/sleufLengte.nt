@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/sleufLengte> <http://www.w3.org/2000/01/rdf-schema#label> "trench length"@en .
+<https://w3id.org/utt/def/sleufLengte> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/utt/def/sleufLengte> <http://www.w3.org/2004/02/skos/core#definition> "Length of the test trench in meters."@en .
+<https://w3id.org/utt/def/sleufLengte> <https://w3id.org/utt/def/eenheid> <http://qudt.org/vocab/unit/M> .
+<https://w3id.org/utt/def/sleufLengte> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/sleufLengte> <http://www.w3.org/2000/01/rdf-schema#comment> "Lengte van de proefsleuf in meters."@nl .
+<https://w3id.org/utt/def/sleufLengte> <http://www.w3.org/2004/02/skos/core#definition> "Lengte van de proefsleuf in meters."@nl .
+<https://w3id.org/utt/def/sleufLengte> <http://www.w3.org/2000/01/rdf-schema#label> "sleuf lengte"@nl .
+<https://w3id.org/utt/def/sleufLengte> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Proefsleuf> .
+<https://w3id.org/utt/def/sleufLengte> <http://www.w3.org/2000/01/rdf-schema#comment> "Length of the test trench in meters."@en .

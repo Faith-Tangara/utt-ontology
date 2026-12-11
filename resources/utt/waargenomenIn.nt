@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/waargenomenIn> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links an observation back to the trench in which it was made."@en .
+<https://w3id.org/utt/def/waargenomenIn> <http://www.w3.org/2000/01/rdf-schema#comment> "The test trench in which this observation was made."@en .
+<https://w3id.org/utt/def/waargenomenIn> <http://www.w3.org/2004/02/skos/core#definition> "The test trench in which this observation was made."@en .
+<https://w3id.org/utt/def/waargenomenIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/waargenomenIn> <http://www.w3.org/2000/01/rdf-schema#comment> "De proefsleuf waarin deze waarneming is gedaan."@nl .
+<https://w3id.org/utt/def/waargenomenIn> <http://www.w3.org/2000/01/rdf-schema#label> "observed in"@en .
+<https://w3id.org/utt/def/waargenomenIn> <http://www.w3.org/2004/02/skos/core#definition> "De proefsleuf waarin deze waarneming is gedaan."@nl .
+<https://w3id.org/utt/def/waargenomenIn> <http://www.w3.org/2000/01/rdf-schema#label> "waargenomen in"@nl .
+<https://w3id.org/utt/def/waargenomenIn> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/Proefsleuf> .
+<https://w3id.org/utt/def/waargenomenIn> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Waarneming> .

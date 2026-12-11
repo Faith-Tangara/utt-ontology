@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:typeAanduiding a owl:DatatypeProperty ;
+    rdfs:label "type designation"@en,
+        "typeaanduiding"@nl ;
+    rdfs:comment "A manufacturer or trade designation, for example a cable type code."@en,
+        "Fabrikants- of handelsaanduiding, bijvoorbeeld een kabeltypecode."@nl ;
+    rdfs:domain utt:WaargenomenKenmerken ;
+    rdfs:range xsd:string ;
+    skos:definition "A manufacturer or trade designation, for example a cable type code."@en,
+        "Fabrikants- of handelsaanduiding, bijvoorbeeld een kabeltypecode."@nl ;
+    skos:scopeNote "A manufacturer or trade designation such as a cable type code."@en .
+

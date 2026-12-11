@@ -1,0 +1,8 @@
+<https://w3id.org/utt/def/SleufDoel> <http://www.w3.org/2004/02/skos/core#definition> "Reden waarom een proefsleuf wordt gegraven."@nl .
+<https://w3id.org/utt/def/SleufDoel> <http://www.w3.org/2004/02/skos/core#definition> "Reason the test trench was excavated."@en .
+<https://w3id.org/utt/def/SleufDoel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/def/SleufDoel> <http://www.w3.org/2000/01/rdf-schema#label> "Sleuf Doel"@nl .
+<https://w3id.org/utt/def/SleufDoel> <http://www.w3.org/2000/01/rdf-schema#comment> "Reden waarom een proefsleuf wordt gegraven."@nl .
+<https://w3id.org/utt/def/SleufDoel> <http://www.w3.org/2000/01/rdf-schema#comment> "Reason the test trench was excavated."@en .
+<https://w3id.org/utt/def/SleufDoel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/SleufDoel> <http://www.w3.org/2000/01/rdf-schema#label> "Purpose of Trench"@en .

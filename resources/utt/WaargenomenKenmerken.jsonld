@@ -1,0 +1,44 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/WaargenomenKenmerken",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Fysieke eigenschappen van de kabel of leiding zoals waargenomen in het veld."
+      },
+      {
+        "@language": "en",
+        "@value": "Physical properties of the cable or pipe as observed in the field."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Waargenomen Kenmerken"
+      },
+      {
+        "@language": "en",
+        "@value": "Observed Characteristics"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Physical properties of the cable or pipe as observed in the field."
+      },
+      {
+        "@language": "nl",
+        "@value": "Fysieke eigenschappen van de kabel of leiding zoals waargenomen in het veld."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Physical characteristics of the cable or pipe as observed in the field."
+      }
+    ]
+  }
+]

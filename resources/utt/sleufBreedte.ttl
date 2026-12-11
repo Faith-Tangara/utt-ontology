@@ -1,0 +1,18 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:sleufBreedte a owl:DatatypeProperty ;
+    rdfs:label "trench width"@en,
+        "sleuf breedte"@nl ;
+    rdfs:comment "Width of the test trench in meters."@en,
+        "Breedte van de proefsleuf in meters."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Width of the test trench in meters."@en,
+        "Breedte van de proefsleuf in meters."@nl ;
+    utt:eenheid unit:M .
+

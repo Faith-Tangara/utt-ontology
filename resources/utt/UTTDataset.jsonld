@@ -1,0 +1,46 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/UTTDataset",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Een gepubliceerde verzameling UTT proefsleufgegevens van één partij."
+      },
+      {
+        "@language": "en",
+        "@value": "A published collection of UTT trench records held by one party."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "UTT Dataset"
+      },
+      {
+        "@language": "en",
+        "@value": "UTT Dataset"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/dcat#Dataset"
+      },
+      {
+        "@id": "http://rdfs.org/ns/void#Dataset"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Een gepubliceerde verzameling UTT proefsleufgegevens van één partij."
+      },
+      {
+        "@language": "en",
+        "@value": "A published collection of UTT trench records held by one party."
+      }
+    ]
+  }
+]

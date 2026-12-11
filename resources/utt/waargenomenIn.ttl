@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:waargenomenIn a owl:ObjectProperty ;
+    rdfs:label "observed in"@en,
+        "waargenomen in"@nl ;
+    rdfs:comment "The test trench in which this observation was made."@en,
+        "De proefsleuf waarin deze waarneming is gedaan."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range utt:Proefsleuf ;
+    skos:definition "The test trench in which this observation was made."@en,
+        "De proefsleuf waarin deze waarneming is gedaan."@nl ;
+    skos:scopeNote "Links an observation back to the trench in which it was made."@en .
+

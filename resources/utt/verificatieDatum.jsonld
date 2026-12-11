@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/verificatieDatum",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Date and time the verification was performed."
+      },
+      {
+        "@language": "nl",
+        "@value": "Datum en tijd waarop de verificatie is uitgevoerd."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/VerificatieActiviteit"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "verificatie datum"
+      },
+      {
+        "@language": "en",
+        "@value": "verification date"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Date and time the verification was performed."
+      },
+      {
+        "@language": "nl",
+        "@value": "Datum en tijd waarop de verificatie is uitgevoerd."
+      }
+    ]
+  }
+]

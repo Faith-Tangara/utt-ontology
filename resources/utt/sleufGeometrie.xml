@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/sleufGeometrie">
+    <rdfs:range rdf:resource="http://www.opengis.net/ont/geosparql#Geometry"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.opengis.net/ont/geosparql#hasGeometry"/>
+    <rdfs:label xml:lang="nl">sleuf geometrie</rdfs:label>
+    <rdfs:label xml:lang="en">trench geometry</rdfs:label>
+    <skos:definition xml:lang="en">The 3D geometry of the test trench (contour, polygon, or line).</skos:definition>
+    <skos:definition xml:lang="nl">De 3D geometrie van de proefsleuf (contour, polygoon, of lijn).</skos:definition>
+    <rdfs:comment xml:lang="en">The 3D geometry of the test trench (contour, polygon, or line).</rdfs:comment>
+    <rdfs:comment xml:lang="nl">De 3D geometrie van de proefsleuf (contour, polygoon, of lijn).</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Proefsleuf"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <skos:scopeNote xml:lang="en">The 3D geometry of the trench.</skos:scopeNote>
+  </rdf:Description>
+</rdf:RDF>

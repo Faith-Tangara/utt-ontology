@@ -1,0 +1,11 @@
+<https://w3id.org/utt/def/uitgevoerdDoor> <http://www.w3.org/2000/01/rdf-schema#comment> "De landmeter of organisatie die de meting heeft uitgevoerd."@nl .
+<https://w3id.org/utt/def/uitgevoerdDoor> <http://www.w3.org/2004/02/skos/core#scopeNote> "Associates a verification activity with the responsible executing organisation or person. Prefer an organisation identifier; individual names are optional."@en .
+<https://w3id.org/utt/def/uitgevoerdDoor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/VerificatieActiviteit> .
+<https://w3id.org/utt/def/uitgevoerdDoor> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/ns/prov#wasAssociatedWith> .
+<https://w3id.org/utt/def/uitgevoerdDoor> <http://www.w3.org/2004/02/skos/core#definition> "De landmeter of organisatie die de meting heeft uitgevoerd."@nl .
+<https://w3id.org/utt/def/uitgevoerdDoor> <http://www.w3.org/2000/01/rdf-schema#label> "performed by"@en .
+<https://w3id.org/utt/def/uitgevoerdDoor> <http://www.w3.org/2000/01/rdf-schema#label> "uitgevoerd door"@nl .
+<https://w3id.org/utt/def/uitgevoerdDoor> <http://www.w3.org/2000/01/rdf-schema#comment> "The surveyor or organisation that performed the measurement."@en .
+<https://w3id.org/utt/def/uitgevoerdDoor> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/ns/prov#Agent> .
+<https://w3id.org/utt/def/uitgevoerdDoor> <http://www.w3.org/2004/02/skos/core#definition> "The surveyor or organisation that performed the measurement."@en .
+<https://w3id.org/utt/def/uitgevoerdDoor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .

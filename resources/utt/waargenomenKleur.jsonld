@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/waargenomenKleur",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Colour of the cable, pipe or marking as observed in the field."
+      },
+      {
+        "@language": "nl",
+        "@value": "Kleur van de kabel, leiding of markering zoals waargenomen in het veld."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/WaargenomenKenmerken"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "waargenomen kleur"
+      },
+      {
+        "@language": "en",
+        "@value": "observed color"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Kleur van de kabel, leiding of markering zoals waargenomen in het veld."
+      },
+      {
+        "@language": "en",
+        "@value": "Colour of the cable, pipe or marking as observed in the field."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Colour of the cable, pipe, or marking as observed in the field."
+      }
+    ]
+  }
+]

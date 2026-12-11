@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/sleufBreedte> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/sleufBreedte> <http://www.w3.org/2004/02/skos/core#definition> "Width of the test trench in meters."@en .
+<https://w3id.org/utt/def/sleufBreedte> <http://www.w3.org/2004/02/skos/core#definition> "Breedte van de proefsleuf in meters."@nl .
+<https://w3id.org/utt/def/sleufBreedte> <http://www.w3.org/2000/01/rdf-schema#label> "trench width"@en .
+<https://w3id.org/utt/def/sleufBreedte> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/utt/def/sleufBreedte> <http://www.w3.org/2000/01/rdf-schema#comment> "Width of the test trench in meters."@en .
+<https://w3id.org/utt/def/sleufBreedte> <http://www.w3.org/2000/01/rdf-schema#comment> "Breedte van de proefsleuf in meters."@nl .
+<https://w3id.org/utt/def/sleufBreedte> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Proefsleuf> .
+<https://w3id.org/utt/def/sleufBreedte> <http://www.w3.org/2000/01/rdf-schema#label> "sleuf breedte"@nl .
+<https://w3id.org/utt/def/sleufBreedte> <https://w3id.org/utt/def/eenheid> <http://qudt.org/vocab/unit/M> .

@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:VerificatieActiviteit a owl:Class ;
+    rdfs:label "Verification Activity"@en,
+        "Verificatie Activiteit"@nl ;
+    rdfs:comment "The act of measuring and verifying the observations in a trench."@en,
+        "De handeling van meten en verifiëren van de waarnemingen in een proefsleuf."@nl ;
+    rdfs:subClassOf prov:Activity ;
+    skos:definition "The act of measuring and verifying the observations in a trench."@en,
+        "De handeling van meten en verifiëren van de waarnemingen in een proefsleuf."@nl ;
+    skos:scopeNote "The act of measuring and verifying the utilities observed in a trench."@en .
+

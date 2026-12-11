@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/typeAanduiding",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Fabrikants- of handelsaanduiding, bijvoorbeeld een kabeltypecode."
+      },
+      {
+        "@language": "en",
+        "@value": "A manufacturer or trade designation, for example a cable type code."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/WaargenomenKenmerken"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "typeaanduiding"
+      },
+      {
+        "@language": "en",
+        "@value": "type designation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Fabrikants- of handelsaanduiding, bijvoorbeeld een kabeltypecode."
+      },
+      {
+        "@language": "en",
+        "@value": "A manufacturer or trade designation, for example a cable type code."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "A manufacturer or trade designation such as a cable type code."
+      }
+    ]
+  }
+]

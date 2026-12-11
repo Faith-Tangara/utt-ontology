@@ -1,0 +1,43 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/SleufDoel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Reden waarom een proefsleuf wordt gegraven."
+      },
+      {
+        "@language": "en",
+        "@value": "Reason the test trench was excavated."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Sleuf Doel"
+      },
+      {
+        "@language": "en",
+        "@value": "Purpose of Trench"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2004/02/skos/core#Concept"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Reden waarom een proefsleuf wordt gegraven."
+      },
+      {
+        "@language": "en",
+        "@value": "Reason the test trench was excavated."
+      }
+    ]
+  }
+]

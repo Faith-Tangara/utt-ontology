@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/verificatieDatum">
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/VerificatieActiviteit"/>
+    <rdfs:label xml:lang="nl">verificatie datum</rdfs:label>
+    <rdfs:label xml:lang="en">verification date</rdfs:label>
+    <rdfs:comment xml:lang="en">Date and time the verification was performed.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Datum en tijd waarop de verificatie is uitgevoerd.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <skos:definition xml:lang="en">Date and time the verification was performed.</skos:definition>
+    <skos:definition xml:lang="nl">Datum en tijd waarop de verificatie is uitgevoerd.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

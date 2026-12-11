@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/waargenomenDiameter> <http://www.w3.org/2000/01/rdf-schema#comment> "Buitendiameter van de kabel of leiding in millimeters."@nl .
+<https://w3id.org/utt/def/waargenomenDiameter> <http://www.w3.org/2004/02/skos/core#definition> "Outer diameter of the cable or pipe in millimeters."@en .
+<https://w3id.org/utt/def/waargenomenDiameter> <http://www.w3.org/2000/01/rdf-schema#label> "observed diameter"@en .
+<https://w3id.org/utt/def/waargenomenDiameter> <http://www.w3.org/2000/01/rdf-schema#comment> "Outer diameter of the cable or pipe in millimeters."@en .
+<https://w3id.org/utt/def/waargenomenDiameter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/waargenomenDiameter> <http://www.w3.org/2000/01/rdf-schema#label> "waargenomen diameter"@nl .
+<https://w3id.org/utt/def/waargenomenDiameter> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/utt/def/waargenomenDiameter> <http://www.w3.org/2004/02/skos/core#definition> "Buitendiameter van de kabel of leiding in millimeters."@nl .
+<https://w3id.org/utt/def/waargenomenDiameter> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/WaargenomenKenmerken> .
+<https://w3id.org/utt/def/waargenomenDiameter> <https://w3id.org/utt/def/eenheid> <http://qudt.org/vocab/unit/MilliM> .

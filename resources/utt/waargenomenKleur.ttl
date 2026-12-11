@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:waargenomenKleur a owl:DatatypeProperty ;
+    rdfs:label "observed color"@en,
+        "waargenomen kleur"@nl ;
+    rdfs:comment "Colour of the cable, pipe or marking as observed in the field."@en,
+        "Kleur van de kabel, leiding of markering zoals waargenomen in het veld."@nl ;
+    rdfs:domain utt:WaargenomenKenmerken ;
+    rdfs:range xsd:string ;
+    skos:definition "Colour of the cable, pipe or marking as observed in the field."@en,
+        "Kleur van de kabel, leiding of markering zoals waargenomen in het veld."@nl ;
+    skos:scopeNote "Colour of the cable, pipe, or marking as observed in the field."@en .
+

@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/sleufGeometrie",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The 3D geometry of the test trench (contour, polygon, or line)."
+      },
+      {
+        "@language": "nl",
+        "@value": "De 3D geometrie van de proefsleuf (contour, polygoon, of lijn)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Proefsleuf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "sleuf geometrie"
+      },
+      {
+        "@language": "en",
+        "@value": "trench geometry"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.opengis.net/ont/geosparql#Geometry"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://www.opengis.net/ont/geosparql#hasGeometry"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The 3D geometry of the test trench (contour, polygon, or line)."
+      },
+      {
+        "@language": "nl",
+        "@value": "De 3D geometrie van de proefsleuf (contour, polygoon, of lijn)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "The 3D geometry of the trench."
+      }
+    ]
+  }
+]

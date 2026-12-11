@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/UTTDataset">
+    <skos:definition xml:lang="nl">Een gepubliceerde verzameling UTT proefsleufgegevens van één partij.</skos:definition>
+    <skos:definition xml:lang="en">A published collection of UTT trench records held by one party.</skos:definition>
+    <rdfs:comment xml:lang="nl">Een gepubliceerde verzameling UTT proefsleufgegevens van één partij.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A published collection of UTT trench records held by one party.</rdfs:comment>
+    <rdfs:label xml:lang="nl">UTT Dataset</rdfs:label>
+    <rdfs:label xml:lang="en">UTT Dataset</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdfs:subClassOf rdf:resource="http://rdfs.org/ns/void#Dataset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

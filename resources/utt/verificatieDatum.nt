@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/verificatieDatum> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/VerificatieActiviteit> .
+<https://w3id.org/utt/def/verificatieDatum> <http://www.w3.org/2004/02/skos/core#definition> "Date and time the verification was performed."@en .
+<https://w3id.org/utt/def/verificatieDatum> <http://www.w3.org/2000/01/rdf-schema#comment> "Date and time the verification was performed."@en .
+<https://w3id.org/utt/def/verificatieDatum> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/utt/def/verificatieDatum> <http://www.w3.org/2000/01/rdf-schema#comment> "Datum en tijd waarop de verificatie is uitgevoerd."@nl .
+<https://w3id.org/utt/def/verificatieDatum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/verificatieDatum> <http://www.w3.org/2000/01/rdf-schema#label> "verificatie datum"@nl .
+<https://w3id.org/utt/def/verificatieDatum> <http://www.w3.org/2004/02/skos/core#definition> "Datum en tijd waarop de verificatie is uitgevoerd."@nl .
+<https://w3id.org/utt/def/verificatieDatum> <http://www.w3.org/2000/01/rdf-schema#label> "verification date"@en .

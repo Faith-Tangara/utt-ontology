@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/registratieBron">
+    <rdfs:comment xml:lang="nl">De bron waaruit de geregistreerde positie is overgenomen.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The source from which the registered position was obtained.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Identifies where a registered position was obtained from.</skos:scopeNote>
+    <skos:definition xml:lang="nl">De bron waaruit de geregistreerde positie is overgenomen.</skos:definition>
+    <skos:definition xml:lang="en">The source from which the registered position was obtained.</skos:definition>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/RegistratieBron"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="nl">registratiebron</rdfs:label>
+    <rdfs:label xml:lang="en">registration source</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/GeregistreerdePositie"/>
+  </rdf:Description>
+</rdf:RDF>

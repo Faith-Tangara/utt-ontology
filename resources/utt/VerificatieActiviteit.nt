@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/VerificatieActiviteit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/VerificatieActiviteit> <http://www.w3.org/2004/02/skos/core#definition> "De handeling van meten en verifiëren van de waarnemingen in een proefsleuf."@nl .
+<https://w3id.org/utt/def/VerificatieActiviteit> <http://www.w3.org/2004/02/skos/core#scopeNote> "The act of measuring and verifying the utilities observed in a trench."@en .
+<https://w3id.org/utt/def/VerificatieActiviteit> <http://www.w3.org/2000/01/rdf-schema#comment> "The act of measuring and verifying the observations in a trench."@en .
+<https://w3id.org/utt/def/VerificatieActiviteit> <http://www.w3.org/2000/01/rdf-schema#label> "Verificatie Activiteit"@nl .
+<https://w3id.org/utt/def/VerificatieActiviteit> <http://www.w3.org/2004/02/skos/core#definition> "The act of measuring and verifying the observations in a trench."@en .
+<https://w3id.org/utt/def/VerificatieActiviteit> <http://www.w3.org/2000/01/rdf-schema#label> "Verification Activity"@en .
+<https://w3id.org/utt/def/VerificatieActiviteit> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Activity> .
+<https://w3id.org/utt/def/VerificatieActiviteit> <http://www.w3.org/2000/01/rdf-schema#comment> "De handeling van meten en verifiëren van de waarnemingen in een proefsleuf."@nl .

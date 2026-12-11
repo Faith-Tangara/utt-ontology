@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/registratieBron",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "De bron waaruit de geregistreerde positie is overgenomen."
+      },
+      {
+        "@language": "en",
+        "@value": "The source from which the registered position was obtained."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/GeregistreerdePositie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "registratiebron"
+      },
+      {
+        "@language": "en",
+        "@value": "registration source"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/RegistratieBron"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "De bron waaruit de geregistreerde positie is overgenomen."
+      },
+      {
+        "@language": "en",
+        "@value": "The source from which the registered position was obtained."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Identifies where a registered position was obtained from."
+      }
+    ]
+  }
+]

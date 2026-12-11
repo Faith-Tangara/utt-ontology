@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/uitgevoerdDoor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "De landmeter of organisatie die de meting heeft uitgevoerd."
+      },
+      {
+        "@language": "en",
+        "@value": "The surveyor or organisation that performed the measurement."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/VerificatieActiviteit"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "performed by"
+      },
+      {
+        "@language": "nl",
+        "@value": "uitgevoerd door"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Agent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#wasAssociatedWith"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "De landmeter of organisatie die de meting heeft uitgevoerd."
+      },
+      {
+        "@language": "en",
+        "@value": "The surveyor or organisation that performed the measurement."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Associates a verification activity with the responsible executing organisation or person. Prefer an organisation identifier; individual names are optional."
+      }
+    ]
+  }
+]

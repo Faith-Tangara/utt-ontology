@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:verificatieDatum a owl:DatatypeProperty ;
+    rdfs:label "verification date"@en,
+        "verificatie datum"@nl ;
+    rdfs:comment "Date and time the verification was performed."@en,
+        "Datum en tijd waarop de verificatie is uitgevoerd."@nl ;
+    rdfs:domain utt:VerificatieActiviteit ;
+    rdfs:range xsd:dateTime ;
+    skos:definition "Date and time the verification was performed."@en,
+        "Datum en tijd waarop de verificatie is uitgevoerd."@nl .
+

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/VerificatieActiviteit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <skos:definition xml:lang="nl">De handeling van meten en verifiëren van de waarnemingen in een proefsleuf.</skos:definition>
+    <skos:definition xml:lang="en">The act of measuring and verifying the observations in a trench.</skos:definition>
+    <skos:scopeNote xml:lang="en">The act of measuring and verifying the utilities observed in a trench.</skos:scopeNote>
+    <rdfs:comment xml:lang="en">The act of measuring and verifying the observations in a trench.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">De handeling van meten en verifiëren van de waarnemingen in een proefsleuf.</rdfs:comment>
+    <rdfs:label xml:lang="nl">Verificatie Activiteit</rdfs:label>
+    <rdfs:label xml:lang="en">Verification Activity</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+  </rdf:Description>
+</rdf:RDF>

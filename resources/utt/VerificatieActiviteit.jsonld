@@ -1,0 +1,49 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/VerificatieActiviteit",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The act of measuring and verifying the observations in a trench."
+      },
+      {
+        "@language": "nl",
+        "@value": "De handeling van meten en verifiëren van de waarnemingen in een proefsleuf."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Verificatie Activiteit"
+      },
+      {
+        "@language": "en",
+        "@value": "Verification Activity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Activity"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "De handeling van meten en verifiëren van de waarnemingen in een proefsleuf."
+      },
+      {
+        "@language": "en",
+        "@value": "The act of measuring and verifying the observations in a trench."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "The act of measuring and verifying the utilities observed in a trench."
+      }
+    ]
+  }
+]

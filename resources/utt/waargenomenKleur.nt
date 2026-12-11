@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/waargenomenKleur> <http://www.w3.org/2000/01/rdf-schema#label> "waargenomen kleur"@nl .
+<https://w3id.org/utt/def/waargenomenKleur> <http://www.w3.org/2004/02/skos/core#definition> "Kleur van de kabel, leiding of markering zoals waargenomen in het veld."@nl .
+<https://w3id.org/utt/def/waargenomenKleur> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/utt/def/waargenomenKleur> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/waargenomenKleur> <http://www.w3.org/2000/01/rdf-schema#comment> "Colour of the cable, pipe or marking as observed in the field."@en .
+<https://w3id.org/utt/def/waargenomenKleur> <http://www.w3.org/2000/01/rdf-schema#comment> "Kleur van de kabel, leiding of markering zoals waargenomen in het veld."@nl .
+<https://w3id.org/utt/def/waargenomenKleur> <http://www.w3.org/2004/02/skos/core#definition> "Colour of the cable, pipe or marking as observed in the field."@en .
+<https://w3id.org/utt/def/waargenomenKleur> <http://www.w3.org/2004/02/skos/core#scopeNote> "Colour of the cable, pipe, or marking as observed in the field."@en .
+<https://w3id.org/utt/def/waargenomenKleur> <http://www.w3.org/2000/01/rdf-schema#label> "observed color"@en .
+<https://w3id.org/utt/def/waargenomenKleur> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/WaargenomenKenmerken> .

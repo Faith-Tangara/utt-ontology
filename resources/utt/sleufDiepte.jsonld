@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/sleufDiepte",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Maximale uitgegraven diepte van de proefsleuf in meters."
+      },
+      {
+        "@language": "en",
+        "@value": "Maximum excavated depth of the trench in meters."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Proefsleuf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "trench excavated depth"
+      },
+      {
+        "@language": "nl",
+        "@value": "sleuf diepte"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Maximum excavated depth of the trench in meters."
+      },
+      {
+        "@language": "nl",
+        "@value": "Maximale uitgegraven diepte van de proefsleuf in meters."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Maximum excavated depth of the trench itself, in meters."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M"
+      }
+    ]
+  }
+]

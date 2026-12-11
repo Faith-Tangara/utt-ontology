@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/waargenomenIn",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The test trench in which this observation was made."
+      },
+      {
+        "@language": "nl",
+        "@value": "De proefsleuf waarin deze waarneming is gedaan."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "observed in"
+      },
+      {
+        "@language": "nl",
+        "@value": "waargenomen in"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/Proefsleuf"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The test trench in which this observation was made."
+      },
+      {
+        "@language": "nl",
+        "@value": "De proefsleuf waarin deze waarneming is gedaan."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links an observation back to the trench in which it was made."
+      }
+    ]
+  }
+]

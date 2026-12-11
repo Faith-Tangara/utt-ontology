@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/typeAanduiding> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/utt/def/typeAanduiding> <http://www.w3.org/2004/02/skos/core#scopeNote> "A manufacturer or trade designation such as a cable type code."@en .
+<https://w3id.org/utt/def/typeAanduiding> <http://www.w3.org/2000/01/rdf-schema#label> "typeaanduiding"@nl .
+<https://w3id.org/utt/def/typeAanduiding> <http://www.w3.org/2004/02/skos/core#definition> "Fabrikants- of handelsaanduiding, bijvoorbeeld een kabeltypecode."@nl .
+<https://w3id.org/utt/def/typeAanduiding> <http://www.w3.org/2004/02/skos/core#definition> "A manufacturer or trade designation, for example a cable type code."@en .
+<https://w3id.org/utt/def/typeAanduiding> <http://www.w3.org/2000/01/rdf-schema#comment> "Fabrikants- of handelsaanduiding, bijvoorbeeld een kabeltypecode."@nl .
+<https://w3id.org/utt/def/typeAanduiding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/typeAanduiding> <http://www.w3.org/2000/01/rdf-schema#label> "type designation"@en .
+<https://w3id.org/utt/def/typeAanduiding> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/WaargenomenKenmerken> .
+<https://w3id.org/utt/def/typeAanduiding> <http://www.w3.org/2000/01/rdf-schema#comment> "A manufacturer or trade designation, for example a cable type code."@en .

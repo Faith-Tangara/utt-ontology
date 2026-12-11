@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/UTTDataset> <http://www.w3.org/2004/02/skos/core#definition> "Een gepubliceerde verzameling UTT proefsleufgegevens van één partij."@nl .
+<https://w3id.org/utt/def/UTTDataset> <http://www.w3.org/2000/01/rdf-schema#comment> "Een gepubliceerde verzameling UTT proefsleufgegevens van één partij."@nl .
+<https://w3id.org/utt/def/UTTDataset> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Dataset"@nl .
+<https://w3id.org/utt/def/UTTDataset> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/dcat#Dataset> .
+<https://w3id.org/utt/def/UTTDataset> <http://www.w3.org/2000/01/rdf-schema#comment> "A published collection of UTT trench records held by one party."@en .
+<https://w3id.org/utt/def/UTTDataset> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/UTTDataset> <http://www.w3.org/2004/02/skos/core#definition> "A published collection of UTT trench records held by one party."@en .
+<https://w3id.org/utt/def/UTTDataset> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Dataset"@en .
+<https://w3id.org/utt/def/UTTDataset> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rdfs.org/ns/void#Dataset> .

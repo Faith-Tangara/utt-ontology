@@ -1,0 +1,14 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:WaargenomenKenmerken a owl:Class ;
+    rdfs:label "Observed Characteristics"@en,
+        "Waargenomen Kenmerken"@nl ;
+    rdfs:comment "Physical properties of the cable or pipe as observed in the field."@en,
+        "Fysieke eigenschappen van de kabel of leiding zoals waargenomen in het veld."@nl ;
+    skos:definition "Physical properties of the cable or pipe as observed in the field."@en,
+        "Fysieke eigenschappen van de kabel of leiding zoals waargenomen in het veld."@nl ;
+    skos:scopeNote "Physical characteristics of the cable or pipe as observed in the field."@en .
+

@@ -1,0 +1,18 @@
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:sleufGeometrie a owl:ObjectProperty ;
+    rdfs:label "trench geometry"@en,
+        "sleuf geometrie"@nl ;
+    rdfs:comment "The 3D geometry of the test trench (contour, polygon, or line)."@en,
+        "De 3D geometrie van de proefsleuf (contour, polygoon, of lijn)."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range geo:Geometry ;
+    rdfs:subPropertyOf geo:hasGeometry ;
+    skos:definition "The 3D geometry of the test trench (contour, polygon, or line)."@en,
+        "De 3D geometrie van de proefsleuf (contour, polygoon, of lijn)."@nl ;
+    skos:scopeNote "The 3D geometry of the trench."@en .
+

@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/verticaleOnzekerheid",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Verticale (diepte) onzekerheid in meters (1 sigma)."
+      },
+      {
+        "@language": "en",
+        "@value": "Vertical (depth) uncertainty in metres (1 sigma)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Nauwkeurigheid"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "verticale onzekerheid"
+      },
+      {
+        "@language": "en",
+        "@value": "vertical uncertainty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Vertical (depth) uncertainty in metres (1 sigma)."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verticale (diepte) onzekerheid in meters (1 sigma)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Vertical (depth) measurement uncertainty in metres (1 sigma)."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M"
+      }
+    ]
+  }
+]

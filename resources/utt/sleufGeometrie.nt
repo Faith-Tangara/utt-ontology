@@ -1,0 +1,11 @@
+<https://w3id.org/utt/def/sleufGeometrie> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.opengis.net/ont/geosparql#Geometry> .
+<https://w3id.org/utt/def/sleufGeometrie> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.opengis.net/ont/geosparql#hasGeometry> .
+<https://w3id.org/utt/def/sleufGeometrie> <http://www.w3.org/2004/02/skos/core#definition> "The 3D geometry of the test trench (contour, polygon, or line)."@en .
+<https://w3id.org/utt/def/sleufGeometrie> <http://www.w3.org/2000/01/rdf-schema#label> "sleuf geometrie"@nl .
+<https://w3id.org/utt/def/sleufGeometrie> <http://www.w3.org/2000/01/rdf-schema#comment> "The 3D geometry of the test trench (contour, polygon, or line)."@en .
+<https://w3id.org/utt/def/sleufGeometrie> <http://www.w3.org/2000/01/rdf-schema#comment> "De 3D geometrie van de proefsleuf (contour, polygoon, of lijn)."@nl .
+<https://w3id.org/utt/def/sleufGeometrie> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Proefsleuf> .
+<https://w3id.org/utt/def/sleufGeometrie> <http://www.w3.org/2004/02/skos/core#definition> "De 3D geometrie van de proefsleuf (contour, polygoon, of lijn)."@nl .
+<https://w3id.org/utt/def/sleufGeometrie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/sleufGeometrie> <http://www.w3.org/2004/02/skos/core#scopeNote> "The 3D geometry of the trench."@en .
+<https://w3id.org/utt/def/sleufGeometrie> <http://www.w3.org/2000/01/rdf-schema#label> "trench geometry"@en .

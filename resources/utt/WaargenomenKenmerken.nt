@@ -1,0 +1,8 @@
+<https://w3id.org/utt/def/WaargenomenKenmerken> <http://www.w3.org/2004/02/skos/core#definition> "Physical properties of the cable or pipe as observed in the field."@en .
+<https://w3id.org/utt/def/WaargenomenKenmerken> <http://www.w3.org/2000/01/rdf-schema#label> "Waargenomen Kenmerken"@nl .
+<https://w3id.org/utt/def/WaargenomenKenmerken> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/WaargenomenKenmerken> <http://www.w3.org/2000/01/rdf-schema#comment> "Fysieke eigenschappen van de kabel of leiding zoals waargenomen in het veld."@nl .
+<https://w3id.org/utt/def/WaargenomenKenmerken> <http://www.w3.org/2004/02/skos/core#scopeNote> "Physical characteristics of the cable or pipe as observed in the field."@en .
+<https://w3id.org/utt/def/WaargenomenKenmerken> <http://www.w3.org/2000/01/rdf-schema#label> "Observed Characteristics"@en .
+<https://w3id.org/utt/def/WaargenomenKenmerken> <http://www.w3.org/2000/01/rdf-schema#comment> "Physical properties of the cable or pipe as observed in the field."@en .
+<https://w3id.org/utt/def/WaargenomenKenmerken> <http://www.w3.org/2004/02/skos/core#definition> "Fysieke eigenschappen van de kabel of leiding zoals waargenomen in het veld."@nl .
