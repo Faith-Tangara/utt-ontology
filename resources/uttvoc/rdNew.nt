@@ -1,0 +1,15 @@
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2000/01/rdf-schema#comment> "Rijksdriehoeksstelsel (RD New), het Nederlandse horizontale coördinaatstelsel."@nl .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2004/02/skos/core#definition> "Amersfoort / RD New, the Dutch national horizontal coordinate reference system."@en .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2004/02/skos/core#definition> "Rijksdriehoeksstelsel (RD New), het Nederlandse horizontale coördinaatstelsel."@nl .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2004/02/skos/core#prefLabel> "Amersfoort / RD New"@en .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2000/01/rdf-schema#label> "Amersfoort / RD New"@nl .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2004/02/skos/core#prefLabel> "Amersfoort / RD New"@nl .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2000/01/rdf-schema#label> "Amersfoort / RD New"@en .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/CoordinaatStelsel> .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/CoordinaatStelselScheme> .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2000/01/rdf-schema#comment> "Amersfoort / RD New, the Dutch national horizontal coordinate reference system."@en .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/CoordinaatStelselScheme> .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.opengis.net/def/crs/EPSG/0/28992> .
+<https://w3id.org/utt/voc/rdNew> <http://www.w3.org/2004/02/skos/core#altLabel> "EPSG:28992"@en .

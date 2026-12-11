@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/2004/02/skos/core#prefLabel> "unknown theme"@en .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/2000/01/rdf-schema#label> "thema onbekend"@nl .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/2004/02/skos/core#definition> "The type of utility could not be established in the field."@en .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/ThemaScheme> .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/2000/01/rdf-schema#label> "unknown theme"@en .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/2004/02/skos/core#definition> "Het type nutsvoorziening kon in het veld niet worden vastgesteld."@nl .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/2000/01/rdf-schema#comment> "The type of utility could not be established in the field."@en .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/2004/02/skos/core#prefLabel> "thema onbekend"@nl .
+<https://w3id.org/utt/voc/themaOnbekend> <https://w3id.org/utt/def/pmklKleur> "#918a6f" .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/2000/01/rdf-schema#comment> "Het type nutsvoorziening kon in het veld niet worden vastgesteld."@nl .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/ThemaScheme> .
+<https://w3id.org/utt/voc/themaOnbekend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/ImklThema> .

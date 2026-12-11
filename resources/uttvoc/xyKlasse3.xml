@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/xyKlasse3">
+    <rdfs:comment xml:lang="en">Horizontal accuracy worse than 0.50 m.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Horizontale nauwkeurigheid slechter dan 0,50 m.</rdfs:comment>
+    <skos:prefLabel xml:lang="en">XY worse than 0.50 m</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">XY slechter dan 0,50 m</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/NauwkeurigheidXYScheme"/>
+    <rdfs:label xml:lang="nl">XY slechter dan 0,50 m</rdfs:label>
+    <rdfs:label xml:lang="en">XY worse than 0.50 m</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/NauwkeurigheidXYvalue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:definition xml:lang="en">Horizontal accuracy worse than 0.50 m.</skos:definition>
+    <skos:definition xml:lang="nl">Horizontale nauwkeurigheid slechter dan 0,50 m.</skos:definition>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/NauwkeurigheidXYScheme"/>
+  </rdf:Description>
+</rdf:RDF>

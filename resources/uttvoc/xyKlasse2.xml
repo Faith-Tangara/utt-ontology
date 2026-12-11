@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/xyKlasse2">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/NauwkeurigheidXYvalue"/>
+    <rdfs:label xml:lang="en">XY 0.10 m to 0.50 m</rdfs:label>
+    <rdfs:label xml:lang="nl">XY 0,10 m tot 0,50 m</rdfs:label>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/NauwkeurigheidXYScheme"/>
+    <skos:prefLabel xml:lang="en">XY 0.10 m to 0.50 m</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">XY 0,10 m tot 0,50 m</skos:prefLabel>
+    <skos:definition xml:lang="en">Horizontal accuracy between 0.10 m and 0.50 m.</skos:definition>
+    <skos:definition xml:lang="nl">Horizontale nauwkeurigheid tussen 0,10 m en 0,50 m.</skos:definition>
+    <rdfs:comment xml:lang="nl">Horizontale nauwkeurigheid tussen 0,10 m en 0,50 m.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Horizontal accuracy between 0.10 m and 0.50 m.</rdfs:comment>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/NauwkeurigheidXYScheme"/>
+  </rdf:Description>
+</rdf:RDF>

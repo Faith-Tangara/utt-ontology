@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/xyKlasse2",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/utt/def/NauwkeurigheidXYvalue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Horizontale nauwkeurigheid tussen 0,10 m en 0,50 m."
+      },
+      {
+        "@language": "en",
+        "@value": "Horizontal accuracy between 0.10 m and 0.50 m."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "XY 0.10 m to 0.50 m"
+      },
+      {
+        "@language": "nl",
+        "@value": "XY 0,10 m tot 0,50 m"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Horizontal accuracy between 0.10 m and 0.50 m."
+      },
+      {
+        "@language": "nl",
+        "@value": "Horizontale nauwkeurigheid tussen 0,10 m en 0,50 m."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/NauwkeurigheidXYScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "XY 0.10 m to 0.50 m"
+      },
+      {
+        "@language": "nl",
+        "@value": "XY 0,10 m tot 0,50 m"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/NauwkeurigheidXYScheme"
+      }
+    ]
+  }
+]

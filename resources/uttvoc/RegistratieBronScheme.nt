@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Registration Source Vocabulary"@en .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/gwswServer> .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/geenRegistratie> .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled vocabulary for registration source."@en .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Registratie Bron Waardelijst"@nl .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/2004/02/skos/core#definition> "Controlled vocabulary for registration source."@en .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/pdokStedelijkWater> .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Gecontroleerde waardelijst: Registratie Bron Waardelijst."@nl .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/klicLevering> .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/2004/02/skos/core#definition> "Gecontroleerde waardelijst: Registratie Bron Waardelijst."@nl .
+<https://w3id.org/utt/voc/RegistratieBronScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/beheerderArchief> .

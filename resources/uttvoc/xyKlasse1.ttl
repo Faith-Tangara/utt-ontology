@@ -1,0 +1,20 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:xyKlasse1 a owl:NamedIndividual,
+        skos:Concept,
+        utt:NauwkeurigheidXYvalue ;
+    rdfs:label "XY better than 0.10 m"@en,
+        "XY beter dan 0,10 m"@nl ;
+    rdfs:comment "Horizontal accuracy better than 0.10 m."@en,
+        "Horizontale nauwkeurigheid beter dan 0,10 m."@nl ;
+    skos:definition "Horizontal accuracy better than 0.10 m."@en,
+        "Horizontale nauwkeurigheid beter dan 0,10 m."@nl ;
+    skos:inScheme uttvoc:NauwkeurigheidXYScheme ;
+    skos:prefLabel "XY better than 0.10 m"@en,
+        "XY beter dan 0,10 m"@nl ;
+    skos:topConceptOf uttvoc:NauwkeurigheidXYScheme .
+

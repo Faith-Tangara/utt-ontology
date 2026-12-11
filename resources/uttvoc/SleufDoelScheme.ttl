@@ -1,0 +1,19 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:SleufDoelScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Trench Purpose Vocabulary"@en,
+        "UTT Sleuf Doel Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for trench purpose."@en,
+        "Gecontroleerde waardelijst: Sleuf Doel Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for trench purpose."@en,
+        "Gecontroleerde waardelijst: Sleuf Doel Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:klicVerificatie,
+        uttvoc:nieuweAanleg,
+        uttvoc:onderhoud,
+        uttvoc:ontwerpOnderzoek,
+        uttvoc:verplaatsing .
+

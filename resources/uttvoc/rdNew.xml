@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/rdNew">
+    <rdfs:comment xml:lang="nl">Rijksdriehoeksstelsel (RD New), het Nederlandse horizontale coördinaatstelsel.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Amersfoort / RD New, the Dutch national horizontal coordinate reference system.</rdfs:comment>
+    <skos:exactMatch rdf:resource="http://www.opengis.net/def/crs/EPSG/0/28992"/>
+    <skos:definition xml:lang="en">Amersfoort / RD New, the Dutch national horizontal coordinate reference system.</skos:definition>
+    <skos:definition xml:lang="nl">Rijksdriehoeksstelsel (RD New), het Nederlandse horizontale coördinaatstelsel.</skos:definition>
+    <skos:prefLabel xml:lang="en">Amersfoort / RD New</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">Amersfoort / RD New</skos:prefLabel>
+    <rdfs:label xml:lang="nl">Amersfoort / RD New</rdfs:label>
+    <rdfs:label xml:lang="en">Amersfoort / RD New</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/CoordinaatStelsel"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/CoordinaatStelselScheme"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/CoordinaatStelselScheme"/>
+    <skos:altLabel xml:lang="en">EPSG:28992</skos:altLabel>
+  </rdf:Description>
+</rdf:RDF>

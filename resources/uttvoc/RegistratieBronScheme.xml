@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/RegistratieBronScheme">
+    <rdfs:label xml:lang="nl">UTT Registratie Bron Waardelijst</rdfs:label>
+    <rdfs:label xml:lang="en">UTT Registration Source Vocabulary</rdfs:label>
+    <rdfs:comment xml:lang="nl">Gecontroleerde waardelijst: Registratie Bron Waardelijst.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Controlled vocabulary for registration source.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/gwswServer"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/geenRegistratie"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/pdokStedelijkWater"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/klicLevering"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/beheerderArchief"/>
+    <skos:definition xml:lang="nl">Gecontroleerde waardelijst: Registratie Bron Waardelijst.</skos:definition>
+    <skos:definition xml:lang="en">Controlled vocabulary for registration source.</skos:definition>
+  </rdf:Description>
+</rdf:RDF>

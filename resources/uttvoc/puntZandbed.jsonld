@@ -1,0 +1,66 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/puntZandbed",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/utt/def/PuntClassificatie",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Point in the sand bed around a pipe."
+      },
+      {
+        "@language": "nl",
+        "@value": "Punt in het zandbed rondom een leiding."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "sand bed"
+      },
+      {
+        "@language": "nl",
+        "@value": "zandbed"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Point in the sand bed around a pipe."
+      },
+      {
+        "@language": "nl",
+        "@value": "Punt in het zandbed rondom een leiding."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/PuntClassificatieScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "sand bed"
+      },
+      {
+        "@language": "nl",
+        "@value": "zandbed"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/PuntClassificatieScheme"
+      }
+    ],
+    "https://w3id.org/utt/def/classificatieCode": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 8
+      }
+    ]
+  }
+]

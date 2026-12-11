@@ -1,0 +1,71 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/rdNewNap",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/utt/def/CoordinaatStelsel",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Compound system: RD New horizontal with NAP elevation."
+      },
+      {
+        "@language": "nl",
+        "@value": "Samengesteld stelsel: RD New horizontaal met NAP hoogte."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "RD New + NAP"
+      },
+      {
+        "@language": "nl",
+        "@value": "RD New + NAP"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "EPSG:7415"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Compound system: RD New horizontal with NAP elevation."
+      },
+      {
+        "@language": "nl",
+        "@value": "Samengesteld stelsel: RD New horizontaal met NAP hoogte."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.opengis.net/def/crs/EPSG/0/7415"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/CoordinaatStelselScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "RD New + NAP"
+      },
+      {
+        "@language": "en",
+        "@value": "RD New + NAP"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/CoordinaatStelselScheme"
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://data.gwsw.nl/1.7/totaal/PVC> .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2000/01/rdf-schema#comment> "Polyvinyl chloride."@en .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2000/01/rdf-schema#label> "PVC"@en .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2004/02/skos/core#definition> "Polyvinyl chloride."@en .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2000/01/rdf-schema#label> "PVC"@nl .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2000/01/rdf-schema#comment> "Polyvinylchloride."@nl .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/MateriaalScheme> .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/ImklPipeMaterialTypeValue> .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/MateriaalScheme> .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/PVC> .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2004/02/skos/core#prefLabel> "PVC"@en .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2004/02/skos/core#prefLabel> "PVC"@nl .
+<https://w3id.org/utt/voc/pvc> <http://www.w3.org/2004/02/skos/core#definition> "Polyvinylchloride."@nl .

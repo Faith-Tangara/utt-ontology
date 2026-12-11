@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/onderhoud> .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/2004/02/skos/core#definition> "Controlled vocabulary for trench purpose."@en .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/2004/02/skos/core#definition> "Gecontroleerde waardelijst: Sleuf Doel Waardelijst."@nl .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/ontwerpOnderzoek> .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/verplaatsing> .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/nieuweAanleg> .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/klicVerificatie> .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled vocabulary for trench purpose."@en .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Sleuf Doel Waardelijst"@nl .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Gecontroleerde waardelijst: Sleuf Doel Waardelijst."@nl .
+<https://w3id.org/utt/voc/SleufDoelScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Trench Purpose Vocabulary"@en .

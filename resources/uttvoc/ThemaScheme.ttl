@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:ThemaScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT utility disciplines"@en,
+        "UTT nutsdisciplines"@nl ;
+    rdfs:comment "Controlled vocabulary for utility disciplines."@en,
+        "Gecontroleerde waardelijst: nutsdisciplines."@nl ;
+    skos:definition "Controlled vocabulary for utility disciplines."@en,
+        "Gecontroleerde waardelijst: nutsdisciplines."@nl ;
+    skos:hasTopConcept uttvoc:drainage,
+        uttvoc:drinkwater,
+        uttvoc:elektriciteit,
+        uttvoc:gas,
+        uttvoc:riolering,
+        uttvoc:telecom,
+        uttvoc:themaOnbekend,
+        uttvoc:warmte .
+

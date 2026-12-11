@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/xyKlasse1",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/NauwkeurigheidXYvalue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Horizontal accuracy better than 0.10 m."
+      },
+      {
+        "@language": "nl",
+        "@value": "Horizontale nauwkeurigheid beter dan 0,10 m."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "XY better than 0.10 m"
+      },
+      {
+        "@language": "nl",
+        "@value": "XY beter dan 0,10 m"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Horizontal accuracy better than 0.10 m."
+      },
+      {
+        "@language": "nl",
+        "@value": "Horizontale nauwkeurigheid beter dan 0,10 m."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/NauwkeurigheidXYScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "XY beter dan 0,10 m"
+      },
+      {
+        "@language": "en",
+        "@value": "XY better than 0.10 m"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/NauwkeurigheidXYScheme"
+      }
+    ]
+  }
+]

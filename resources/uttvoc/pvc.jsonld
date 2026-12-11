@@ -1,0 +1,68 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/pvc",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/utt/def/ImklPipeMaterialTypeValue",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Polyvinyl chloride."
+      },
+      {
+        "@language": "nl",
+        "@value": "Polyvinylchloride."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "PVC"
+      },
+      {
+        "@language": "nl",
+        "@value": "PVC"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Polyvinyl chloride."
+      },
+      {
+        "@language": "nl",
+        "@value": "Polyvinylchloride."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://data.gwsw.nl/1.7/totaal/PVC"
+      },
+      {
+        "@id": "http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/PVC"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/MateriaalScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "PVC"
+      },
+      {
+        "@language": "nl",
+        "@value": "PVC"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/MateriaalScheme"
+      }
+    ]
+  }
+]

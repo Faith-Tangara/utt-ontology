@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/pvc">
+    <rdfs:comment xml:lang="en">Polyvinyl chloride.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Polyvinylchloride.</rdfs:comment>
+    <skos:exactMatch rdf:resource="http://data.gwsw.nl/1.7/totaal/PVC"/>
+    <skos:exactMatch rdf:resource="http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/PVC"/>
+    <rdfs:label xml:lang="en">PVC</rdfs:label>
+    <rdfs:label xml:lang="nl">PVC</rdfs:label>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/ImklPipeMaterialTypeValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+    <skos:prefLabel xml:lang="en">PVC</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">PVC</skos:prefLabel>
+    <skos:definition xml:lang="en">Polyvinyl chloride.</skos:definition>
+    <skos:definition xml:lang="nl">Polyvinylchloride.</skos:definition>
+  </rdf:Description>
+</rdf:RDF>

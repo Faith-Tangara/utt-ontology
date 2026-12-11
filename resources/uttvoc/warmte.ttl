@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:warmte a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "district heating"@en,
+        "warmte"@nl ;
+    rdfs:comment "Heat or cooling transport pipe."@en,
+        "Warmte- of koudetransportleiding."@nl ;
+    skos:definition "Heat or cooling transport pipe."@en,
+        "Warmte- of koudetransportleiding."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "district heating"@en,
+        "warmte"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#008080" .
+

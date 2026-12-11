@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/2004/02/skos/core#prefLabel> "district heating"@en .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/2000/01/rdf-schema#label> "warmte"@nl .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/ThemaScheme> .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/2000/01/rdf-schema#comment> "Heat or cooling transport pipe."@en .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/ImklThema> .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/2000/01/rdf-schema#label> "district heating"@en .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/2004/02/skos/core#prefLabel> "warmte"@nl .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/2004/02/skos/core#definition> "Warmte- of koudetransportleiding."@nl .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/ThemaScheme> .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/warmte> <https://w3id.org/utt/def/pmklKleur> "#008080" .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/2000/01/rdf-schema#comment> "Warmte- of koudetransportleiding."@nl .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/warmte> <http://www.w3.org/2004/02/skos/core#definition> "Heat or cooling transport pipe."@en .

@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/2000/01/rdf-schema#comment> "Horizontal accuracy worse than 0.50 m."@en .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/2004/02/skos/core#prefLabel> "XY worse than 0.50 m"@en .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/NauwkeurigheidXYScheme> .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/2000/01/rdf-schema#comment> "Horizontale nauwkeurigheid slechter dan 0,50 m."@nl .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/2000/01/rdf-schema#label> "XY slechter dan 0,50 m"@nl .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/NauwkeurigheidXYvalue> .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/2004/02/skos/core#prefLabel> "XY slechter dan 0,50 m"@nl .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/NauwkeurigheidXYScheme> .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/2000/01/rdf-schema#label> "XY worse than 0.50 m"@en .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/2004/02/skos/core#definition> "Horizontale nauwkeurigheid slechter dan 0,50 m."@nl .
+<https://w3id.org/utt/voc/xyKlasse3> <http://www.w3.org/2004/02/skos/core#definition> "Horizontal accuracy worse than 0.50 m."@en .

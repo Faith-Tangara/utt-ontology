@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/verplaatsing",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/SleufDoel"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Proefsleuf om een bestaande utiliteit te lokaliseren voor verplaatsing."
+      },
+      {
+        "@language": "en",
+        "@value": "Trench to locate an existing utility for relocation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "verplaatsing"
+      },
+      {
+        "@language": "en",
+        "@value": "relocation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Proefsleuf om een bestaande utiliteit te lokaliseren voor verplaatsing."
+      },
+      {
+        "@language": "en",
+        "@value": "Trench to locate an existing utility for relocation."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/SleufDoelScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "relocation"
+      },
+      {
+        "@language": "nl",
+        "@value": "verplaatsing"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/SleufDoelScheme"
+      }
+    ]
+  }
+]

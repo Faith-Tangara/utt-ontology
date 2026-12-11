@@ -1,0 +1,65 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/warmte",
+    "@type": [
+      "https://w3id.org/utt/def/ImklThema",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Heat or cooling transport pipe."
+      },
+      {
+        "@language": "nl",
+        "@value": "Warmte- of koudetransportleiding."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "warmte"
+      },
+      {
+        "@language": "en",
+        "@value": "district heating"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Warmte- of koudetransportleiding."
+      },
+      {
+        "@language": "en",
+        "@value": "Heat or cooling transport pipe."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/ThemaScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "district heating"
+      },
+      {
+        "@language": "nl",
+        "@value": "warmte"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/ThemaScheme"
+      }
+    ],
+    "https://w3id.org/utt/def/pmklKleur": [
+      {
+        "@value": "#008080"
+      }
+    ]
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/ThemaScheme",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for utility disciplines."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: nutsdisciplines."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "UTT utility disciplines"
+      },
+      {
+        "@language": "nl",
+        "@value": "UTT nutsdisciplines"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: nutsdisciplines."
+      },
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for utility disciplines."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://w3id.org/utt/voc/gas"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/riolering"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/themaOnbekend"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/telecom"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/drinkwater"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/warmte"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/elektriciteit"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/drainage"
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:riolering a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "sewer"@en,
+        "riolering"@nl ;
+    rdfs:comment "Gravity or pressure sewer."@en,
+        "Vrijverval of persriool voor afvalwater of hemelwater."@nl ;
+    rdfs:seeAlso <http://data.gwsw.nl/1.7/totaal/Leiding>,
+        <http://data.gwsw.nl/1.7/totaal/Rioolleiding> ;
+    skos:definition "Gravity or pressure sewer."@en,
+        "Vrijverval of persriool voor afvalwater of hemelwater."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "sewer"@en,
+        "riolering"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#ba38a8" .
+

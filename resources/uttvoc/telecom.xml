@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:utt="https://w3id.org/utt/def/"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/telecom">
+    <skos:prefLabel xml:lang="en">telecom</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">telecom</skos:prefLabel>
+    <rdfs:label xml:lang="nl">telecom</rdfs:label>
+    <rdfs:label xml:lang="en">telecom</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/ImklThema"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:comment xml:lang="nl">Telecomkabel, koper of glasvezel.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Telecom cable, copper or fibre optic.</rdfs:comment>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/ThemaScheme"/>
+    <skos:definition xml:lang="nl">Telecomkabel, koper of glasvezel.</skos:definition>
+    <skos:definition xml:lang="en">Telecom cable, copper or fibre optic.</skos:definition>
+    <utt:pmklKleur>#00ff00</utt:pmklKleur>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/ThemaScheme"/>
+    <rdfs:seeAlso rdf:resource="http://data.gwsw.nl/1.7/totaal/Datakabel"/>
+  </rdf:Description>
+</rdf:RDF>

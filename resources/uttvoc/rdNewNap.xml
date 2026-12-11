@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/rdNewNap">
+    <rdfs:label xml:lang="en">RD New + NAP</rdfs:label>
+    <rdfs:label xml:lang="nl">RD New + NAP</rdfs:label>
+    <rdfs:comment xml:lang="en">Compound system: RD New horizontal with NAP elevation.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Samengesteld stelsel: RD New horizontaal met NAP hoogte.</rdfs:comment>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/CoordinaatStelselScheme"/>
+    <skos:definition xml:lang="en">Compound system: RD New horizontal with NAP elevation.</skos:definition>
+    <skos:definition xml:lang="nl">Samengesteld stelsel: RD New horizontaal met NAP hoogte.</skos:definition>
+    <skos:altLabel xml:lang="en">EPSG:7415</skos:altLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/CoordinaatStelsel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:prefLabel xml:lang="nl">RD New + NAP</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">RD New + NAP</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/CoordinaatStelselScheme"/>
+    <skos:exactMatch rdf:resource="http://www.opengis.net/def/crs/EPSG/0/7415"/>
+  </rdf:Description>
+</rdf:RDF>

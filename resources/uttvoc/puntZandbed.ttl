@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+uttvoc:puntZandbed a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "sand bed"@en,
+        "zandbed"@nl ;
+    rdfs:comment "Point in the sand bed around a pipe."@en,
+        "Punt in het zandbed rondom een leiding."@nl ;
+    skos:definition "Point in the sand bed around a pipe."@en,
+        "Punt in het zandbed rondom een leiding."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "sand bed"@en,
+        "zandbed"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 8 .
+

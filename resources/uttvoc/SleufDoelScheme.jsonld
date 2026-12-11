@@ -1,0 +1,56 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/SleufDoelScheme",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for trench purpose."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Sleuf Doel Waardelijst."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "UTT Trench Purpose Vocabulary"
+      },
+      {
+        "@language": "nl",
+        "@value": "UTT Sleuf Doel Waardelijst"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for trench purpose."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Sleuf Doel Waardelijst."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://w3id.org/utt/voc/onderhoud"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/ontwerpOnderzoek"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/verplaatsing"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/nieuweAanleg"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/klicVerificatie"
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/gas> .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/riolering> .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled vocabulary for utility disciplines."@en .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/telecom> .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/elektriciteit> .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Gecontroleerde waardelijst: nutsdisciplines."@nl .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/drainage> .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/drinkwater> .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2004/02/skos/core#definition> "Controlled vocabulary for utility disciplines."@en .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/themaOnbekend> .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2004/02/skos/core#definition> "Gecontroleerde waardelijst: nutsdisciplines."@nl .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT utility disciplines"@en .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/warmte> .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT nutsdisciplines"@nl .
+<https://w3id.org/utt/voc/ThemaScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
