@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/onderdeelVanDataset> <http://www.w3.org/2000/01/rdf-schema#comment> "The published dataset in which this test trench is held."@en .
+<https://w3id.org/utt/def/onderdeelVanDataset> <http://www.w3.org/2000/01/rdf-schema#label> "onderdeel van dataset"@nl .
+<https://w3id.org/utt/def/onderdeelVanDataset> <http://www.w3.org/2000/01/rdf-schema#comment> "De gepubliceerde dataset waarin deze proefsleuf is opgenomen."@nl .
+<https://w3id.org/utt/def/onderdeelVanDataset> <http://www.w3.org/2004/02/skos/core#definition> "The published dataset in which this test trench is held."@en .
+<https://w3id.org/utt/def/onderdeelVanDataset> <http://www.w3.org/2000/01/rdf-schema#label> "part of dataset"@en .
+<https://w3id.org/utt/def/onderdeelVanDataset> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links a trench record to the published dataset that holds it. This is what makes the federation discoverable."@en .
+<https://w3id.org/utt/def/onderdeelVanDataset> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/UTTDataset> .
+<https://w3id.org/utt/def/onderdeelVanDataset> <http://www.w3.org/2004/02/skos/core#definition> "De gepubliceerde dataset waarin deze proefsleuf is opgenomen."@nl .
+<https://w3id.org/utt/def/onderdeelVanDataset> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/onderdeelVanDataset> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Proefsleuf> .

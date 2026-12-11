@@ -1,0 +1,43 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/PuntClassificatie",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Classification of a point in a point cloud."
+      },
+      {
+        "@language": "nl",
+        "@value": "Classificatie van een punt in een puntenwolk."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Point Classification"
+      },
+      {
+        "@language": "nl",
+        "@value": "Puntclassificatie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/2004/02/skos/core#Concept"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Classificatie van een punt in een puntenwolk."
+      },
+      {
+        "@language": "en",
+        "@value": "Classification of a point in a point cloud."
+      }
+    ]
+  }
+]

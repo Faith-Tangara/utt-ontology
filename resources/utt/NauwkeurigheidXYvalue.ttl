@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:NauwkeurigheidXYvalue a owl:Class ;
+    rdfs:label "Horizontal accuracy class (UTT)"@en,
+        "Horizontale nauwkeurigheidsklasse (UTT)"@nl ;
+    rdfs:comment "Local classification of reported horizontal measurement uncertainty in metres. The thresholds differ from the official IMKL classifications."@en,
+        "Lokale indeling van gerapporteerde horizontale meetonzekerheid in meters. De grenzen wijken af van de officiële IMKL-indeling."@nl ;
+    rdfs:seeAlso <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/NauwkeurigheidXYvalue> ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "Local classification of reported horizontal measurement uncertainty in metres. The thresholds differ from the official IMKL classifications."@en,
+        "Lokale indeling van gerapporteerde horizontale meetonzekerheid in meters. De grenzen wijken af van de officiële IMKL-indeling."@nl ;
+    skos:scopeNote "Assign the class from reported horizontal uncertainty (one standard deviation if supplied by the measurement method); use unknown when no defensible uncertainty value exists. The class does not establish fitness for use."@en,
+        "Ken de klasse toe op basis van gerapporteerde horizontale onzekerheid (één standaardafwijking indien beschikbaar); gebruik onbekend wanneer geen onderbouwde onzekerheidswaarde beschikbaar is. De klasse bepaalt niet de geschiktheid voor gebruik."@nl .
+

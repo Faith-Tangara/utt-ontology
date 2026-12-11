@@ -1,0 +1,19 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:prismaHoogte a owl:DatatypeProperty ;
+    rdfs:label "prism height"@en,
+        "prismahoogte"@nl ;
+    rdfs:comment "Height of the prism above the measured point."@en,
+        "Hoogte van het prisma boven het ingemeten punt."@nl ;
+    rdfs:domain utt:Meetapparatuur ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Height of the prism above the measured point."@en,
+        "Hoogte van het prisma boven het ingemeten punt."@nl ;
+    skos:scopeNote "Height of the prism above the measured point for total station work."@en ;
+    utt:eenheid unit:M .
+

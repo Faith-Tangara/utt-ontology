@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/onderdeelVanDataset",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The published dataset in which this test trench is held."
+      },
+      {
+        "@language": "nl",
+        "@value": "De gepubliceerde dataset waarin deze proefsleuf is opgenomen."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Proefsleuf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "onderdeel van dataset"
+      },
+      {
+        "@language": "en",
+        "@value": "part of dataset"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/UTTDataset"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The published dataset in which this test trench is held."
+      },
+      {
+        "@language": "nl",
+        "@value": "De gepubliceerde dataset waarin deze proefsleuf is opgenomen."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links a trench record to the published dataset that holds it. This is what makes the federation discoverable."
+      }
+    ]
+  }
+]

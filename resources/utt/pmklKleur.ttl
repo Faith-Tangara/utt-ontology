@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:pmklKleur a owl:AnnotationProperty ;
+    rdfs:label "PMKL colour"@en,
+        "PMKL kleur"@nl ;
+    rdfs:comment "RGB hexadecimal colour used for display of a utility discipline, based on the PMKL visualisation convention where applicable."@en,
+        "Hexadecimale RGB-kleur voor de weergave van een nutsdiscipline, waar van toepassing gebaseerd op de PMKL-presentatieconventie."@nl ;
+    rdfs:range xsd:string ;
+    skos:definition "RGB hexadecimal colour used for display of a utility discipline, based on the PMKL visualisation convention where applicable."@en,
+        "Hexadecimale RGB-kleur voor de weergave van een nutsdiscipline, waar van toepassing gebaseerd op de PMKL-presentatieconventie."@nl .
+

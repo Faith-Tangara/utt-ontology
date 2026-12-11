@@ -1,0 +1,49 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/OndersteunendeData",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Reference to external data files."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verwijzing naar externe databestanden."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Ondersteunende Data"
+      },
+      {
+        "@language": "en",
+        "@value": "Supporting Data"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Reference to external data files."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verwijzing naar externe databestanden."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "External supporting data such as point clouds, photos, CAD drawings, or reports."
+      }
+    ]
+  }
+]

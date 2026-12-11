@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/Proefsleuf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A physical excavation made to verify the location, depth and condition of underground cables and pipes."
+      },
+      {
+        "@language": "nl",
+        "@value": "Een fysieke uitgraving gemaakt om de locatie, diepte en conditie van ondergrondse kabels en leidingen te verifiëren."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Proefsleuf"
+      },
+      {
+        "@language": "en",
+        "@value": "Test Trench"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://www.ogc.org/standards/citygml"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.opengis.net/ont/geosparql#Feature"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "A physical excavation made to verify the location, depth and condition of underground cables and pipes."
+      },
+      {
+        "@language": "nl",
+        "@value": "Een fysieke uitgraving gemaakt om de locatie, diepte en conditie van ondergrondse kabels en leidingen te verifiëren."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Central class of UTT."
+      }
+    ]
+  }
+]

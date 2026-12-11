@@ -1,0 +1,11 @@
+<https://w3id.org/utt/def/prismaHoogte> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/prismaHoogte> <http://www.w3.org/2000/01/rdf-schema#comment> "Hoogte van het prisma boven het ingemeten punt."@nl .
+<https://w3id.org/utt/def/prismaHoogte> <http://www.w3.org/2000/01/rdf-schema#label> "prismahoogte"@nl .
+<https://w3id.org/utt/def/prismaHoogte> <http://www.w3.org/2004/02/skos/core#definition> "Height of the prism above the measured point."@en .
+<https://w3id.org/utt/def/prismaHoogte> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Meetapparatuur> .
+<https://w3id.org/utt/def/prismaHoogte> <http://www.w3.org/2004/02/skos/core#definition> "Hoogte van het prisma boven het ingemeten punt."@nl .
+<https://w3id.org/utt/def/prismaHoogte> <http://www.w3.org/2004/02/skos/core#scopeNote> "Height of the prism above the measured point for total station work."@en .
+<https://w3id.org/utt/def/prismaHoogte> <https://w3id.org/utt/def/eenheid> <http://qudt.org/vocab/unit/M> .
+<https://w3id.org/utt/def/prismaHoogte> <http://www.w3.org/2000/01/rdf-schema#label> "prism height"@en .
+<https://w3id.org/utt/def/prismaHoogte> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/utt/def/prismaHoogte> <http://www.w3.org/2000/01/rdf-schema#comment> "Height of the prism above the measured point."@en .

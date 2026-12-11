@@ -1,0 +1,18 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:puntOnzekerheid a owl:DatatypeProperty ;
+    rdfs:label "point uncertainty"@en,
+        "puntonzekerheid"@nl ;
+    rdfs:comment "The single combined uncertainty figure reported by the instrument for one point."@en,
+        "De gecombineerde onzekerheid die het instrument voor een punt rapporteert."@nl ;
+    rdfs:domain utt:Meetpunt ;
+    rdfs:range xsd:decimal ;
+    skos:definition "The single combined uncertainty figure reported by the instrument for one point."@en,
+        "De gecombineerde onzekerheid die het instrument voor een punt rapporteert."@nl ;
+    utt:eenheid unit:M .
+

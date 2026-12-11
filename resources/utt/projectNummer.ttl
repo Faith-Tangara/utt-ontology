@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:projectNummer a owl:DatatypeProperty ;
+    rdfs:label "project number"@en,
+        "project nummer"@nl ;
+    rdfs:comment "Number/identifier of the project."@en,
+        "Nummer/identificatie van het project."@nl ;
+    rdfs:domain utt:Project ;
+    rdfs:range xsd:string ;
+    skos:definition "Number/identifier of the project."@en,
+        "Nummer/identificatie van het project."@nl ;
+    skos:scopeNote "Identifier of the excavation project."@en .
+

@@ -1,0 +1,17 @@
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:Proefsleuf a owl:Class ;
+    rdfs:label "Test Trench"@en,
+        "Proefsleuf"@nl ;
+    rdfs:comment "A physical excavation made to verify the location, depth and condition of underground cables and pipes."@en,
+        "Een fysieke uitgraving gemaakt om de locatie, diepte en conditie van ondergrondse kabels en leidingen te verifiëren."@nl ;
+    rdfs:seeAlso <https://www.ogc.org/standards/citygml> ;
+    rdfs:subClassOf geo:Feature ;
+    skos:definition "A physical excavation made to verify the location, depth and condition of underground cables and pipes."@en,
+        "Een fysieke uitgraving gemaakt om de locatie, diepte en conditie van ondergrondse kabels en leidingen te verifiëren."@nl ;
+    skos:scopeNote "Central class of UTT."@en .
+

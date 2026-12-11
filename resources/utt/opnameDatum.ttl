@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:opnameDatum a owl:DatatypeProperty ;
+    rdfs:label "survey date"@en,
+        "opnamedatum"@nl ;
+    rdfs:comment "Date on which this individual point was measured."@en,
+        "Datum waarop dit punt is ingemeten."@nl ;
+    rdfs:domain utt:Meetpunt ;
+    rdfs:range xsd:date ;
+    skos:definition "Date on which this individual point was measured."@en,
+        "Datum waarop dit punt is ingemeten."@nl .
+

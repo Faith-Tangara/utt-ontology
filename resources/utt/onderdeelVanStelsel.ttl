@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:onderdeelVanStelsel a owl:ObjectProperty ;
+    rdfs:label "part of network"@en,
+        "onderdeel van stelsel"@nl ;
+    rdfs:comment "The network to which the observed cable or pipe belongs, identified by an external IRI."@en,
+        "Het netwerk of stelsel waartoe de waargenomen kabel of leiding behoort, geïdentificeerd via een externe IRI."@nl ;
+    rdfs:domain utt:Waarneming ;
+    rdfs:range owl:Thing ;
+    rdfs:seeAlso <https://data.gwsw.nl/> ;
+    skos:definition "The network to which the observed cable or pipe belongs, identified by an external IRI."@en,
+        "Het netwerk of stelsel waartoe de waargenomen kabel of leiding behoort, geïdentificeerd via een externe IRI."@nl ;
+    skos:scopeNote "Links an observed utility to the network it belongs to, identified by an external IRI. UTT does not model networks itself."@en .
+

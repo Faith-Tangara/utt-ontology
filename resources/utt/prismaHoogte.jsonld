@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/prismaHoogte",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Hoogte van het prisma boven het ingemeten punt."
+      },
+      {
+        "@language": "en",
+        "@value": "Height of the prism above the measured point."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Meetapparatuur"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "prismahoogte"
+      },
+      {
+        "@language": "en",
+        "@value": "prism height"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Height of the prism above the measured point."
+      },
+      {
+        "@language": "nl",
+        "@value": "Hoogte van het prisma boven het ingemeten punt."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Height of the prism above the measured point for total station work."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M"
+      }
+    ]
+  }
+]

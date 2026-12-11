@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/onderdeelVanProject">
+    <rdfs:comment xml:lang="en">The project that this test trench belongs to.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Het project waartoe deze proefsleuf behoort.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Proefsleuf"/>
+    <skos:definition xml:lang="en">The project that this test trench belongs to.</skos:definition>
+    <skos:definition xml:lang="nl">Het project waartoe deze proefsleuf behoort.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="nl">onderdeel van project</rdfs:label>
+    <rdfs:label xml:lang="en">part of project</rdfs:label>
+    <skos:scopeNote xml:lang="en">Groups multiple trenches under a single excavation job or project.</skos:scopeNote>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/Project"/>
+  </rdf:Description>
+</rdf:RDF>

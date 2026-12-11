@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/onderdeelVanProject",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The project that this test trench belongs to."
+      },
+      {
+        "@language": "nl",
+        "@value": "Het project waartoe deze proefsleuf behoort."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Proefsleuf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "onderdeel van project"
+      },
+      {
+        "@language": "en",
+        "@value": "part of project"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/Project"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The project that this test trench belongs to."
+      },
+      {
+        "@language": "nl",
+        "@value": "Het project waartoe deze proefsleuf behoort."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Groups multiple trenches under a single excavation job or project."
+      }
+    ]
+  }
+]

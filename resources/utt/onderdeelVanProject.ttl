@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:onderdeelVanProject a owl:ObjectProperty ;
+    rdfs:label "part of project"@en,
+        "onderdeel van project"@nl ;
+    rdfs:comment "The project that this test trench belongs to."@en,
+        "Het project waartoe deze proefsleuf behoort."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range utt:Project ;
+    skos:definition "The project that this test trench belongs to."@en,
+        "Het project waartoe deze proefsleuf behoort."@nl ;
+    skos:scopeNote "Groups multiple trenches under a single excavation job or project."@en .
+

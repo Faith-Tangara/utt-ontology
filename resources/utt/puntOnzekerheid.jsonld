@@ -1,0 +1,53 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/puntOnzekerheid",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The single combined uncertainty figure reported by the instrument for one point."
+      },
+      {
+        "@language": "nl",
+        "@value": "De gecombineerde onzekerheid die het instrument voor een punt rapporteert."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Meetpunt"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "point uncertainty"
+      },
+      {
+        "@language": "nl",
+        "@value": "puntonzekerheid"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "De gecombineerde onzekerheid die het instrument voor een punt rapporteert."
+      },
+      {
+        "@language": "en",
+        "@value": "The single combined uncertainty figure reported by the instrument for one point."
+      }
+    ],
+    "https://w3id.org/utt/def/eenheid": [
+      {
+        "@id": "http://qudt.org/vocab/unit/M"
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:opdrachtVan a owl:ObjectProperty ;
+    rdfs:label "commissioned by"@en,
+        "opdracht van"@nl ;
+    rdfs:comment "The contractor who commissioned the verification."@en,
+        "De aannemer die de verificatie heeft laten uitvoeren."@nl ;
+    rdfs:domain utt:VerificatieActiviteit ;
+    rdfs:range utt:Aannemer ;
+    skos:definition "The contractor who commissioned the verification."@en,
+        "De aannemer die de verificatie heeft laten uitvoeren."@nl ;
+    skos:scopeNote "Links a verification activity to the contractor who commissioned it."@en .
+

@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/puntNummer",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The surveyor's own point number as delivered."
+      },
+      {
+        "@language": "nl",
+        "@value": "Puntnummer van de landmeter zoals aangeleverd."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Meetpunt"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "point number"
+      },
+      {
+        "@language": "nl",
+        "@value": "puntnummer"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The surveyor's own point number as delivered."
+      },
+      {
+        "@language": "nl",
+        "@value": "Puntnummer van de landmeter zoals aangeleverd."
+      }
+    ]
+  }
+]

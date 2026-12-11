@@ -1,0 +1,53 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/positieGeometrie",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "3D punt of lijn geometrie van de waargenomen positie."
+      },
+      {
+        "@language": "en",
+        "@value": "3D point or line geometry of the observed position."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/WaargenomenPositie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "position geometry"
+      },
+      {
+        "@language": "nl",
+        "@value": "positie geometrie"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.opengis.net/ont/geosparql#Geometry"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://www.opengis.net/ont/geosparql#hasGeometry"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "3D punt of lijn geometrie van de waargenomen positie."
+      },
+      {
+        "@language": "en",
+        "@value": "3D point or line geometry of the observed position."
+      }
+    ]
+  }
+]

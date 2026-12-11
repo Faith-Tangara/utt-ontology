@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/Proefsleuf">
+    <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+    <skos:scopeNote xml:lang="en">Central class of UTT.</skos:scopeNote>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A physical excavation made to verify the location, depth and condition of underground cables and pipes.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Een fysieke uitgraving gemaakt om de locatie, diepte en conditie van ondergrondse kabels en leidingen te verifiëren.</rdfs:comment>
+    <skos:definition xml:lang="en">A physical excavation made to verify the location, depth and condition of underground cables and pipes.</skos:definition>
+    <skos:definition xml:lang="nl">Een fysieke uitgraving gemaakt om de locatie, diepte en conditie van ondergrondse kabels en leidingen te verifiëren.</skos:definition>
+    <rdfs:seeAlso rdf:resource="https://www.ogc.org/standards/citygml"/>
+    <rdfs:label xml:lang="nl">Proefsleuf</rdfs:label>
+    <rdfs:label xml:lang="en">Test Trench</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

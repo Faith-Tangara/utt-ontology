@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/opdrachtVan">
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/Aannemer"/>
+    <rdfs:comment xml:lang="nl">De aannemer die de verificatie heeft laten uitvoeren.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The contractor who commissioned the verification.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/VerificatieActiviteit"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <skos:definition xml:lang="nl">De aannemer die de verificatie heeft laten uitvoeren.</skos:definition>
+    <skos:definition xml:lang="en">The contractor who commissioned the verification.</skos:definition>
+    <rdfs:label xml:lang="nl">opdracht van</rdfs:label>
+    <rdfs:label xml:lang="en">commissioned by</rdfs:label>
+    <skos:scopeNote xml:lang="en">Links a verification activity to the contractor who commissioned it.</skos:scopeNote>
+  </rdf:Description>
+</rdf:RDF>

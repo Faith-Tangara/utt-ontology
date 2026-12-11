@@ -1,0 +1,8 @@
+<https://w3id.org/utt/def/Project> <http://www.w3.org/2000/01/rdf-schema#label> "Project"@en .
+<https://w3id.org/utt/def/Project> <http://www.w3.org/2004/02/skos/core#scopeNote> "The excavation project under which one or more test trenches are dug."@en .
+<https://w3id.org/utt/def/Project> <http://www.w3.org/2000/01/rdf-schema#comment> "The construction project under which the test trench was excavated."@en .
+<https://w3id.org/utt/def/Project> <http://www.w3.org/2000/01/rdf-schema#comment> "Het bouwproject waarbinnen de proefsleuf is gegraven."@nl .
+<https://w3id.org/utt/def/Project> <http://www.w3.org/2000/01/rdf-schema#label> "Project"@nl .
+<https://w3id.org/utt/def/Project> <http://www.w3.org/2004/02/skos/core#definition> "The construction project under which the test trench was excavated."@en .
+<https://w3id.org/utt/def/Project> <http://www.w3.org/2004/02/skos/core#definition> "Het bouwproject waarbinnen de proefsleuf is gegraven."@nl .
+<https://w3id.org/utt/def/Project> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .

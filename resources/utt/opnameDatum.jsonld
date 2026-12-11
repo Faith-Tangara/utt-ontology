@@ -1,0 +1,48 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/opnameDatum",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Datum waarop dit punt is ingemeten."
+      },
+      {
+        "@language": "en",
+        "@value": "Date on which this individual point was measured."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Meetpunt"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "opnamedatum"
+      },
+      {
+        "@language": "en",
+        "@value": "survey date"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Date on which this individual point was measured."
+      },
+      {
+        "@language": "nl",
+        "@value": "Datum waarop dit punt is ingemeten."
+      }
+    ]
+  }
+]

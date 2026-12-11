@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/opdrachtVan> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/utt/def/Aannemer> .
+<https://w3id.org/utt/def/opdrachtVan> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/VerificatieActiviteit> .
+<https://w3id.org/utt/def/opdrachtVan> <http://www.w3.org/2000/01/rdf-schema#comment> "De aannemer die de verificatie heeft laten uitvoeren."@nl .
+<https://w3id.org/utt/def/opdrachtVan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/opdrachtVan> <http://www.w3.org/2000/01/rdf-schema#comment> "The contractor who commissioned the verification."@en .
+<https://w3id.org/utt/def/opdrachtVan> <http://www.w3.org/2004/02/skos/core#definition> "De aannemer die de verificatie heeft laten uitvoeren."@nl .
+<https://w3id.org/utt/def/opdrachtVan> <http://www.w3.org/2000/01/rdf-schema#label> "opdracht van"@nl .
+<https://w3id.org/utt/def/opdrachtVan> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links a verification activity to the contractor who commissioned it."@en .
+<https://w3id.org/utt/def/opdrachtVan> <http://www.w3.org/2004/02/skos/core#definition> "The contractor who commissioned the verification."@en .
+<https://w3id.org/utt/def/opdrachtVan> <http://www.w3.org/2000/01/rdf-schema#label> "commissioned by"@en .

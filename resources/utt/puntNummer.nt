@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/puntNummer> <http://www.w3.org/2000/01/rdf-schema#comment> "The surveyor's own point number as delivered."@en .
+<https://w3id.org/utt/def/puntNummer> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Meetpunt> .
+<https://w3id.org/utt/def/puntNummer> <http://www.w3.org/2000/01/rdf-schema#label> "point number"@en .
+<https://w3id.org/utt/def/puntNummer> <http://www.w3.org/2000/01/rdf-schema#label> "puntnummer"@nl .
+<https://w3id.org/utt/def/puntNummer> <http://www.w3.org/2004/02/skos/core#definition> "The surveyor's own point number as delivered."@en .
+<https://w3id.org/utt/def/puntNummer> <http://www.w3.org/2004/02/skos/core#definition> "Puntnummer van de landmeter zoals aangeleverd."@nl .
+<https://w3id.org/utt/def/puntNummer> <http://www.w3.org/2000/01/rdf-schema#comment> "Puntnummer van de landmeter zoals aangeleverd."@nl .
+<https://w3id.org/utt/def/puntNummer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/puntNummer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .

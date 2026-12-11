@@ -1,0 +1,14 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:Project a owl:Class ;
+    rdfs:label "Project"@en,
+        "Project"@nl ;
+    rdfs:comment "The construction project under which the test trench was excavated."@en,
+        "Het bouwproject waarbinnen de proefsleuf is gegraven."@nl ;
+    skos:definition "The construction project under which the test trench was excavated."@en,
+        "Het bouwproject waarbinnen de proefsleuf is gegraven."@nl ;
+    skos:scopeNote "The excavation project under which one or more test trenches are dug."@en .
+

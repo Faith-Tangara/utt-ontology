@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/positieGeometrie> <http://www.w3.org/2000/01/rdf-schema#comment> "3D punt of lijn geometrie van de waargenomen positie."@nl .
+<https://w3id.org/utt/def/positieGeometrie> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/WaargenomenPositie> .
+<https://w3id.org/utt/def/positieGeometrie> <http://www.w3.org/2000/01/rdf-schema#label> "position geometry"@en .
+<https://w3id.org/utt/def/positieGeometrie> <http://www.w3.org/2004/02/skos/core#definition> "3D punt of lijn geometrie van de waargenomen positie."@nl .
+<https://w3id.org/utt/def/positieGeometrie> <http://www.w3.org/2000/01/rdf-schema#comment> "3D point or line geometry of the observed position."@en .
+<https://w3id.org/utt/def/positieGeometrie> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.opengis.net/ont/geosparql#Geometry> .
+<https://w3id.org/utt/def/positieGeometrie> <http://www.w3.org/2004/02/skos/core#definition> "3D point or line geometry of the observed position."@en .
+<https://w3id.org/utt/def/positieGeometrie> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.opengis.net/ont/geosparql#hasGeometry> .
+<https://w3id.org/utt/def/positieGeometrie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/positieGeometrie> <http://www.w3.org/2000/01/rdf-schema#label> "positie geometrie"@nl .

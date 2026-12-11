@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/opdrachtVan",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "De aannemer die de verificatie heeft laten uitvoeren."
+      },
+      {
+        "@language": "en",
+        "@value": "The contractor who commissioned the verification."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/VerificatieActiviteit"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "opdracht van"
+      },
+      {
+        "@language": "en",
+        "@value": "commissioned by"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/utt/def/Aannemer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "De aannemer die de verificatie heeft laten uitvoeren."
+      },
+      {
+        "@language": "en",
+        "@value": "The contractor who commissioned the verification."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links a verification activity to the contractor who commissioned it."
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/pmklKleur">
+    <rdfs:comment xml:lang="nl">Hexadecimale RGB-kleur voor de weergave van een nutsdiscipline, waar van toepassing gebaseerd op de PMKL-presentatieconventie.</rdfs:comment>
+    <rdfs:comment xml:lang="en">RGB hexadecimal colour used for display of a utility discipline, based on the PMKL visualisation convention where applicable.</rdfs:comment>
+    <rdfs:label xml:lang="en">PMKL colour</rdfs:label>
+    <rdfs:label xml:lang="nl">PMKL kleur</rdfs:label>
+    <skos:definition xml:lang="nl">Hexadecimale RGB-kleur voor de weergave van een nutsdiscipline, waar van toepassing gebaseerd op de PMKL-presentatieconventie.</skos:definition>
+    <skos:definition xml:lang="en">RGB hexadecimal colour used for display of a utility discipline, based on the PMKL visualisation convention where applicable.</skos:definition>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+</rdf:RDF>

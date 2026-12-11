@@ -1,0 +1,11 @@
+<https://w3id.org/utt/def/onderdeelVanStelsel> <http://www.w3.org/2000/01/rdf-schema#comment> "Het netwerk of stelsel waartoe de waargenomen kabel of leiding behoort, geïdentificeerd via een externe IRI."@nl .
+<https://w3id.org/utt/def/onderdeelVanStelsel> <http://www.w3.org/2000/01/rdf-schema#label> "onderdeel van stelsel"@nl .
+<https://w3id.org/utt/def/onderdeelVanStelsel> <http://www.w3.org/2004/02/skos/core#definition> "Het netwerk of stelsel waartoe de waargenomen kabel of leiding behoort, geïdentificeerd via een externe IRI."@nl .
+<https://w3id.org/utt/def/onderdeelVanStelsel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/utt/def/onderdeelVanStelsel> <http://www.w3.org/2000/01/rdf-schema#comment> "The network to which the observed cable or pipe belongs, identified by an external IRI."@en .
+<https://w3id.org/utt/def/onderdeelVanStelsel> <http://www.w3.org/2000/01/rdf-schema#label> "part of network"@en .
+<https://w3id.org/utt/def/onderdeelVanStelsel> <http://www.w3.org/2004/02/skos/core#definition> "The network to which the observed cable or pipe belongs, identified by an external IRI."@en .
+<https://w3id.org/utt/def/onderdeelVanStelsel> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://data.gwsw.nl/> .
+<https://w3id.org/utt/def/onderdeelVanStelsel> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2002/07/owl#Thing> .
+<https://w3id.org/utt/def/onderdeelVanStelsel> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Waarneming> .
+<https://w3id.org/utt/def/onderdeelVanStelsel> <http://www.w3.org/2004/02/skos/core#scopeNote> "Links an observed utility to the network it belongs to, identified by an external IRI. UTT does not model networks itself."@en .

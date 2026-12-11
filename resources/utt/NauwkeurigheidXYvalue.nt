@@ -1,0 +1,11 @@
+<https://w3id.org/utt/def/NauwkeurigheidXYvalue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/NauwkeurigheidXYvalue> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://definities.geostandaarden.nl/imkl2015/id/waardelijst/NauwkeurigheidXYvalue> .
+<https://w3id.org/utt/def/NauwkeurigheidXYvalue> <http://www.w3.org/2000/01/rdf-schema#label> "Horizontale nauwkeurigheidsklasse (UTT)"@nl .
+<https://w3id.org/utt/def/NauwkeurigheidXYvalue> <http://www.w3.org/2000/01/rdf-schema#comment> "Local classification of reported horizontal measurement uncertainty in metres. The thresholds differ from the official IMKL classifications."@en .
+<https://w3id.org/utt/def/NauwkeurigheidXYvalue> <http://www.w3.org/2000/01/rdf-schema#label> "Horizontal accuracy class (UTT)"@en .
+<https://w3id.org/utt/def/NauwkeurigheidXYvalue> <http://www.w3.org/2004/02/skos/core#definition> "Local classification of reported horizontal measurement uncertainty in metres. The thresholds differ from the official IMKL classifications."@en .
+<https://w3id.org/utt/def/NauwkeurigheidXYvalue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/def/NauwkeurigheidXYvalue> <http://www.w3.org/2004/02/skos/core#scopeNote> "Assign the class from reported horizontal uncertainty (one standard deviation if supplied by the measurement method); use unknown when no defensible uncertainty value exists. The class does not establish fitness for use."@en .
+<https://w3id.org/utt/def/NauwkeurigheidXYvalue> <http://www.w3.org/2000/01/rdf-schema#comment> "Lokale indeling van gerapporteerde horizontale meetonzekerheid in meters. De grenzen wijken af van de officiële IMKL-indeling."@nl .
+<https://w3id.org/utt/def/NauwkeurigheidXYvalue> <http://www.w3.org/2004/02/skos/core#scopeNote> "Ken de klasse toe op basis van gerapporteerde horizontale onzekerheid (één standaardafwijking indien beschikbaar); gebruik onbekend wanneer geen onderbouwde onzekerheidswaarde beschikbaar is. De klasse bepaalt niet de geschiktheid voor gebruik."@nl .
+<https://w3id.org/utt/def/NauwkeurigheidXYvalue> <http://www.w3.org/2004/02/skos/core#definition> "Lokale indeling van gerapporteerde horizontale meetonzekerheid in meters. De grenzen wijken af van de officiële IMKL-indeling."@nl .

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/projectNaam">
+    <skos:definition xml:lang="en">Name of the project.</skos:definition>
+    <skos:definition xml:lang="nl">Naam van het project.</skos:definition>
+    <rdfs:label xml:lang="en">project name</rdfs:label>
+    <rdfs:label xml:lang="nl">project naam</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="nl">Naam van het project.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Name of the project.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Project"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <skos:scopeNote xml:lang="en">Name of the excavation project.</skos:scopeNote>
+  </rdf:Description>
+</rdf:RDF>

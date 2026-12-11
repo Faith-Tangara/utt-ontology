@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/projectNaam",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Naam van het project."
+      },
+      {
+        "@language": "en",
+        "@value": "Name of the project."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Project"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "project name"
+      },
+      {
+        "@language": "nl",
+        "@value": "project naam"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Name of the project."
+      },
+      {
+        "@language": "nl",
+        "@value": "Naam van het project."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Name of the excavation project."
+      }
+    ]
+  }
+]

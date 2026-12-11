@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/onderdeelVanDataset">
+    <rdfs:comment xml:lang="en">The published dataset in which this test trench is held.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">De gepubliceerde dataset waarin deze proefsleuf is opgenomen.</rdfs:comment>
+    <rdfs:label xml:lang="nl">onderdeel van dataset</rdfs:label>
+    <rdfs:label xml:lang="en">part of dataset</rdfs:label>
+    <skos:definition xml:lang="en">The published dataset in which this test trench is held.</skos:definition>
+    <skos:definition xml:lang="nl">De gepubliceerde dataset waarin deze proefsleuf is opgenomen.</skos:definition>
+    <skos:scopeNote xml:lang="en">Links a trench record to the published dataset that holds it. This is what makes the federation discoverable.</skos:scopeNote>
+    <rdfs:range rdf:resource="https://w3id.org/utt/def/UTTDataset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/utt/def/Proefsleuf"/>
+  </rdf:Description>
+</rdf:RDF>

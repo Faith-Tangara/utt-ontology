@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/puntOnzekerheid> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/utt/def/puntOnzekerheid> <http://www.w3.org/2000/01/rdf-schema#comment> "The single combined uncertainty figure reported by the instrument for one point."@en .
+<https://w3id.org/utt/def/puntOnzekerheid> <http://www.w3.org/2000/01/rdf-schema#label> "point uncertainty"@en .
+<https://w3id.org/utt/def/puntOnzekerheid> <http://www.w3.org/2004/02/skos/core#definition> "The single combined uncertainty figure reported by the instrument for one point."@en .
+<https://w3id.org/utt/def/puntOnzekerheid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/utt/def/puntOnzekerheid> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/utt/def/Meetpunt> .
+<https://w3id.org/utt/def/puntOnzekerheid> <http://www.w3.org/2000/01/rdf-schema#label> "puntonzekerheid"@nl .
+<https://w3id.org/utt/def/puntOnzekerheid> <https://w3id.org/utt/def/eenheid> <http://qudt.org/vocab/unit/M> .
+<https://w3id.org/utt/def/puntOnzekerheid> <http://www.w3.org/2000/01/rdf-schema#comment> "De gecombineerde onzekerheid die het instrument voor een punt rapporteert."@nl .
+<https://w3id.org/utt/def/puntOnzekerheid> <http://www.w3.org/2004/02/skos/core#definition> "De gecombineerde onzekerheid die het instrument voor een punt rapporteert."@nl .

@@ -1,0 +1,16 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+
+utt:onderdeelVanDataset a owl:ObjectProperty ;
+    rdfs:label "part of dataset"@en,
+        "onderdeel van dataset"@nl ;
+    rdfs:comment "The published dataset in which this test trench is held."@en,
+        "De gepubliceerde dataset waarin deze proefsleuf is opgenomen."@nl ;
+    rdfs:domain utt:Proefsleuf ;
+    rdfs:range utt:UTTDataset ;
+    skos:definition "The published dataset in which this test trench is held."@en,
+        "De gepubliceerde dataset waarin deze proefsleuf is opgenomen."@nl ;
+    skos:scopeNote "Links a trench record to the published dataset that holds it. This is what makes the federation discoverable."@en .
+

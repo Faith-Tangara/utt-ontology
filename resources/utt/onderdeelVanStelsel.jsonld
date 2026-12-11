@@ -1,0 +1,59 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/onderdeelVanStelsel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Het netwerk of stelsel waartoe de waargenomen kabel of leiding behoort, geïdentificeerd via een externe IRI."
+      },
+      {
+        "@language": "en",
+        "@value": "The network to which the observed cable or pipe belongs, identified by an external IRI."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/utt/def/Waarneming"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "onderdeel van stelsel"
+      },
+      {
+        "@language": "en",
+        "@value": "part of network"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2002/07/owl#Thing"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://data.gwsw.nl/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Het netwerk of stelsel waartoe de waargenomen kabel of leiding behoort, geïdentificeerd via een externe IRI."
+      },
+      {
+        "@language": "en",
+        "@value": "The network to which the observed cable or pipe belongs, identified by an external IRI."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Links an observed utility to the network it belongs to, identified by an external IRI. UTT does not model networks itself."
+      }
+    ]
+  }
+]

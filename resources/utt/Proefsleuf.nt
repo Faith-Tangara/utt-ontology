@@ -1,0 +1,10 @@
+<https://w3id.org/utt/def/Proefsleuf> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Feature> .
+<https://w3id.org/utt/def/Proefsleuf> <http://www.w3.org/2004/02/skos/core#scopeNote> "Central class of UTT."@en .
+<https://w3id.org/utt/def/Proefsleuf> <http://www.w3.org/2000/01/rdf-schema#comment> "A physical excavation made to verify the location, depth and condition of underground cables and pipes."@en .
+<https://w3id.org/utt/def/Proefsleuf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/utt/def/Proefsleuf> <http://www.w3.org/2000/01/rdf-schema#comment> "Een fysieke uitgraving gemaakt om de locatie, diepte en conditie van ondergrondse kabels en leidingen te verifiëren."@nl .
+<https://w3id.org/utt/def/Proefsleuf> <http://www.w3.org/2004/02/skos/core#definition> "A physical excavation made to verify the location, depth and condition of underground cables and pipes."@en .
+<https://w3id.org/utt/def/Proefsleuf> <http://www.w3.org/2004/02/skos/core#definition> "Een fysieke uitgraving gemaakt om de locatie, diepte en conditie van ondergrondse kabels en leidingen te verifiëren."@nl .
+<https://w3id.org/utt/def/Proefsleuf> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.ogc.org/standards/citygml> .
+<https://w3id.org/utt/def/Proefsleuf> <http://www.w3.org/2000/01/rdf-schema#label> "Proefsleuf"@nl .
+<https://w3id.org/utt/def/Proefsleuf> <http://www.w3.org/2000/01/rdf-schema#label> "Test Trench"@en .

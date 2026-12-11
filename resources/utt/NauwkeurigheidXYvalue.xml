@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/def/NauwkeurigheidXYvalue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:seeAlso rdf:resource="http://definities.geostandaarden.nl/imkl2015/id/waardelijst/NauwkeurigheidXYvalue"/>
+    <rdfs:label xml:lang="nl">Horizontale nauwkeurigheidsklasse (UTT)</rdfs:label>
+    <rdfs:label xml:lang="en">Horizontal accuracy class (UTT)</rdfs:label>
+    <skos:scopeNote xml:lang="nl">Ken de klasse toe op basis van gerapporteerde horizontale onzekerheid (één standaardafwijking indien beschikbaar); gebruik onbekend wanneer geen onderbouwde onzekerheidswaarde beschikbaar is. De klasse bepaalt niet de geschiktheid voor gebruik.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Assign the class from reported horizontal uncertainty (one standard deviation if supplied by the measurement method); use unknown when no defensible uncertainty value exists. The class does not establish fitness for use.</skos:scopeNote>
+    <rdfs:comment xml:lang="en">Local classification of reported horizontal measurement uncertainty in metres. The thresholds differ from the official IMKL classifications.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Lokale indeling van gerapporteerde horizontale meetonzekerheid in meters. De grenzen wijken af van de officiële IMKL-indeling.</rdfs:comment>
+    <skos:definition xml:lang="en">Local classification of reported horizontal measurement uncertainty in metres. The thresholds differ from the official IMKL classifications.</skos:definition>
+    <skos:definition xml:lang="nl">Lokale indeling van gerapporteerde horizontale meetonzekerheid in meters. De grenzen wijken af van de officiële IMKL-indeling.</skos:definition>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+</rdf:RDF>

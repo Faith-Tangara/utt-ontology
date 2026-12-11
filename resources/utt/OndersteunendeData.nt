@@ -1,0 +1,9 @@
+<https://w3id.org/utt/def/OndersteunendeData> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/utt/def/OndersteunendeData> <http://www.w3.org/2000/01/rdf-schema#comment> "Reference to external data files."@en .
+<https://w3id.org/utt/def/OndersteunendeData> <http://www.w3.org/2004/02/skos/core#scopeNote> "External supporting data such as point clouds, photos, CAD drawings, or reports."@en .
+<https://w3id.org/utt/def/OndersteunendeData> <http://www.w3.org/2004/02/skos/core#definition> "Reference to external data files."@en .
+<https://w3id.org/utt/def/OndersteunendeData> <http://www.w3.org/2000/01/rdf-schema#comment> "Verwijzing naar externe databestanden."@nl .
+<https://w3id.org/utt/def/OndersteunendeData> <http://www.w3.org/2000/01/rdf-schema#label> "Ondersteunende Data"@nl .
+<https://w3id.org/utt/def/OndersteunendeData> <http://www.w3.org/2004/02/skos/core#definition> "Verwijzing naar externe databestanden."@nl .
+<https://w3id.org/utt/def/OndersteunendeData> <http://www.w3.org/2000/01/rdf-schema#label> "Supporting Data"@en .
+<https://w3id.org/utt/def/OndersteunendeData> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .

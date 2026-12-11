@@ -1,0 +1,44 @@
+[
+  {
+    "@id": "https://w3id.org/utt/def/Project",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The construction project under which the test trench was excavated."
+      },
+      {
+        "@language": "nl",
+        "@value": "Het bouwproject waarbinnen de proefsleuf is gegraven."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Project"
+      },
+      {
+        "@language": "nl",
+        "@value": "Project"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The construction project under which the test trench was excavated."
+      },
+      {
+        "@language": "nl",
+        "@value": "Het bouwproject waarbinnen de proefsleuf is gegraven."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "The excavation project under which one or more test trenches are dug."
+      }
+    ]
+  }
+]
