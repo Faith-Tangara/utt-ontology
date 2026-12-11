@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "http://qudt.org/schema/qudt/Unit",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "QUDT Eenheid"
+      },
+      {
+        "@language": "en",
+        "@value": "QUDT Unit"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://qudt.org/schema/qudt/"
+      }
+    ]
+  }
+]
