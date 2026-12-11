@@ -1,9 +1,0 @@
-@prefix dcat: <http://www.w3.org/ns/dcat#> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
-dcat:Dataset a owl:Class ;
-    rdfs:label "DCAT Dataset"@en,
-        "DCAT Dataset"@nl ;
-    rdfs:seeAlso <http://www.w3.org/TR/vocab-dcat-3/> .
-
