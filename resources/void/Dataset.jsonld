@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "http://rdfs.org/ns/void#Dataset",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "VoID Dataset"
+      },
+      {
+        "@language": "nl",
+        "@value": "VoID Dataset"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://www.w3.org/TR/void/"
+      }
+    ]
+  }
+]

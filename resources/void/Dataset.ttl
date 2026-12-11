@@ -1,0 +1,9 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+void:Dataset a owl:Class ;
+    rdfs:label "VoID Dataset"@en,
+        "VoID Dataset"@nl ;
+    rdfs:seeAlso <http://www.w3.org/TR/void/> .
+
