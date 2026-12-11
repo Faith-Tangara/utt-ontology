@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:gelineerd a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "lined pipe"@en,
+        "gelinede leiding"@nl ;
+    rdfs:comment "Pipe with an applied internal lining."@en,
+        "Leiding met een aangebrachte binnenbekleding."@nl ;
+    skos:definition "Pipe with an applied internal lining."@en,
+        "Leiding met een aangebrachte binnenbekleding."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/Lining> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "lined pipe"@en,
+        "gelinede leiding"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+

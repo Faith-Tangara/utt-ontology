@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/2004/02/skos/core#prefLabel> "depth 0.10 m to 0.50 m"@en .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/2000/01/rdf-schema#label> "diepte 0,10 m tot 0,50 m"@nl .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/2004/02/skos/core#prefLabel> "diepte 0,10 m tot 0,50 m"@nl .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/2000/01/rdf-schema#comment> "Verticale nauwkeurigheid tussen 0,10 m en 0,50 m."@nl .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/2004/02/skos/core#definition> "Verticale nauwkeurigheid tussen 0,10 m en 0,50 m."@nl .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/NauwkeurigheidDiepteValue> .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/2000/01/rdf-schema#label> "depth 0.10 m to 0.50 m"@en .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/2004/02/skos/core#definition> "Vertical accuracy between 0.10 m and 0.50 m."@en .
+<https://w3id.org/utt/voc/diepteKlasse2> <http://www.w3.org/2000/01/rdf-schema#comment> "Vertical accuracy between 0.10 m and 0.50 m."@en .

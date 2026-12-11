@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/diepteOnbekend",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/NauwkeurigheidDiepteValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Vertical accuracy not recorded."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verticale nauwkeurigheid niet vastgelegd."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "depth unknown"
+      },
+      {
+        "@language": "nl",
+        "@value": "diepte onbekend"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Vertical accuracy not recorded."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verticale nauwkeurigheid niet vastgelegd."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "depth unknown"
+      },
+      {
+        "@language": "nl",
+        "@value": "diepte onbekend"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme"
+      }
+    ]
+  }
+]

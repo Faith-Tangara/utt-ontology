@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/2000/01/rdf-schema#label> "no registration"@en .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/2004/02/skos/core#definition> "Er is geen registratie gevonden voor het waargenomen object."@nl .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/RegistratieBronScheme> .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/2000/01/rdf-schema#comment> "Er is geen registratie gevonden voor het waargenomen object."@nl .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/2004/02/skos/core#definition> "No registration was found for the observed object."@en .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/RegistratieBronScheme> .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/2000/01/rdf-schema#comment> "No registration was found for the observed object."@en .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/2004/02/skos/core#prefLabel> "geen registratie"@nl .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/2004/02/skos/core#prefLabel> "no registration"@en .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/RegistratieBron> .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/geenRegistratie> <http://www.w3.org/2000/01/rdf-schema#label> "geen registratie"@nl .

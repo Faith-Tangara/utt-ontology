@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:drainage a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "drainage"@en,
+        "drainage"@nl ;
+    rdfs:comment "Drainage pipe for groundwater control."@en,
+        "Drainageleiding voor grondwaterbeheersing."@nl ;
+    rdfs:seeAlso <http://data.gwsw.nl/1.7/totaal/Drain> ;
+    skos:definition "Drainage pipe for groundwater control."@en,
+        "Drainageleiding voor grondwaterbeheersing."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "drainage"@en,
+        "drainage"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#ba38a8" .
+

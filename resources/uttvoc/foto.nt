@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/DataFormaat> .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/2000/01/rdf-schema#label> "foto"@nl .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/2000/01/rdf-schema#label> "photograph"@en .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/2000/01/rdf-schema#comment> "JPEG, TIFF, PNG format."@en .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.getty.edu/aat/300046300> .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/2004/02/skos/core#prefLabel> "photograph"@en .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/2004/02/skos/core#definition> "JPEG, TIFF, PNG format."@en .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/2000/01/rdf-schema#comment> "JPEG, TIFF, PNG formaat."@nl .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/2004/02/skos/core#prefLabel> "foto"@nl .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/DataFormaatScheme> .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/2004/02/skos/core#definition> "JPEG, TIFF, PNG formaat."@nl .
+<https://w3id.org/utt/voc/foto> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/DataFormaatScheme> .

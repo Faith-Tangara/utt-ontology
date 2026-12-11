@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/fotogrammetrie">
+    <skos:prefLabel xml:lang="en">photogrammetry</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">fotogrammetrie</skos:prefLabel>
+    <rdfs:comment xml:lang="nl">3D reconstructie uit foto's.</rdfs:comment>
+    <rdfs:comment xml:lang="en">3D reconstruction from photographs.</rdfs:comment>
+    <skos:definition xml:lang="nl">3D reconstructie uit foto's.</skos:definition>
+    <skos:definition xml:lang="en">3D reconstruction from photographs.</skos:definition>
+    <rdfs:label xml:lang="en">photogrammetry</rdfs:label>
+    <rdfs:label xml:lang="nl">fotogrammetrie</rdfs:label>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/Meetmethode"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:closeMatch rdf:resource="http://vocab.getty.edu/aat/300053580"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/MeetmethodeScheme"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/MeetmethodeScheme"/>
+  </rdf:Description>
+</rdf:RDF>

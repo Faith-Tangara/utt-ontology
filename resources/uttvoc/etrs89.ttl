@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:etrs89 a owl:NamedIndividual,
+        skos:Concept,
+        utt:CoordinaatStelsel ;
+    rdfs:label "ETRS89"@en,
+        "ETRS89"@nl ;
+    rdfs:comment "European reference system, used for direct GNSS output."@en,
+        "Europees referentiestelsel, gebruikt bij directe GNSS uitlezing."@nl ;
+    skos:altLabel "EPSG:4258"@en ;
+    skos:definition "European reference system, used for direct GNSS output."@en,
+        "Europees referentiestelsel, gebruikt bij directe GNSS uitlezing."@nl ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/4258> ;
+    skos:inScheme uttvoc:CoordinaatStelselScheme ;
+    skos:prefLabel "ETRS89"@en,
+        "ETRS89"@nl ;
+    skos:topConceptOf uttvoc:CoordinaatStelselScheme .
+

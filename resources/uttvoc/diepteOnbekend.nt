@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme> .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/2004/02/skos/core#definition> "Vertical accuracy not recorded."@en .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/2004/02/skos/core#prefLabel> "depth unknown"@en .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/2004/02/skos/core#prefLabel> "diepte onbekend"@nl .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/2000/01/rdf-schema#comment> "Vertical accuracy not recorded."@en .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/NauwkeurigheidDiepteValue> .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/2000/01/rdf-schema#label> "depth unknown"@en .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/2004/02/skos/core#definition> "Verticale nauwkeurigheid niet vastgelegd."@nl .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/2000/01/rdf-schema#comment> "Verticale nauwkeurigheid niet vastgelegd."@nl .
+<https://w3id.org/utt/voc/diepteOnbekend> <http://www.w3.org/2000/01/rdf-schema#label> "diepte onbekend"@nl .

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/gelineerd">
+    <skos:exactMatch rdf:resource="http://data.gwsw.nl/1.7/totaal/Lining"/>
+    <skos:prefLabel xml:lang="nl">gelinede leiding</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">lined pipe</skos:prefLabel>
+    <skos:definition xml:lang="nl">Leiding met een aangebrachte binnenbekleding.</skos:definition>
+    <skos:definition xml:lang="en">Pipe with an applied internal lining.</skos:definition>
+    <rdfs:comment xml:lang="en">Pipe with an applied internal lining.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Leiding met een aangebrachte binnenbekleding.</rdfs:comment>
+    <rdfs:label xml:lang="en">lined pipe</rdfs:label>
+    <rdfs:label xml:lang="nl">gelinede leiding</rdfs:label>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/ImklPipeMaterialTypeValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+</rdf:RDF>

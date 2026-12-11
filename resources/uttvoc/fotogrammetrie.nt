@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/2004/02/skos/core#prefLabel> "photogrammetry"@en .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/2000/01/rdf-schema#comment> "3D reconstructie uit foto's."@nl .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/2000/01/rdf-schema#comment> "3D reconstruction from photographs."@en .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/2004/02/skos/core#definition> "3D reconstructie uit foto's."@nl .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/2000/01/rdf-schema#label> "photogrammetry"@en .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/Meetmethode> .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.getty.edu/aat/300053580> .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/2004/02/skos/core#prefLabel> "fotogrammetrie"@nl .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/MeetmethodeScheme> .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/MeetmethodeScheme> .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/2004/02/skos/core#definition> "3D reconstruction from photographs."@en .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/fotogrammetrie> <http://www.w3.org/2000/01/rdf-schema#label> "fotogrammetrie"@nl .

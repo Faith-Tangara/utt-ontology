@@ -1,0 +1,20 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:diepteKlasse2 a owl:NamedIndividual,
+        skos:Concept,
+        utt:NauwkeurigheidDiepteValue ;
+    rdfs:label "depth 0.10 m to 0.50 m"@en,
+        "diepte 0,10 m tot 0,50 m"@nl ;
+    rdfs:comment "Vertical accuracy between 0.10 m and 0.50 m."@en,
+        "Verticale nauwkeurigheid tussen 0,10 m en 0,50 m."@nl ;
+    skos:definition "Vertical accuracy between 0.10 m and 0.50 m."@en,
+        "Verticale nauwkeurigheid tussen 0,10 m en 0,50 m."@nl ;
+    skos:inScheme uttvoc:NauwkeurigheidDiepteScheme ;
+    skos:prefLabel "depth 0.10 m to 0.50 m"@en,
+        "diepte 0,10 m tot 0,50 m"@nl ;
+    skos:topConceptOf uttvoc:NauwkeurigheidDiepteScheme .
+

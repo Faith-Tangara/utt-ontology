@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/geenRegistratie",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/RegistratieBron",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Er is geen registratie gevonden voor het waargenomen object."
+      },
+      {
+        "@language": "en",
+        "@value": "No registration was found for the observed object."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "no registration"
+      },
+      {
+        "@language": "nl",
+        "@value": "geen registratie"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Er is geen registratie gevonden voor het waargenomen object."
+      },
+      {
+        "@language": "en",
+        "@value": "No registration was found for the observed object."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/RegistratieBronScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "geen registratie"
+      },
+      {
+        "@language": "en",
+        "@value": "no registration"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/RegistratieBronScheme"
+      }
+    ]
+  }
+]

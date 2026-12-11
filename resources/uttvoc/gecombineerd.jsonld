@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/gecombineerd",
+    "@type": [
+      "https://w3id.org/utt/def/Meetmethode",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Meerdere technieken gecombineerd."
+      },
+      {
+        "@language": "en",
+        "@value": "Multiple techniques combined."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "combined methods"
+      },
+      {
+        "@language": "nl",
+        "@value": "gecombineerde methode"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Multiple techniques combined."
+      },
+      {
+        "@language": "nl",
+        "@value": "Meerdere technieken gecombineerd."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/MeetmethodeScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "gecombineerde methode"
+      },
+      {
+        "@language": "en",
+        "@value": "combined methods"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/MeetmethodeScheme"
+      }
+    ]
+  }
+]

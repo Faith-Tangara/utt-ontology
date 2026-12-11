@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/etrs89">
+    <skos:altLabel xml:lang="en">EPSG:4258</skos:altLabel>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/CoordinaatStelselScheme"/>
+    <rdfs:comment xml:lang="nl">Europees referentiestelsel, gebruikt bij directe GNSS uitlezing.</rdfs:comment>
+    <rdfs:comment xml:lang="en">European reference system, used for direct GNSS output.</rdfs:comment>
+    <rdfs:label xml:lang="en">ETRS89</rdfs:label>
+    <rdfs:label xml:lang="nl">ETRS89</rdfs:label>
+    <skos:exactMatch rdf:resource="http://www.opengis.net/def/crs/EPSG/0/4258"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/CoordinaatStelsel"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/CoordinaatStelselScheme"/>
+    <skos:definition xml:lang="nl">Europees referentiestelsel, gebruikt bij directe GNSS uitlezing.</skos:definition>
+    <skos:definition xml:lang="en">European reference system, used for direct GNSS output.</skos:definition>
+    <skos:prefLabel xml:lang="en">ETRS89</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">ETRS89</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

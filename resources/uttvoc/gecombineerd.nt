@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/2004/02/skos/core#definition> "Multiple techniques combined."@en .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/2000/01/rdf-schema#label> "combined methods"@en .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/2000/01/rdf-schema#comment> "Multiple techniques combined."@en .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/2004/02/skos/core#definition> "Meerdere technieken gecombineerd."@nl .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/MeetmethodeScheme> .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/2004/02/skos/core#prefLabel> "gecombineerde methode"@nl .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/Meetmethode> .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/2000/01/rdf-schema#comment> "Meerdere technieken gecombineerd."@nl .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/MeetmethodeScheme> .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/2004/02/skos/core#prefLabel> "combined methods"@en .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/2000/01/rdf-schema#label> "gecombineerde methode"@nl .
+<https://w3id.org/utt/voc/gecombineerd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .

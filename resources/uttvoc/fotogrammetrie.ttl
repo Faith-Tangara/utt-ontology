@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:fotogrammetrie a owl:NamedIndividual,
+        skos:Concept,
+        utt:Meetmethode ;
+    rdfs:label "photogrammetry"@en,
+        "fotogrammetrie"@nl ;
+    rdfs:comment "3D reconstruction from photographs."@en,
+        "3D reconstructie uit foto's."@nl ;
+    skos:closeMatch <http://vocab.getty.edu/aat/300053580> ;
+    skos:definition "3D reconstruction from photographs."@en,
+        "3D reconstructie uit foto's."@nl ;
+    skos:inScheme uttvoc:MeetmethodeScheme ;
+    skos:prefLabel "photogrammetry"@en,
+        "fotogrammetrie"@nl ;
+    skos:topConceptOf uttvoc:MeetmethodeScheme .
+

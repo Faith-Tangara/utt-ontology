@@ -1,0 +1,65 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/gas",
+    "@type": [
+      "https://w3id.org/utt/def/ImklThema",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Gasleiding, lage of hoge druk."
+      },
+      {
+        "@language": "en",
+        "@value": "Gas pipe, low or high pressure."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "gas"
+      },
+      {
+        "@language": "en",
+        "@value": "gas"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Gasleiding, lage of hoge druk."
+      },
+      {
+        "@language": "en",
+        "@value": "Gas pipe, low or high pressure."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/ThemaScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "gas"
+      },
+      {
+        "@language": "en",
+        "@value": "gas"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/ThemaScheme"
+      }
+    ],
+    "https://w3id.org/utt/def/pmklKleur": [
+      {
+        "@value": "#ffd750"
+      }
+    ]
+  }
+]

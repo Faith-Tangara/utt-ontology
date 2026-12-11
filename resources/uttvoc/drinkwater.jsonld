@@ -1,0 +1,65 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/drinkwater",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/ImklThema"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Drinkwaterleiding."
+      },
+      {
+        "@language": "en",
+        "@value": "Drinking water pipe."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "drinking water"
+      },
+      {
+        "@language": "nl",
+        "@value": "drinkwater"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Drinking water pipe."
+      },
+      {
+        "@language": "nl",
+        "@value": "Drinkwaterleiding."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/ThemaScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "drinkwater"
+      },
+      {
+        "@language": "en",
+        "@value": "drinking water"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/ThemaScheme"
+      }
+    ],
+    "https://w3id.org/utt/def/pmklKleur": [
+      {
+        "@value": "#0000ff"
+      }
+    ]
+  }
+]

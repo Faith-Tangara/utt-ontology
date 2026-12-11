@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/gegenereerd">
+    <skos:prefLabel xml:lang="nl">Gegenereerde uitvoer</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Generated output</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/BronRolScheme"/>
+    <skos:definition xml:lang="en">Output generated from recorded or processed information.</skos:definition>
+    <skos:definition xml:lang="nl">Uitvoer die is gegenereerd uit vastgelegde of bewerkte informatie.</skos:definition>
+    <rdfs:comment xml:lang="nl">Uitvoer die is gegenereerd uit vastgelegde of bewerkte informatie.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Output generated from recorded or processed information.</rdfs:comment>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/BronRolScheme"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/BronRol"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="nl">Gegenereerde uitvoer</rdfs:label>
+    <rdfs:label xml:lang="en">Generated output</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

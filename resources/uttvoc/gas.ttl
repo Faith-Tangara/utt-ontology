@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:gas a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "gas"@en,
+        "gas"@nl ;
+    rdfs:comment "Gas pipe, low or high pressure."@en,
+        "Gasleiding, lage of hoge druk."@nl ;
+    skos:definition "Gas pipe, low or high pressure."@en,
+        "Gasleiding, lage of hoge druk."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "gas"@en,
+        "gas"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#ffd750" .
+

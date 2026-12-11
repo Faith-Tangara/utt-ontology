@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:drinkwater a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "drinking water"@en,
+        "drinkwater"@nl ;
+    rdfs:comment "Drinking water pipe."@en,
+        "Drinkwaterleiding."@nl ;
+    skos:definition "Drinking water pipe."@en,
+        "Drinkwaterleiding."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "drinking water"@en,
+        "drinkwater"@nl ;
+    skos:topConceptOf uttvoc:ThemaScheme ;
+    utt:pmklKleur "#0000ff" .
+

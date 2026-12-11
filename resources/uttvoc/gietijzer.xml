@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/gietijzer">
+    <skos:definition xml:lang="en">Cast iron, common in older gas and water mains.</skos:definition>
+    <skos:definition xml:lang="nl">Gietijzer, gangbaar in oudere gas- en drinkwaterleidingen.</skos:definition>
+    <rdfs:label xml:lang="nl">gietijzer</rdfs:label>
+    <rdfs:label xml:lang="en">cast iron</rdfs:label>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+    <skos:exactMatch rdf:resource="http://data.gwsw.nl/1.7/totaal/Gietijzer"/>
+    <skos:exactMatch rdf:resource="http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/castIron"/>
+    <skos:prefLabel xml:lang="nl">gietijzer</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">cast iron</skos:prefLabel>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/ImklPipeMaterialTypeValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+    <rdfs:comment xml:lang="en">Cast iron, common in older gas and water mains.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Gietijzer, gangbaar in oudere gas- en drinkwaterleidingen.</rdfs:comment>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/gegenereerd",
+    "@type": [
+      "https://w3id.org/utt/def/BronRol",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Uitvoer die is gegenereerd uit vastgelegde of bewerkte informatie."
+      },
+      {
+        "@language": "en",
+        "@value": "Output generated from recorded or processed information."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Gegenereerde uitvoer"
+      },
+      {
+        "@language": "en",
+        "@value": "Generated output"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Output generated from recorded or processed information."
+      },
+      {
+        "@language": "nl",
+        "@value": "Uitvoer die is gegenereerd uit vastgelegde of bewerkte informatie."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/BronRolScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "Gegenereerde uitvoer"
+      },
+      {
+        "@language": "en",
+        "@value": "Generated output"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/BronRolScheme"
+      }
+    ]
+  }
+]

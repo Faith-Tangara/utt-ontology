@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/2004/02/skos/core#definition> "Drinking water pipe."@en .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/2000/01/rdf-schema#comment> "Drinkwaterleiding."@nl .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/2004/02/skos/core#prefLabel> "drinkwater"@nl .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/ThemaScheme> .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/2004/02/skos/core#definition> "Drinkwaterleiding."@nl .
+<https://w3id.org/utt/voc/drinkwater> <https://w3id.org/utt/def/pmklKleur> "#0000ff" .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/2000/01/rdf-schema#label> "drinking water"@en .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/2000/01/rdf-schema#label> "drinkwater"@nl .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/2004/02/skos/core#prefLabel> "drinking water"@en .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/2000/01/rdf-schema#comment> "Drinking water pipe."@en .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/ThemaScheme> .
+<https://w3id.org/utt/voc/drinkwater> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/ImklThema> .

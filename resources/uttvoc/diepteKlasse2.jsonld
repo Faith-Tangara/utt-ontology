@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/diepteKlasse2",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/NauwkeurigheidDiepteValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Verticale nauwkeurigheid tussen 0,10 m en 0,50 m."
+      },
+      {
+        "@language": "en",
+        "@value": "Vertical accuracy between 0.10 m and 0.50 m."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "diepte 0,10 m tot 0,50 m"
+      },
+      {
+        "@language": "en",
+        "@value": "depth 0.10 m to 0.50 m"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Vertical accuracy between 0.10 m and 0.50 m."
+      },
+      {
+        "@language": "nl",
+        "@value": "Verticale nauwkeurigheid tussen 0,10 m en 0,50 m."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "diepte 0,10 m tot 0,50 m"
+      },
+      {
+        "@language": "en",
+        "@value": "depth 0.10 m to 0.50 m"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme"
+      }
+    ]
+  }
+]
