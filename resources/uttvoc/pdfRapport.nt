@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/2004/02/skos/core#definition> "PDF verification report."@en .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/2004/02/skos/core#prefLabel> "PDF report"@en .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/2000/01/rdf-schema#comment> "PDF verificatierapport."@nl .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/2000/01/rdf-schema#label> "PDF rapport"@nl .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/2000/01/rdf-schema#comment> "PDF verification report."@en .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/DataFormaat> .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/2004/02/skos/core#prefLabel> "PDF rapport"@nl .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/2004/02/skos/core#definition> "PDF verificatierapport."@nl .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/DataFormaatScheme> .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/2000/01/rdf-schema#label> "PDF report"@en .
+<https://w3id.org/utt/voc/pdfRapport> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/DataFormaatScheme> .

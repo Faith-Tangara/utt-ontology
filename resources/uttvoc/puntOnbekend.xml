@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:utt="https://w3id.org/utt/def/"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/puntOnbekend">
+    <rdfs:comment xml:lang="en">Point without classification.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Punt zonder classificatie.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/PuntClassificatie"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <skos:prefLabel xml:lang="nl">niet geclassificeerd</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">unclassified</skos:prefLabel>
+    <rdfs:label xml:lang="nl">niet geclassificeerd</rdfs:label>
+    <rdfs:label xml:lang="en">unclassified</rdfs:label>
+    <skos:definition xml:lang="en">Point without classification.</skos:definition>
+    <skos:definition xml:lang="nl">Punt zonder classificatie.</skos:definition>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/PuntClassificatieScheme"/>
+    <utt:classificatieCode rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</utt:classificatieCode>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/PuntClassificatieScheme"/>
+  </rdf:Description>
+</rdf:RDF>

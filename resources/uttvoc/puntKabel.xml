@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:utt="https://w3id.org/utt/def/"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/puntKabel">
+    <rdf:type rdf:resource="https://w3id.org/utt/def/PuntClassificatie"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:comment xml:lang="en">Point on a cable.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Punt op een kabel.</rdfs:comment>
+    <skos:prefLabel xml:lang="en">cable</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">kabel</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/PuntClassificatieScheme"/>
+    <utt:classificatieCode rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</utt:classificatieCode>
+    <rdfs:label xml:lang="nl">kabel</rdfs:label>
+    <rdfs:label xml:lang="en">cable</rdfs:label>
+    <skos:definition xml:lang="nl">Punt op een kabel.</skos:definition>
+    <skos:definition xml:lang="en">Point on a cable.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/PuntClassificatieScheme"/>
+  </rdf:Description>
+</rdf:RDF>

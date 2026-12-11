@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+uttvoc:puntMantelbuis a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "sleeve"@en,
+        "mantelbuis"@nl ;
+    rdfs:comment "Point on a sleeve."@en,
+        "Punt op een mantelbuis."@nl ;
+    skos:definition "Point on a sleeve."@en,
+        "Punt op een mantelbuis."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "sleeve"@en,
+        "mantelbuis"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 5 .
+

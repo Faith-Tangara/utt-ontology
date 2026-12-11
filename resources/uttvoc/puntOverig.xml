@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:utt="https://w3id.org/utt/def/"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/puntOverig">
+    <rdfs:label xml:lang="en">other object</rdfs:label>
+    <rdfs:label xml:lang="nl">overig object</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/PuntClassificatie"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/PuntClassificatieScheme"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/PuntClassificatieScheme"/>
+    <skos:prefLabel xml:lang="en">other object</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">overig object</skos:prefLabel>
+    <rdfs:comment xml:lang="nl">Punt op een overig object.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Point on another object.</rdfs:comment>
+    <skos:definition xml:lang="nl">Punt op een overig object.</skos:definition>
+    <skos:definition xml:lang="en">Point on another object.</skos:definition>
+    <utt:classificatieCode rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</utt:classificatieCode>
+  </rdf:Description>
+</rdf:RDF>

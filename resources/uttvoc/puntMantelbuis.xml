@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:utt="https://w3id.org/utt/def/"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/puntMantelbuis">
+    <skos:definition xml:lang="nl">Punt op een mantelbuis.</skos:definition>
+    <skos:definition xml:lang="en">Point on a sleeve.</skos:definition>
+    <utt:classificatieCode rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</utt:classificatieCode>
+    <rdfs:label xml:lang="nl">mantelbuis</rdfs:label>
+    <rdfs:label xml:lang="en">sleeve</rdfs:label>
+    <rdfs:comment xml:lang="en">Point on a sleeve.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Punt op een mantelbuis.</rdfs:comment>
+    <skos:prefLabel xml:lang="nl">mantelbuis</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">sleeve</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/PuntClassificatie"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/PuntClassificatieScheme"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/PuntClassificatieScheme"/>
+  </rdf:Description>
+</rdf:RDF>

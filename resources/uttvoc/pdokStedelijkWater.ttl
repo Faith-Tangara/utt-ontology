@@ -1,0 +1,25 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:pdokStedelijkWater a owl:NamedIndividual,
+        skos:Concept,
+        utt:RegistratieBron ;
+    rdfs:label "PDOK Urban Water (GWSW)"@en,
+        "PDOK Stedelijk Water (GWSW)"@nl ;
+    rdfs:comment "PDOK dataset Stedelijk Water (Riolering), structured according to GWSW."@en,
+        "PDOK dataset Stedelijk Water (Riolering), gestructureerd volgens het GWSW."@nl ;
+    rdfs:seeAlso <https://api.pdok.nl/rioned/beheer-stedelijk-watersystemen-gwsw/ogc/v1>,
+        <https://creativecommons.org/publicdomain/zero/1.0/>,
+        <https://service.pdok.nl/rioned/beheerstedelijkwater/wfs/v1_0>,
+        <https://www.pdok.nl/introductie/-/article/stedelijk-water-riolering-> ;
+    skos:definition "PDOK dataset Stedelijk Water (Riolering), structured according to GWSW."@en,
+        "PDOK dataset Stedelijk Water (Riolering), gestructureerd volgens het GWSW."@nl ;
+    skos:inScheme uttvoc:RegistratieBronScheme ;
+    skos:prefLabel "PDOK Urban Water (GWSW)"@en,
+        "PDOK Stedelijk Water (GWSW)"@nl ;
+    skos:scopeNote "Published under CC0 1.0."@en ;
+    skos:topConceptOf uttvoc:RegistratieBronScheme .
+

@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/origineel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/BronRol"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Gegevensbron zoals oorspronkelijk verkregen of geleverd, vóór verdere bewerking."
+      },
+      {
+        "@language": "en",
+        "@value": "Resource as originally acquired or supplied, before subsequent processing."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "Originele veldbron"
+      },
+      {
+        "@language": "en",
+        "@value": "Original field source"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Gegevensbron zoals oorspronkelijk verkregen of geleverd, vóór verdere bewerking."
+      },
+      {
+        "@language": "en",
+        "@value": "Resource as originally acquired or supplied, before subsequent processing."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/BronRolScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "Originele veldbron"
+      },
+      {
+        "@language": "en",
+        "@value": "Original field source"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/BronRolScheme"
+      }
+    ]
+  }
+]

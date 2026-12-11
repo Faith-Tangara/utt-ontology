@@ -1,0 +1,66 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/puntAanvulling",
+    "@type": [
+      "https://w3id.org/utt/def/PuntClassificatie",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Point in backfill material."
+      },
+      {
+        "@language": "nl",
+        "@value": "Punt in aanvulmateriaal."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "aanvulling"
+      },
+      {
+        "@language": "en",
+        "@value": "backfill"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Punt in aanvulmateriaal."
+      },
+      {
+        "@language": "en",
+        "@value": "Point in backfill material."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/PuntClassificatieScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "backfill"
+      },
+      {
+        "@language": "nl",
+        "@value": "aanvulling"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/PuntClassificatieScheme"
+      }
+    ],
+    "https://w3id.org/utt/def/classificatieCode": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 7
+      }
+    ]
+  }
+]

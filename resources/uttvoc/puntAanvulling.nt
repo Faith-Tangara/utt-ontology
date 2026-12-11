@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/2004/02/skos/core#definition> "Punt in aanvulmateriaal."@nl .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/2004/02/skos/core#prefLabel> "backfill"@en .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/PuntClassificatie> .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/2000/01/rdf-schema#comment> "Point in backfill material."@en .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/PuntClassificatieScheme> .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/2000/01/rdf-schema#comment> "Punt in aanvulmateriaal."@nl .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/PuntClassificatieScheme> .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/2000/01/rdf-schema#label> "aanvulling"@nl .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/2004/02/skos/core#definition> "Point in backfill material."@en .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/2004/02/skos/core#prefLabel> "aanvulling"@nl .
+<https://w3id.org/utt/voc/puntAanvulling> <http://www.w3.org/2000/01/rdf-schema#label> "backfill"@en .
+<https://w3id.org/utt/voc/puntAanvulling> <https://w3id.org/utt/def/classificatieCode> "7"^^<http://www.w3.org/2001/XMLSchema#integer> .

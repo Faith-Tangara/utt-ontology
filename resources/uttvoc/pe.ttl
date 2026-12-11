@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:pe a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "PE"@en,
+        "PE"@nl ;
+    rdfs:comment "Polyethylene, including HDPE and MDPE."@en,
+        "Polyetheen, inclusief HDPE en MDPE."@nl ;
+    skos:definition "Polyethylene, including HDPE and MDPE."@en,
+        "Polyetheen, inclusief HDPE en MDPE."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/PE>,
+        <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/PE> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "PE"@en,
+        "PE"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+

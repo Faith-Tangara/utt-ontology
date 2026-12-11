@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:utt="https://w3id.org/utt/def/"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/puntAanvulling">
+    <skos:definition xml:lang="nl">Punt in aanvulmateriaal.</skos:definition>
+    <skos:definition xml:lang="en">Point in backfill material.</skos:definition>
+    <utt:classificatieCode rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</utt:classificatieCode>
+    <skos:prefLabel xml:lang="en">backfill</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">aanvulling</skos:prefLabel>
+    <rdfs:comment xml:lang="en">Point in backfill material.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Punt in aanvulmateriaal.</rdfs:comment>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/PuntClassificatie"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/PuntClassificatieScheme"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/PuntClassificatieScheme"/>
+    <rdfs:label xml:lang="nl">aanvulling</rdfs:label>
+    <rdfs:label xml:lang="en">backfill</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

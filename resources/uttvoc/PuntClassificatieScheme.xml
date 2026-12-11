@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/PuntClassificatieScheme">
+    <rdfs:label xml:lang="en">UTT Point Classification Vocabulary</rdfs:label>
+    <rdfs:label xml:lang="nl">UTT Puntclassificatie Waardelijst</rdfs:label>
+    <rdfs:comment xml:lang="nl">Gecontroleerde waardelijst: Puntclassificatie Waardelijst.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Controlled vocabulary for point classification.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntWaarschuwingslint"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntOverig"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntKabel"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntLeiding"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntMaaiveld"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntAanvulling"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntSleufbodem"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntSleufwand"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntMantelbuis"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntOnbekend"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntZandbed"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/puntRuis"/>
+    <skos:definition xml:lang="en">Controlled vocabulary for point classification.</skos:definition>
+    <skos:definition xml:lang="nl">Gecontroleerde waardelijst: Puntclassificatie Waardelijst.</skos:definition>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,26 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:PuntClassificatieScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Point Classification Vocabulary"@en,
+        "UTT Puntclassificatie Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for point classification."@en,
+        "Gecontroleerde waardelijst: Puntclassificatie Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for point classification."@en,
+        "Gecontroleerde waardelijst: Puntclassificatie Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:puntAanvulling,
+        uttvoc:puntKabel,
+        uttvoc:puntLeiding,
+        uttvoc:puntMaaiveld,
+        uttvoc:puntMantelbuis,
+        uttvoc:puntOnbekend,
+        uttvoc:puntOverig,
+        uttvoc:puntRuis,
+        uttvoc:puntSleufbodem,
+        uttvoc:puntSleufwand,
+        uttvoc:puntWaarschuwingslint,
+        uttvoc:puntZandbed .
+

@@ -1,0 +1,77 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/PuntClassificatieScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Puntclassificatie Waardelijst."
+      },
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for point classification."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "UTT Point Classification Vocabulary"
+      },
+      {
+        "@language": "nl",
+        "@value": "UTT Puntclassificatie Waardelijst"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for point classification."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Puntclassificatie Waardelijst."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://w3id.org/utt/voc/puntWaarschuwingslint"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntOverig"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntKabel"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntLeiding"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntMaaiveld"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntAanvulling"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntSleufbodem"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntSleufwand"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntMantelbuis"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntOnbekend"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntZandbed"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntRuis"
+      }
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/puntKabel",
+    "@type": [
+      "https://w3id.org/utt/def/PuntClassificatie",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Point on a cable."
+      },
+      {
+        "@language": "nl",
+        "@value": "Punt op een kabel."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "kabel"
+      },
+      {
+        "@language": "en",
+        "@value": "cable"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Punt op een kabel."
+      },
+      {
+        "@language": "en",
+        "@value": "Point on a cable."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/PuntClassificatieScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "cable"
+      },
+      {
+        "@language": "nl",
+        "@value": "kabel"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/PuntClassificatieScheme"
+      }
+    ],
+    "https://w3id.org/utt/def/classificatieCode": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 4
+      }
+    ]
+  }
+]

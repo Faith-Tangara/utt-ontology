@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+uttvoc:puntSleufbodem a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "trench floor"@en,
+        "sleufbodem"@nl ;
+    rdfs:comment "Point on the trench floor."@en,
+        "Punt op de bodem van de proefsleuf."@nl ;
+    skos:definition "Point on the trench floor."@en,
+        "Punt op de bodem van de proefsleuf."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "trench floor"@en,
+        "sleufbodem"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 2 .
+

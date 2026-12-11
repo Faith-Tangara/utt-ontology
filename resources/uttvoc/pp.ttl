@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:pp a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "PP"@en,
+        "PP"@nl ;
+    rdfs:comment "Polypropylene."@en,
+        "Polypropeen."@nl ;
+    skos:definition "Polypropylene."@en,
+        "Polypropeen."@nl ;
+    skos:exactMatch <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/PP> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "PP"@en,
+        "PP"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+

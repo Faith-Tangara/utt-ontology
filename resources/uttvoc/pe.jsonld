@@ -1,0 +1,68 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/pe",
+    "@type": [
+      "https://w3id.org/utt/def/ImklPipeMaterialTypeValue",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Polyetheen, inclusief HDPE en MDPE."
+      },
+      {
+        "@language": "en",
+        "@value": "Polyethylene, including HDPE and MDPE."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "PE"
+      },
+      {
+        "@language": "nl",
+        "@value": "PE"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Polyethylene, including HDPE and MDPE."
+      },
+      {
+        "@language": "nl",
+        "@value": "Polyetheen, inclusief HDPE en MDPE."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/PE"
+      },
+      {
+        "@id": "http://data.gwsw.nl/1.7/totaal/PE"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/MateriaalScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "PE"
+      },
+      {
+        "@language": "nl",
+        "@value": "PE"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/MateriaalScheme"
+      }
+    ]
+  }
+]

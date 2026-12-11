@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/pdokStedelijkWater">
+    <rdf:type rdf:resource="https://w3id.org/utt/def/RegistratieBron"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:seeAlso rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
+    <rdfs:seeAlso rdf:resource="https://service.pdok.nl/rioned/beheerstedelijkwater/wfs/v1_0"/>
+    <rdfs:seeAlso rdf:resource="https://api.pdok.nl/rioned/beheer-stedelijk-watersystemen-gwsw/ogc/v1"/>
+    <rdfs:seeAlso rdf:resource="https://www.pdok.nl/introductie/-/article/stedelijk-water-riolering-"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/RegistratieBronScheme"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/RegistratieBronScheme"/>
+    <skos:definition xml:lang="en">PDOK dataset Stedelijk Water (Riolering), structured according to GWSW.</skos:definition>
+    <skos:definition xml:lang="nl">PDOK dataset Stedelijk Water (Riolering), gestructureerd volgens het GWSW.</skos:definition>
+    <rdfs:comment xml:lang="en">PDOK dataset Stedelijk Water (Riolering), structured according to GWSW.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">PDOK dataset Stedelijk Water (Riolering), gestructureerd volgens het GWSW.</rdfs:comment>
+    <rdfs:label xml:lang="en">PDOK Urban Water (GWSW)</rdfs:label>
+    <rdfs:label xml:lang="nl">PDOK Stedelijk Water (GWSW)</rdfs:label>
+    <skos:prefLabel xml:lang="en">PDOK Urban Water (GWSW)</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">PDOK Stedelijk Water (GWSW)</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Published under CC0 1.0.</skos:scopeNote>
+  </rdf:Description>
+</rdf:RDF>

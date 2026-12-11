@@ -1,0 +1,66 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/puntSleufbodem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/PuntClassificatie"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Punt op de bodem van de proefsleuf."
+      },
+      {
+        "@language": "en",
+        "@value": "Point on the trench floor."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "sleufbodem"
+      },
+      {
+        "@language": "en",
+        "@value": "trench floor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Punt op de bodem van de proefsleuf."
+      },
+      {
+        "@language": "en",
+        "@value": "Point on the trench floor."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/PuntClassificatieScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "sleufbodem"
+      },
+      {
+        "@language": "en",
+        "@value": "trench floor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/PuntClassificatieScheme"
+      }
+    ],
+    "https://w3id.org/utt/def/classificatieCode": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 2
+      }
+    ]
+  }
+]

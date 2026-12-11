@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/2004/02/skos/core#definition> "Gegevensbron zoals oorspronkelijk verkregen of geleverd, vóór verdere bewerking."@nl .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/BronRolScheme> .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/2004/02/skos/core#definition> "Resource as originally acquired or supplied, before subsequent processing."@en .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/2000/01/rdf-schema#label> "Originele veldbron"@nl .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/2000/01/rdf-schema#comment> "Gegevensbron zoals oorspronkelijk verkregen of geleverd, vóór verdere bewerking."@nl .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/2004/02/skos/core#prefLabel> "Originele veldbron"@nl .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/BronRolScheme> .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/2000/01/rdf-schema#comment> "Resource as originally acquired or supplied, before subsequent processing."@en .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/BronRol> .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/2000/01/rdf-schema#label> "Original field source"@en .
+<https://w3id.org/utt/voc/origineel> <http://www.w3.org/2004/02/skos/core#prefLabel> "Original field source"@en .

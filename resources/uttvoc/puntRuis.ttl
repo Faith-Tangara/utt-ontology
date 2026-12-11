@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+uttvoc:puntRuis a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "noise"@en,
+        "ruis"@nl ;
+    rdfs:comment "Point marked as noise."@en,
+        "Punt gemarkeerd als ruis."@nl ;
+    skos:definition "Point marked as noise."@en,
+        "Punt gemarkeerd als ruis."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "noise"@en,
+        "ruis"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 255 .
+

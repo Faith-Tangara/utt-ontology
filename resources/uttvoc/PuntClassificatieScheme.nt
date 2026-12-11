@@ -1,0 +1,20 @@
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Point Classification Vocabulary"@en .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntWaarschuwingslint> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntOverig> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntKabel> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntLeiding> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#definition> "Controlled vocabulary for point classification."@en .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntMaaiveld> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#definition> "Gecontroleerde waardelijst: Puntclassificatie Waardelijst."@nl .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled vocabulary for point classification."@en .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Puntclassificatie Waardelijst"@nl .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Gecontroleerde waardelijst: Puntclassificatie Waardelijst."@nl .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntAanvulling> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntSleufbodem> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntSleufwand> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntMantelbuis> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntOnbekend> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntZandbed> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://w3id.org/utt/voc/PuntClassificatieScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntRuis> .

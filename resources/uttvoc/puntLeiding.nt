@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/2000/01/rdf-schema#comment> "Punt op een leiding."@nl .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/2000/01/rdf-schema#label> "pipe"@en .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/PuntClassificatieScheme> .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/2004/02/skos/core#definition> "Punt op een leiding."@nl .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/PuntClassificatieScheme> .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/2004/02/skos/core#prefLabel> "leiding"@nl .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/2004/02/skos/core#definition> "Point on a pipe."@en .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/2000/01/rdf-schema#comment> "Point on a pipe."@en .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/2004/02/skos/core#prefLabel> "pipe"@en .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/2000/01/rdf-schema#label> "leiding"@nl .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/PuntClassificatie> .
+<https://w3id.org/utt/voc/puntLeiding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/puntLeiding> <https://w3id.org/utt/def/classificatieCode> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .

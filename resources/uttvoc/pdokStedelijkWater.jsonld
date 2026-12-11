@@ -1,0 +1,80 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/pdokStedelijkWater",
+    "@type": [
+      "https://w3id.org/utt/def/RegistratieBron",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "PDOK dataset Stedelijk Water (Riolering), structured according to GWSW."
+      },
+      {
+        "@language": "nl",
+        "@value": "PDOK dataset Stedelijk Water (Riolering), gestructureerd volgens het GWSW."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "PDOK Urban Water (GWSW)"
+      },
+      {
+        "@language": "nl",
+        "@value": "PDOK Stedelijk Water (GWSW)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "@id": "https://service.pdok.nl/rioned/beheerstedelijkwater/wfs/v1_0"
+      },
+      {
+        "@id": "https://api.pdok.nl/rioned/beheer-stedelijk-watersystemen-gwsw/ogc/v1"
+      },
+      {
+        "@id": "https://www.pdok.nl/introductie/-/article/stedelijk-water-riolering-"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "PDOK dataset Stedelijk Water (Riolering), structured according to GWSW."
+      },
+      {
+        "@language": "nl",
+        "@value": "PDOK dataset Stedelijk Water (Riolering), gestructureerd volgens het GWSW."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/RegistratieBronScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "PDOK Urban Water (GWSW)"
+      },
+      {
+        "@language": "nl",
+        "@value": "PDOK Stedelijk Water (GWSW)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Published under CC0 1.0."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/RegistratieBronScheme"
+      }
+    ]
+  }
+]

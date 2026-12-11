@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+uttvoc:puntMaaiveld a owl:NamedIndividual,
+        skos:Concept,
+        utt:PuntClassificatie ;
+    rdfs:label "ground surface"@en,
+        "maaiveld"@nl ;
+    rdfs:comment "Point on the ground surface."@en,
+        "Punt op het maaiveld."@nl ;
+    skos:definition "Point on the ground surface."@en,
+        "Punt op het maaiveld."@nl ;
+    skos:inScheme uttvoc:PuntClassificatieScheme ;
+    skos:prefLabel "ground surface"@en,
+        "maaiveld"@nl ;
+    skos:topConceptOf uttvoc:PuntClassificatieScheme ;
+    utt:classificatieCode 6 .
+
