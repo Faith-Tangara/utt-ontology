@@ -1,0 +1,14 @@
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/2000/01/rdf-schema#label> "CAI"@nl .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/utt/voc/telecom> .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/2000/01/rdf-schema#label> "cable television"@en .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/2000/01/rdf-schema#comment> "Cable television network."@en .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/2004/02/skos/core#definition> "Centrale antenne inrichting, kabeltelevisienetwerk."@nl .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/2004/02/skos/core#prefLabel> "CAI"@nl .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/2000/01/rdf-schema#comment> "Centrale antenne inrichting, kabeltelevisienetwerk."@nl .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/2004/02/skos/core#prefLabel> "cable television"@en .
+<https://w3id.org/utt/voc/cai> <https://w3id.org/utt/def/pmklKleur> "#00ff00" .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/ImklThema> .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/2004/02/skos/core#definition> "Cable television network."@en .
+<https://w3id.org/utt/voc/cai> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/ThemaScheme> .

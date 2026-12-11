@@ -1,0 +1,20 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:aangrijpingspuntOnbekend a owl:NamedIndividual,
+        skos:Concept,
+        utt:DiepteAangrijpingspuntValue ;
+    rdfs:label "unknown reference point"@en,
+        "onbekend aangrijpingspunt"@nl ;
+    rdfs:comment "The reference point was not recorded."@en,
+        "Het aangrijpingspunt is niet vastgelegd."@nl ;
+    skos:definition "The reference point was not recorded."@en,
+        "Het aangrijpingspunt is niet vastgelegd."@nl ;
+    skos:inScheme uttvoc:DiepteAangrijpingspuntScheme ;
+    skos:prefLabel "unknown reference point"@en,
+        "onbekend aangrijpingspunt"@nl ;
+    skos:topConceptOf uttvoc:DiepteAangrijpingspuntScheme .
+

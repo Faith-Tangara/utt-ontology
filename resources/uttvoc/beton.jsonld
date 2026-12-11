@@ -1,0 +1,68 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/beton",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/utt/def/ImklPipeMaterialTypeValue",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Concrete, plain or reinforced."
+      },
+      {
+        "@language": "nl",
+        "@value": "Beton, ongewapend of gewapend."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "beton"
+      },
+      {
+        "@language": "en",
+        "@value": "concrete"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Beton, ongewapend of gewapend."
+      },
+      {
+        "@language": "en",
+        "@value": "Concrete, plain or reinforced."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://data.gwsw.nl/1.7/totaal/Beton"
+      },
+      {
+        "@id": "http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/concrete"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/MateriaalScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "beton"
+      },
+      {
+        "@language": "en",
+        "@value": "concrete"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/MateriaalScheme"
+      }
+    ]
+  }
+]

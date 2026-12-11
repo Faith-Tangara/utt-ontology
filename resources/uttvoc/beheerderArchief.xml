@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/beheerderArchief">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/RegistratieBron"/>
+    <skos:prefLabel xml:lang="nl">beheerderarchief</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">asset owner archive</skos:prefLabel>
+    <rdfs:comment xml:lang="en">Archive or asset management system of the network operator or municipality.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Archief of beheersysteem van de netbeheerder of gemeente.</rdfs:comment>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/RegistratieBronScheme"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/RegistratieBronScheme"/>
+    <rdfs:label xml:lang="nl">beheerderarchief</rdfs:label>
+    <rdfs:label xml:lang="en">asset owner archive</rdfs:label>
+    <skos:definition xml:lang="nl">Archief of beheersysteem van de netbeheerder of gemeente.</skos:definition>
+    <skos:definition xml:lang="en">Archive or asset management system of the network operator or municipality.</skos:definition>
+  </rdf:Description>
+</rdf:RDF>

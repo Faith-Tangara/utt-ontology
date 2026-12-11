@@ -1,0 +1,19 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:CoordinaatStelselScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Coordinate Reference System Vocabulary"@en,
+        "UTT Coördinaatstelsel Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for coordinate reference system."@en,
+        "Gecontroleerde waardelijst: Coördinaatstelsel Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for coordinate reference system."@en,
+        "Gecontroleerde waardelijst: Coördinaatstelsel Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:etrs89,
+        uttvoc:lokaalStelsel,
+        uttvoc:nap,
+        uttvoc:rdNew,
+        uttvoc:rdNewNap .
+

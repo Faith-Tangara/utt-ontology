@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/diepteKlasse1",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/NauwkeurigheidDiepteValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Verticale nauwkeurigheid beter dan 0,10 m."
+      },
+      {
+        "@language": "en",
+        "@value": "Vertical accuracy better than 0.10 m."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "depth better than 0.10 m"
+      },
+      {
+        "@language": "nl",
+        "@value": "diepte beter dan 0,10 m"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Verticale nauwkeurigheid beter dan 0,10 m."
+      },
+      {
+        "@language": "en",
+        "@value": "Vertical accuracy better than 0.10 m."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "diepte beter dan 0,10 m"
+      },
+      {
+        "@language": "en",
+        "@value": "depth better than 0.10 m"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/NauwkeurigheidDiepteScheme"
+      }
+    ]
+  }
+]

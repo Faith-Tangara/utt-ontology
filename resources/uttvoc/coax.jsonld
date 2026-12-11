@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/coax",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/KabelConstructieValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Coaxial cable."
+      },
+      {
+        "@language": "nl",
+        "@value": "Coaxiale kabel."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "coax"
+      },
+      {
+        "@language": "en",
+        "@value": "coaxial cable"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Coaxiale kabel."
+      },
+      {
+        "@language": "en",
+        "@value": "Coaxial cable."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/MateriaalScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "coaxial cable"
+      },
+      {
+        "@language": "nl",
+        "@value": "coax"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/MateriaalScheme"
+      }
+    ]
+  }
+]

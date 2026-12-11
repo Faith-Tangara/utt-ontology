@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled vocabulary for coordinate reference system."@en .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/rdNewNap> .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/2004/02/skos/core#definition> "Gecontroleerde waardelijst: Coördinaatstelsel Waardelijst."@nl .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Gecontroleerde waardelijst: Coördinaatstelsel Waardelijst."@nl .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/rdNew> .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Coördinaatstelsel Waardelijst"@nl .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Coordinate Reference System Vocabulary"@en .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/etrs89> .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/lokaalStelsel> .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/2004/02/skos/core#definition> "Controlled vocabulary for coordinate reference system."@en .
+<https://w3id.org/utt/voc/CoordinaatStelselScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/nap> .

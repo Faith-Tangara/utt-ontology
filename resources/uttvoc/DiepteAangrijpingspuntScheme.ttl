@@ -1,0 +1,19 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:DiepteAangrijpingspuntScheme a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "UTT Depth Reference Point Vocabulary"@en,
+        "UTT Diepte Aangrijpingspunt Waardelijst"@nl ;
+    rdfs:comment "Controlled vocabulary for depth reference point."@en,
+        "Gecontroleerde waardelijst: Diepte Aangrijpingspunt Waardelijst."@nl ;
+    skos:definition "Controlled vocabulary for depth reference point."@en,
+        "Gecontroleerde waardelijst: Diepte Aangrijpingspunt Waardelijst."@nl ;
+    skos:hasTopConcept uttvoc:aangrijpingspuntOnbekend,
+        uttvoc:bob,
+        uttvoc:bovenkant,
+        uttvoc:hart,
+        uttvoc:onderkant .
+

@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/aangrijpingspuntOnbekend> .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Depth Reference Point Vocabulary"@en .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Diepte Aangrijpingspunt Waardelijst"@nl .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/2004/02/skos/core#definition> "Gecontroleerde waardelijst: Diepte Aangrijpingspunt Waardelijst."@nl .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/hart> .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/bovenkant> .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/bob> .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Gecontroleerde waardelijst: Diepte Aangrijpingspunt Waardelijst."@nl .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled vocabulary for depth reference point."@en .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/onderkant> .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme> <http://www.w3.org/2004/02/skos/core#definition> "Controlled vocabulary for depth reference point."@en .

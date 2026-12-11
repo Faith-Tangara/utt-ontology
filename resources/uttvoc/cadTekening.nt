@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/2004/02/skos/core#definition> "DWG, DXF formaat."@nl .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/2000/01/rdf-schema#label> "CAD drawing"@en .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/2004/02/skos/core#prefLabel> "CAD drawing"@en .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/2000/01/rdf-schema#comment> "DWG, DXF formaat."@nl .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/2000/01/rdf-schema#label> "CAD tekening"@nl .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/DataFormaatScheme> .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/2004/02/skos/core#prefLabel> "CAD tekening"@nl .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/2004/02/skos/core#definition> "DWG, DXF format."@en .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/DataFormaatScheme> .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/DataFormaat> .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/2000/01/rdf-schema#comment> "DWG, DXF format."@en .
+<https://w3id.org/utt/voc/cadTekening> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .

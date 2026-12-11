@@ -1,0 +1,68 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/asbestcement",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/utt/def/ImklPipeMaterialTypeValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Asbestcement. Een vondst vereist een aparte veiligheidsprocedure op locatie."
+      },
+      {
+        "@language": "en",
+        "@value": "Asbestos cement. A find triggers a separate site safety procedure."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "asbestcement"
+      },
+      {
+        "@language": "en",
+        "@value": "asbestos cement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Asbestcement. Een vondst vereist een aparte veiligheidsprocedure op locatie."
+      },
+      {
+        "@language": "en",
+        "@value": "Asbestos cement. A find triggers a separate site safety procedure."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://data.gwsw.nl/1.7/totaal/Asbestcement"
+      },
+      {
+        "@id": "http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/asbestos-cement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/MateriaalScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "asbestos cement"
+      },
+      {
+        "@language": "nl",
+        "@value": "asbestcement"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/MateriaalScheme"
+      }
+    ]
+  }
+]

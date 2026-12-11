@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/asbestcement">
+    <skos:exactMatch rdf:resource="http://data.gwsw.nl/1.7/totaal/Asbestcement"/>
+    <skos:exactMatch rdf:resource="http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/asbestos-cement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/ImklPipeMaterialTypeValue"/>
+    <skos:definition xml:lang="nl">Asbestcement. Een vondst vereist een aparte veiligheidsprocedure op locatie.</skos:definition>
+    <skos:definition xml:lang="en">Asbestos cement. A find triggers a separate site safety procedure.</skos:definition>
+    <rdfs:comment xml:lang="nl">Asbestcement. Een vondst vereist een aparte veiligheidsprocedure op locatie.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Asbestos cement. A find triggers a separate site safety procedure.</rdfs:comment>
+    <skos:prefLabel xml:lang="en">asbestos cement</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">asbestcement</skos:prefLabel>
+    <rdfs:label xml:lang="nl">asbestcement</rdfs:label>
+    <rdfs:label xml:lang="en">asbestos cement</rdfs:label>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/MateriaalScheme"/>
+  </rdf:Description>
+</rdf:RDF>

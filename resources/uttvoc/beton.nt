@@ -1,0 +1,15 @@
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2004/02/skos/core#prefLabel> "beton"@nl .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://data.gwsw.nl/1.7/totaal/Beton> .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2000/01/rdf-schema#comment> "Concrete, plain or reinforced."@en .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2004/02/skos/core#prefLabel> "concrete"@en .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2004/02/skos/core#definition> "Beton, ongewapend of gewapend."@nl .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2000/01/rdf-schema#label> "beton"@nl .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/MateriaalScheme> .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/MateriaalScheme> .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/ImklPipeMaterialTypeValue> .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2000/01/rdf-schema#label> "concrete"@en .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2000/01/rdf-schema#comment> "Beton, ongewapend of gewapend."@nl .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2004/02/skos/core#definition> "Concrete, plain or reinforced."@en .
+<https://w3id.org/utt/voc/beton> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/concrete> .

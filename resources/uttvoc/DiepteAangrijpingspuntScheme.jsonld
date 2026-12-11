@@ -1,0 +1,56 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Diepte Aangrijpingspunt Waardelijst."
+      },
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for depth reference point."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "UTT Depth Reference Point Vocabulary"
+      },
+      {
+        "@language": "nl",
+        "@value": "UTT Diepte Aangrijpingspunt Waardelijst"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Diepte Aangrijpingspunt Waardelijst."
+      },
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for depth reference point."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://w3id.org/utt/voc/aangrijpingspuntOnbekend"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/hart"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/bovenkant"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/bob"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/onderkant"
+      }
+    ]
+  }
+]

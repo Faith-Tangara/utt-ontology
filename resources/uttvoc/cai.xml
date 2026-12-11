@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:utt="https://w3id.org/utt/def/"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/cai">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/ImklThema"/>
+    <rdfs:label xml:lang="nl">CAI</rdfs:label>
+    <rdfs:label xml:lang="en">cable television</rdfs:label>
+    <skos:broader rdf:resource="https://w3id.org/utt/voc/telecom"/>
+    <rdfs:comment xml:lang="en">Cable television network.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Centrale antenne inrichting, kabeltelevisienetwerk.</rdfs:comment>
+    <skos:definition xml:lang="nl">Centrale antenne inrichting, kabeltelevisienetwerk.</skos:definition>
+    <skos:definition xml:lang="en">Cable television network.</skos:definition>
+    <skos:prefLabel xml:lang="nl">CAI</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">cable television</skos:prefLabel>
+    <utt:pmklKleur>#00ff00</utt:pmklKleur>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/ThemaScheme"/>
+  </rdf:Description>
+</rdf:RDF>

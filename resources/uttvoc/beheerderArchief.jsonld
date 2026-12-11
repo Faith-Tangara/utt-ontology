@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/beheerderArchief",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept",
+      "https://w3id.org/utt/def/RegistratieBron"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Archive or asset management system of the network operator or municipality."
+      },
+      {
+        "@language": "nl",
+        "@value": "Archief of beheersysteem van de netbeheerder of gemeente."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "beheerderarchief"
+      },
+      {
+        "@language": "en",
+        "@value": "asset owner archive"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Archief of beheersysteem van de netbeheerder of gemeente."
+      },
+      {
+        "@language": "en",
+        "@value": "Archive or asset management system of the network operator or municipality."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/RegistratieBronScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "nl",
+        "@value": "beheerderarchief"
+      },
+      {
+        "@language": "en",
+        "@value": "asset owner archive"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/RegistratieBronScheme"
+      }
+    ]
+  }
+]

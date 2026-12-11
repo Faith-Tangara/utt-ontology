@@ -1,0 +1,20 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:bovenkant a owl:NamedIndividual,
+        skos:Concept,
+        utt:DiepteAangrijpingspuntValue ;
+    rdfs:label "top"@en,
+        "bovenkant"@nl ;
+    rdfs:comment "Depth measured to the top of the object."@en,
+        "Diepte gemeten tot de bovenkant van het object."@nl ;
+    skos:definition "Depth measured to the top of the object."@en,
+        "Diepte gemeten tot de bovenkant van het object."@nl ;
+    skos:inScheme uttvoc:DiepteAangrijpingspuntScheme ;
+    skos:prefLabel "top"@en,
+        "bovenkant"@nl ;
+    skos:topConceptOf uttvoc:DiepteAangrijpingspuntScheme .
+

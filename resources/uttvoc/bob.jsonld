@@ -1,0 +1,70 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/bob",
+    "@type": [
+      "https://w3id.org/utt/def/DiepteAangrijpingspuntValue",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Binnenonderkant buis, het gangbare aangrijpingspunt voor vrijvervalriolering."
+      },
+      {
+        "@language": "en",
+        "@value": "Invert level, the reference point normally used for gravity sewers."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "BOB"
+      },
+      {
+        "@language": "en",
+        "@value": "invert level"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://data.gwsw.nl/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Invert level, the reference point normally used for gravity sewers."
+      },
+      {
+        "@language": "nl",
+        "@value": "Binnenonderkant buis, het gangbare aangrijpingspunt voor vrijvervalriolering."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://data.gwsw.nl/1.7/totaal/BinnenonderkantBuis"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "invert level"
+      },
+      {
+        "@language": "nl",
+        "@value": "BOB"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"
+      }
+    ]
+  }
+]

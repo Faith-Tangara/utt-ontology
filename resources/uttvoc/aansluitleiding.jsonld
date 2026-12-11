@@ -1,0 +1,75 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/aansluitleiding",
+    "@type": [
+      "https://w3id.org/utt/def/WaargenomenObjectType",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Aansluitleiding van perceel naar hoofdriool."
+      },
+      {
+        "@language": "en",
+        "@value": "Service connection from property to main sewer."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "service connection"
+      },
+      {
+        "@language": "nl",
+        "@value": "aansluitleiding"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://data.gwsw.nl/1.7/totaal/Aansluitleiding"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.gwsw.nl/1.7/totaal/Perceelaansluitleiding"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Aansluitleiding van perceel naar hoofdriool."
+      },
+      {
+        "@language": "en",
+        "@value": "Service connection from property to main sewer."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/ObjectTypeScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "service connection"
+      },
+      {
+        "@language": "nl",
+        "@value": "aansluitleiding"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/ObjectTypeScheme"
+      }
+    ],
+    "https://w3id.org/utt/def/pmklKleur": [
+      {
+        "@value": "#ba38a8"
+      }
+    ]
+  }
+]

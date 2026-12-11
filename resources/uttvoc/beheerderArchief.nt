@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/2004/02/skos/core#prefLabel> "beheerderarchief"@nl .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/2004/02/skos/core#prefLabel> "asset owner archive"@en .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/2000/01/rdf-schema#comment> "Archive or asset management system of the network operator or municipality."@en .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/RegistratieBronScheme> .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/RegistratieBronScheme> .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/2000/01/rdf-schema#label> "beheerderarchief"@nl .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/2000/01/rdf-schema#label> "asset owner archive"@en .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/2004/02/skos/core#definition> "Archief of beheersysteem van de netbeheerder of gemeente."@nl .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/RegistratieBron> .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/2000/01/rdf-schema#comment> "Archief of beheersysteem van de netbeheerder of gemeente."@nl .
+<https://w3id.org/utt/voc/beheerderArchief> <http://www.w3.org/2004/02/skos/core#definition> "Archive or asset management system of the network operator or municipality."@en .

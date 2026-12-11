@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/aangrijpingspuntOnbekend">
+    <rdfs:label xml:lang="en">unknown reference point</rdfs:label>
+    <rdfs:label xml:lang="nl">onbekend aangrijpingspunt</rdfs:label>
+    <rdfs:comment xml:lang="nl">Het aangrijpingspunt is niet vastgelegd.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The reference point was not recorded.</rdfs:comment>
+    <skos:definition xml:lang="nl">Het aangrijpingspunt is niet vastgelegd.</skos:definition>
+    <skos:definition xml:lang="en">The reference point was not recorded.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"/>
+    <rdf:type rdf:resource="https://w3id.org/utt/def/DiepteAangrijpingspuntValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:prefLabel xml:lang="en">unknown reference point</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">onbekend aangrijpingspunt</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"/>
+  </rdf:Description>
+</rdf:RDF>

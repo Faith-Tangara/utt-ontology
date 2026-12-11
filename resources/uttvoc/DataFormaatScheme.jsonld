@@ -1,0 +1,62 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/DataFormaatScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for data format."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Data Formaat Waardelijst."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "UTT Data Format Vocabulary"
+      },
+      {
+        "@language": "nl",
+        "@value": "UTT Data Formaat Waardelijst"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Data Formaat Waardelijst."
+      },
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for data format."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://w3id.org/utt/voc/cadTekening"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/foto"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/gisBestand"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/cityGmlBestand"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/puntenwolk"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/pdfRapport"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/gmlBestand"
+      }
+    ]
+  }
+]

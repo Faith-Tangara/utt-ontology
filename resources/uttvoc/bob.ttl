@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:bob a owl:NamedIndividual,
+        skos:Concept,
+        utt:DiepteAangrijpingspuntValue ;
+    rdfs:label "invert level"@en,
+        "BOB"@nl ;
+    rdfs:comment "Invert level, the reference point normally used for gravity sewers."@en,
+        "Binnenonderkant buis, het gangbare aangrijpingspunt voor vrijvervalriolering."@nl ;
+    rdfs:seeAlso <https://data.gwsw.nl/> ;
+    skos:definition "Invert level, the reference point normally used for gravity sewers."@en,
+        "Binnenonderkant buis, het gangbare aangrijpingspunt voor vrijvervalriolering."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/BinnenonderkantBuis> ;
+    skos:inScheme uttvoc:DiepteAangrijpingspuntScheme ;
+    skos:prefLabel "invert level"@en,
+        "BOB"@nl ;
+    skos:topConceptOf uttvoc:DiepteAangrijpingspuntScheme .
+

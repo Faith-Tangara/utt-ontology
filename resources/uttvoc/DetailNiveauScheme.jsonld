@@ -1,0 +1,56 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/DetailNiveauScheme",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for level of detail."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Detail Niveau Waardelijst."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "UTT Level of Detail Vocabulary"
+      },
+      {
+        "@language": "nl",
+        "@value": "UTT Detail Niveau Waardelijst"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for level of detail."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Detail Niveau Waardelijst."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://w3id.org/utt/voc/lodPunt"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/lodVolume"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/lodIndicatief"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/lodOppervlak"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/lodLijn"
+      }
+    ]
+  }
+]

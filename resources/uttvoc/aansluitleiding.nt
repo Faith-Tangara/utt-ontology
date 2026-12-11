@@ -1,0 +1,16 @@
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/utt/def/WaargenomenObjectType> .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2004/02/skos/core#broadMatch> <http://data.gwsw.nl/1.7/totaal/Aansluitleiding> .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2000/01/rdf-schema#label> "service connection"@en .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2004/02/skos/core#prefLabel> "service connection"@en .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/utt/voc/ObjectTypeScheme> .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2004/02/skos/core#definition> "Aansluitleiding van perceel naar hoofdriool."@nl .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/utt/voc/ObjectTypeScheme> .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2000/01/rdf-schema#comment> "Aansluitleiding van perceel naar hoofdriool."@nl .
+<https://w3id.org/utt/voc/aansluitleiding> <https://w3id.org/utt/def/pmklKleur> "#ba38a8" .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2004/02/skos/core#definition> "Service connection from property to main sewer."@en .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2000/01/rdf-schema#label> "aansluitleiding"@nl .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2004/02/skos/core#prefLabel> "aansluitleiding"@nl .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2000/01/rdf-schema#comment> "Service connection from property to main sewer."@en .
+<https://w3id.org/utt/voc/aansluitleiding> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.gwsw.nl/1.7/totaal/Perceelaansluitleiding> .

@@ -1,0 +1,13 @@
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled vocabulary for level of detail."@en .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/lodPunt> .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/2004/02/skos/core#definition> "Controlled vocabulary for level of detail."@en .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/lodVolume> .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Gecontroleerde waardelijst: Detail Niveau Waardelijst."@nl .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/lodIndicatief> .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/lodOppervlak> .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Level of Detail Vocabulary"@en .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/2004/02/skos/core#definition> "Gecontroleerde waardelijst: Detail Niveau Waardelijst."@nl .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/lodLijn> .
+<https://w3id.org/utt/voc/DetailNiveauScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Detail Niveau Waardelijst"@nl .

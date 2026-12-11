@@ -1,0 +1,20 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:aluminium a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "aluminium"@en,
+        "aluminium"@nl ;
+    rdfs:comment "Aluminium, common in medium voltage cables."@en,
+        "Aluminium, gangbaar in middenspanningskabels."@nl ;
+    skos:definition "Aluminium, common in medium voltage cables."@en,
+        "Aluminium, gangbaar in middenspanningskabels."@nl ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "aluminium"@en,
+        "aluminium"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+

@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:beton a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "concrete"@en,
+        "beton"@nl ;
+    rdfs:comment "Concrete, plain or reinforced."@en,
+        "Beton, ongewapend of gewapend."@nl ;
+    skos:definition "Concrete, plain or reinforced."@en,
+        "Beton, ongewapend of gewapend."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/Beton>,
+        <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/concrete> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "concrete"@en,
+        "beton"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+

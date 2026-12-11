@@ -1,0 +1,56 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/CoordinaatStelselScheme",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for coordinate reference system."
+      },
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Coördinaatstelsel Waardelijst."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "nl",
+        "@value": "UTT Coördinaatstelsel Waardelijst"
+      },
+      {
+        "@language": "en",
+        "@value": "UTT Coordinate Reference System Vocabulary"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Gecontroleerde waardelijst: Coördinaatstelsel Waardelijst."
+      },
+      {
+        "@language": "en",
+        "@value": "Controlled vocabulary for coordinate reference system."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://w3id.org/utt/voc/rdNewNap"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/rdNew"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/etrs89"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/lokaalStelsel"
+      },
+      {
+        "@id": "https://w3id.org/utt/voc/nap"
+      }
+    ]
+  }
+]

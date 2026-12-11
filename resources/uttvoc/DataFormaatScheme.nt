@@ -1,0 +1,15 @@
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/cadTekening> .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled vocabulary for data format."@en .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/foto> .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/gisBestand> .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/cityGmlBestand> .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2004/02/skos/core#definition> "Gecontroleerde waardelijst: Data Formaat Waardelijst."@nl .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Data Format Vocabulary"@en .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/puntenwolk> .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/pdfRapport> .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2000/01/rdf-schema#comment> "Gecontroleerde waardelijst: Data Formaat Waardelijst."@nl .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2000/01/rdf-schema#label> "UTT Data Formaat Waardelijst"@nl .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/utt/voc/gmlBestand> .
+<https://w3id.org/utt/voc/DataFormaatScheme> <http://www.w3.org/2004/02/skos/core#definition> "Controlled vocabulary for data format."@en .

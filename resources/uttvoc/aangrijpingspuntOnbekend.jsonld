@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "https://w3id.org/utt/voc/aangrijpingspuntOnbekend",
+    "@type": [
+      "https://w3id.org/utt/def/DiepteAangrijpingspuntValue",
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "nl",
+        "@value": "Het aangrijpingspunt is niet vastgelegd."
+      },
+      {
+        "@language": "en",
+        "@value": "The reference point was not recorded."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "unknown reference point"
+      },
+      {
+        "@language": "nl",
+        "@value": "onbekend aangrijpingspunt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "nl",
+        "@value": "Het aangrijpingspunt is niet vastgelegd."
+      },
+      {
+        "@language": "en",
+        "@value": "The reference point was not recorded."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "unknown reference point"
+      },
+      {
+        "@language": "nl",
+        "@value": "onbekend aangrijpingspunt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"
+      }
+    ]
+  }
+]

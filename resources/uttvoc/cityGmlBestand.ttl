@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:cityGmlBestand a owl:NamedIndividual,
+        skos:Concept,
+        utt:DataFormaat ;
+    rdfs:label "CityGML file"@en,
+        "CityGML bestand"@nl ;
+    rdfs:comment "CityGML or CityJSON city model."@en,
+        "CityGML of CityJSON stadsmodel."@nl ;
+    rdfs:seeAlso <https://www.ogc.org/standards/citygml> ;
+    skos:definition "CityGML or CityJSON city model."@en,
+        "CityGML of CityJSON stadsmodel."@nl ;
+    skos:inScheme uttvoc:DataFormaatScheme ;
+    skos:prefLabel "CityGML file"@en,
+        "CityGML bestand"@nl ;
+    skos:topConceptOf uttvoc:DataFormaatScheme .
+

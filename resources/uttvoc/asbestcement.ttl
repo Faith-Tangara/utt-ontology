@@ -1,0 +1,22 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:asbestcement a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklPipeMaterialTypeValue ;
+    rdfs:label "asbestos cement"@en,
+        "asbestcement"@nl ;
+    rdfs:comment "Asbestos cement. A find triggers a separate site safety procedure."@en,
+        "Asbestcement. Een vondst vereist een aparte veiligheidsprocedure op locatie."@nl ;
+    skos:definition "Asbestos cement. A find triggers a separate site safety procedure."@en,
+        "Asbestcement. Een vondst vereist een aparte veiligheidsprocedure op locatie."@nl ;
+    skos:exactMatch <http://data.gwsw.nl/1.7/totaal/Asbestcement>,
+        <http://definities.geostandaarden.nl/imkl2015/id/waarde/PipeMaterialTypeIMKLValue/asbestos-cement> ;
+    skos:inScheme uttvoc:MateriaalScheme ;
+    skos:prefLabel "asbestos cement"@en,
+        "asbestcement"@nl ;
+    skos:topConceptOf uttvoc:MateriaalScheme .
+

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/DetailNiveauScheme">
+    <rdfs:comment xml:lang="en">Controlled vocabulary for level of detail.</rdfs:comment>
+    <rdfs:comment xml:lang="nl">Gecontroleerde waardelijst: Detail Niveau Waardelijst.</rdfs:comment>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/lodPunt"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/lodVolume"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/lodIndicatief"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/lodOppervlak"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/utt/voc/lodLijn"/>
+    <skos:definition xml:lang="en">Controlled vocabulary for level of detail.</skos:definition>
+    <skos:definition xml:lang="nl">Gecontroleerde waardelijst: Detail Niveau Waardelijst.</skos:definition>
+    <rdfs:label xml:lang="en">UTT Level of Detail Vocabulary</rdfs:label>
+    <rdfs:label xml:lang="nl">UTT Detail Niveau Waardelijst</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+</rdf:RDF>

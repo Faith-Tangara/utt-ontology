@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://w3id.org/utt/voc/bob">
+    <rdf:type rdf:resource="https://w3id.org/utt/def/DiepteAangrijpingspuntValue"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:comment xml:lang="nl">Binnenonderkant buis, het gangbare aangrijpingspunt voor vrijvervalriolering.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Invert level, the reference point normally used for gravity sewers.</rdfs:comment>
+    <skos:definition xml:lang="en">Invert level, the reference point normally used for gravity sewers.</skos:definition>
+    <skos:definition xml:lang="nl">Binnenonderkant buis, het gangbare aangrijpingspunt voor vrijvervalriolering.</skos:definition>
+    <rdfs:label xml:lang="nl">BOB</rdfs:label>
+    <rdfs:label xml:lang="en">invert level</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://data.gwsw.nl/"/>
+    <skos:prefLabel xml:lang="en">invert level</skos:prefLabel>
+    <skos:prefLabel xml:lang="nl">BOB</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"/>
+    <skos:exactMatch rdf:resource="http://data.gwsw.nl/1.7/totaal/BinnenonderkantBuis"/>
+    <skos:inScheme rdf:resource="https://w3id.org/utt/voc/DiepteAangrijpingspuntScheme"/>
+  </rdf:Description>
+</rdf:RDF>

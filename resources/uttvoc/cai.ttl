@@ -1,0 +1,21 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+
+uttvoc:cai a owl:NamedIndividual,
+        skos:Concept,
+        utt:ImklThema ;
+    rdfs:label "cable television"@en,
+        "CAI"@nl ;
+    rdfs:comment "Cable television network."@en,
+        "Centrale antenne inrichting, kabeltelevisienetwerk."@nl ;
+    skos:broader uttvoc:telecom ;
+    skos:definition "Cable television network."@en,
+        "Centrale antenne inrichting, kabeltelevisienetwerk."@nl ;
+    skos:inScheme uttvoc:ThemaScheme ;
+    skos:prefLabel "cable television"@en,
+        "CAI"@nl ;
+    utt:pmklKleur "#00ff00" .
+
