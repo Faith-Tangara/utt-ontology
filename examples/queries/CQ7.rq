@@ -1,0 +1,3 @@
+PREFIX utt: <https://w3id.org/utt/def/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+SELECT ?trench ?ground ?soil ?groundwater WHERE { ?trench utt:heeftGrondCondities ?ground . OPTIONAL { ?ground utt:bodemType ?soil } OPTIONAL { ?ground utt:grondwaterNiveau ?groundwater } }

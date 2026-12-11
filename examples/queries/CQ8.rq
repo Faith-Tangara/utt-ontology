@@ -1,0 +1,3 @@
+PREFIX utt: <https://w3id.org/utt/def/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+SELECT ?observation ?wkt ?nap ?depth ?reference WHERE { ?trench utt:heeftWaarneming ?observation . ?observation utt:heeftPositie ?position . OPTIONAL { ?position utt:positieGeometrie/geo:asWKT ?wkt } OPTIONAL { ?position utt:diepteNAP ?nap } OPTIONAL { ?position utt:diepteTovMaaiveld ?depth } OPTIONAL { ?position utt:diepteAangrijpingspunt ?reference } }

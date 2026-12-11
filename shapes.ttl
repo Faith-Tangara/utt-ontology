@@ -1,0 +1,77 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+utt:DatasetContactShape a sh:NodeShape ;
+    sh:property [ sh:class prov:Agent ;
+            sh:path dcat:contactPoint ] ;
+    sh:targetClass utt:UTTDataset .
+
+utt:DatasetEndpointShape a sh:NodeShape ;
+    sh:property [ sh:nodeKind sh:IRI ;
+            sh:path void:sparqlEndpoint ] ;
+    sh:targetClass utt:UTTDataset .
+
+utt:DatasetVocabularyShape a sh:NodeShape ;
+    sh:property [ sh:nodeKind sh:IRI ;
+            sh:path void:vocabulary ] ;
+    sh:targetClass utt:UTTDataset .
+
+utt:GroundwaterLevelShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:path utt:grondwaterNiveau ] ;
+    sh:targetClass utt:GrondCondities .
+
+utt:GroundwaterTimeShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:path utt:grondwaterOpnameDatum ] ;
+    sh:targetClass utt:GrondCondities .
+
+utt:ObservedColourShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:path utt:waargenomenKleur ] ;
+    sh:targetClass utt:WaargenomenKenmerken .
+
+utt:ObservedDisciplineShape a sh:NodeShape ;
+    sh:property [ sh:class utt:ImklThema ;
+            sh:path utt:waargenomenType ] ;
+    sh:targetClass utt:Waarneming .
+
+utt:ObservedObjectTypeShape a sh:NodeShape ;
+    sh:property [ sh:class utt:WaargenomenObjectType ;
+            sh:path utt:waargenomenObjectType ] ;
+    sh:targetClass utt:Waarneming .
+
+utt:RegisteredPositionShape a sh:NodeShape ;
+    sh:property [ sh:class utt:GeregistreerdePositie ;
+            sh:path utt:heeftGeregistreerdePositie ] ;
+    sh:targetClass utt:Waarneming .
+
+utt:SourceRoleShape a sh:NodeShape ;
+    sh:property [ sh:class utt:BronRol ;
+            sh:maxCount 1 ;
+            sh:path utt:heeftBronRol ] ;
+    sh:targetClass utt:OndersteunendeData .
+
+utt:SupportingDataFormatShape a sh:NodeShape ;
+    sh:property [ sh:class utt:DataFormaat ;
+            sh:nodeKind sh:IRI ;
+            sh:path dcterms:format ] ;
+    sh:targetClass utt:OndersteunendeData .
+
+utt:WaarnemingMinimumShape a sh:NodeShape ;
+    rdfs:label "Minimum field observation profile"@en ;
+    sh:or ( [ sh:property [ sh:class utt:Proefsleuf ;
+                        sh:minCount 1 ;
+                        sh:path utt:waargenomenIn ] ] [ sh:property [ sh:class utt:Proefsleuf ;
+                        sh:minCount 1 ;
+                        sh:path [ sh:inversePath utt:heeftWaarneming ] ] ] ) ;
+    sh:targetClass utt:Waarneming .
+

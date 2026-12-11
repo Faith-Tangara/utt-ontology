@@ -1,0 +1,73 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <https://w3id.org/utt/example/synthetic/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix utt: <https://w3id.org/utt/def/> .
+@prefix uttvoc: <https://w3id.org/utt/voc/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:agent a prov:Agent .
+
+ex:features a utt:WaargenomenKenmerken ;
+    utt:typeAanduiding "Waterleiding" ;
+    utt:waargenomenDiameter 110.0 ;
+    utt:waargenomenMateriaal uttvoc:pvc .
+
+ex:geometry a geo:Geometry ;
+    geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/7415> POINT Z (100000 400000 -1)"^^geo:wktLiteral .
+
+ex:ground a utt:GrondCondities ;
+    utt:grondwaterNiveau 0.5 ;
+    utt:grondwaterOpnameDatum "2026-01-01"^^xsd:date .
+
+ex:gully a utt:Waarneming ;
+    utt:waargenomenIn ex:trench ;
+    utt:waargenomenObjectType uttvoc:kolk .
+
+ex:position a utt:WaargenomenPositie ;
+    utt:bestaatUitMeetpunt ex:surveyPoint ;
+    utt:positieGeometrie ex:geometry .
+
+ex:project a utt:Project .
+
+ex:registered a utt:GeregistreerdePositie ;
+    utt:bronObjectId "SYNTHETIC-001" ;
+    utt:geregistreerdeGeometrie ex:registeredGeometry .
+
+ex:registeredGeometry a geo:Geometry ;
+    geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/7415> POINT Z (100000.2 400000 -1)"^^geo:wktLiteral .
+
+ex:sleeve a utt:Mantelbuis ;
+    utt:bevatWaarneming ex:water ;
+    utt:waargenomenIn ex:trench .
+
+ex:support a utt:OndersteunendeData ;
+    dcterms:format uttvoc:cadTekening ;
+    utt:bestandsReferentie "example.dxf"^^xsd:anyURI ;
+    utt:heeftBronRol uttvoc:origineel .
+
+ex:surveyPoint a utt:Meetpunt .
+
+ex:activity a utt:VerificatieActiviteit ;
+    utt:gebruiktMethode uttvoc:fotogrammetrie ;
+    utt:uitgevoerdDoor ex:agent ;
+    utt:verificatieDatum "2026-01-01T10:00:00+00:00"^^xsd:dateTime .
+
+ex:water a utt:Waarneming ;
+    utt:heeftGeregistreerdePositie ex:registered ;
+    utt:heeftKenmerken ex:features ;
+    utt:heeftOndersteunendeData ex:support ;
+    utt:heeftPositie ex:position ;
+    utt:waargenomenIn ex:trench ;
+    utt:waargenomenType uttvoc:drinkwater ;
+    utt:waarnemingUitActiviteit ex:activity .
+
+ex:trench a utt:Proefsleuf ;
+    utt:doelVanSleuf uttvoc:klicVerificatie ;
+    utt:geverifieerdDoor ex:activity ;
+    utt:heeftGrondCondities ex:ground ;
+    utt:heeftWaarneming ex:gully,
+        ex:sleeve,
+        ex:water ;
+    utt:onderdeelVanProject ex:project .
+

@@ -1,0 +1,3 @@
+PREFIX utt: <https://w3id.org/utt/def/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+SELECT ?trench ?observation ?sourceLayer ?diameter WHERE { ?trench a utt:Proefsleuf ; utt:heeftWaarneming ?observation . OPTIONAL { ?observation utt:heeftKenmerken ?features . OPTIONAL { ?features utt:typeAanduiding ?sourceLayer } OPTIONAL { ?features utt:waargenomenDiameter ?diameter } } } ORDER BY ?trench ?observation
